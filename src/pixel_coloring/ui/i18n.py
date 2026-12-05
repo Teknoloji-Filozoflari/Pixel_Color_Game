@@ -1,5 +1,6 @@
 """UI translations; persisted content IDs and titles remain untouched."""
 import json
+import logging
 import re
 from pathlib import Path
 
@@ -12,6 +13,8 @@ TITLE_TRANSLATIONS = json.loads((Path(__file__).resolve().parents[1] / 'resource
 MEANING_TRANSLATIONS = json.loads((Path(__file__).resolve().parents[1] / 'resources/painting_meanings.json').read_text(encoding='utf-8'))
 _language = 'tr'
 _qt_translator = None
+_missing = set()
+log = logging.getLogger(__name__)
 
 
 def _overlay_table(name):
@@ -25,13 +28,23 @@ def tr(source, **values):
     entry = TRANSLATIONS.get(source)
     if entry is None:
         entry = _overlay_table('translations').get(source)
-    text = entry.get(_language, source) if isinstance(entry, dict) else source
+    text = entry.get(_language) if isinstance(entry, dict) else None
+    if not isinstance(text, str) or not text:
+        text = source
+        if _language != 'tr' and (_language, source) not in _missing:
+            # Shown in Turkish instead; logged once per key so --debug runs reveal untranslated text.
+            _missing.add((_language, source))
+            log.debug("Missing %s translation: %r", _language, source)
     return text.format(**values) if values else text
 
 
-def _localized(table, key, original):
-    """Look up a per-language entry; malformed or missing data falls back to the original text."""
-    if _language == 'tr':
+def _localized(table, key, original, turkish=False):
+    """Look up a per-language entry; malformed or missing data falls back to the original text.
+
+    Turkish normally shows the original (it lives in the level file); ``turkish`` lets a table
+    carry a display-only Turkish override, used to tell apart titles that repeat across categories.
+    """
+    if _language == 'tr' and not turkish:
         return original
     entry = table.get(key)
     if not isinstance(entry, dict):
@@ -43,7 +56,11 @@ def _localized(table, key, original):
 def painting_title(painting_id, original):
     """Translate bundled titles for display; never rename a user's artwork or save."""
     table = TITLE_TRANSLATIONS if painting_id in TITLE_TRANSLATIONS else _overlay_table('titles')
-    return _localized(table, painting_id, original)
+    text = _localized(table, painting_id, original, turkish=True)
+    if text is original and _language != 'tr' and (_language, painting_id) not in _missing:
+        _missing.add((_language, painting_id))
+        log.debug("Missing %s title for %s", _language, painting_id)
+    return text
 
 
 def number(value, decimals=0):
