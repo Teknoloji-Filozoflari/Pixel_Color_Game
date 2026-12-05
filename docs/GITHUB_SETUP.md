@@ -55,7 +55,7 @@ Yayın kontrolü her koşunun doğru depodan, doğru iş akışından ve **aynı
 
 Son adım Windows EXE/ZIP, macOS arm64 ZIP, Linux paketleri, kaynak ZIP, Python wheel/sdist ve ortak `SHA256SUMS` ile `v<sürüm>` yayınını oluşturur. Mevcut sürümler silinmez veya değiştirilmez. Önceden var olan bir sürüm etiketinin üzerine yazılmaz.
 
-Nix flake üzerinden sunulur; ayrı Nix kurulum dosyası yüklenmez. AppImage, DEB, RPM, Snap, Windows ve macOS arm64 dosyalarının beklenen sürümlü adları zorunlu tutulur. Wheel içinde 900 `.pcolor` bulunduğu da kontrol edilir.
+Nix flake üzerinden sunulur; ayrı Nix kurulum dosyası yüklenmez. AppImage, DEB, RPM, Snap, Windows ve macOS arm64 dosyalarının beklenen sürümlü adları zorunlu tutulur. Wheel içinde 455 çekirdek `.pcolor` bulunduğu da kontrol edilir.
 
 ## Yerel kaynak arşivi
 

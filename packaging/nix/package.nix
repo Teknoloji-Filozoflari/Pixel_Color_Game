@@ -58,7 +58,7 @@ python3.pkgs.buildPythonApplication {
   '';
   pythonImportsCheck = [ "pixel_coloring" "pixel_coloring.app" ];
   meta = {
-    description = "Offline pixel painting game with 900 bundled paintings";
+    description = "Pixel painting game with 455 offline paintings and an optional in-game content store";
     homepage = "https://github.com/Teknoloji-Filozoflari/Pixel_Color_Game";
     license = lib.licenses.gpl3Plus;
     platforms = lib.platforms.linux;

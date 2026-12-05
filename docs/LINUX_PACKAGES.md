@@ -1,7 +1,8 @@
 # Linux paketleri
 
 [v0.17.0 sürümünü indir](https://github.com/Teknoloji-Filozoflari/Pixel_Color_Game/releases/tag/v0.17.0).
-900 resim, fontlar, ikonlar ve lisans belgeleri paketlere dahil edilir.
+Çekirdek koleksiyon (5 kategori, 455 resim), fontlar, ikonlar ve lisans belgeleri paketlere dahil edilir.
+Diğer kategoriler (toplam 1446 resim) oyun içi Mağaza'dan isteğe bağlı indirilir.
 Paketler kişisel boyama ilerlemesi içermez; kayıtlar kullanıcı veri dizinine yazılır.
 
 ## AppImage
@@ -84,7 +85,8 @@ Snap üretimi önce Ubuntu 22.04/Python 3.13 üzerinde doğrulanmış bundle'ı
 `build/bundle/piksel-atolyesi` altında hazırlar, ardından Snapcraft bunu
 core24 paketine alır. Temel sistem Python 3.12'sine kurulum yapılmaz.
 Yerel üretimde de bundle hazırlandıktan sonra `snapcraft` çalıştırılmalıdır.
-İnternet interface'i gerekmez; oyun çevrim dışıdır.
+`network` interface'i yalnızca oyun içi Mağaza'dan kullanıcının başlattığı paket ve katalog
+indirmesi içindir; çekirdek koleksiyon internetsiz oynanır.
 `grade: devel` kullanılır; Store adı kaydı, imzalı yayın ve kanal işlemi yapılmadı.
 
 ## Nix / NixOS

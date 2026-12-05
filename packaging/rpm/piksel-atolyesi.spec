@@ -17,7 +17,8 @@ Requires: xcb-util-cursor, xcb-util-image, xcb-util-keysyms
 Requires: xcb-util-renderutil, xcb-util-wm
 
 %description
-Piksel Atolyesi is an offline pixel painting game with 900 bundled paintings.
+Piksel Atolyesi is a pixel painting game with 455 bundled offline paintings;
+more categories can be downloaded from the in-game store.
 Python, Qt, NumPy and Pillow are included in the private application bundle.
 
 %prep
