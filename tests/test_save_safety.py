@@ -228,3 +228,11 @@ def test_log_rotates(tmp_path):
         for h in list(logging.getLogger().handlers):
             logging.getLogger().removeHandler(h)
             h.close()
+
+
+def test_integrity_check_handles_unusual_folder_names(tmp_path):
+    folder = tmp_path / "Kayıt #1 ? 100%"
+    folder.mkdir()
+    Database(folder / "progress.sqlite3").set_settings({"a": 1})
+    assert safety.integrity_problem(folder / "progress.sqlite3") is None
+    assert safety.check_and_backup(folder / "progress.sqlite3", folder).ok

@@ -48,7 +48,8 @@ class CheckResult:
 def integrity_problem(path: Path) -> str | None:
     """Return ``None`` for a healthy database, otherwise a short description."""
     try:
-        con = sqlite3.connect(f"file:{Path(path).as_posix()}?mode=ro", uri=True, timeout=15)
+        # as_uri() percent-encodes spaces, "?" and "#" so unusual folder names still open read-only.
+        con = sqlite3.connect(Path(path).resolve().as_uri() + "?mode=ro", uri=True, timeout=15)
         try:
             rows = [row[0] for row in con.execute("PRAGMA integrity_check")]
         finally:
