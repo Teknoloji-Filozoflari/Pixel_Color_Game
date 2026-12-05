@@ -273,6 +273,7 @@ def test_rejected_level_blocks_install(tmp_path):
     assert cli.main(["build", str(folder), "--out", str(out), "--root", str(root), "--install"]) == 2
     report = json.loads((out / "report.json").read_text(encoding="utf-8"))
     assert report["rejected"] == ["sample-deneme-002"]
+    assert "Öneri:" in (out / "report.md").read_text(encoding="utf-8")
     assert not (out / "levels/sample-deneme-002.pcolor").exists()
     assert (root / "src/pixel_coloring/resources/paintings/catalog.json").read_bytes() == before
 

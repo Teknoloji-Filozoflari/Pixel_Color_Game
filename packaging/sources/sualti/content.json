@@ -1,0 +1,2036 @@
+{
+  "schema": 1,
+  "category": "Su Altı",
+  "id_prefix": "sample-sualti-",
+  "interpretation": "Su altı dünyasının sanatsal piksel yorumu.",
+  "prompt_block": "Underwater scene in clear water. Light from above as two or three flat blue bands; no caustic patterns, god-ray gradients or bubbles noise. Friendly, calm animals; sharks never threatening. Divers are always seen from behind or with mask and regulator covering the face. Real species drawn with their true colors and shapes, simplified. Seabed as flat sand and rock shapes.",
+  "items": [
+    {
+      "id": "sample-sualti-001",
+      "file": "001-palyaco-baligi.png",
+      "tier": 1,
+      "titles": {
+        "tr": "Palyaço Balığı",
+        "en": "Clownfish",
+        "az": "Kloun balığı",
+        "es": "Pez payaso",
+        "ru": "Рыба-клоун"
+      },
+      "subject": "one orange-and-white striped clownfish, side view",
+      "tags": [
+        "balık"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-sualti-002",
+      "file": "002-deniz-yildizi.png",
+      "tier": 1,
+      "titles": {
+        "tr": "Deniz Yıldızı",
+        "en": "Starfish",
+        "az": "Dəniz ulduzu",
+        "es": "Estrella de mar",
+        "ru": "Морская звезда"
+      },
+      "subject": "one big orange five-armed starfish",
+      "tags": [
+        "deniz yıldızı"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-sualti-003",
+      "file": "003-denizati.png",
+      "tier": 1,
+      "titles": {
+        "tr": "Denizatı",
+        "en": "Seahorse",
+        "az": "Dəniz atı",
+        "es": "Caballito de mar",
+        "ru": "Морской конёк"
+      },
+      "subject": "one yellow seahorse with a curled tail, side view",
+      "tags": [
+        "denizatı"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-sualti-004",
+      "file": "004-denizanasi.png",
+      "tier": 1,
+      "titles": {
+        "tr": "Denizanası",
+        "en": "Jellyfish",
+        "az": "Meduza",
+        "es": "Medusa",
+        "ru": "Медуза"
+      },
+      "subject": "one pink jellyfish with a round bell and a few wavy tentacles",
+      "tags": [
+        "denizanası"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-sualti-005",
+      "file": "005-deniz-kabugu.png",
+      "tier": 1,
+      "titles": {
+        "tr": "Deniz Kabuğu",
+        "en": "Seashell",
+        "az": "Dəniz qabığı",
+        "es": "Concha marina",
+        "ru": "Морская ракушка"
+      },
+      "subject": "one large cream and coral scallop shell",
+      "tags": [
+        "kabuk"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-sualti-006",
+      "file": "006-balon-baligi.png",
+      "tier": 1,
+      "titles": {
+        "tr": "Balon Balığı",
+        "en": "Pufferfish",
+        "az": "Şişkin balıq",
+        "es": "Pez globo",
+        "ru": "Рыба-фугу"
+      },
+      "subject": "one round inflated pufferfish with a friendly face",
+      "tags": [
+        "balık"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-sualti-007",
+      "file": "007-ahtapot.png",
+      "tier": 1,
+      "titles": {
+        "tr": "Ahtapot",
+        "en": "Octopus",
+        "az": "Səkkizayaq",
+        "es": "Pulpo",
+        "ru": "Осьминог"
+      },
+      "subject": "one purple octopus with curled arms, front view",
+      "tags": [
+        "ahtapot"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-sualti-008",
+      "file": "008-yengec.png",
+      "tier": 1,
+      "titles": {
+        "tr": "Yengeç",
+        "en": "Crab",
+        "az": "Krab",
+        "es": "Cangrejo",
+        "ru": "Краб"
+      },
+      "subject": "one red crab with raised claws, front view",
+      "tags": [
+        "kabuklu"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-sualti-009",
+      "file": "009-mercan-dali.png",
+      "tier": 1,
+      "titles": {
+        "tr": "Mercan Dalı",
+        "en": "Coral Branch",
+        "az": "Mərcan budağı",
+        "es": "Rama de coral",
+        "ru": "Ветка коралла"
+      },
+      "subject": "one branching pink coral",
+      "tags": [
+        "mercan"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-sualti-010",
+      "file": "010-inci-istiridyesi.png",
+      "tier": 1,
+      "titles": {
+        "tr": "İnci İstiridyesi",
+        "en": "Pearl Oyster",
+        "az": "Mirvarili istridyə",
+        "es": "Ostra con perla",
+        "ru": "Жемчужная устрица"
+      },
+      "subject": "one open oyster shell holding a white pearl",
+      "tags": [
+        "kabuk"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-sualti-011",
+      "file": "011-deniz-kaplumbagasi-yavrusu.png",
+      "tier": 1,
+      "titles": {
+        "tr": "Deniz Kaplumbağası Yavrusu",
+        "en": "Baby Sea Turtle",
+        "az": "Dəniz tısbağası balası",
+        "es": "Cría de tortuga marina",
+        "ru": "Детёныш морской черепахи"
+      },
+      "subject": "one small green sea turtle hatchling swimming",
+      "tags": [
+        "kaplumbağa"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-sualti-012",
+      "file": "012-batik-capa.png",
+      "tier": 1,
+      "titles": {
+        "tr": "Batık Çapa",
+        "en": "Sunken Anchor",
+        "az": "Batmış lövbər",
+        "es": "Ancla hundida",
+        "ru": "Затонувший якорь"
+      },
+      "subject": "one old iron anchor lying on sand",
+      "tags": [
+        "batık"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-sualti-013",
+      "file": "013-kabarcik-ufleyen-balik.png",
+      "tier": 1,
+      "titles": {
+        "tr": "Kabarcık Üfleyen Balık",
+        "en": "Bubble-Blowing Fish",
+        "az": "Qabarcıq üfürən balıq",
+        "es": "Pez que hace burbujas",
+        "ru": "Рыбка с пузырьками"
+      },
+      "subject": "one small blue fish blowing three round bubbles",
+      "tags": [
+        "balık"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-sualti-014",
+      "file": "014-anemondaki-palyaco-baligi.png",
+      "tier": 2,
+      "titles": {
+        "tr": "Anemondaki Palyaço Balığı",
+        "en": "Clownfish in the Anemone",
+        "az": "Aktiniyadakı kloun balığı",
+        "es": "Pez payaso en la anémona",
+        "ru": "Рыба-клоун в актинии"
+      },
+      "subject": "a clownfish peeking out of a green sea anemone",
+      "tags": [
+        "balık",
+        "mercan"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-sualti-015",
+      "file": "015-yuzen-deniz-kaplumbagasi.png",
+      "tier": 2,
+      "titles": {
+        "tr": "Yüzen Deniz Kaplumbağası",
+        "en": "Swimming Sea Turtle",
+        "az": "Üzən dəniz tısbağası",
+        "es": "Tortuga marina nadando",
+        "ru": "Плывущая морская черепаха"
+      },
+      "subject": "a green sea turtle swimming over a sandy floor",
+      "tags": [
+        "kaplumbağa"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-sualti-016",
+      "file": "016-yunus.png",
+      "tier": 2,
+      "titles": {
+        "tr": "Yunus",
+        "en": "Dolphin",
+        "az": "Delfin",
+        "es": "Delfín",
+        "ru": "Дельфин"
+      },
+      "subject": "a bottlenose dolphin swimming with light rays above",
+      "tags": [
+        "yunus"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-sualti-017",
+      "file": "017-mavi-cerrah-baligi.png",
+      "tier": 2,
+      "titles": {
+        "tr": "Mavi Cerrah Balığı",
+        "en": "Blue Tang",
+        "az": "Mavi cərrah balığı",
+        "es": "Pez cirujano azul",
+        "ru": "Голубой хирург"
+      },
+      "subject": "a blue tang fish next to a small coral head",
+      "tags": [
+        "balık"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-sualti-018",
+      "file": "018-vatoz.png",
+      "tier": 2,
+      "titles": {
+        "tr": "Vatoz",
+        "en": "Stingray",
+        "az": "Skat",
+        "es": "Raya",
+        "ru": "Скат"
+      },
+      "subject": "a spotted stingray gliding above the sand",
+      "tags": [
+        "vatoz"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-sualti-019",
+      "file": "019-kumdaki-deniz-yildizlari.png",
+      "tier": 2,
+      "titles": {
+        "tr": "Kumdaki Deniz Yıldızları",
+        "en": "Starfish on the Sand",
+        "az": "Qumdakı dəniz ulduzları",
+        "es": "Estrellas de mar en la arena",
+        "ru": "Морские звёзды на песке"
+      },
+      "subject": "three colorful starfish on rippled sand",
+      "tags": [
+        "deniz yıldızı"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-sualti-020",
+      "file": "020-uc-denizanasi.png",
+      "tier": 2,
+      "titles": {
+        "tr": "Üç Denizanası",
+        "en": "Three Jellyfish",
+        "az": "Üç meduza",
+        "es": "Tres medusas",
+        "ru": "Три медузы"
+      },
+      "subject": "three jellyfish drifting at different heights",
+      "tags": [
+        "denizanası"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-sualti-021",
+      "file": "021-dalgic-kaski.png",
+      "tier": 2,
+      "titles": {
+        "tr": "Dalgıç Kaskı",
+        "en": "Diving Helmet",
+        "az": "Dalğıc dəbilqəsi",
+        "es": "Casco de buzo",
+        "ru": "Водолазный шлем"
+      },
+      "subject": "an old brass diving helmet resting on the sea floor",
+      "tags": [
+        "dalgıç"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-sualti-022",
+      "file": "022-hazine-sandigi.png",
+      "tier": 2,
+      "titles": {
+        "tr": "Hazine Sandığı",
+        "en": "Treasure Chest",
+        "az": "Xəzinə sandığı",
+        "es": "Cofre del tesoro",
+        "ru": "Сундук с сокровищами"
+      },
+      "subject": "an open wooden treasure chest with gold coins on sand",
+      "tags": [
+        "batık"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-sualti-023",
+      "file": "023-deniz-kestanesi.png",
+      "tier": 2,
+      "titles": {
+        "tr": "Deniz Kestanesi",
+        "en": "Sea Urchin",
+        "az": "Dəniz kirpisi",
+        "es": "Erizo de mar",
+        "ru": "Морской ёж"
+      },
+      "subject": "a dark purple sea urchin on a rock",
+      "tags": [
+        "Akdeniz"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-sualti-024",
+      "file": "024-kucuk-denizalti.png",
+      "tier": 2,
+      "titles": {
+        "tr": "Küçük Denizaltı",
+        "en": "Little Submarine",
+        "az": "Kiçik sualtı qayığı",
+        "es": "Pequeño submarino",
+        "ru": "Маленькая подводная лодка"
+      },
+      "subject": "a small round orange submarine with portholes",
+      "tags": [
+        "denizaltı"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-sualti-025",
+      "file": "025-kirmizi-mercan.png",
+      "tier": 2,
+      "titles": {
+        "tr": "Kırmızı Mercan",
+        "en": "Red Coral",
+        "az": "Qırmızı mərcan",
+        "es": "Coral rojo",
+        "ru": "Красный коралл"
+      },
+      "subject": "a branch of Mediterranean red coral on a dark rock",
+      "tags": [
+        "mercan",
+        "Akdeniz"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-sualti-026",
+      "file": "026-kesis-yengeci.png",
+      "tier": 2,
+      "titles": {
+        "tr": "Keşiş Yengeci",
+        "en": "Hermit Crab",
+        "az": "Zahid xərçəng",
+        "es": "Cangrejo ermitaño",
+        "ru": "Рак-отшельник"
+      },
+      "subject": "a hermit crab carrying a spiral shell",
+      "tags": [
+        "kabuklu"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-sualti-027",
+      "file": "027-mercan-resifi-kosesi.png",
+      "tier": 3,
+      "titles": {
+        "tr": "Mercan Resifi Köşesi",
+        "en": "Coral Reef Corner",
+        "az": "Mərcan rifinin küncü",
+        "es": "Rincón del arrecife",
+        "ru": "Уголок кораллового рифа"
+      },
+      "subject": "a small corner of a coral reef with two fish",
+      "tags": [
+        "mercan",
+        "balık"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-sualti-028",
+      "file": "028-kayalikta-ahtapot.png",
+      "tier": 3,
+      "titles": {
+        "tr": "Kayalıkta Ahtapot",
+        "en": "Octopus on the Rocks",
+        "az": "Qayalıqda səkkizayaq",
+        "es": "Pulpo entre las rocas",
+        "ru": "Осьминог среди скал"
+      },
+      "subject": "an octopus resting between rocks with a shell nearby",
+      "tags": [
+        "ahtapot"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-sualti-029",
+      "file": "029-denizati-cifti.png",
+      "tier": 3,
+      "titles": {
+        "tr": "Denizatı Çifti",
+        "en": "Seahorse Pair",
+        "az": "Dəniz atı cütü",
+        "es": "Pareja de caballitos de mar",
+        "ru": "Пара морских коньков"
+      },
+      "subject": "two seahorses holding a seagrass blade with their tails",
+      "tags": [
+        "denizatı"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-sualti-030",
+      "file": "030-yunus-ailesi.png",
+      "tier": 3,
+      "titles": {
+        "tr": "Yunus Ailesi",
+        "en": "Dolphin Family",
+        "az": "Delfin ailəsi",
+        "es": "Familia de delfines",
+        "ru": "Семья дельфинов"
+      },
+      "subject": "an adult dolphin and a calf swimming side by side",
+      "tags": [
+        "yunus"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-sualti-031",
+      "file": "031-balik-surusu.png",
+      "tier": 3,
+      "titles": {
+        "tr": "Balık Sürüsü",
+        "en": "School of Fish",
+        "az": "Balıq sürüsü",
+        "es": "Banco de peces",
+        "ru": "Косяк рыб"
+      },
+      "subject": "a school of silver fish turning together",
+      "tags": [
+        "balık"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-sualti-032",
+      "file": "032-akdeniz-foku.png",
+      "tier": 3,
+      "titles": {
+        "tr": "Akdeniz Foku",
+        "en": "Mediterranean Monk Seal",
+        "az": "Aralıq dənizi suitisi",
+        "es": "Foca monje del Mediterráneo",
+        "ru": "Средиземноморский тюлень-монах"
+      },
+      "subject": "a Mediterranean monk seal swimming near a rocky sea cave",
+      "tags": [
+        "Akdeniz"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-sualti-033",
+      "file": "033-kalkan-baligi.png",
+      "tier": 3,
+      "titles": {
+        "tr": "Kalkan Balığı",
+        "en": "Black Sea Turbot",
+        "az": "Qara dəniz kalkan balığı",
+        "es": "Rodaballo del mar Negro",
+        "ru": "Черноморский калкан"
+      },
+      "subject": "a flat turbot fish lying on sandy Black Sea floor",
+      "tags": [
+        "Karadeniz",
+        "balık"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-sualti-034",
+      "file": "034-kuma-gomulu-vatoz.png",
+      "tier": 3,
+      "titles": {
+        "tr": "Kuma Gömülü Vatoz",
+        "en": "Ray in the Sand",
+        "az": "Quma gömülmüş skat",
+        "es": "Raya bajo la arena",
+        "ru": "Скат в песке"
+      },
+      "subject": "a ray half hidden in the sand with only its eyes showing",
+      "tags": [
+        "vatoz"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-sualti-035",
+      "file": "035-batik-kayik.png",
+      "tier": 3,
+      "titles": {
+        "tr": "Batık Kayık",
+        "en": "Sunken Rowboat",
+        "az": "Batmış qayıq",
+        "es": "Bote hundido",
+        "ru": "Затонувшая лодка"
+      },
+      "subject": "a small wooden rowboat resting on the sea floor with fish",
+      "tags": [
+        "batık"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-sualti-036",
+      "file": "036-dalgic-ve-balik.png",
+      "tier": 3,
+      "titles": {
+        "tr": "Dalgıç ve Balık",
+        "en": "Diver and Fish",
+        "az": "Dalğıc və balıq",
+        "es": "Buzo y pez",
+        "ru": "Водолаз и рыба"
+      },
+      "subject": "a scuba diver with a yellow tank meeting a curious fish, face not visible",
+      "tags": [
+        "dalgıç"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-sualti-037",
+      "file": "037-yosun-ormaninin-kenari.png",
+      "tier": 3,
+      "titles": {
+        "tr": "Yosun Ormanının Kenarı",
+        "en": "Edge of the Kelp Forest",
+        "az": "Yosun meşəsinin kənarı",
+        "es": "Borde del bosque de algas",
+        "ru": "Край леса водорослей"
+      },
+      "subject": "tall kelp stalks with a garibaldi fish",
+      "tags": [
+        "yosun"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-sualti-038",
+      "file": "038-deniz-cayiri.png",
+      "tier": 3,
+      "titles": {
+        "tr": "Deniz Çayırı",
+        "en": "Seagrass Meadow",
+        "az": "Dəniz çəmənliyi",
+        "es": "Pradera de posidonia",
+        "ru": "Луг посидонии"
+      },
+      "subject": "a Posidonia seagrass meadow with small fish",
+      "tags": [
+        "Akdeniz",
+        "yosun"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-sualti-039",
+      "file": "039-fener-baligi.png",
+      "tier": 3,
+      "titles": {
+        "tr": "Fener Balığı",
+        "en": "Anglerfish",
+        "az": "Fənərli balıq",
+        "es": "Rape abisal",
+        "ru": "Удильщик"
+      },
+      "subject": "a deep-sea anglerfish with a glowing lure in dark water",
+      "tags": [
+        "derin deniz"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-sualti-040",
+      "file": "040-resif-ustunde-kaplumbaga.png",
+      "tier": 4,
+      "titles": {
+        "tr": "Resif Üstünde Kaplumbağa",
+        "en": "Turtle over the Reef",
+        "az": "Rif üzərində tısbağa",
+        "es": "Tortuga sobre el arrecife",
+        "ru": "Черепаха над рифом"
+      },
+      "subject": "a sea turtle gliding over a colorful reef",
+      "tags": [
+        "kaplumbağa",
+        "mercan"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-sualti-041",
+      "file": "041-kambur-balina.png",
+      "tier": 4,
+      "titles": {
+        "tr": "Kambur Balina",
+        "en": "Humpback Whale",
+        "az": "Donqar balina",
+        "es": "Ballena jorobada",
+        "ru": "Горбатый кит"
+      },
+      "subject": "a humpback whale with long fins under sunlit water",
+      "tags": [
+        "balina"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-sualti-042",
+      "file": "042-balina-kopekbaligi.png",
+      "tier": 4,
+      "titles": {
+        "tr": "Balina Köpekbalığı",
+        "en": "Whale Shark",
+        "az": "Balina köpəkbalığı",
+        "es": "Tiburón ballena",
+        "ru": "Китовая акула"
+      },
+      "subject": "a spotted whale shark with small fish swimming alongside",
+      "tags": [
+        "köpekbalığı"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-sualti-043",
+      "file": "043-mercanlar-arasinda-dalgic.png",
+      "tier": 4,
+      "titles": {
+        "tr": "Mercanlar Arasında Dalgıç",
+        "en": "Diver Among Corals",
+        "az": "Mərcanlar arasında dalğıc",
+        "es": "Buzo entre corales",
+        "ru": "Водолаз среди кораллов"
+      },
+      "subject": "a scuba diver seen from behind exploring corals",
+      "tags": [
+        "dalgıç",
+        "mercan"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-sualti-044",
+      "file": "044-batik-capa-ve-zincir.png",
+      "tier": 4,
+      "titles": {
+        "tr": "Batık Çapa ve Zincir",
+        "en": "Sunken Anchor and Chain",
+        "az": "Batmış lövbər və zəncir",
+        "es": "Ancla y cadena hundidas",
+        "ru": "Затонувший якорь с цепью"
+      },
+      "subject": "an anchor and chain overgrown with sponges and small fish",
+      "tags": [
+        "batık"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-sualti-045",
+      "file": "045-ege-sungerleri.png",
+      "tier": 4,
+      "titles": {
+        "tr": "Ege Süngerleri",
+        "en": "Aegean Sponges",
+        "az": "Egey süngərləri",
+        "es": "Esponjas del Egeo",
+        "ru": "Эгейские губки"
+      },
+      "subject": "natural sea sponges on Aegean rocks with small fish",
+      "tags": [
+        "Ege"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-sualti-046",
+      "file": "046-karadeniz-yunuslari.png",
+      "tier": 4,
+      "titles": {
+        "tr": "Karadeniz Yunusları",
+        "en": "Black Sea Dolphins",
+        "az": "Qara dəniz delfinləri",
+        "es": "Delfines del mar Negro",
+        "ru": "Черноморские дельфины"
+      },
+      "subject": "three harbour porpoises and dolphins in green-blue Black Sea water",
+      "tags": [
+        "Karadeniz",
+        "yunus"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-sualti-047",
+      "file": "047-isildayan-denizanalari.png",
+      "tier": 4,
+      "titles": {
+        "tr": "Işıldayan Denizanaları",
+        "en": "Glowing Jellyfish",
+        "az": "İşıldayan meduzalar",
+        "es": "Medusas brillantes",
+        "ru": "Светящиеся медузы"
+      },
+      "subject": "several glowing jellyfish in dark blue water",
+      "tags": [
+        "denizanası"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-sualti-048",
+      "file": "048-kaya-havuzu.png",
+      "tier": 4,
+      "titles": {
+        "tr": "Kaya Havuzu",
+        "en": "Rock Pool",
+        "az": "Qaya hovuzu",
+        "es": "Charca de marea",
+        "ru": "Приливная лужа"
+      },
+      "subject": "a tide pool with anemones, a crab and starfish, seen from above",
+      "tags": [
+        "kabuklu"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-sualti-049",
+      "file": "049-ahtapot-ve-amfora.png",
+      "tier": 4,
+      "titles": {
+        "tr": "Ahtapot ve Amfora",
+        "en": "Octopus and Amphora",
+        "az": "Səkkizayaq və amfora",
+        "es": "Pulpo y ánfora",
+        "ru": "Осьминог и амфора"
+      },
+      "subject": "an octopus peeking out of an old clay amphora",
+      "tags": [
+        "ahtapot",
+        "Ege"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-sualti-050",
+      "file": "050-papagan-baligi.png",
+      "tier": 4,
+      "titles": {
+        "tr": "Papağan Balığı",
+        "en": "Parrotfish",
+        "az": "Tutuquşu balığı",
+        "es": "Pez loro",
+        "ru": "Рыба-попугай"
+      },
+      "subject": "a green-blue parrotfish nibbling coral",
+      "tags": [
+        "balık",
+        "mercan"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-sualti-051",
+      "file": "051-oyuncu-deniz-aslani.png",
+      "tier": 4,
+      "titles": {
+        "tr": "Oyuncu Deniz Aslanı",
+        "en": "Playful Sea Lion",
+        "az": "Oynaq dəniz şiri",
+        "es": "León marino juguetón",
+        "ru": "Игривый морской лев"
+      },
+      "subject": "a sea lion twisting through bubbles",
+      "tags": [
+        "deniz memelisi"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-sualti-052",
+      "file": "052-mini-denizalti.png",
+      "tier": 4,
+      "titles": {
+        "tr": "Mini Denizaltı",
+        "en": "Mini Submersible",
+        "az": "Mini sualtı aparatı",
+        "es": "Minisumergible",
+        "ru": "Мини-батискаф"
+      },
+      "subject": "a small two-seat research submersible with lights near a reef wall",
+      "tags": [
+        "denizaltı"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-sualti-053",
+      "file": "053-mercan-resifi.png",
+      "tier": 5,
+      "titles": {
+        "tr": "Mercan Resifi",
+        "en": "Coral Reef",
+        "az": "Mərcan rifi",
+        "es": "Arrecife de coral",
+        "ru": "Коралловый риф"
+      },
+      "subject": "a colorful coral reef with many kinds of fish",
+      "tags": [
+        "mercan",
+        "balık"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-sualti-054",
+      "file": "054-yosun-ormani.png",
+      "tier": 5,
+      "titles": {
+        "tr": "Yosun Ormanı",
+        "en": "Kelp Forest",
+        "az": "Yosun meşəsi",
+        "es": "Bosque de algas",
+        "ru": "Лес водорослей"
+      },
+      "subject": "a kelp forest with light rays and fish between the stalks",
+      "tags": [
+        "yosun"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-sualti-055",
+      "file": "055-batik-gemi.png",
+      "tier": 5,
+      "titles": {
+        "tr": "Batık Gemi",
+        "en": "Shipwreck",
+        "az": "Batmış gəmi",
+        "es": "Naufragio",
+        "ru": "Затонувшее судно"
+      },
+      "subject": "a broken wooden ship on the sea floor covered with coral",
+      "tags": [
+        "batık"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-sualti-056",
+      "file": "056-magara-dalisi.png",
+      "tier": 5,
+      "titles": {
+        "tr": "Mağara Dalışı",
+        "en": "Cave Dive",
+        "az": "Mağara dalışı",
+        "es": "Buceo en cueva",
+        "ru": "Погружение в пещеру"
+      },
+      "subject": "a diver with a flashlight at the mouth of an underwater cave, face not visible",
+      "tags": [
+        "dalgıç"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-sualti-057",
+      "file": "057-orka-ailesi.png",
+      "tier": 5,
+      "titles": {
+        "tr": "Orka Ailesi",
+        "en": "Orca Family",
+        "az": "Orka ailəsi",
+        "es": "Familia de orcas",
+        "ru": "Семья косаток"
+      },
+      "subject": "a family of orcas swimming in cold blue water",
+      "tags": [
+        "balina"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-sualti-058",
+      "file": "058-resif-kopekbaligi.png",
+      "tier": 5,
+      "titles": {
+        "tr": "Resif Köpekbalığı",
+        "en": "Reef Shark",
+        "az": "Rif köpəkbalığı",
+        "es": "Tiburón de arrecife",
+        "ru": "Рифовая акула"
+      },
+      "subject": "a calm reef shark passing over corals, not threatening",
+      "tags": [
+        "köpekbalığı"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-sualti-059",
+      "file": "059-fenerin-altinda.png",
+      "tier": 5,
+      "titles": {
+        "tr": "Fenerin Altında",
+        "en": "Below the Lighthouse",
+        "az": "Mayakın altında",
+        "es": "Bajo el faro",
+        "ru": "Под маяком"
+      },
+      "subject": "split view: a lighthouse on a rock above the waterline and a reef below",
+      "tags": [
+        "fener"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-sualti-060",
+      "file": "060-ege-nin-amforalari.png",
+      "tier": 5,
+      "titles": {
+        "tr": "Ege'nin Amforaları",
+        "en": "Amphorae of the Aegean",
+        "az": "Egeyin amforaları",
+        "es": "Ánforas del Egeo",
+        "ru": "Амфоры Эгейского моря"
+      },
+      "subject": "ancient clay amphorae scattered on the Aegean sea floor with fish",
+      "tags": [
+        "Ege",
+        "batık"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-sualti-061",
+      "file": "061-kaplumbagalarin-gocu.png",
+      "tier": 5,
+      "titles": {
+        "tr": "Kaplumbağaların Göçü",
+        "en": "Turtle Migration",
+        "az": "Tısbağaların köçü",
+        "es": "Migración de tortugas",
+        "ru": "Миграция черепах"
+      },
+      "subject": "several sea turtles swimming in a line through open water",
+      "tags": [
+        "kaplumbağa"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-sualti-062",
+      "file": "062-kilic-baligi.png",
+      "tier": 5,
+      "titles": {
+        "tr": "Kılıç Balığı",
+        "en": "Swordfish",
+        "az": "Qılınc balığı",
+        "es": "Pez espada",
+        "ru": "Меч-рыба"
+      },
+      "subject": "a swordfish chasing a school of small fish",
+      "tags": [
+        "balık"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-sualti-063",
+      "file": "063-derin-deniz-baliklari.png",
+      "tier": 5,
+      "titles": {
+        "tr": "Derin Deniz Balıkları",
+        "en": "Deep-Sea Fish",
+        "az": "Dərin dəniz balıqları",
+        "es": "Peces abisales",
+        "ru": "Глубоководные рыбы"
+      },
+      "subject": "strange glowing deep-sea fish in the dark",
+      "tags": [
+        "derin deniz"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-sualti-064",
+      "file": "064-denizalti-penceresi.png",
+      "tier": 5,
+      "titles": {
+        "tr": "Denizaltı Penceresi",
+        "en": "Submarine Window",
+        "az": "Sualtı qayığının pəncərəsi",
+        "es": "Ventana del submarino",
+        "ru": "Иллюминатор подлодки"
+      },
+      "subject": "view through a round submarine porthole onto a reef and fish",
+      "tags": [
+        "denizaltı"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-sualti-065",
+      "file": "065-karadeniz-hamsisi.png",
+      "tier": 5,
+      "titles": {
+        "tr": "Karadeniz Hamsisi",
+        "en": "Black Sea Anchovies",
+        "az": "Qara dəniz xamsası",
+        "es": "Anchoas del mar Negro",
+        "ru": "Черноморская хамса"
+      },
+      "subject": "a large silver school of anchovies in Black Sea water",
+      "tags": [
+        "Karadeniz",
+        "balık"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-sualti-066",
+      "file": "066-hareketli-resif.png",
+      "tier": 6,
+      "titles": {
+        "tr": "Hareketli Resif",
+        "en": "Busy Reef",
+        "az": "Canlı rif",
+        "es": "Arrecife animado",
+        "ru": "Оживлённый риф"
+      },
+      "subject": "a busy reef with turtles, fish, eels and shrimp",
+      "tags": [
+        "mercan",
+        "balık"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-sualti-067",
+      "file": "067-batik-kalyon.png",
+      "tier": 6,
+      "titles": {
+        "tr": "Batık Kalyon",
+        "en": "Sunken Galleon",
+        "az": "Batmış qalyon",
+        "es": "Galeón hundido",
+        "ru": "Затонувший галеон"
+      },
+      "subject": "a sunken old galleon with broken masts and fish",
+      "tags": [
+        "batık"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-sualti-068",
+      "file": "068-balina-gocu.png",
+      "tier": 6,
+      "titles": {
+        "tr": "Balina Göçü",
+        "en": "Whale Migration",
+        "az": "Balinaların köçü",
+        "es": "Migración de ballenas",
+        "ru": "Миграция китов"
+      },
+      "subject": "a mother humpback whale and calf with a pod in the distance",
+      "tags": [
+        "balina"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-sualti-069",
+      "file": "069-hidrotermal-bacalar.png",
+      "tier": 6,
+      "titles": {
+        "tr": "Hidrotermal Bacalar",
+        "en": "Hydrothermal Vents",
+        "az": "Hidrotermal mənbələr",
+        "es": "Fuentes hidrotermales",
+        "ru": "Гидротермальные источники"
+      },
+      "subject": "deep-sea hydrothermal vents with tube worms and crabs",
+      "tags": [
+        "derin deniz"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-sualti-070",
+      "file": "070-dalgic-ekibi.png",
+      "tier": 6,
+      "titles": {
+        "tr": "Dalgıç Ekibi",
+        "en": "Diving Team",
+        "az": "Dalğıc komandası",
+        "es": "Equipo de buceo",
+        "ru": "Команда водолазов"
+      },
+      "subject": "three scuba divers exploring a reef wall, faces not visible",
+      "tags": [
+        "dalgıç"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-sualti-071",
+      "file": "071-sualti-laboratuvari.png",
+      "tier": 6,
+      "titles": {
+        "tr": "Sualtı Laboratuvarı",
+        "en": "Underwater Lab",
+        "az": "Sualtı laboratoriyası",
+        "es": "Laboratorio submarino",
+        "ru": "Подводная лаборатория"
+      },
+      "subject": "a small underwater research habitat on the sea floor with a diver, face not visible",
+      "tags": [
+        "denizaltı"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-sualti-072",
+      "file": "072-akdeniz-resifi.png",
+      "tier": 6,
+      "titles": {
+        "tr": "Akdeniz Resifi",
+        "en": "Mediterranean Reef",
+        "az": "Aralıq dənizi rifi",
+        "es": "Arrecife mediterráneo",
+        "ru": "Средиземноморский риф"
+      },
+      "subject": "Mediterranean rocky reef with groupers, red coral and sea urchins",
+      "tags": [
+        "Akdeniz"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-sualti-073",
+      "file": "073-sardalya-girdabi.png",
+      "tier": 6,
+      "titles": {
+        "tr": "Sardalya Girdabı",
+        "en": "Sardine Swirl",
+        "az": "Sardina burulğanı",
+        "es": "Remolino de sardinas",
+        "ru": "Вихрь сардин"
+      },
+      "subject": "a giant swirling ball of sardines with dolphins around it",
+      "tags": [
+        "balık",
+        "yunus"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-sualti-074",
+      "file": "074-ahtapot-kenti.png",
+      "tier": 6,
+      "titles": {
+        "tr": "Ahtapot Kenti",
+        "en": "Octopus City",
+        "az": "Səkkizayaq şəhəri",
+        "es": "Ciudad de pulpos",
+        "ru": "Город осьминогов"
+      },
+      "subject": "many octopuses living among shells and rocks on the sea floor",
+      "tags": [
+        "ahtapot"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-sualti-075",
+      "file": "075-kutup-buzunun-alti.png",
+      "tier": 6,
+      "titles": {
+        "tr": "Kutup Buzunun Altı",
+        "en": "Under the Polar Ice",
+        "az": "Qütb buzunun altında",
+        "es": "Bajo el hielo polar",
+        "ru": "Подо льдом"
+      },
+      "subject": "light shining through sea ice with a seal and fish below",
+      "tags": [
+        "kutup"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-sualti-076",
+      "file": "076-gece-resifi.png",
+      "tier": 6,
+      "titles": {
+        "tr": "Gece Resifi",
+        "en": "Reef at Night",
+        "az": "Gecə rifi",
+        "es": "Arrecife de noche",
+        "ru": "Ночной риф"
+      },
+      "subject": "a reef at night with sleeping fish and glowing creatures",
+      "tags": [
+        "mercan"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-sualti-077",
+      "file": "077-deniz-cayirinda-dugong.png",
+      "tier": 6,
+      "titles": {
+        "tr": "Deniz Çayırında Dugong",
+        "en": "Dugong in the Seagrass",
+        "az": "Dəniz çəmənliyində dyuqon",
+        "es": "Dugongo en la pradera marina",
+        "ru": "Дюгонь на морском лугу"
+      },
+      "subject": "a dugong grazing seagrass with fish following",
+      "tags": [
+        "deniz memelisi",
+        "yosun"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-sualti-078",
+      "file": "078-mercan-magarasi.png",
+      "tier": 6,
+      "titles": {
+        "tr": "Mercan Mağarası",
+        "en": "Coral Cave",
+        "az": "Mərcan mağarası",
+        "es": "Cueva de coral",
+        "ru": "Коралловая пещера"
+      },
+      "subject": "a cave framed by corals opening to bright blue water",
+      "tags": [
+        "mercan"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-sualti-079",
+      "file": "079-resif-panoramasi.png",
+      "tier": 7,
+      "titles": {
+        "tr": "Resif Panoraması",
+        "en": "Reef Panorama",
+        "az": "Rif panoraması",
+        "es": "Panorama del arrecife",
+        "ru": "Панорама рифа"
+      },
+      "subject": "a wide panorama of a coral reef full of life",
+      "tags": [
+        "mercan",
+        "balık"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-sualti-080",
+      "file": "080-batik-liman.png",
+      "tier": 7,
+      "titles": {
+        "tr": "Batık Liman",
+        "en": "Sunken Harbor",
+        "az": "Batmış liman",
+        "es": "Puerto sumergido",
+        "ru": "Затонувшая гавань"
+      },
+      "subject": "ruins of an ancient harbor under water with columns, amphorae and fish",
+      "tags": [
+        "batık",
+        "Ege"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-sualti-081",
+      "file": "081-okyanus-katmanlari.png",
+      "tier": 7,
+      "titles": {
+        "tr": "Okyanus Katmanları",
+        "en": "Ocean Layers",
+        "az": "Okean qatları",
+        "es": "Capas del océano",
+        "ru": "Слои океана"
+      },
+      "subject": "cutaway of ocean zones from the sunny surface to the dark deep with typical animals",
+      "tags": [
+        "derin deniz"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-sualti-082",
+      "file": "082-derin-deniz-kesfi.png",
+      "tier": 7,
+      "titles": {
+        "tr": "Derin Deniz Keşfi",
+        "en": "Deep-Sea Expedition",
+        "az": "Dərin dəniz ekspedisiyası",
+        "es": "Expedición abisal",
+        "ru": "Глубоководная экспедиция"
+      },
+      "subject": "a research submersible with lights exploring the deep sea floor",
+      "tags": [
+        "denizaltı",
+        "derin deniz"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-sualti-083",
+      "file": "083-yosun-katedrali.png",
+      "tier": 7,
+      "titles": {
+        "tr": "Yosun Katedrali",
+        "en": "Kelp Cathedral",
+        "az": "Yosun kafedralı",
+        "es": "Catedral de algas",
+        "ru": "Собор из водорослей"
+      },
+      "subject": "giant kelp forest with light beams, sea otters at the surface and fish",
+      "tags": [
+        "yosun"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-sualti-084",
+      "file": "084-buyuk-beslenme.png",
+      "tier": 7,
+      "titles": {
+        "tr": "Büyük Beslenme",
+        "en": "The Great Feeding",
+        "az": "Böyük qidalanma",
+        "es": "El gran festín",
+        "ru": "Большая кормёжка"
+      },
+      "subject": "whales, dolphins, birds diving and a huge fish school in open ocean",
+      "tags": [
+        "balina",
+        "balık"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-sualti-085",
+      "file": "085-ege-kiyisi-ustu-ve-alti.png",
+      "tier": 7,
+      "titles": {
+        "tr": "Ege Kıyısı: Üstü ve Altı",
+        "en": "Aegean Coast Above and Below",
+        "az": "Egey sahili: üstü və altı",
+        "es": "Costa del Egeo, arriba y abajo",
+        "ru": "Эгейский берег над и под водой"
+      },
+      "subject": "split view: white Aegean village and boats above, rocky reef with fish below",
+      "tags": [
+        "Ege"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-sualti-086",
+      "file": "086-karadeniz-derinlikleri.png",
+      "tier": 7,
+      "titles": {
+        "tr": "Karadeniz Derinlikleri",
+        "en": "Depths of the Black Sea",
+        "az": "Qara dənizin dərinlikləri",
+        "es": "Profundidades del mar Negro",
+        "ru": "Глубины Чёрного моря"
+      },
+      "subject": "Black Sea underwater scene with mussel beds, gobies, dolphins and an old wreck",
+      "tags": [
+        "Karadeniz"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-sualti-087",
+      "file": "087-antik-batik.png",
+      "tier": 7,
+      "titles": {
+        "tr": "Antik Batık",
+        "en": "Ancient Wreck",
+        "az": "Qədim batıq",
+        "es": "Pecio antiguo",
+        "ru": "Древний затонувший корабль"
+      },
+      "subject": "an ancient wooden trading ship wreck with amphora cargo and divers, faces not visible",
+      "tags": [
+        "batık",
+        "dalgıç"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-sualti-088",
+      "file": "088-mercan-fidanligi.png",
+      "tier": 7,
+      "titles": {
+        "tr": "Mercan Fidanlığı",
+        "en": "Coral Nursery",
+        "az": "Mərcan fidanlığı",
+        "es": "Vivero de coral",
+        "ru": "Коралловый питомник"
+      },
+      "subject": "divers tending coral fragments on underwater frames, faces not visible",
+      "tags": [
+        "mercan",
+        "dalgıç"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-sualti-089",
+      "file": "089-kutup-denizinin-alti.png",
+      "tier": 7,
+      "titles": {
+        "tr": "Kutup Denizinin Altı",
+        "en": "Arctic Underwater",
+        "az": "Arktikanın sualtı dünyası",
+        "es": "Fondo ártico",
+        "ru": "Подводная Арктика"
+      },
+      "subject": "under Arctic ice with belugas, seals and floating ice above",
+      "tags": [
+        "kutup",
+        "balina"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-sualti-090",
+      "file": "090-plankton-isiltisi.png",
+      "tier": 7,
+      "titles": {
+        "tr": "Plankton Işıltısı",
+        "en": "Glowing Plankton Night",
+        "az": "İşıldayan plankton gecəsi",
+        "es": "Noche de plancton brillante",
+        "ru": "Ночь светящегося планктона"
+      },
+      "subject": "night sea with glowing plankton, a small boat above and fish below",
+      "tags": [
+        "derin deniz"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-sualti-091",
+      "file": "091-su-alti-dunyasi.png",
+      "tier": 7,
+      "titles": {
+        "tr": "Su Altı Dünyası",
+        "en": "The Underwater World",
+        "az": "Sualtı dünyası",
+        "es": "El mundo submarino",
+        "ru": "Подводный мир"
+      },
+      "subject": "grand underwater scene combining reef, kelp, wreck, whales and divers, faces not visible",
+      "tags": [
+        "mercan",
+        "balina",
+        "batık"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    }
+  ]
+}

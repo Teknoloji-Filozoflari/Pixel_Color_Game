@@ -3,13 +3,15 @@
     python tools/content/pipeline.py build packaging/sources/sualti            # convert + report
     python tools/content/pipeline.py build packaging/sources/sualti --install  # also add to the game
     python tools/content/pipeline.py check packaging/sources/sualti            # metadata only
+    python tools/content/pipeline.py check packaging/sources/sualti --without-images   # plan stage
     python tools/content/pipeline.py prompts packaging/sources/sualti          # write image prompts
 
 ``build`` writes to ``work/content/<folder>/``: ``levels/*.pcolor``, ``catalog.json``,
-``titles.json``, ``facts.json``, ``report.json``, ``report.md`` and ``contact-sheet.png``.
+``titles.json``, ``facts.json``, ``report.json``, ``report.md``, ``contact-sheet.png`` and
+four store thumbnails in ``previews/``.
 A level that misses its tier's quality gate is left out and listed in the report.
 ``--install`` copies passing levels into ``src/pixel_coloring/resources/`` (levels,
-``catalog.json``, ``painting_titles.json``, ``artwork_facts.json``); it never touches the
+``catalog.json``, ``painting_titles.json``, ``artwork_facts.json``, store previews); it never touches the
 store manifest. Steps and thresholds: docs/STIL-REHBERI.md.
 
 Exit codes: 0 all passed, 1 metadata errors (nothing converted), 2 some levels rejected.
@@ -32,7 +34,7 @@ sys.path.insert(0, str(HERE))
 import numpy as np  # noqa: E402
 from content_meta import LANGUAGES, check_package, load_package, today  # noqa: E402
 from content_prompts import subject_problems, write_prompts  # noqa: E402
-from content_report import contact_sheet, markdown_report  # noqa: E402
+from content_report import contact_sheet, markdown_report, store_previews  # noqa: E402
 from PIL import Image  # noqa: E402
 
 from pixel_coloring.core.painting import Painting  # noqa: E402
@@ -64,8 +66,8 @@ def existing_categories(root: Path) -> dict:
     return {entry["id"]: entry["category"] for entry in catalog}
 
 
-def check(package, root: Path):
-    errors, warnings = check_package(package, existing_categories(root))
+def check(package, root: Path, require_files: bool = True):
+    errors, warnings = check_package(package, existing_categories(root), require_files)
     for item in package.items:
         bad = subject_problems(item.subject)
         if bad:
@@ -153,6 +155,8 @@ def build(package, out: Path, progress=print):
     write_json(out / "report.json", report)
     (out / "report.md").write_text(markdown_report(report), encoding="utf-8")
     contact_sheet(levels, [entry["id"] for entry in catalog], out / "contact-sheet.png")
+    store_previews(levels, catalog, out / "previews")
+    write_json(out / "pack.json", {"pack_id": package.pack_id, "category": package.category})
     return report
 
 
@@ -183,6 +187,16 @@ def install(out: Path, root: Path, replace: bool = False) -> list[str]:
     catalog = [merged.pop(entry["id"], entry) for entry in catalog] + list(merged.values())
     write_json(gallery / "catalog.json", catalog)
 
+    pack = read_json(out / "pack.json", {})
+    previews = sorted((out / "previews").glob("*.webp"))
+    if pack.get("pack_id") and previews:
+        folder = res / "packs/previews" / pack["pack_id"]
+        folder.mkdir(parents=True, exist_ok=True)
+        for old in folder.glob("*.webp"):
+            old.unlink()
+        for preview in previews:
+            (folder / preview.name).write_bytes(preview.read_bytes())
+
     title_data = read_json(res / "painting_titles.json", {})
     title_data.update(read_json(out / "titles.json", {}))
     write_json(res / "painting_titles.json", title_data)
@@ -196,6 +210,21 @@ def install(out: Path, root: Path, replace: bool = False) -> list[str]:
     return [entry["id"] for entry in new_entries]
 
 
+def summarize(lines: list[str], limit: int = 3) -> list[str]:
+    """Collapse "<id>: same message" lines so a 91-item package stays readable."""
+    groups: dict[str, list[str]] = {}
+    for line in lines:
+        key, _, message = line.partition(": ")
+        groups.setdefault(message if message else line, []).append(key)
+    out = []
+    for message, keys in groups.items():
+        if len(keys) > limit:
+            out.append(f"{message} ({len(keys)} öğe: {', '.join(keys[:limit])}, …)")
+        else:
+            out += [f"{key}: {message}" if key != message else message for key in keys]
+    return out
+
+
 def main(argv=None) -> int:
     parser = argparse.ArgumentParser(description=__doc__.splitlines()[0])
     parser.add_argument("command", choices=("build", "check", "prompts"))
@@ -205,14 +234,18 @@ def main(argv=None) -> int:
     parser.add_argument("--replace", action="store_true", help="with --install: update existing IDs")
     parser.add_argument("--allow-rejected", action="store_true",
                         help="with --install: install the passing levels even if some were rejected")
+    parser.add_argument("--without-images", action="store_true",
+                        help="check/prompts: plan stage, PNGs not produced yet")
     parser.add_argument("--root", type=Path, default=ROOT, help=argparse.SUPPRESS)
     args = parser.parse_args(argv)
 
     package = load_package(args.source)
-    errors, warnings = check(package, args.root)
-    for line in warnings:
+    if args.without_images and args.command == "build":
+        parser.error("--without-images only works with check and prompts")
+    errors, warnings = check(package, args.root, not args.without_images)
+    for line in summarize(warnings):
         print("uyarı:", line)
-    for line in errors:
+    for line in summarize(errors, limit=5):
         print("hata:", line)
     if errors:
         print(f"{len(errors)} meta veri hatası; dönüşüm yapılmadı.")

@@ -8,9 +8,10 @@ Kısa yol:
 
 ```bash
 python tools/new_category.py "Su Altı" sualti --description "…" --name-en … --name-az … --name-es … --name-ru …
-python tools/content/pipeline.py prompts packaging/sources/sualti   # her görsel için istem
+python tools/content/pipeline.py prompts packaging/sources/sualti --without-images --out packaging/sources/sualti   # her görsel için istem
 #   … görselleri üret, packaging/sources/sualti/ içine koy, content.json'u doldur …
-python tools/content/pipeline.py check packaging/sources/sualti     # meta veri + 5 dilde başlık
+python tools/content/pipeline.py check packaging/sources/sualti --without-images   # plan aşaması: meta veri + 5 dilde başlık
+python tools/content/pipeline.py check packaging/sources/sualti     # görseller geldikten sonra
 python tools/content/pipeline.py build packaging/sources/sualti     # dönüştür + kalite raporu
 python tools/content/pipeline.py build packaging/sources/sualti --install
 python tools/validate_category.py "Su Altı"

@@ -2068,5 +2068,17 @@
     "az": "Səviyyə faylı gözlənilən ölçünü aşır",
     "es": "El archivo del nivel supera el tamaño esperado",
     "ru": "Файл уровня превышает ожидаемый размер"
+  },
+  "Su Altı": {
+    "en": "Underwater",
+    "az": "Sualtı",
+    "es": "Bajo el agua",
+    "ru": "Под водой"
+  },
+  "Su altı dünyası: resifler, deniz canlıları ve batıklar.": {
+    "en": "The underwater world: reefs, sea life and shipwrecks.",
+    "az": "Sualtı dünyası: riflər, dəniz canlıları və batmış gəmilər.",
+    "es": "El mundo submarino: arrecifes, vida marina y naufragios.",
+    "ru": "Подводный мир: рифы, морские обитатели и затонувшие корабли."
   }
 }
