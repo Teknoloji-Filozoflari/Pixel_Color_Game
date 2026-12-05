@@ -18,7 +18,7 @@ from pixel_coloring.services.samples import ensure_samples
 
 ROOT = Path(__file__).parents[1]
 GALLERY = ROOT / "src/pixel_coloring/resources/paintings"
-KNOWN_UNTRANSLATED = {"Masallar ve Efsaneler", "Mitoloji", "Keşifler"}
+KNOWN_UNTRANSLATED: set[str] = set()  # B-07 closed in Faz 4
 
 
 def load_tool(path):
@@ -39,13 +39,16 @@ def test_every_shipped_category_validates(category):
 
 
 def test_validator_reports_missing_titles_and_bad_ladder(tmp_path, monkeypatch):
-    errors, _ = validator.validate("Mitoloji")
-    assert any("title missing" in line for line in errors)
     catalog = json.loads((GALLERY / "catalog.json").read_text(encoding="utf-8"))
+    titles = json.loads((GALLERY.parent / "painting_titles.json").read_text(encoding="utf-8"))
+    del titles[next(item["id"] for item in catalog if item["category"] == "Mitoloji")]
     first = next(item for item in catalog if item["category"] == "Uzay")
     first["colors"] = 99
     original = validator.load
-    monkeypatch.setattr(validator, "load", lambda name: catalog if name == "paintings/catalog.json" else original(name))
+    patched = {"paintings/catalog.json": catalog, "painting_titles.json": titles}
+    monkeypatch.setattr(validator, "load", lambda name: patched.get(name) or original(name))
+    errors, _ = validator.validate("Mitoloji")
+    assert any("title missing" in line for line in errors)
     errors, _ = validator.validate("Uzay")
     assert any("colors outside" in line for line in errors)
 

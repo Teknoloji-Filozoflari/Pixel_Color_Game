@@ -1,0 +1,2056 @@
+{
+  "schema": 1,
+  "category": "Antik Dünya",
+  "id_prefix": "sample-antik-",
+  "interpretation": "Eski çağlarda günlük yaşamın ve az bilinen uygarlıkların sanatsal piksel yorumu.",
+  "prompt_block": "Ancient everyday life, crafts and lesser-known civilizations, drawn respectfully and as accurately as known: Anatolian Neolithic sites, Phrygia, Lydia, Urartu, ancient China, the Indus Valley, the Maya, the Olmec, the Andes and others. Not Egyptian, Greek or Roman monuments. People are generic and dignified, never caricatures, and no war or violence. No readable inscriptions or invented scripts; patterns stay simple. Museum objects are shown as reconstructions, not photographs of a specific exhibit.",
+  "items": [
+    {
+      "id": "sample-antik-001",
+      "file": "001-lidya-sikkesi.png",
+      "tier": 1,
+      "titles": {
+        "tr": "Lidya Sikkesi",
+        "en": "Lydian Coin",
+        "az": "Lidiya sikkəsi",
+        "es": "Moneda lidia",
+        "ru": "Лидийская монета"
+      },
+      "subject": "one lumpy electrum coin stamped with a lion's head",
+      "tags": [
+        "Lidya",
+        "zanaat"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-antik-002",
+      "file": "002-bronz-ding-kazani.png",
+      "tier": 1,
+      "titles": {
+        "tr": "Bronz Ding Kazanı",
+        "en": "Bronze Ding Vessel",
+        "az": "Bürünc dinq qabı",
+        "es": "Vasija ding de bronce",
+        "ru": "Бронзовый сосуд дин"
+      },
+      "subject": "one three-legged ancient Chinese bronze ding vessel with simple patterns",
+      "tags": [
+        "Çin",
+        "zanaat"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-antik-003",
+      "file": "003-yesim-disk.png",
+      "tier": 1,
+      "titles": {
+        "tr": "Yeşim Disk",
+        "en": "Jade Disc",
+        "az": "Nefrit disk",
+        "es": "Disco de jade",
+        "ru": "Нефритовый диск"
+      },
+      "subject": "one green jade bi disc with a round hole in the middle",
+      "tags": [
+        "Çin"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-antik-004",
+      "file": "004-maya-kakao-kabi.png",
+      "tier": 1,
+      "titles": {
+        "tr": "Maya Kakao Kabı",
+        "en": "Maya Cacao Cup",
+        "az": "Maya kakao fincanı",
+        "es": "Vaso maya de cacao",
+        "ru": "Майяский сосуд для какао"
+      },
+      "subject": "one painted Maya cylinder cup with simple bands, no glyphs",
+      "tags": [
+        "Maya",
+        "günlük yaşam"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-antik-005",
+      "file": "005-inka-kipusu.png",
+      "tier": 1,
+      "titles": {
+        "tr": "İnka Kipusu",
+        "en": "Inca Quipu",
+        "az": "İnka kipusu",
+        "es": "Quipu inca",
+        "ru": "Кипу инков"
+      },
+      "subject": "one quipu: a main cord with many hanging knotted colored strings",
+      "tags": [
+        "İnka"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-antik-006",
+      "file": "006-t-bicimli-dikilitas.png",
+      "tier": 1,
+      "titles": {
+        "tr": "T Biçimli Dikilitaş",
+        "en": "T-Shaped Pillar",
+        "az": "T formalı sütun",
+        "es": "Pilar en forma de T",
+        "ru": "Т-образный столп"
+      },
+      "subject": "one tall T-shaped limestone pillar with a carved fox in relief",
+      "tags": [
+        "Göbeklitepe"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-antik-007",
+      "file": "007-obsidyen-ayna.png",
+      "tier": 1,
+      "titles": {
+        "tr": "Obsidyen Ayna",
+        "en": "Obsidian Mirror",
+        "az": "Obsidian güzgü",
+        "es": "Espejo de obsidiana",
+        "ru": "Обсидиановое зеркало"
+      },
+      "subject": "one polished round black obsidian mirror",
+      "tags": [
+        "Çatalhöyük",
+        "zanaat"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-antik-008",
+      "file": "008-frig-fibulasi.png",
+      "tier": 1,
+      "titles": {
+        "tr": "Frig Fibulası",
+        "en": "Phrygian Brooch",
+        "az": "Friq fibulası",
+        "es": "Fíbula frigia",
+        "ru": "Фригийская фибула"
+      },
+      "subject": "one bronze bow-shaped safety-pin brooch",
+      "tags": [
+        "Frig",
+        "zanaat"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-antik-009",
+      "file": "009-toprak-asker.png",
+      "tier": 1,
+      "titles": {
+        "tr": "Toprak Asker",
+        "en": "Terracotta Warrior",
+        "az": "Terakota döyüşçü",
+        "es": "Guerrero de terracota",
+        "ru": "Терракотовый воин"
+      },
+      "subject": "one standing terracotta soldier figure, calm, hands together",
+      "tags": [
+        "Çin"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-antik-010",
+      "file": "010-indus-muhru.png",
+      "tier": 1,
+      "titles": {
+        "tr": "İndus Mührü",
+        "en": "Indus Seal",
+        "az": "Hind vadisi möhürü",
+        "es": "Sello del Indo",
+        "ru": "Печать долины Инда"
+      },
+      "subject": "one square stone seal with a carved humped bull, no script",
+      "tags": [
+        "İndus"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-antik-011",
+      "file": "011-bambu-yazi-seritleri.png",
+      "tier": 1,
+      "titles": {
+        "tr": "Bambu Yazı Şeritleri",
+        "en": "Bamboo Slips",
+        "az": "Bambuk lövhələr",
+        "es": "Tablillas de bambú",
+        "ru": "Бамбуковые планки"
+      },
+      "subject": "one bundle of blank bamboo writing slips tied with cord",
+      "tags": [
+        "Çin"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-antik-012",
+      "file": "012-cilali-tas-balta.png",
+      "tier": 1,
+      "titles": {
+        "tr": "Cilalı Taş Balta",
+        "en": "Polished Stone Axe",
+        "az": "Cilalı daş balta",
+        "es": "Hacha de piedra pulida",
+        "ru": "Шлифованный каменный топор"
+      },
+      "subject": "one polished Neolithic stone axe with a wooden handle",
+      "tags": [
+        "Neolitik",
+        "zanaat"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-antik-013",
+      "file": "013-misir-kocani.png",
+      "tier": 1,
+      "titles": {
+        "tr": "Mısır Koçanı",
+        "en": "Ancient Maize",
+        "az": "Qədim qarğıdalı",
+        "es": "Maíz antiguo",
+        "ru": "Древняя кукуруза"
+      },
+      "subject": "one small ancient maize cob with red, yellow and purple kernels",
+      "tags": [
+        "Maya",
+        "günlük yaşam"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-antik-014",
+      "file": "014-agirlikli-dokuma-tezgahi.png",
+      "tier": 2,
+      "titles": {
+        "tr": "Ağırlıklı Dokuma Tezgâhı",
+        "en": "Warp-Weighted Loom",
+        "az": "Ağırlıqlı toxuculuq dəzgahı",
+        "es": "Telar de pesas",
+        "ru": "Ткацкий станок с грузилами"
+      },
+      "subject": "an upright loom with clay weights and a half-woven striped cloth",
+      "tags": [
+        "günlük yaşam",
+        "zanaat"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-antik-015",
+      "file": "015-kil-ekmek-firini.png",
+      "tier": 2,
+      "titles": {
+        "tr": "Kil Ekmek Fırını",
+        "en": "Clay Bread Oven",
+        "az": "Gil təndir",
+        "es": "Horno de barro",
+        "ru": "Глиняная печь"
+      },
+      "subject": "a domed clay bread oven with flat loaves beside it",
+      "tags": [
+        "günlük yaşam"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-antik-016",
+      "file": "016-ipek-bocekleri.png",
+      "tier": 2,
+      "titles": {
+        "tr": "İpek Böcekleri",
+        "en": "Silkworms",
+        "az": "İpəkqurdları",
+        "es": "Gusanos de seda",
+        "ru": "Шелкопряды"
+      },
+      "subject": "silkworms on mulberry leaves with white cocoons in a flat basket",
+      "tags": [
+        "Çin",
+        "zanaat"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-antik-017",
+      "file": "017-heybeli-lama.png",
+      "tier": 2,
+      "titles": {
+        "tr": "Heybeli Lama",
+        "en": "Llama with Saddlebags",
+        "az": "Heybəli lama",
+        "es": "Llama con alforjas",
+        "ru": "Лама с перемётными сумами"
+      },
+      "subject": "a llama with woven saddlebags on a mountain path",
+      "tags": [
+        "İnka",
+        "günlük yaşam"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-antik-018",
+      "file": "018-yesim-maske.png",
+      "tier": 2,
+      "titles": {
+        "tr": "Yeşim Maske",
+        "en": "Jade Mask",
+        "az": "Nefrit maska",
+        "es": "Máscara de jade",
+        "ru": "Нефритовая маска"
+      },
+      "subject": "a Maya-style green jade mosaic mask with shell eyes",
+      "tags": [
+        "Maya"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-antik-019",
+      "file": "019-olmek-dev-basi.png",
+      "tier": 2,
+      "titles": {
+        "tr": "Olmek Dev Başı",
+        "en": "Olmec Colossal Head",
+        "az": "Olmek nəhəng başı",
+        "es": "Cabeza colosal olmeca",
+        "ru": "Колоссальная голова ольмеков"
+      },
+      "subject": "one giant stone Olmec head with a helmet in a jungle clearing",
+      "tags": [
+        "Olmek"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-antik-020",
+      "file": "020-bronz-canlar.png",
+      "tier": 2,
+      "titles": {
+        "tr": "Bronz Çanlar",
+        "en": "Bronze Bells",
+        "az": "Bürünc zənglər",
+        "es": "Campanas de bronce",
+        "ru": "Бронзовые колокола"
+      },
+      "subject": "a wooden frame with a row of ancient Chinese bronze bells",
+      "tags": [
+        "Çin",
+        "müzik"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-antik-021",
+      "file": "021-gordion-dugumu.png",
+      "tier": 2,
+      "titles": {
+        "tr": "Gordion Düğümü",
+        "en": "The Gordian Knot",
+        "az": "Qordi düyünü",
+        "es": "Nudo gordiano",
+        "ru": "Гордиев узел"
+      },
+      "subject": "a huge tangled rope knot tied to the yoke of an old wooden ox-cart",
+      "tags": [
+        "Frig",
+        "efsane"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-antik-022",
+      "file": "022-urartu-kalkani.png",
+      "tier": 2,
+      "titles": {
+        "tr": "Urartu Kalkanı",
+        "en": "Urartian Shield",
+        "az": "Urartu qalxanı",
+        "es": "Escudo urartio",
+        "ru": "Урартский щит"
+      },
+      "subject": "a round bronze shield decorated with rows of lions and bulls, hanging on a wall",
+      "tags": [
+        "Urartu",
+        "zanaat"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-antik-023",
+      "file": "023-oyuncak-kagni.png",
+      "tier": 2,
+      "titles": {
+        "tr": "Oyuncak Kağnı",
+        "en": "Toy Ox-Cart",
+        "az": "Oyuncaq öküz arabası",
+        "es": "Carreta de juguete",
+        "ru": "Игрушечная повозка"
+      },
+      "subject": "a small clay bullock-cart toy with wheels from the Indus Valley",
+      "tags": [
+        "İndus",
+        "günlük yaşam"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-antik-024",
+      "file": "024-catalhoyuk-duvar-resmi.png",
+      "tier": 2,
+      "titles": {
+        "tr": "Çatalhöyük Duvar Resmi",
+        "en": "Çatalhöyük Wall Painting",
+        "az": "Çatalhöyük divar rəsmi",
+        "es": "Pintura mural de Çatalhöyük",
+        "ru": "Роспись Чаталхёюка"
+      },
+      "subject": "a red-ochre wall painting of small figures around a huge bull, stylized",
+      "tags": [
+        "Çatalhöyük"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-antik-025",
+      "file": "025-nazca-kolibrisi.png",
+      "tier": 2,
+      "titles": {
+        "tr": "Nazca Kolibrisi",
+        "en": "Nazca Hummingbird",
+        "az": "Naska kolibrisi",
+        "es": "Colibrí de Nazca",
+        "ru": "Колибри Наски"
+      },
+      "subject": "the giant hummingbird line drawing on desert ground seen from above",
+      "tags": [
+        "And"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-antik-026",
+      "file": "026-boyali-canak.png",
+      "tier": 2,
+      "titles": {
+        "tr": "Boyalı Çanak",
+        "en": "Painted Bowl",
+        "az": "Naxışlı kasa",
+        "es": "Cuenco pintado",
+        "ru": "Расписная чаша"
+      },
+      "subject": "a Neolithic painted pottery bowl with red and black spirals",
+      "tags": [
+        "Çin",
+        "Neolitik",
+        "zanaat"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-antik-027",
+      "file": "027-antik-comlekci.png",
+      "tier": 3,
+      "titles": {
+        "tr": "Antik Çömlekçi",
+        "en": "Ancient Potter",
+        "az": "Qədim dulusçu",
+        "es": "Alfarero antiguo",
+        "ru": "Древний гончар"
+      },
+      "subject": "a potter coiling a large jar in a sunlit courtyard",
+      "tags": [
+        "günlük yaşam",
+        "zanaat"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-antik-028",
+      "file": "028-catalhoyuk-damlari.png",
+      "tier": 3,
+      "titles": {
+        "tr": "Çatalhöyük Damları",
+        "en": "Çatalhöyük Rooftops",
+        "az": "Çatalhöyük damları",
+        "es": "Tejados de Çatalhöyük",
+        "ru": "Крыши Чаталхёюка"
+      },
+      "subject": "joined mud-brick houses with people walking on the roofs and climbing ladders",
+      "tags": [
+        "Çatalhöyük",
+        "günlük yaşam"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-antik-029",
+      "file": "029-gobeklitepe-tas-ustalari.png",
+      "tier": 3,
+      "titles": {
+        "tr": "Göbeklitepe Taş Ustaları",
+        "en": "Stone Carvers of Göbeklitepe",
+        "az": "Göbəklitəpə daş ustaları",
+        "es": "Canteros de Göbeklitepe",
+        "ru": "Каменотёсы Гёбекли-Тепе"
+      },
+      "subject": "hunter-gatherers carving a boar on a T-shaped pillar with stone tools",
+      "tags": [
+        "Göbeklitepe",
+        "zanaat"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-antik-030",
+      "file": "030-pirinc-ekimi.png",
+      "tier": 3,
+      "titles": {
+        "tr": "Pirinç Ekimi",
+        "en": "Rice Planting",
+        "az": "Düyü əkini",
+        "es": "Plantación de arroz",
+        "ru": "Посадка риса"
+      },
+      "subject": "ancient farmers planting rice seedlings in a flooded field with a water buffalo",
+      "tags": [
+        "Çin",
+        "günlük yaşam"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-antik-031",
+      "file": "031-inka-tarim-teraslari.png",
+      "tier": 3,
+      "titles": {
+        "tr": "İnka Tarım Terasları",
+        "en": "Inca Farm Terraces",
+        "az": "İnka əkin terrasları",
+        "es": "Terrazas agrícolas incas",
+        "ru": "Земледельческие террасы инков"
+      },
+      "subject": "stone farming terraces on a steep Andean slope with potatoes and maize",
+      "tags": [
+        "İnka"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-antik-032",
+      "file": "032-maya-pazari.png",
+      "tier": 3,
+      "titles": {
+        "tr": "Maya Pazarı",
+        "en": "Maya Market",
+        "az": "Maya bazarı",
+        "es": "Mercado maya",
+        "ru": "Рынок майя"
+      },
+      "subject": "a plaza market with cacao beans, maize, cotton cloth and pottery",
+      "tags": [
+        "Maya",
+        "günlük yaşam"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-antik-033",
+      "file": "033-paktolos-ta-altin-arayanlar.png",
+      "tier": 3,
+      "titles": {
+        "tr": "Paktolos'ta Altın Arayanlar",
+        "en": "Gold Panning in the Pactolus",
+        "az": "Paktolda qızıl axtaranlar",
+        "es": "Buscadores de oro en el Pactolo",
+        "ru": "Старатели на Пактоле"
+      },
+      "subject": "people panning for gold flakes in a shallow river with wooden pans",
+      "tags": [
+        "Lidya",
+        "günlük yaşam"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-antik-034",
+      "file": "034-frig-tumulusu.png",
+      "tier": 3,
+      "titles": {
+        "tr": "Frig Tümülüsü",
+        "en": "Phrygian Burial Mound",
+        "az": "Friq kurqanı",
+        "es": "Túmulo frigio",
+        "ru": "Фригийский курган"
+      },
+      "subject": "a large grassy burial mound on a plain with its wooden chamber shown in cut-away",
+      "tags": [
+        "Frig"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-antik-035",
+      "file": "035-indus-evi.png",
+      "tier": 3,
+      "titles": {
+        "tr": "İndus Evi",
+        "en": "Indus House",
+        "az": "Hind vadisi evi",
+        "es": "Casa del valle del Indo",
+        "ru": "Дом долины Инда"
+      },
+      "subject": "a baked-brick house with a courtyard well and a covered drain",
+      "tags": [
+        "İndus",
+        "günlük yaşam"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-antik-036",
+      "file": "036-kagit-yapimi.png",
+      "tier": 3,
+      "titles": {
+        "tr": "Kâğıt Yapımı",
+        "en": "Papermaking",
+        "az": "Kağız istehsalı",
+        "es": "Fabricación de papel",
+        "ru": "Изготовление бумаги"
+      },
+      "subject": "workers lifting a screen of pulp from a vat and drying sheets on a wall",
+      "tags": [
+        "Çin",
+        "zanaat"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-antik-037",
+      "file": "037-bozkir-cadiri.png",
+      "tier": 3,
+      "titles": {
+        "tr": "Bozkır Çadırı",
+        "en": "Steppe Tent",
+        "az": "Çöl çadırı",
+        "es": "Tienda de la estepa",
+        "ru": "Шатёр в степи"
+      },
+      "subject": "a round felt tent with horses on a wide grassland, people small",
+      "tags": [
+        "bozkır",
+        "günlük yaşam"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-antik-038",
+      "file": "038-avci-toplayici-kampi.png",
+      "tier": 3,
+      "titles": {
+        "tr": "Avcı-Toplayıcı Kampı",
+        "en": "Hunter-Gatherer Camp",
+        "az": "Ovçu-yığıcı düşərgəsi",
+        "es": "Campamento de cazadores-recolectores",
+        "ru": "Стоянка охотников-собирателей"
+      },
+      "subject": "a riverside camp with hide shelters, a fire and people making stone tools",
+      "tags": [
+        "Neolitik",
+        "günlük yaşam"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-antik-039",
+      "file": "039-kemik-flut-calan-coban.png",
+      "tier": 3,
+      "titles": {
+        "tr": "Kemik Flüt Çalan Çoban",
+        "en": "Shepherd with a Bone Flute",
+        "az": "Sümük tütəkli çoban",
+        "es": "Pastor con flauta de hueso",
+        "ru": "Пастух с костяной флейтой"
+      },
+      "subject": "a Neolithic shepherd playing a bone flute among sheep and goats",
+      "tags": [
+        "Neolitik",
+        "müzik"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-antik-040",
+      "file": "040-ipek-dokuma-atolyesi.png",
+      "tier": 4,
+      "titles": {
+        "tr": "İpek Dokuma Atölyesi",
+        "en": "Silk Workshop",
+        "az": "İpək emalatxanası",
+        "es": "Taller de seda",
+        "ru": "Шёлковая мастерская"
+      },
+      "subject": "women and men reeling silk from cocoons and weaving on a loom",
+      "tags": [
+        "Çin",
+        "zanaat"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-antik-041",
+      "file": "041-maya-top-sahasi.png",
+      "tier": 4,
+      "titles": {
+        "tr": "Maya Top Sahası",
+        "en": "Maya Ballcourt",
+        "az": "Maya top meydançası",
+        "es": "Juego de pelota maya",
+        "ru": "Площадка для игры в мяч майя"
+      },
+      "subject": "a stone ballcourt with sloped walls and a stone ring, players in padding",
+      "tags": [
+        "Maya"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-antik-042",
+      "file": "042-inka-halat-koprusu.png",
+      "tier": 4,
+      "titles": {
+        "tr": "İnka Halat Köprüsü",
+        "en": "Inca Rope Bridge",
+        "az": "İnka kəndir körpüsü",
+        "es": "Puente de cuerdas inca",
+        "ru": "Верёвочный мост инков"
+      },
+      "subject": "a woven grass rope bridge over a deep Andean gorge",
+      "tags": [
+        "İnka"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-antik-043",
+      "file": "043-mohenjo-daro-buyuk-havuzu.png",
+      "tier": 4,
+      "titles": {
+        "tr": "Mohenjo-Daro Büyük Havuzu",
+        "en": "Great Bath of Mohenjo-daro",
+        "az": "Mohenco-Daro Böyük hovuzu",
+        "es": "Gran Baño de Mohenjo-daro",
+        "ru": "Великая купальня Мохенджо-Даро"
+      },
+      "subject": "the brick Great Bath with steps on two sides and surrounding rooms",
+      "tags": [
+        "İndus"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-antik-044",
+      "file": "044-bronz-dokum.png",
+      "tier": 4,
+      "titles": {
+        "tr": "Bronz Döküm",
+        "en": "Bronze Casting",
+        "az": "Bürünc tökmə",
+        "es": "Fundición de bronce",
+        "ru": "Бронзовое литьё"
+      },
+      "subject": "workers pouring glowing bronze into clay molds, safe and calm",
+      "tags": [
+        "Çin",
+        "zanaat"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-antik-045",
+      "file": "045-lidya-pazari.png",
+      "tier": 4,
+      "titles": {
+        "tr": "Lidya Pazarı",
+        "en": "Lydian Market",
+        "az": "Lidiya bazarı",
+        "es": "Mercado lidio",
+        "ru": "Лидийский рынок"
+      },
+      "subject": "a market where people pay with small stamped coins for wool, honey and perfume",
+      "tags": [
+        "Lidya",
+        "günlük yaşam"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-antik-046",
+      "file": "046-midas-kaya-aniti.png",
+      "tier": 4,
+      "titles": {
+        "tr": "Midas Kaya Anıtı",
+        "en": "Midas Rock Monument",
+        "az": "Midas qaya abidəsi",
+        "es": "Monumento rupestre de Midas",
+        "ru": "Скальный памятник Мидаса"
+      },
+      "subject": "a tall rock-cut facade with geometric meander patterns in a Phrygian valley",
+      "tags": [
+        "Frig"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-antik-047",
+      "file": "047-urartu-kalesi.png",
+      "tier": 4,
+      "titles": {
+        "tr": "Urartu Kalesi",
+        "en": "Urartian Fortress",
+        "az": "Urartu qalası",
+        "es": "Fortaleza urartia",
+        "ru": "Урартская крепость"
+      },
+      "subject": "a stone fortress on a rocky hill above a lake with terraced fields",
+      "tags": [
+        "Urartu"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-antik-048",
+      "file": "048-han-koyu.png",
+      "tier": 4,
+      "titles": {
+        "tr": "Han Köyü",
+        "en": "Han Dynasty Village",
+        "az": "Xan dövrü kəndi",
+        "es": "Aldea de la dinastía Han",
+        "ru": "Деревня эпохи Хань"
+      },
+      "subject": "tiled-roof farmhouses, a watchtower, rice fields and a water buffalo",
+      "tags": [
+        "Çin",
+        "günlük yaşam"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-antik-049",
+      "file": "049-nubya-piramitleri.png",
+      "tier": 4,
+      "titles": {
+        "tr": "Nubya Piramitleri",
+        "en": "Nubian Pyramids",
+        "az": "Nubiya piramidaları",
+        "es": "Pirámides de Nubia",
+        "ru": "Нубийские пирамиды"
+      },
+      "subject": "steep small pyramids of Meroë in golden desert sand",
+      "tags": [
+        "Nubya"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-antik-050",
+      "file": "050-jomon-koyu.png",
+      "tier": 4,
+      "titles": {
+        "tr": "Jomon Köyü",
+        "en": "Jōmon Village",
+        "az": "Comon kəndi",
+        "es": "Aldea Jōmon",
+        "ru": "Деревня Дзёмон"
+      },
+      "subject": "thatched pit houses and cord-patterned pots at a forest edge",
+      "tags": [
+        "Japonya",
+        "Neolitik"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-antik-051",
+      "file": "051-obsidyen-ustasi.png",
+      "tier": 4,
+      "titles": {
+        "tr": "Obsidyen Ustası",
+        "en": "Obsidian Knapper",
+        "az": "Obsidian ustası",
+        "es": "Tallador de obsidiana",
+        "ru": "Мастер по обсидиану"
+      },
+      "subject": "a craftsperson knapping black obsidian blades on a mud-brick roof",
+      "tags": [
+        "Çatalhöyük",
+        "zanaat"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-antik-052",
+      "file": "052-maya-katibi.png",
+      "tier": 4,
+      "titles": {
+        "tr": "Maya Kâtibi",
+        "en": "Maya Scribe",
+        "az": "Maya mirzəsi",
+        "es": "Escriba maya",
+        "ru": "Писец майя"
+      },
+      "subject": "a scribe painting simple images in a folded bark-paper book with a brush",
+      "tags": [
+        "Maya"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-antik-053",
+      "file": "053-tikal-tapinaklari.png",
+      "tier": 5,
+      "titles": {
+        "tr": "Tikal Tapınakları",
+        "en": "Temples of Tikal",
+        "az": "Tikal məbədləri",
+        "es": "Templos de Tikal",
+        "ru": "Храмы Тикаля"
+      },
+      "subject": "tall stepped Maya temples rising above the rainforest canopy",
+      "tags": [
+        "Maya"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-antik-054",
+      "file": "054-inka-yolu.png",
+      "tier": 5,
+      "titles": {
+        "tr": "İnka Yolu",
+        "en": "Inca Road",
+        "az": "İnka yolu",
+        "es": "Camino inca",
+        "ru": "Дорога инков"
+      },
+      "subject": "a stone-paved road with stairs along a mountain ridge, a runner and a small rest house",
+      "tags": [
+        "İnka"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-antik-055",
+      "file": "055-harappa-sokaklari.png",
+      "tier": 5,
+      "titles": {
+        "tr": "Harappa Sokakları",
+        "en": "Streets of Harappa",
+        "az": "Xarappa küçələri",
+        "es": "Calles de Harappa",
+        "ru": "Улицы Хараппы"
+      },
+      "subject": "a straight street of brick houses with drains, ox-carts and traders",
+      "tags": [
+        "İndus",
+        "günlük yaşam"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-antik-056",
+      "file": "056-gobeklitepe-de-solen.png",
+      "tier": 5,
+      "titles": {
+        "tr": "Göbeklitepe'de Şölen",
+        "en": "Feast at Göbeklitepe",
+        "az": "Göbəklitəpədə ziyafət",
+        "es": "Banquete en Göbeklitepe",
+        "ru": "Пир в Гёбекли-Тепе"
+      },
+      "subject": "people gathering around a ring of carved T-pillars at sunset with food and a fire",
+      "tags": [
+        "Göbeklitepe"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-antik-057",
+      "file": "057-catalhoyuk-evinin-ici.png",
+      "tier": 5,
+      "titles": {
+        "tr": "Çatalhöyük Evinin İçi",
+        "en": "Inside a Çatalhöyük House",
+        "az": "Çatalhöyük evinin içi",
+        "es": "Interior de una casa de Çatalhöyük",
+        "ru": "Внутри дома Чаталхёюка"
+      },
+      "subject": "a mud-brick room with a ladder to the roof, an oven, platforms and wall paintings",
+      "tags": [
+        "Çatalhöyük",
+        "günlük yaşam"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-antik-058",
+      "file": "058-sardes-altin-atolyesi.png",
+      "tier": 5,
+      "titles": {
+        "tr": "Sardes Altın Atölyesi",
+        "en": "Gold Workshop of Sardis",
+        "az": "Sardis qızıl emalatxanası",
+        "es": "Taller de oro de Sardes",
+        "ru": "Золотая мастерская Сард"
+      },
+      "subject": "workers refining gold in small clay furnaces in a courtyard",
+      "tags": [
+        "Lidya",
+        "zanaat"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-antik-059",
+      "file": "059-gordion-kalesi.png",
+      "tier": 5,
+      "titles": {
+        "tr": "Gordion Kalesi",
+        "en": "Citadel of Gordion",
+        "az": "Qordion qalası",
+        "es": "Ciudadela de Gordion",
+        "ru": "Цитадель Гордиона"
+      },
+      "subject": "a walled citadel with megaron halls and a big gate on a river plain",
+      "tags": [
+        "Frig"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-antik-060",
+      "file": "060-terakota-ordusu.png",
+      "tier": 5,
+      "titles": {
+        "tr": "Terakota Ordusu",
+        "en": "The Terracotta Army",
+        "az": "Terakota ordusu",
+        "es": "Ejército de terracota",
+        "ru": "Терракотовая армия"
+      },
+      "subject": "rows of terracotta soldiers and horses standing in an excavated pit",
+      "tags": [
+        "Çin"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-antik-061",
+      "file": "061-maya-misir-hasadi.png",
+      "tier": 5,
+      "titles": {
+        "tr": "Maya Mısır Hasadı",
+        "en": "Maya Maize Harvest",
+        "az": "Maya qarğıdalı məhsulu",
+        "es": "Cosecha maya de maíz",
+        "ru": "Сбор кукурузы у майя"
+      },
+      "subject": "families harvesting maize in a field with beans and squash",
+      "tags": [
+        "Maya",
+        "günlük yaşam"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-antik-062",
+      "file": "062-titikaka-sazlik-kayiklari.png",
+      "tier": 5,
+      "titles": {
+        "tr": "Titikaka Sazlık Kayıkları",
+        "en": "Reed Boats of Titicaca",
+        "az": "Titikaka qamış qayıqları",
+        "es": "Balsas de totora del Titicaca",
+        "ru": "Тростниковые лодки Титикаки"
+      },
+      "subject": "boats of bundled reeds on a high blue lake with mountains behind",
+      "tags": [
+        "And",
+        "günlük yaşam"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-antik-063",
+      "file": "063-aksum-dikilitaslari.png",
+      "tier": 5,
+      "titles": {
+        "tr": "Aksum Dikilitaşları",
+        "en": "Stelae of Aksum",
+        "az": "Aksum stelləri",
+        "es": "Estelas de Aksum",
+        "ru": "Стелы Аксума"
+      },
+      "subject": "tall carved granite stelae on a green Ethiopian hill",
+      "tags": [
+        "Afrika"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-antik-064",
+      "file": "064-bozkir-atlilari.png",
+      "tier": 5,
+      "titles": {
+        "tr": "Bozkır Atlıları",
+        "en": "Steppe Riders",
+        "az": "Çöl süvariləri",
+        "es": "Jinetes de la estepa",
+        "ru": "Всадники степей"
+      },
+      "subject": "nomad riders in felt hats herding horses across a wide grassland",
+      "tags": [
+        "bozkır"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-antik-065",
+      "file": "065-lapita-kanolari.png",
+      "tier": 5,
+      "titles": {
+        "tr": "Lapita Kanoları",
+        "en": "Lapita Canoes",
+        "az": "Lapita qayıqları",
+        "es": "Canoas lapita",
+        "ru": "Каноэ лапита"
+      },
+      "subject": "outrigger sailing canoes carrying pottery towards a green Pacific island",
+      "tags": [
+        "Pasifik"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-antik-066",
+      "file": "066-maya-saray-avlusu.png",
+      "tier": 6,
+      "titles": {
+        "tr": "Maya Saray Avlusu",
+        "en": "Maya Palace Court",
+        "az": "Maya saray həyəti",
+        "es": "Patio de palacio maya",
+        "ru": "Двор дворца майя"
+      },
+      "subject": "a painted stucco palace court with musicians, weavers and visitors",
+      "tags": [
+        "Maya",
+        "günlük yaşam"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-antik-067",
+      "file": "067-cusco-tas-duvarlari.png",
+      "tier": 6,
+      "titles": {
+        "tr": "Cusco Taş Duvarları",
+        "en": "Stone Walls of Cusco",
+        "az": "Kusko daş divarları",
+        "es": "Muros de piedra de Cusco",
+        "ru": "Каменные стены Куско"
+      },
+      "subject": "perfectly fitted many-sided stone walls along a narrow street with llamas",
+      "tags": [
+        "İnka"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-antik-068",
+      "file": "068-inka-ambarlari.png",
+      "tier": 6,
+      "titles": {
+        "tr": "İnka Ambarları",
+        "en": "Inca Storehouses",
+        "az": "İnka anbarları",
+        "es": "Almacenes incas",
+        "ru": "Склады инков"
+      },
+      "subject": "rows of round stone storehouses on a hillside, porters carrying bundles",
+      "tags": [
+        "İnka",
+        "günlük yaşam"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-antik-069",
+      "file": "069-han-pazar-kenti.png",
+      "tier": 6,
+      "titles": {
+        "tr": "Han Pazar Kenti",
+        "en": "Han Market Town",
+        "az": "Xan bazar şəhəri",
+        "es": "Ciudad mercado Han",
+        "ru": "Рыночный город Хань"
+      },
+      "subject": "a walled market with stalls, ox-carts, a drum tower and silk sellers",
+      "tags": [
+        "Çin",
+        "günlük yaşam"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-antik-070",
+      "file": "070-ganj-kiyisinda-sabah.png",
+      "tier": 6,
+      "titles": {
+        "tr": "Ganj Kıyısında Sabah",
+        "en": "Morning on the Ganges",
+        "az": "Qanq sahilində səhər",
+        "es": "Mañana en el Ganges",
+        "ru": "Утро на Ганге"
+      },
+      "subject": "an ancient riverside town with steps, boats, potters and cattle at dawn",
+      "tags": [
+        "Hint",
+        "günlük yaşam"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-antik-071",
+      "file": "071-ajanta-magaralari.png",
+      "tier": 6,
+      "titles": {
+        "tr": "Ajanta Mağaraları",
+        "en": "Ajanta Caves",
+        "az": "Acanta mağaraları",
+        "es": "Cuevas de Ajanta",
+        "ru": "Пещеры Аджанты"
+      },
+      "subject": "rock-cut cave halls with carved columns in a horseshoe cliff above a river",
+      "tags": [
+        "Hint"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-antik-072",
+      "file": "072-lothal-limani.png",
+      "tier": 6,
+      "titles": {
+        "tr": "Lothal Limanı",
+        "en": "Harbor of Lothal",
+        "az": "Lotal limanı",
+        "es": "Puerto de Lothal",
+        "ru": "Гавань Лотхала"
+      },
+      "subject": "a brick dock basin with boats, bead makers and traders",
+      "tags": [
+        "İndus"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-antik-073",
+      "file": "073-frig-ustalari.png",
+      "tier": 6,
+      "titles": {
+        "tr": "Frig Ustaları",
+        "en": "Phrygian Craftspeople",
+        "az": "Friq ustaları",
+        "es": "Artesanos frigios",
+        "ru": "Фригийские мастера"
+      },
+      "subject": "a workshop with bronze cauldrons, inlaid wooden furniture and patterned textiles",
+      "tags": [
+        "Frig",
+        "zanaat"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-antik-074",
+      "file": "074-urartu-su-kanali.png",
+      "tier": 6,
+      "titles": {
+        "tr": "Urartu Su Kanalı",
+        "en": "Urartian Canal",
+        "az": "Urartu su kanalı",
+        "es": "Canal urartio",
+        "ru": "Урартский канал"
+      },
+      "subject": "a long stone canal carrying water to vineyards and orchards near a lake",
+      "tags": [
+        "Urartu"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-antik-075",
+      "file": "075-olmek-toren-alani.png",
+      "tier": 6,
+      "titles": {
+        "tr": "Olmek Tören Alanı",
+        "en": "Olmec Ceremonial Center",
+        "az": "Olmek mərasim meydanı",
+        "es": "Centro ceremonial olmeca",
+        "ru": "Церемониальный центр ольмеков"
+      },
+      "subject": "an earthen mound plaza with colossal heads and jade carvers at work",
+      "tags": [
+        "Olmek"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-antik-076",
+      "file": "076-nazca-colu.png",
+      "tier": 6,
+      "titles": {
+        "tr": "Nazca Çölü",
+        "en": "Nazca Desert",
+        "az": "Naska səhrası",
+        "es": "Desierto de Nazca",
+        "ru": "Пустыня Наска"
+      },
+      "subject": "giant line drawings of a monkey, a spider and a bird across a desert plain seen from a high hill",
+      "tags": [
+        "And"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-antik-077",
+      "file": "077-altay-kurgani.png",
+      "tier": 6,
+      "titles": {
+        "tr": "Altay Kurganı",
+        "en": "Altai Burial Chamber",
+        "az": "Altay kurqanı",
+        "es": "Kurgán de Altái",
+        "ru": "Алтайский курган"
+      },
+      "subject": "felt saddle cloths, gold deer plaques and a decorated cart in a log chamber",
+      "tags": [
+        "bozkır"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-antik-078",
+      "file": "078-yildizlarla-yon-bulanlar.png",
+      "tier": 6,
+      "titles": {
+        "tr": "Yıldızlarla Yön Bulanlar",
+        "en": "Wayfinders",
+        "az": "Ulduzlarla yol tapanlar",
+        "es": "Navegantes de las estrellas",
+        "ru": "Навигаторы по звёздам"
+      },
+      "subject": "a double-hulled canoe at night with sailors reading the stars and the swell",
+      "tags": [
+        "Pasifik"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-antik-079",
+      "file": "079-antik-dunya-carsisi.png",
+      "tier": 7,
+      "titles": {
+        "tr": "Antik Dünya Çarşısı",
+        "en": "Bazaar of the Ancient World",
+        "az": "Qədim dünya bazarı",
+        "es": "Bazar del mundo antiguo",
+        "ru": "Базар древнего мира"
+      },
+      "subject": "an imagined bazaar where traders from China, India, the Andes and Anatolia meet",
+      "tags": [
+        "günlük yaşam"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-antik-080",
+      "file": "080-catalhoyuk-kenti.png",
+      "tier": 7,
+      "titles": {
+        "tr": "Çatalhöyük Kenti",
+        "en": "The Town of Çatalhöyük",
+        "az": "Çatalhöyük şəhəri",
+        "es": "La ciudad de Çatalhöyük",
+        "ru": "Город Чаталхёюк"
+      },
+      "subject": "a panorama of the mud-brick town with rooftops, ladders, fields and a twin-peaked volcano behind",
+      "tags": [
+        "Çatalhöyük"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-antik-081",
+      "file": "081-gobeklitepe-nin-yapilisi.png",
+      "tier": 7,
+      "titles": {
+        "tr": "Göbeklitepe'nin Yapılışı",
+        "en": "Building Göbeklitepe",
+        "az": "Göbəklitəpənin tikilməsi",
+        "es": "Construyendo Göbeklitepe",
+        "ru": "Строительство Гёбекли-Тепе"
+      },
+      "subject": "a crowd quarrying, hauling and raising T-shaped pillars on a hilltop",
+      "tags": [
+        "Göbeklitepe"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-antik-082",
+      "file": "082-maya-kenti.png",
+      "tier": 7,
+      "titles": {
+        "tr": "Maya Kenti",
+        "en": "Maya City",
+        "az": "Maya şəhəri",
+        "es": "Ciudad maya",
+        "ru": "Город майя"
+      },
+      "subject": "temples, palaces, plazas, raised roads and fields of a Maya city at its height",
+      "tags": [
+        "Maya"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-antik-083",
+      "file": "083-inka-baskenti.png",
+      "tier": 7,
+      "titles": {
+        "tr": "İnka Başkenti",
+        "en": "Inca Capital",
+        "az": "İnka paytaxtı",
+        "es": "Capital inca",
+        "ru": "Столица инков"
+      },
+      "subject": "Cusco at festival time with terraces, stone halls and crowds",
+      "tags": [
+        "İnka"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-antik-084",
+      "file": "084-antik-cin-kenti.png",
+      "tier": 7,
+      "titles": {
+        "tr": "Antik Çin Kenti",
+        "en": "Ancient Chinese City",
+        "az": "Qədim Çin şəhəri",
+        "es": "Ciudad china antigua",
+        "ru": "Древнекитайский город"
+      },
+      "subject": "a walled Han capital with gate towers, wide avenues, markets and palaces",
+      "tags": [
+        "Çin"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-antik-085",
+      "file": "085-mohenjo-daro.png",
+      "tier": 7,
+      "titles": {
+        "tr": "Mohenjo-Daro",
+        "en": "Mohenjo-daro",
+        "az": "Mohenco-Daro",
+        "es": "Mohenjo-daro",
+        "ru": "Мохенджо-Даро"
+      },
+      "subject": "a panorama of the brick city with its citadel mound, Great Bath, granary and lower town",
+      "tags": [
+        "İndus"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-antik-086",
+      "file": "086-lidya-ve-frigya.png",
+      "tier": 7,
+      "titles": {
+        "tr": "Lidya ve Frigya",
+        "en": "Lydia and Phrygia",
+        "az": "Lidiya və Friqiya",
+        "es": "Lidia y Frigia",
+        "ru": "Лидия и Фригия"
+      },
+      "subject": "a panorama from Phrygian highlands with rock monuments down to the Lydian gold river",
+      "tags": [
+        "Lidya",
+        "Frig"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-antik-087",
+      "file": "087-urartu-baskenti.png",
+      "tier": 7,
+      "titles": {
+        "tr": "Urartu Başkenti",
+        "en": "Urartian Capital",
+        "az": "Urartu paytaxtı",
+        "es": "Capital urartia",
+        "ru": "Столица Урарту"
+      },
+      "subject": "a rock fortress with temples and vineyards above a large lake",
+      "tags": [
+        "Urartu"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-antik-088",
+      "file": "088-and-daglarinda-bir-gun.png",
+      "tier": 7,
+      "titles": {
+        "tr": "And Dağlarında Bir Gün",
+        "en": "A Day in the Andes",
+        "az": "And dağlarında bir gün",
+        "es": "Un día en los Andes",
+        "ru": "День в Андах"
+      },
+      "subject": "llamas, terraces, weavers, runners and a rope bridge in one mountain panorama",
+      "tags": [
+        "İnka",
+        "günlük yaşam"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-antik-089",
+      "file": "089-meroe-kenti.png",
+      "tier": 7,
+      "titles": {
+        "tr": "Meroe Kenti",
+        "en": "City of Meroë",
+        "az": "Meroe şəhəri",
+        "es": "Ciudad de Meroe",
+        "ru": "Город Мероэ"
+      },
+      "subject": "Meroë, capital of Kush, with pyramids, iron furnaces and a river port",
+      "tags": [
+        "Nubya"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-antik-090",
+      "file": "090-eski-zanaatlar-sokagi.png",
+      "tier": 7,
+      "titles": {
+        "tr": "Eski Zanaatlar Sokağı",
+        "en": "Street of Ancient Crafts",
+        "az": "Qədim sənətkarlar küçəsi",
+        "es": "Calle de oficios antiguos",
+        "ru": "Улица древних ремёсел"
+      },
+      "subject": "potters, weavers, bronze smiths, bead makers and papermakers side by side in an imagined street",
+      "tags": [
+        "zanaat"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-antik-091",
+      "file": "091-antik-dunya.png",
+      "tier": 7,
+      "titles": {
+        "tr": "Antik Dünya",
+        "en": "The Ancient World",
+        "az": "Qədim dünya",
+        "es": "El mundo antiguo",
+        "ru": "Древний мир"
+      },
+      "subject": "a grand panorama linking Göbeklitepe, the Indus, China, the Maya and the Andes, no text",
+      "tags": [
+        "günlük yaşam"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    }
+  ]
+}

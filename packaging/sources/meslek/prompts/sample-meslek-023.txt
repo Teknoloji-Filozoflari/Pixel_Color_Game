@@ -1,0 +1,14 @@
+Asset type: one full-color landscape 4:3 artwork for "Piksel Atölyesi", a numbered pixel color-by-number game. Category: Meslekler. Difficulty: Kolay (tier 2 of 7), later reduced to about 119x89 cells and 18 colors.
+
+Subject: a woman pilot standing beside a small propeller plane, no markings.
+
+Composition for this difficulty: one main subject with two or three large supporting shapes and a simple two-tone background.
+Keep the main subject large, centered and entirely inside the frame, with breathing space on every side (about 6 percent margin). Simple, readable silhouette that stays recognizable at 119x89.
+
+Style: polished retro pixel-art storybook illustration. Broad flat color areas, crisp stepped pixel-cluster contours, connected color regions, a limited palette of about 18 clearly different colors. Simple soft daylight with at most one shadow tone per color; no strong gradients, no glow, no lens effects. Background calmer and less detailed than the subject.
+
+Friendly, child-appropriate scenes of people at work. Generic people with simple faces and no identifiable features; mixed genders, ages and skin tones, and women and men in every kind of job. No stereotypes or jokes about any group. Uniforms are plain with no insignia, badges, flags, logos or text. Work is shown safely and calmly; nobody is hurt or in danger.
+
+Must not contain: any writing, letters, numerals, signatures, logos, brand names, watermarks, borders, frames, UI, collage, coloring grid, dithering, grain, noise, photographic textures, smooth gradients. No real or identifiable people, no celebrities, no sports clubs, teams or league emblems, no flags of organizations, no characters from films, cartoons, books or games, no imitation of a living artist's style, no copy of an existing artwork or photograph.
+
+Fully opaque finished colored artwork, landscape 4:3, about 1448x1086 pixels.

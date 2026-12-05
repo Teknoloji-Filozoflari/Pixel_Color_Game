@@ -1,93 +1,548 @@
 {
-  "sample-kasifler-001": "Pusula",
-  "sample-kasifler-002": "Harita Rulosu",
-  "sample-kasifler-003": "Dürbün",
-  "sample-kasifler-004": "Çapa",
-  "sample-kasifler-005": "Kum Saati",
-  "sample-kasifler-006": "Sekstant",
-  "sample-kasifler-007": "Büyüteç",
-  "sample-kasifler-008": "Seyahat Defteri",
-  "sample-kasifler-009": "İp Düğümü",
-  "sample-kasifler-010": "Keşif Flaması",
-  "sample-kasifler-011": "Deri Torba",
-  "sample-kasifler-012": "Güneş Saati",
-  "sample-kasifler-013": "Harita İğnesi",
-  "sample-kasifler-014": "Gemi Direği",
-  "sample-kasifler-015": "Seyahat Çantası",
-  "sample-kasifler-016": "Fener",
-  "sample-kasifler-017": "Kürek",
-  "sample-kasifler-018": "Sandal",
-  "sample-kasifler-019": "Çadır",
-  "sample-kasifler-020": "Kamp Ateşi",
-  "sample-kasifler-021": "Su Tulumu",
-  "sample-kasifler-022": "Dağ Botu",
-  "sample-kasifler-023": "Teleskop",
-  "sample-kasifler-024": "Harita Masası",
-  "sample-kasifler-025": "Bayrak Direği",
-  "sample-kasifler-026": "Liman Feneri",
-  "sample-kasifler-027": "Kaşif",
-  "sample-kasifler-028": "Kervan",
-  "sample-kasifler-029": "Liman İskelesi",
-  "sample-kasifler-030": "Deve Sürücüsü",
-  "sample-kasifler-031": "Haritacı",
-  "sample-kasifler-032": "Gemici",
-  "sample-kasifler-033": "Dağcı",
-  "sample-kasifler-034": "Orman Rehberi",
-  "sample-kasifler-035": "Kutup Gezgini",
-  "sample-kasifler-036": "Çöl Yolcusu",
-  "sample-kasifler-037": "Nehir Kayığı",
-  "sample-kasifler-038": "Köprü Geçişi",
-  "sample-kasifler-039": "Gözetleme Kulesi",
-  "sample-kasifler-040": "Yelkenli",
-  "sample-kasifler-041": "Dağ Geçidi",
-  "sample-kasifler-042": "Vaha",
-  "sample-kasifler-043": "Karavela",
-  "sample-kasifler-044": "Volkan Adası",
-  "sample-kasifler-045": "Buzul Kenarı",
-  "sample-kasifler-046": "Tropik Koy",
-  "sample-kasifler-047": "Çöl Kanyonu",
-  "sample-kasifler-048": "Yağmur Ormanı Yolu",
-  "sample-kasifler-049": "Antik Harabe",
-  "sample-kasifler-050": "Deniz Feneri",
-  "sample-kasifler-051": "Kervansaray",
-  "sample-kasifler-052": "Nehir Deltası",
-  "sample-kasifler-053": "Antik Harita",
-  "sample-kasifler-054": "Kutup Kampı",
-  "sample-kasifler-055": "Orman Keşfi",
-  "sample-kasifler-056": "Afrika Savanı",
-  "sample-kasifler-057": "Amazon Nehri",
-  "sample-kasifler-058": "Himalaya Geçidi",
-  "sample-kasifler-059": "Büyük Kanyon",
-  "sample-kasifler-060": "Pasifik Atolü",
-  "sample-kasifler-061": "İpek Yolu Hanı",
-  "sample-kasifler-062": "Keşif Kampı",
-  "sample-kasifler-063": "Mağara Ağzı",
-  "sample-kasifler-064": "Fırtınalı Burnu",
-  "sample-kasifler-065": "Yeşil Ada",
-  "sample-kasifler-066": "Yeni Dünya",
-  "sample-kasifler-067": "İpek Yolu",
-  "sample-kasifler-068": "Mağara Keşfi",
-  "sample-kasifler-069": "Kutuptan Dönüş",
-  "sample-kasifler-070": "Afrika Kıyısı",
-  "sample-kasifler-071": "Amerika Kıyısı",
-  "sample-kasifler-072": "Avustralya Kıyısı",
-  "sample-kasifler-073": "Çin Seddi Yolu",
-  "sample-kasifler-074": "Büyük Okyanus Geçişi",
-  "sample-kasifler-075": "Sahra Geçişi",
-  "sample-kasifler-076": "Antarktika Seferi",
-  "sample-kasifler-077": "Keşif Filosu",
-  "sample-kasifler-078": "Kayıp Şehir",
-  "sample-kasifler-079": "Dünya Turu",
-  "sample-kasifler-080": "Büyük Keşif",
-  "sample-kasifler-081": "Harita Odası",
-  "sample-kasifler-082": "Yedi Kıta",
-  "sample-kasifler-083": "Macellan Geçidi",
-  "sample-kasifler-084": "Kuzey Buz Denizi",
-  "sample-kasifler-085": "İpek Yolu Panorama",
-  "sample-kasifler-086": "Yeni Kıta Ufku",
-  "sample-kasifler-087": "Büyük Keşif Filosu",
-  "sample-kasifler-088": "Dünya Haritası Salonu",
-  "sample-kasifler-089": "Keşif Altın Çağı",
-  "sample-kasifler-090": "Kıtalararası Yolculuk",
-  "sample-kasifler-091": "Sonsuz Ufuk"
+  "sample-kasifler-001": {
+    "en": "Compass",
+    "az": "Kompas",
+    "es": "Brújula",
+    "ru": "Компас"
+  },
+  "sample-kasifler-002": {
+    "en": "Map Scroll",
+    "az": "Xəritə tumarı",
+    "es": "Rollo de mapa",
+    "ru": "Свиток карты"
+  },
+  "sample-kasifler-003": {
+    "en": "Binoculars",
+    "az": "Durbin",
+    "es": "Prismáticos",
+    "ru": "Бинокль"
+  },
+  "sample-kasifler-004": {
+    "en": "Anchor",
+    "az": "Lövbər",
+    "es": "Ancla",
+    "ru": "Якорь"
+  },
+  "sample-kasifler-005": {
+    "en": "Hourglass",
+    "az": "Qum saatı",
+    "es": "Reloj de arena",
+    "ru": "Песочные часы"
+  },
+  "sample-kasifler-006": {
+    "en": "Sextant",
+    "az": "Sekstant",
+    "es": "Sextante",
+    "ru": "Секстант"
+  },
+  "sample-kasifler-007": {
+    "en": "Magnifying Glass",
+    "az": "Böyüdücü şüşə",
+    "es": "Lupa",
+    "ru": "Лупа"
+  },
+  "sample-kasifler-008": {
+    "en": "Travel Journal",
+    "az": "Səyahət dəftəri",
+    "es": "Diario de viaje",
+    "ru": "Путевой дневник"
+  },
+  "sample-kasifler-009": {
+    "en": "Rope Knot",
+    "az": "İp düyünü",
+    "es": "Nudo de cuerda",
+    "ru": "Морской узел"
+  },
+  "sample-kasifler-010": {
+    "en": "Expedition Pennant",
+    "az": "Ekspedisiya bayrağı",
+    "es": "Banderín de expedición",
+    "ru": "Вымпел экспедиции"
+  },
+  "sample-kasifler-011": {
+    "en": "Leather Pouch",
+    "az": "Dəri torba",
+    "es": "Bolsa de cuero",
+    "ru": "Кожаная сумка"
+  },
+  "sample-kasifler-012": {
+    "en": "Sundial",
+    "az": "Günəş saatı",
+    "es": "Reloj de sol",
+    "ru": "Солнечные часы"
+  },
+  "sample-kasifler-013": {
+    "en": "Map Pin",
+    "az": "Xəritə sancağı",
+    "es": "Chincheta de mapa",
+    "ru": "Булавка на карте"
+  },
+  "sample-kasifler-014": {
+    "en": "Ship's Mast",
+    "az": "Gəmi dirəyi",
+    "es": "Mástil",
+    "ru": "Мачта"
+  },
+  "sample-kasifler-015": {
+    "en": "Travel Bag",
+    "az": "Səyahət çantası",
+    "es": "Bolsa de viaje",
+    "ru": "Дорожная сумка"
+  },
+  "sample-kasifler-016": {
+    "en": "Lantern",
+    "az": "Fənər",
+    "es": "Farol de mano",
+    "ru": "Фонарь"
+  },
+  "sample-kasifler-017": {
+    "en": "Oar",
+    "az": "Avar",
+    "es": "Remo",
+    "ru": "Весло"
+  },
+  "sample-kasifler-018": {
+    "en": "Rowboat",
+    "az": "Qayıq",
+    "es": "Bote de remos",
+    "ru": "Шлюпка"
+  },
+  "sample-kasifler-019": {
+    "en": "Tent",
+    "az": "Çadır",
+    "es": "Tienda de campaña",
+    "ru": "Палатка"
+  },
+  "sample-kasifler-020": {
+    "en": "Campfire",
+    "az": "Tonqal",
+    "es": "Fogata",
+    "ru": "Костёр"
+  },
+  "sample-kasifler-021": {
+    "en": "Water Skin",
+    "az": "Su tuluğu",
+    "es": "Odre de agua",
+    "ru": "Бурдюк"
+  },
+  "sample-kasifler-022": {
+    "en": "Mountain Boot",
+    "az": "Dağ çəkməsi",
+    "es": "Bota de montaña",
+    "ru": "Горный ботинок"
+  },
+  "sample-kasifler-023": {
+    "en": "Telescope",
+    "az": "Teleskop",
+    "es": "Telescopio",
+    "ru": "Телескоп"
+  },
+  "sample-kasifler-024": {
+    "en": "Chart Table",
+    "az": "Xəritə masası",
+    "es": "Mesa de cartas",
+    "ru": "Штурманский стол"
+  },
+  "sample-kasifler-025": {
+    "en": "Flagpole",
+    "az": "Bayraq dirəyi",
+    "es": "Asta de bandera",
+    "ru": "Флагшток"
+  },
+  "sample-kasifler-026": {
+    "en": "Harbor Light",
+    "az": "Liman mayakı",
+    "es": "Faro del puerto",
+    "ru": "Портовый маяк"
+  },
+  "sample-kasifler-027": {
+    "en": "Explorer",
+    "az": "Kəşfiyyatçı",
+    "es": "Explorador",
+    "ru": "Исследователь"
+  },
+  "sample-kasifler-028": {
+    "en": "Caravan",
+    "az": "Karvan",
+    "es": "Caravana",
+    "ru": "Караван"
+  },
+  "sample-kasifler-029": {
+    "en": "Harbor Pier",
+    "az": "Liman körpüsü",
+    "es": "Muelle del puerto",
+    "ru": "Портовый причал"
+  },
+  "sample-kasifler-030": {
+    "en": "Camel Driver",
+    "az": "Dəvəçi",
+    "es": "Camellero",
+    "ru": "Погонщик верблюдов"
+  },
+  "sample-kasifler-031": {
+    "en": "Mapmaker",
+    "az": "Xəritəçi",
+    "es": "Cartógrafo",
+    "ru": "Картограф"
+  },
+  "sample-kasifler-032": {
+    "en": "Sailor",
+    "az": "Dənizçi",
+    "es": "Marinero",
+    "ru": "Моряк"
+  },
+  "sample-kasifler-033": {
+    "en": "Mountaineer",
+    "az": "Alpinist",
+    "es": "Alpinista",
+    "ru": "Альпинист"
+  },
+  "sample-kasifler-034": {
+    "en": "Jungle Guide",
+    "az": "Meşə bələdçisi",
+    "es": "Guía de la selva",
+    "ru": "Проводник в джунглях"
+  },
+  "sample-kasifler-035": {
+    "en": "Polar Traveler",
+    "az": "Qütb səyyahı",
+    "es": "Viajero polar",
+    "ru": "Полярный путешественник"
+  },
+  "sample-kasifler-036": {
+    "en": "Desert Traveler",
+    "az": "Səhra yolçusu",
+    "es": "Viajero del desierto",
+    "ru": "Путник в пустыне"
+  },
+  "sample-kasifler-037": {
+    "en": "River Boat",
+    "az": "Çay qayığı",
+    "es": "Barca de río",
+    "ru": "Речная лодка"
+  },
+  "sample-kasifler-038": {
+    "en": "Bridge Crossing",
+    "az": "Körpüdən keçid",
+    "es": "Cruce del puente",
+    "ru": "Переправа по мосту"
+  },
+  "sample-kasifler-039": {
+    "en": "Watchtower",
+    "az": "Gözətçi qülləsi",
+    "es": "Torre de vigía",
+    "ru": "Сторожевая башня"
+  },
+  "sample-kasifler-040": {
+    "en": "Sailing Ship",
+    "az": "Yelkənli gəmi",
+    "es": "Velero",
+    "ru": "Парусник"
+  },
+  "sample-kasifler-041": {
+    "en": "Mountain Pass",
+    "az": "Dağ keçidi",
+    "es": "Paso de montaña",
+    "ru": "Горный перевал"
+  },
+  "sample-kasifler-042": {
+    "en": "Oasis",
+    "az": "Vaha",
+    "es": "Oasis",
+    "ru": "Оазис"
+  },
+  "sample-kasifler-043": {
+    "en": "Caravel",
+    "az": "Karavella",
+    "es": "Carabela",
+    "ru": "Каравелла"
+  },
+  "sample-kasifler-044": {
+    "en": "Volcano Island",
+    "az": "Vulkan adası",
+    "es": "Isla volcánica",
+    "ru": "Вулканический остров"
+  },
+  "sample-kasifler-045": {
+    "en": "Glacier Edge",
+    "az": "Buzlaq kənarı",
+    "es": "Borde del glaciar",
+    "ru": "Край ледника"
+  },
+  "sample-kasifler-046": {
+    "en": "Tropical Cove",
+    "az": "Tropik körfəz",
+    "es": "Cala tropical",
+    "ru": "Тропическая бухта"
+  },
+  "sample-kasifler-047": {
+    "en": "Desert Canyon",
+    "az": "Səhra kanyonu",
+    "es": "Cañón del desierto",
+    "ru": "Пустынный каньон"
+  },
+  "sample-kasifler-048": {
+    "en": "Rainforest Trail",
+    "az": "Yağış meşəsi cığırı",
+    "es": "Sendero de la selva tropical",
+    "ru": "Тропа в тропическом лесу"
+  },
+  "sample-kasifler-049": {
+    "en": "Ancient Ruins",
+    "az": "Qədim xarabalıqlar",
+    "es": "Ruinas antiguas",
+    "ru": "Древние руины"
+  },
+  "sample-kasifler-050": {
+    "en": "Lighthouse",
+    "az": "Mayak",
+    "es": "Faro",
+    "ru": "Маяк"
+  },
+  "sample-kasifler-051": {
+    "en": "Caravanserai",
+    "az": "Karvansaray",
+    "es": "Caravasar",
+    "ru": "Караван-сарай"
+  },
+  "sample-kasifler-052": {
+    "en": "River Delta",
+    "az": "Çay deltası",
+    "es": "Delta del río",
+    "ru": "Дельта реки"
+  },
+  "sample-kasifler-053": {
+    "en": "Ancient Map",
+    "az": "Qədim xəritə",
+    "es": "Mapa antiguo",
+    "ru": "Старинная карта"
+  },
+  "sample-kasifler-054": {
+    "en": "Polar Camp",
+    "az": "Qütb düşərgəsi",
+    "es": "Campamento polar",
+    "ru": "Полярный лагерь"
+  },
+  "sample-kasifler-055": {
+    "en": "Forest Expedition",
+    "az": "Meşə ekspedisiyası",
+    "es": "Expedición al bosque",
+    "ru": "Лесная экспедиция"
+  },
+  "sample-kasifler-056": {
+    "en": "African Savanna",
+    "az": "Afrika savannası",
+    "es": "Sabana africana",
+    "ru": "Африканская саванна"
+  },
+  "sample-kasifler-057": {
+    "en": "Amazon River",
+    "az": "Amazon çayı",
+    "es": "Río Amazonas",
+    "ru": "Река Амазонка"
+  },
+  "sample-kasifler-058": {
+    "en": "Himalayan Pass",
+    "az": "Himalay keçidi",
+    "es": "Paso del Himalaya",
+    "ru": "Гималайский перевал"
+  },
+  "sample-kasifler-059": {
+    "en": "Grand Canyon",
+    "az": "Böyük Kanyon",
+    "es": "Gran Cañón",
+    "ru": "Большой каньон"
+  },
+  "sample-kasifler-060": {
+    "en": "Pacific Atoll",
+    "az": "Sakit okean atolu",
+    "es": "Atolón del Pacífico",
+    "ru": "Тихоокеанский атолл"
+  },
+  "sample-kasifler-061": {
+    "en": "Silk Road Inn",
+    "az": "İpək Yolu karvansarası",
+    "es": "Posada de la Ruta de la Seda",
+    "ru": "Постоялый двор на Шёлковом пути"
+  },
+  "sample-kasifler-062": {
+    "en": "Expedition Camp",
+    "az": "Ekspedisiya düşərgəsi",
+    "es": "Campamento de expedición",
+    "ru": "Лагерь экспедиции"
+  },
+  "sample-kasifler-063": {
+    "en": "Cave Mouth",
+    "az": "Mağara ağzı",
+    "es": "Boca de la cueva",
+    "ru": "Вход в пещеру"
+  },
+  "sample-kasifler-064": {
+    "en": "Stormy Cape",
+    "az": "Fırtınalı burun",
+    "es": "Cabo tormentoso",
+    "ru": "Штормовой мыс"
+  },
+  "sample-kasifler-065": {
+    "en": "Green Island",
+    "az": "Yaşıl ada",
+    "es": "Isla verde",
+    "ru": "Зелёный остров"
+  },
+  "sample-kasifler-066": {
+    "en": "The New World",
+    "az": "Yeni Dünya",
+    "es": "El Nuevo Mundo",
+    "ru": "Новый Свет"
+  },
+  "sample-kasifler-067": {
+    "en": "The Silk Road",
+    "az": "İpək Yolu",
+    "es": "La Ruta de la Seda",
+    "ru": "Шёлковый путь"
+  },
+  "sample-kasifler-068": {
+    "en": "Cave Exploration",
+    "az": "Mağara kəşfi",
+    "es": "Exploración de cuevas",
+    "ru": "Исследование пещеры"
+  },
+  "sample-kasifler-069": {
+    "en": "Return from the Pole",
+    "az": "Qütbdən qayıdış",
+    "es": "Regreso del polo",
+    "ru": "Возвращение с полюса"
+  },
+  "sample-kasifler-070": {
+    "en": "African Coast",
+    "az": "Afrika sahili",
+    "es": "Costa africana",
+    "ru": "Африканское побережье"
+  },
+  "sample-kasifler-071": {
+    "en": "American Coast",
+    "az": "Amerika sahili",
+    "es": "Costa americana",
+    "ru": "Американское побережье"
+  },
+  "sample-kasifler-072": {
+    "en": "Australian Coast",
+    "az": "Avstraliya sahili",
+    "es": "Costa australiana",
+    "ru": "Австралийское побережье"
+  },
+  "sample-kasifler-073": {
+    "en": "Great Wall Road",
+    "az": "Çin səddi yolu",
+    "es": "Camino de la Gran Muralla",
+    "ru": "Дорога вдоль Великой стены"
+  },
+  "sample-kasifler-074": {
+    "en": "Crossing the Great Ocean",
+    "az": "Böyük okeanı keçid",
+    "es": "Travesía del gran océano",
+    "ru": "Переход через океан"
+  },
+  "sample-kasifler-075": {
+    "en": "Sahara Crossing",
+    "az": "Səhradan keçid",
+    "es": "Travesía del Sahara",
+    "ru": "Переход через Сахару"
+  },
+  "sample-kasifler-076": {
+    "en": "Antarctic Expedition",
+    "az": "Antarktida ekspedisiyası",
+    "es": "Expedición antártica",
+    "ru": "Антарктическая экспедиция"
+  },
+  "sample-kasifler-077": {
+    "en": "Exploration Fleet",
+    "az": "Kəşf donanması",
+    "es": "Flota de exploración",
+    "ru": "Флот исследователей"
+  },
+  "sample-kasifler-078": {
+    "en": "The Lost City",
+    "az": "İtmiş şəhər",
+    "es": "La ciudad perdida",
+    "ru": "Затерянный город"
+  },
+  "sample-kasifler-079": {
+    "en": "Around the World",
+    "az": "Dünya səyahəti",
+    "es": "La vuelta al mundo",
+    "ru": "Кругосветное путешествие"
+  },
+  "sample-kasifler-080": {
+    "en": "The Great Discovery",
+    "az": "Böyük kəşf",
+    "es": "El gran descubrimiento",
+    "ru": "Великое открытие"
+  },
+  "sample-kasifler-081": {
+    "en": "Map Room",
+    "az": "Xəritə otağı",
+    "es": "Sala de mapas",
+    "ru": "Картографический зал"
+  },
+  "sample-kasifler-082": {
+    "en": "Seven Continents",
+    "az": "Yeddi qitə",
+    "es": "Siete continentes",
+    "ru": "Семь континентов"
+  },
+  "sample-kasifler-083": {
+    "en": "Strait of Magellan",
+    "az": "Magellan boğazı",
+    "es": "Estrecho de Magallanes",
+    "ru": "Магелланов пролив"
+  },
+  "sample-kasifler-084": {
+    "en": "Arctic Ocean",
+    "az": "Şimal Buzlu okeanı",
+    "es": "Océano Ártico",
+    "ru": "Северный Ледовитый океан"
+  },
+  "sample-kasifler-085": {
+    "en": "Silk Road Panorama",
+    "az": "İpək Yolu panoraması",
+    "es": "Panorama de la Ruta de la Seda",
+    "ru": "Панорама Шёлкового пути"
+  },
+  "sample-kasifler-086": {
+    "en": "Horizon of a New Continent",
+    "az": "Yeni qitənin üfüqü",
+    "es": "Horizonte de un nuevo continente",
+    "ru": "Горизонт нового континента"
+  },
+  "sample-kasifler-087": {
+    "en": "The Grand Exploration Fleet",
+    "az": "Böyük kəşf donanması",
+    "es": "La gran flota exploradora",
+    "ru": "Великий флот исследователей"
+  },
+  "sample-kasifler-088": {
+    "en": "World Map Hall",
+    "az": "Dünya xəritəsi salonu",
+    "es": "Sala del mapamundi",
+    "ru": "Зал карты мира"
+  },
+  "sample-kasifler-089": {
+    "en": "Golden Age of Exploration",
+    "az": "Kəşflərin qızıl dövrü",
+    "es": "Edad de oro de los descubrimientos",
+    "ru": "Золотой век открытий"
+  },
+  "sample-kasifler-090": {
+    "en": "Intercontinental Journey",
+    "az": "Qitələrarası səyahət",
+    "es": "Viaje intercontinental",
+    "ru": "Межконтинентальное путешествие"
+  },
+  "sample-kasifler-091": {
+    "en": "Endless Horizon",
+    "az": "Sonsuz üfüq",
+    "es": "Horizonte infinito",
+    "ru": "Бесконечный горизонт"
+  }
 }

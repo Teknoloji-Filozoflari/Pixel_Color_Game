@@ -1,93 +1,548 @@
 {
-  "sample-masallar-001": "Kral Tacı",
-  "sample-masallar-002": "Sihirli Lamba",
-  "sample-masallar-003": "Cam Ayakkabı",
-  "sample-masallar-004": "Büyülü Yüzük",
-  "sample-masallar-005": "Altın Anahtar",
-  "sample-masallar-006": "Sihir Asası",
-  "sample-masallar-007": "Büyülü Ayna",
-  "sample-masallar-008": "Zehirli Elma",
-  "sample-masallar-009": "Büyülü Kitap",
-  "sample-masallar-010": "Kristal Top",
-  "sample-masallar-011": "Büyülü Kese",
-  "sample-masallar-012": "Peri Tozu",
-  "sample-masallar-013": "Altın Yumurta",
-  "sample-masallar-014": "Peri",
-  "sample-masallar-015": "Kurbağa Prens",
-  "sample-masallar-016": "Masal Kurdu",
-  "sample-masallar-017": "Beyaz Tavşan",
-  "sample-masallar-018": "Bilge Baykuş",
-  "sample-masallar-019": "Tekboynuz",
-  "sample-masallar-020": "Cin",
-  "sample-masallar-021": "Orman Cücesi",
-  "sample-masallar-022": "Kuğu",
-  "sample-masallar-023": "Masal Tilkisi",
-  "sample-masallar-024": "Anka Yavrusu",
-  "sample-masallar-025": "Ejderha Yavrusu",
-  "sample-masallar-026": "Gulyabani",
-  "sample-masallar-027": "Orman Kulübesi",
-  "sample-masallar-028": "Peri Kulesi",
-  "sample-masallar-029": "Denizkızı",
-  "sample-masallar-030": "Büyülü Köprü",
-  "sample-masallar-031": "Masal Değirmeni",
-  "sample-masallar-032": "Gizli Bahçe",
-  "sample-masallar-033": "Gizemli Mağara",
-  "sample-masallar-034": "Büyülü Göl",
-  "sample-masallar-035": "Taş Kapı",
-  "sample-masallar-036": "Orman Yolu",
-  "sample-masallar-037": "Peri Halkası",
-  "sample-masallar-038": "Dilek Kuyusu",
-  "sample-masallar-039": "Cam Köşk",
-  "sample-masallar-040": "Ejderha",
-  "sample-masallar-041": "Cadı",
-  "sample-masallar-042": "Kahraman Savaşçı",
-  "sample-masallar-043": "Prenses",
-  "sample-masallar-044": "Prens",
-  "sample-masallar-045": "Büyücü",
-  "sample-masallar-046": "Çizmeli Kedi",
-  "sample-masallar-047": "Pamuk Prenses",
-  "sample-masallar-048": "Kırmızı Başlıklı Kız",
-  "sample-masallar-049": "Lambadan Cin",
-  "sample-masallar-050": "Anka Kuşu",
-  "sample-masallar-051": "Grifon",
-  "sample-masallar-052": "Deniz Canavarı",
-  "sample-masallar-053": "Büyülü Orman",
-  "sample-masallar-054": "Uçan Halı",
-  "sample-masallar-055": "Peri Sarayı",
-  "sample-masallar-056": "Büyülü Kale",
-  "sample-masallar-057": "Göl Kalesi",
-  "sample-masallar-058": "Orman Tapınağı",
-  "sample-masallar-059": "Yüzen Ada",
-  "sample-masallar-060": "Yeraltı Sarayı",
-  "sample-masallar-061": "Buz Sarayı",
-  "sample-masallar-062": "Ateş Dağı",
-  "sample-masallar-063": "Sisli Vadi",
-  "sample-masallar-064": "Köprü Kent",
-  "sample-masallar-065": "Yıldız Kulesi",
-  "sample-masallar-066": "Keloğlan",
-  "sample-masallar-067": "Nasreddin Hoca",
-  "sample-masallar-068": "Ali Baba Mağarası",
-  "sample-masallar-069": "Dede Korkut",
-  "sample-masallar-070": "Tepegöz",
-  "sample-masallar-071": "Âşık Garip",
-  "sample-masallar-072": "Kırk Haramiler",
-  "sample-masallar-073": "Simbad'ın Gemisi",
-  "sample-masallar-074": "Alaaddin Sarayı",
-  "sample-masallar-075": "Gül ile Bülbül",
-  "sample-masallar-076": "Karagöz",
-  "sample-masallar-077": "Yedi Başlı Ejder",
-  "sample-masallar-078": "Dev Kulesi",
-  "sample-masallar-079": "Ejderha Savaşı",
-  "sample-masallar-080": "Efsane Krallık",
-  "sample-masallar-081": "Binbir Gece",
-  "sample-masallar-082": "Troya Atı",
-  "sample-masallar-083": "Anka Yuvası",
-  "sample-masallar-084": "Büyülü Savaş",
-  "sample-masallar-085": "Efsane Liman",
-  "sample-masallar-086": "Peri Diyarı",
-  "sample-masallar-087": "Karanlık Kale",
-  "sample-masallar-088": "Altın Şehir",
-  "sample-masallar-089": "Efsane Dağ",
-  "sample-masallar-090": "Büyülü Ada",
-  "sample-masallar-091": "Son Efsane"
+  "sample-masallar-001": {
+    "en": "Royal Crown",
+    "az": "Kral tacı",
+    "es": "Corona real",
+    "ru": "Королевская корона"
+  },
+  "sample-masallar-002": {
+    "en": "Magic Lamp",
+    "az": "Sehrli çıraq",
+    "es": "Lámpara mágica",
+    "ru": "Волшебная лампа"
+  },
+  "sample-masallar-003": {
+    "en": "Glass Slipper",
+    "az": "Şüşə başmaq",
+    "es": "Zapatito de cristal",
+    "ru": "Хрустальная туфелька"
+  },
+  "sample-masallar-004": {
+    "en": "Enchanted Ring",
+    "az": "Sehrli üzük",
+    "es": "Anillo encantado",
+    "ru": "Волшебное кольцо"
+  },
+  "sample-masallar-005": {
+    "en": "Golden Key",
+    "az": "Qızıl açar",
+    "es": "Llave dorada",
+    "ru": "Золотой ключик"
+  },
+  "sample-masallar-006": {
+    "en": "Magic Wand",
+    "az": "Sehrli əsa",
+    "es": "Varita mágica",
+    "ru": "Волшебная палочка"
+  },
+  "sample-masallar-007": {
+    "en": "Enchanted Mirror",
+    "az": "Sehrli güzgü",
+    "es": "Espejo encantado",
+    "ru": "Волшебное зеркало"
+  },
+  "sample-masallar-008": {
+    "en": "Poisoned Apple",
+    "az": "Zəhərli alma",
+    "es": "Manzana envenenada",
+    "ru": "Отравленное яблоко"
+  },
+  "sample-masallar-009": {
+    "en": "Spell Book",
+    "az": "Sehrli kitab",
+    "es": "Libro de hechizos",
+    "ru": "Волшебная книга"
+  },
+  "sample-masallar-010": {
+    "en": "Crystal Ball",
+    "az": "Büllur kürə",
+    "es": "Bola de cristal",
+    "ru": "Хрустальный шар"
+  },
+  "sample-masallar-011": {
+    "en": "Enchanted Pouch",
+    "az": "Sehrli kisə",
+    "es": "Bolsa encantada",
+    "ru": "Волшебный мешочек"
+  },
+  "sample-masallar-012": {
+    "en": "Fairy Dust",
+    "az": "Pəri tozu",
+    "es": "Polvo de hadas",
+    "ru": "Волшебная пыльца"
+  },
+  "sample-masallar-013": {
+    "en": "Golden Egg",
+    "az": "Qızıl yumurta",
+    "es": "Huevo de oro",
+    "ru": "Золотое яйцо"
+  },
+  "sample-masallar-014": {
+    "en": "Fairy",
+    "az": "Pəri",
+    "es": "Hada",
+    "ru": "Фея"
+  },
+  "sample-masallar-015": {
+    "en": "Frog Prince",
+    "az": "Qurbağa şahzadə",
+    "es": "Príncipe rana",
+    "ru": "Принц-лягушка"
+  },
+  "sample-masallar-016": {
+    "en": "Fairy-Tale Wolf",
+    "az": "Nağıl canavarı",
+    "es": "Lobo de cuento",
+    "ru": "Сказочный волк"
+  },
+  "sample-masallar-017": {
+    "en": "White Rabbit",
+    "az": "Ağ dovşan",
+    "es": "Conejo blanco",
+    "ru": "Белый кролик"
+  },
+  "sample-masallar-018": {
+    "en": "Wise Owl",
+    "az": "Müdrik bayquş",
+    "es": "Búho sabio",
+    "ru": "Мудрая сова"
+  },
+  "sample-masallar-019": {
+    "en": "Unicorn",
+    "az": "Təkbuynuz",
+    "es": "Unicornio",
+    "ru": "Единорог"
+  },
+  "sample-masallar-020": {
+    "en": "Genie",
+    "az": "Cin",
+    "es": "Genio",
+    "ru": "Джинн"
+  },
+  "sample-masallar-021": {
+    "en": "Forest Gnome",
+    "az": "Meşə cırtdanı",
+    "es": "Gnomo del bosque",
+    "ru": "Лесной гном"
+  },
+  "sample-masallar-022": {
+    "en": "Swan",
+    "az": "Qu quşu",
+    "es": "Cisne",
+    "ru": "Лебедь"
+  },
+  "sample-masallar-023": {
+    "en": "Fairy-Tale Fox",
+    "az": "Nağıl tülküsü",
+    "es": "Zorro de cuento",
+    "ru": "Сказочная лиса"
+  },
+  "sample-masallar-024": {
+    "en": "Phoenix Chick",
+    "az": "Simurq balası",
+    "es": "Cría de fénix",
+    "ru": "Птенец феникса"
+  },
+  "sample-masallar-025": {
+    "en": "Baby Dragon",
+    "az": "Əjdaha balası",
+    "es": "Dragoncito",
+    "ru": "Дракончик"
+  },
+  "sample-masallar-026": {
+    "en": "Ghoul",
+    "az": "Div",
+    "es": "Espectro del desierto",
+    "ru": "Гуль"
+  },
+  "sample-masallar-027": {
+    "en": "Forest Cottage",
+    "az": "Meşə daxması",
+    "es": "Cabaña del bosque",
+    "ru": "Лесная избушка"
+  },
+  "sample-masallar-028": {
+    "en": "Fairy Tower",
+    "az": "Pəri qülləsi",
+    "es": "Torre de las hadas",
+    "ru": "Башня феи"
+  },
+  "sample-masallar-029": {
+    "en": "Mermaid",
+    "az": "Su pərisi",
+    "es": "Sirena",
+    "ru": "Русалка"
+  },
+  "sample-masallar-030": {
+    "en": "Enchanted Bridge",
+    "az": "Sehrli körpü",
+    "es": "Puente encantado",
+    "ru": "Волшебный мост"
+  },
+  "sample-masallar-031": {
+    "en": "Fairy-Tale Mill",
+    "az": "Nağıl dəyirmanı",
+    "es": "Molino de cuento",
+    "ru": "Сказочная мельница"
+  },
+  "sample-masallar-032": {
+    "en": "Secret Garden",
+    "az": "Gizli bağ",
+    "es": "Jardín secreto",
+    "ru": "Тайный сад"
+  },
+  "sample-masallar-033": {
+    "en": "Mysterious Cave",
+    "az": "Sirli mağara",
+    "es": "Cueva misteriosa",
+    "ru": "Таинственная пещера"
+  },
+  "sample-masallar-034": {
+    "en": "Enchanted Lake",
+    "az": "Sehrli göl",
+    "es": "Lago encantado",
+    "ru": "Волшебное озеро"
+  },
+  "sample-masallar-035": {
+    "en": "Stone Gate",
+    "az": "Daş qapı",
+    "es": "Puerta de piedra",
+    "ru": "Каменные ворота"
+  },
+  "sample-masallar-036": {
+    "en": "Forest Path",
+    "az": "Meşə yolu",
+    "es": "Sendero del bosque",
+    "ru": "Лесная тропа"
+  },
+  "sample-masallar-037": {
+    "en": "Fairy Ring",
+    "az": "Pəri halqası",
+    "es": "Anillo de hadas",
+    "ru": "Ведьмин круг"
+  },
+  "sample-masallar-038": {
+    "en": "Wishing Well",
+    "az": "Arzu quyusu",
+    "es": "Pozo de los deseos",
+    "ru": "Колодец желаний"
+  },
+  "sample-masallar-039": {
+    "en": "Glass Pavilion",
+    "az": "Şüşə köşk",
+    "es": "Pabellón de cristal",
+    "ru": "Стеклянный павильон"
+  },
+  "sample-masallar-040": {
+    "en": "Dragon",
+    "az": "Əjdaha",
+    "es": "Dragón",
+    "ru": "Дракон"
+  },
+  "sample-masallar-041": {
+    "en": "Witch",
+    "az": "Cadugər",
+    "es": "Bruja",
+    "ru": "Ведьма"
+  },
+  "sample-masallar-042": {
+    "en": "Hero Warrior",
+    "az": "Qəhrəman döyüşçü",
+    "es": "Guerrero heroico",
+    "ru": "Отважный воин"
+  },
+  "sample-masallar-043": {
+    "en": "Princess",
+    "az": "Şahzadə qız",
+    "es": "Princesa",
+    "ru": "Принцесса"
+  },
+  "sample-masallar-044": {
+    "en": "Prince",
+    "az": "Şahzadə",
+    "es": "Príncipe",
+    "ru": "Принц"
+  },
+  "sample-masallar-045": {
+    "en": "Wizard",
+    "az": "Sehrbaz",
+    "es": "Mago",
+    "ru": "Волшебник"
+  },
+  "sample-masallar-046": {
+    "en": "Puss in Boots",
+    "az": "Çəkməli pişik",
+    "es": "El gato con botas",
+    "ru": "Кот в сапогах"
+  },
+  "sample-masallar-047": {
+    "en": "Snow White",
+    "az": "Qar qız",
+    "es": "Blancanieves",
+    "ru": "Белоснежка"
+  },
+  "sample-masallar-048": {
+    "en": "Little Red Riding Hood",
+    "az": "Qırmızı papaq",
+    "es": "Caperucita Roja",
+    "ru": "Красная Шапочка"
+  },
+  "sample-masallar-049": {
+    "en": "Genie of the Lamp",
+    "az": "Çıraqdan çıxan cin",
+    "es": "Genio de la lámpara",
+    "ru": "Джинн из лампы"
+  },
+  "sample-masallar-050": {
+    "en": "Phoenix",
+    "az": "Simurq",
+    "es": "Fénix",
+    "ru": "Феникс"
+  },
+  "sample-masallar-051": {
+    "en": "Griffin",
+    "az": "Qrifon",
+    "es": "Grifo",
+    "ru": "Грифон"
+  },
+  "sample-masallar-052": {
+    "en": "Sea Monster",
+    "az": "Dəniz canavarı",
+    "es": "Monstruo marino",
+    "ru": "Морское чудовище"
+  },
+  "sample-masallar-053": {
+    "en": "Enchanted Forest",
+    "az": "Sehrli meşə",
+    "es": "Bosque encantado",
+    "ru": "Волшебный лес"
+  },
+  "sample-masallar-054": {
+    "en": "Flying Carpet",
+    "az": "Uçan xalça",
+    "es": "Alfombra voladora",
+    "ru": "Ковёр-самолёт"
+  },
+  "sample-masallar-055": {
+    "en": "Fairy Palace",
+    "az": "Pəri sarayı",
+    "es": "Palacio de las hadas",
+    "ru": "Дворец фей"
+  },
+  "sample-masallar-056": {
+    "en": "Enchanted Castle",
+    "az": "Sehrli qala",
+    "es": "Castillo encantado",
+    "ru": "Волшебный замок"
+  },
+  "sample-masallar-057": {
+    "en": "Lake Castle",
+    "az": "Göl qalası",
+    "es": "Castillo del lago",
+    "ru": "Замок на озере"
+  },
+  "sample-masallar-058": {
+    "en": "Forest Temple",
+    "az": "Meşə məbədi",
+    "es": "Templo del bosque",
+    "ru": "Лесной храм"
+  },
+  "sample-masallar-059": {
+    "en": "Floating Island",
+    "az": "Üzən ada",
+    "es": "Isla flotante",
+    "ru": "Парящий остров"
+  },
+  "sample-masallar-060": {
+    "en": "Underground Palace",
+    "az": "Yeraltı saray",
+    "es": "Palacio subterráneo",
+    "ru": "Подземный дворец"
+  },
+  "sample-masallar-061": {
+    "en": "Ice Palace",
+    "az": "Buz sarayı",
+    "es": "Palacio de hielo",
+    "ru": "Ледяной дворец"
+  },
+  "sample-masallar-062": {
+    "en": "Fire Mountain",
+    "az": "Od dağı",
+    "es": "Montaña de fuego",
+    "ru": "Огненная гора"
+  },
+  "sample-masallar-063": {
+    "en": "Misty Valley",
+    "az": "Dumanlı dərə",
+    "es": "Valle brumoso",
+    "ru": "Туманная долина"
+  },
+  "sample-masallar-064": {
+    "en": "Bridge City",
+    "az": "Körpülər şəhəri",
+    "es": "Ciudad de puentes",
+    "ru": "Город мостов"
+  },
+  "sample-masallar-065": {
+    "en": "Star Tower",
+    "az": "Ulduz qülləsi",
+    "es": "Torre de las estrellas",
+    "ru": "Звёздная башня"
+  },
+  "sample-masallar-066": {
+    "en": "Keloğlan",
+    "az": "Keçəl",
+    "es": "Keloğlan",
+    "ru": "Келоглан"
+  },
+  "sample-masallar-067": {
+    "en": "Nasreddin Hodja",
+    "az": "Molla Nəsrəddin",
+    "es": "Nasreddín Hodja",
+    "ru": "Ходжа Насреддин"
+  },
+  "sample-masallar-068": {
+    "en": "Ali Baba's Cave",
+    "az": "Əli Babanın mağarası",
+    "es": "La cueva de Alí Babá",
+    "ru": "Пещера Али-Бабы"
+  },
+  "sample-masallar-069": {
+    "en": "Dede Korkut",
+    "az": "Dədə Qorqud",
+    "es": "Dede Korkut",
+    "ru": "Деде Коркут"
+  },
+  "sample-masallar-070": {
+    "en": "Tepegöz the Cyclops",
+    "az": "Təpəgöz",
+    "es": "Tepegöz, el cíclope",
+    "ru": "Тепегёз"
+  },
+  "sample-masallar-071": {
+    "en": "Âşık Garip",
+    "az": "Aşıq Qərib",
+    "es": "Âşık Garip",
+    "ru": "Ашик-Кериб"
+  },
+  "sample-masallar-072": {
+    "en": "The Forty Thieves",
+    "az": "Qırx quldur",
+    "es": "Los cuarenta ladrones",
+    "ru": "Сорок разбойников"
+  },
+  "sample-masallar-073": {
+    "en": "Sinbad's Ship",
+    "az": "Sindbadın gəmisi",
+    "es": "El barco de Simbad",
+    "ru": "Корабль Синдбада"
+  },
+  "sample-masallar-074": {
+    "en": "Aladdin's Palace",
+    "az": "Ələddinin sarayı",
+    "es": "Palacio de Aladino",
+    "ru": "Дворец Аладдина"
+  },
+  "sample-masallar-075": {
+    "en": "The Rose and the Nightingale",
+    "az": "Gül və bülbül",
+    "es": "La rosa y el ruiseñor",
+    "ru": "Роза и соловей"
+  },
+  "sample-masallar-076": {
+    "en": "Karagöz Shadow Play",
+    "az": "Qaragöz kölgə oyunu",
+    "es": "Teatro de sombras Karagöz",
+    "ru": "Театр теней Карагёз"
+  },
+  "sample-masallar-077": {
+    "en": "Seven-Headed Dragon",
+    "az": "Yeddibaşlı əjdaha",
+    "es": "Dragón de siete cabezas",
+    "ru": "Семиглавый дракон"
+  },
+  "sample-masallar-078": {
+    "en": "Giant's Tower",
+    "az": "Div qülləsi",
+    "es": "Torre del gigante",
+    "ru": "Башня великана"
+  },
+  "sample-masallar-079": {
+    "en": "Dragon Battle",
+    "az": "Əjdaha döyüşü",
+    "es": "Batalla del dragón",
+    "ru": "Битва с драконом"
+  },
+  "sample-masallar-080": {
+    "en": "Legendary Kingdom",
+    "az": "Əfsanəvi krallıq",
+    "es": "Reino legendario",
+    "ru": "Легендарное королевство"
+  },
+  "sample-masallar-081": {
+    "en": "One Thousand and One Nights",
+    "az": "Min bir gecə",
+    "es": "Las mil y una noches",
+    "ru": "Тысяча и одна ночь"
+  },
+  "sample-masallar-082": {
+    "en": "Trojan Horse",
+    "az": "Troya atı",
+    "es": "Caballo de Troya",
+    "ru": "Троянский конь"
+  },
+  "sample-masallar-083": {
+    "en": "Phoenix Nest",
+    "az": "Simurq yuvası",
+    "es": "Nido del fénix",
+    "ru": "Гнездо феникса"
+  },
+  "sample-masallar-084": {
+    "en": "Enchanted Battle",
+    "az": "Sehrli döyüş",
+    "es": "Batalla encantada",
+    "ru": "Волшебная битва"
+  },
+  "sample-masallar-085": {
+    "en": "Legendary Harbor",
+    "az": "Əfsanəvi liman",
+    "es": "Puerto legendario",
+    "ru": "Легендарная гавань"
+  },
+  "sample-masallar-086": {
+    "en": "Fairyland",
+    "az": "Pərilər diyarı",
+    "es": "País de las hadas",
+    "ru": "Страна фей"
+  },
+  "sample-masallar-087": {
+    "en": "Dark Castle",
+    "az": "Qaranlıq qala",
+    "es": "Castillo oscuro",
+    "ru": "Тёмный замок"
+  },
+  "sample-masallar-088": {
+    "en": "Golden City",
+    "az": "Qızıl şəhər",
+    "es": "Ciudad dorada",
+    "ru": "Золотой город"
+  },
+  "sample-masallar-089": {
+    "en": "Legendary Mountain",
+    "az": "Əfsanəvi dağ",
+    "es": "Montaña legendaria",
+    "ru": "Легендарная гора"
+  },
+  "sample-masallar-090": {
+    "en": "Enchanted Island",
+    "az": "Sehrli ada",
+    "es": "Isla encantada",
+    "ru": "Волшебный остров"
+  },
+  "sample-masallar-091": {
+    "en": "The Last Legend",
+    "az": "Son əfsanə",
+    "es": "La última leyenda",
+    "ru": "Последняя легенда"
+  }
 }

@@ -1,93 +1,548 @@
 {
-  "sample-mitoloji-001": "Zeus Şimşeği",
-  "sample-mitoloji-002": "Ankh",
-  "sample-mitoloji-003": "Mjölnir",
-  "sample-mitoloji-004": "Üçdişli Mızrak",
-  "sample-mitoloji-005": "Kanatlı Sandalet",
-  "sample-mitoloji-006": "Lotus",
-  "sample-mitoloji-007": "Rün Taşı",
-  "sample-mitoloji-008": "Türk Oku",
-  "sample-mitoloji-009": "Athena Kalkanı",
-  "sample-mitoloji-010": "Ay Diski",
-  "sample-mitoloji-011": "Afrodit Gülü",
-  "sample-mitoloji-012": "Viking Tulgası",
-  "sample-mitoloji-013": "Türk Tuğu",
-  "sample-mitoloji-014": "Athena’nın Baykuşu",
-  "sample-mitoloji-015": "Skarabe",
-  "sample-mitoloji-016": "Bozkurt",
-  "sample-mitoloji-017": "Pegasus",
-  "sample-mitoloji-018": "Bastet Kedisi",
-  "sample-mitoloji-019": "Odin’in Kuzgunu",
-  "sample-mitoloji-020": "Zeus’un Kartalı",
-  "sample-mitoloji-021": "Thoth İbis",
-  "sample-mitoloji-022": "Kutsal Geyik",
-  "sample-mitoloji-023": "Cerberus Yavrusu",
-  "sample-mitoloji-024": "Sekhmet Aslanı",
-  "sample-mitoloji-025": "Sleipnir",
-  "sample-mitoloji-026": "Phoenix Tüyü",
-  "sample-mitoloji-027": "Medusa",
-  "sample-mitoloji-028": "Anubis",
-  "sample-mitoloji-029": "Valkyrie",
-  "sample-mitoloji-030": "Athena",
-  "sample-mitoloji-031": "Bastet",
-  "sample-mitoloji-032": "Freya",
-  "sample-mitoloji-033": "Artemis",
-  "sample-mitoloji-034": "İsis",
-  "sample-mitoloji-035": "Loki",
-  "sample-mitoloji-036": "Hera",
-  "sample-mitoloji-037": "Horus",
-  "sample-mitoloji-038": "Thor",
-  "sample-mitoloji-039": "Asena",
-  "sample-mitoloji-040": "Poseidon",
-  "sample-mitoloji-041": "Ra’nın Güneş Teknesi",
-  "sample-mitoloji-042": "Odin",
-  "sample-mitoloji-043": "Zeus",
-  "sample-mitoloji-044": "Osiris",
-  "sample-mitoloji-045": "Heimdall",
-  "sample-mitoloji-046": "Apollon",
-  "sample-mitoloji-047": "Set",
-  "sample-mitoloji-048": "Tyr",
-  "sample-mitoloji-049": "Afrodit",
-  "sample-mitoloji-050": "Neith",
-  "sample-mitoloji-051": "Freyr",
-  "sample-mitoloji-052": "Demeter",
-  "sample-mitoloji-053": "Olimpos",
-  "sample-mitoloji-054": "Sfenks",
-  "sample-mitoloji-055": "Yggdrasil",
-  "sample-mitoloji-056": "Delphi Tapınağı",
-  "sample-mitoloji-057": "Karnak",
-  "sample-mitoloji-058": "Valhalla",
-  "sample-mitoloji-059": "Minotauros Labirenti",
-  "sample-mitoloji-060": "Abu Simbel",
-  "sample-mitoloji-061": "Bifröst",
-  "sample-mitoloji-062": "Hades Kapısı",
-  "sample-mitoloji-063": "Nil Şafağı",
-  "sample-mitoloji-064": "Nemea Ormanı",
-  "sample-mitoloji-065": "Ötüken",
-  "sample-mitoloji-066": "Tepegöz",
-  "sample-mitoloji-067": "Ergenekon",
-  "sample-mitoloji-068": "Dede Korkut",
-  "sample-mitoloji-069": "Herakles ve Hydra",
-  "sample-mitoloji-070": "İsis ve Osiris",
-  "sample-mitoloji-071": "Ragnarök",
-  "sample-mitoloji-072": "Perseus",
-  "sample-mitoloji-073": "Kalp Tartısı",
-  "sample-mitoloji-074": "Fenrir",
-  "sample-mitoloji-075": "Theseus ve Minotauros",
-  "sample-mitoloji-076": "Bennu Kuşu",
-  "sample-mitoloji-077": "Jörmungandr",
-  "sample-mitoloji-078": "Alp Eren",
-  "sample-mitoloji-079": "Troya Atı",
-  "sample-mitoloji-080": "Asgard",
-  "sample-mitoloji-081": "Gök Tanrı",
-  "sample-mitoloji-082": "Olimpos Meclisi",
-  "sample-mitoloji-083": "Duat",
-  "sample-mitoloji-084": "Ragnarök Savaşı",
-  "sample-mitoloji-085": "Altın Post",
-  "sample-mitoloji-086": "Nil Tanrıları",
-  "sample-mitoloji-087": "Dokuz Dünya",
-  "sample-mitoloji-088": "Troya Savaşı",
-  "sample-mitoloji-089": "Anubis Yargısı",
-  "sample-mitoloji-090": "Odin’in Kurbanı",
-  "sample-mitoloji-091": "Ergenekon Demiri"
+  "sample-mitoloji-001": {
+    "en": "Zeus's Thunderbolt",
+    "az": "Zevsin ildırımı",
+    "es": "El rayo de Zeus",
+    "ru": "Молния Зевса"
+  },
+  "sample-mitoloji-002": {
+    "en": "Ankh",
+    "az": "Anx",
+    "es": "Anj",
+    "ru": "Анх"
+  },
+  "sample-mitoloji-003": {
+    "en": "Mjölnir",
+    "az": "Myolnir",
+    "es": "Mjölnir",
+    "ru": "Мьёльнир"
+  },
+  "sample-mitoloji-004": {
+    "en": "Trident",
+    "az": "Üçdişli nizə",
+    "es": "Tridente",
+    "ru": "Трезубец"
+  },
+  "sample-mitoloji-005": {
+    "en": "Winged Sandals",
+    "az": "Qanadlı səndəllər",
+    "es": "Sandalias aladas",
+    "ru": "Крылатые сандалии"
+  },
+  "sample-mitoloji-006": {
+    "en": "Lotus",
+    "az": "Lotos",
+    "es": "Loto",
+    "ru": "Лотос"
+  },
+  "sample-mitoloji-007": {
+    "en": "Rune Stone",
+    "az": "Run daşı",
+    "es": "Piedra rúnica",
+    "ru": "Рунический камень"
+  },
+  "sample-mitoloji-008": {
+    "en": "Turkic Arrow",
+    "az": "Türk oxu",
+    "es": "Flecha túrquica",
+    "ru": "Тюркская стрела"
+  },
+  "sample-mitoloji-009": {
+    "en": "Athena's Shield",
+    "az": "Afinanın qalxanı",
+    "es": "El escudo de Atenea",
+    "ru": "Щит Афины"
+  },
+  "sample-mitoloji-010": {
+    "en": "Moon Disc",
+    "az": "Ay diski",
+    "es": "Disco lunar",
+    "ru": "Лунный диск"
+  },
+  "sample-mitoloji-011": {
+    "en": "Aphrodite's Rose",
+    "az": "Afroditanın gülü",
+    "es": "La rosa de Afrodita",
+    "ru": "Роза Афродиты"
+  },
+  "sample-mitoloji-012": {
+    "en": "Viking Helmet",
+    "az": "Vikinq dəbilqəsi",
+    "es": "Casco vikingo",
+    "ru": "Шлем викинга"
+  },
+  "sample-mitoloji-013": {
+    "en": "Turkic Tug Standard",
+    "az": "Türk tuğu",
+    "es": "Estandarte túrquico",
+    "ru": "Тюркский бунчук"
+  },
+  "sample-mitoloji-014": {
+    "en": "Athena's Owl",
+    "az": "Afinanın bayquşu",
+    "es": "La lechuza de Atenea",
+    "ru": "Сова Афины"
+  },
+  "sample-mitoloji-015": {
+    "en": "Scarab",
+    "az": "Skarab",
+    "es": "Escarabajo sagrado",
+    "ru": "Скарабей"
+  },
+  "sample-mitoloji-016": {
+    "en": "Grey Wolf",
+    "az": "Boz qurd",
+    "es": "Lobo gris",
+    "ru": "Серый волк"
+  },
+  "sample-mitoloji-017": {
+    "en": "Pegasus",
+    "az": "Peqas",
+    "es": "Pegaso",
+    "ru": "Пегас"
+  },
+  "sample-mitoloji-018": {
+    "en": "Bastet's Cat",
+    "az": "Bastetin pişiyi",
+    "es": "La gata de Bastet",
+    "ru": "Кошка Бастет"
+  },
+  "sample-mitoloji-019": {
+    "en": "Odin's Raven",
+    "az": "Odinin qarğası",
+    "es": "El cuervo de Odín",
+    "ru": "Ворон Одина"
+  },
+  "sample-mitoloji-020": {
+    "en": "Zeus's Eagle",
+    "az": "Zevsin qartalı",
+    "es": "El águila de Zeus",
+    "ru": "Орёл Зевса"
+  },
+  "sample-mitoloji-021": {
+    "en": "Thoth's Ibis",
+    "az": "Totun ibisi",
+    "es": "El ibis de Thot",
+    "ru": "Ибис Тота"
+  },
+  "sample-mitoloji-022": {
+    "en": "Sacred Deer",
+    "az": "Müqəddəs maral",
+    "es": "Ciervo sagrado",
+    "ru": "Священный олень"
+  },
+  "sample-mitoloji-023": {
+    "en": "Cerberus Pup",
+    "az": "Kerber balası",
+    "es": "Cachorro de Cerbero",
+    "ru": "Щенок Цербера"
+  },
+  "sample-mitoloji-024": {
+    "en": "Sekhmet's Lion",
+    "az": "Səxmetin aslanı",
+    "es": "El león de Sejmet",
+    "ru": "Лев Сехмет"
+  },
+  "sample-mitoloji-025": {
+    "en": "Sleipnir",
+    "az": "Sleypnir",
+    "es": "Sleipnir",
+    "ru": "Слейпнир"
+  },
+  "sample-mitoloji-026": {
+    "en": "Phoenix Feather",
+    "az": "Feniks lələyi",
+    "es": "Pluma de fénix",
+    "ru": "Перо феникса"
+  },
+  "sample-mitoloji-027": {
+    "en": "Medusa",
+    "az": "Meduza",
+    "es": "Medusa",
+    "ru": "Медуза Горгона"
+  },
+  "sample-mitoloji-028": {
+    "en": "Anubis",
+    "az": "Anubis",
+    "es": "Anubis",
+    "ru": "Анубис"
+  },
+  "sample-mitoloji-029": {
+    "en": "Valkyrie",
+    "az": "Valkiriya",
+    "es": "Valquiria",
+    "ru": "Валькирия"
+  },
+  "sample-mitoloji-030": {
+    "en": "Athena",
+    "az": "Afina",
+    "es": "Atenea",
+    "ru": "Афина"
+  },
+  "sample-mitoloji-031": {
+    "en": "Bastet",
+    "az": "Bastet",
+    "es": "Bastet",
+    "ru": "Бастет"
+  },
+  "sample-mitoloji-032": {
+    "en": "Freya",
+    "az": "Freyya",
+    "es": "Freyja",
+    "ru": "Фрейя"
+  },
+  "sample-mitoloji-033": {
+    "en": "Artemis",
+    "az": "Artemida",
+    "es": "Artemisa",
+    "ru": "Артемида"
+  },
+  "sample-mitoloji-034": {
+    "en": "Isis",
+    "az": "İsida",
+    "es": "Isis",
+    "ru": "Исида"
+  },
+  "sample-mitoloji-035": {
+    "en": "Loki",
+    "az": "Loki",
+    "es": "Loki",
+    "ru": "Локи"
+  },
+  "sample-mitoloji-036": {
+    "en": "Hera",
+    "az": "Hera",
+    "es": "Hera",
+    "ru": "Гера"
+  },
+  "sample-mitoloji-037": {
+    "en": "Horus",
+    "az": "Hor",
+    "es": "Horus",
+    "ru": "Гор"
+  },
+  "sample-mitoloji-038": {
+    "en": "Thor",
+    "az": "Tor",
+    "es": "Thor",
+    "ru": "Тор"
+  },
+  "sample-mitoloji-039": {
+    "en": "Asena",
+    "az": "Asena",
+    "es": "Asena",
+    "ru": "Асена"
+  },
+  "sample-mitoloji-040": {
+    "en": "Poseidon",
+    "az": "Poseydon",
+    "es": "Poseidón",
+    "ru": "Посейдон"
+  },
+  "sample-mitoloji-041": {
+    "en": "Ra's Sun Boat",
+    "az": "Ranın günəş qayığı",
+    "es": "La barca solar de Ra",
+    "ru": "Солнечная ладья Ра"
+  },
+  "sample-mitoloji-042": {
+    "en": "Odin",
+    "az": "Odin",
+    "es": "Odín",
+    "ru": "Один"
+  },
+  "sample-mitoloji-043": {
+    "en": "Zeus",
+    "az": "Zevs",
+    "es": "Zeus",
+    "ru": "Зевс"
+  },
+  "sample-mitoloji-044": {
+    "en": "Osiris",
+    "az": "Osiris",
+    "es": "Osiris",
+    "ru": "Осирис"
+  },
+  "sample-mitoloji-045": {
+    "en": "Heimdall",
+    "az": "Heymdal",
+    "es": "Heimdall",
+    "ru": "Хеймдалль"
+  },
+  "sample-mitoloji-046": {
+    "en": "Apollo",
+    "az": "Apollon",
+    "es": "Apolo",
+    "ru": "Аполлон"
+  },
+  "sample-mitoloji-047": {
+    "en": "Set",
+    "az": "Set",
+    "es": "Set",
+    "ru": "Сет"
+  },
+  "sample-mitoloji-048": {
+    "en": "Tyr",
+    "az": "Tür",
+    "es": "Tyr",
+    "ru": "Тюр"
+  },
+  "sample-mitoloji-049": {
+    "en": "Aphrodite",
+    "az": "Afrodita",
+    "es": "Afrodita",
+    "ru": "Афродита"
+  },
+  "sample-mitoloji-050": {
+    "en": "Neith",
+    "az": "Neyt",
+    "es": "Neit",
+    "ru": "Нейт"
+  },
+  "sample-mitoloji-051": {
+    "en": "Freyr",
+    "az": "Freyr",
+    "es": "Frey",
+    "ru": "Фрейр"
+  },
+  "sample-mitoloji-052": {
+    "en": "Demeter",
+    "az": "Demetra",
+    "es": "Deméter",
+    "ru": "Деметра"
+  },
+  "sample-mitoloji-053": {
+    "en": "Mount Olympus",
+    "az": "Olimp",
+    "es": "Monte Olimpo",
+    "ru": "Олимп"
+  },
+  "sample-mitoloji-054": {
+    "en": "Sphinx",
+    "az": "Sfinks",
+    "es": "Esfinge",
+    "ru": "Сфинкс"
+  },
+  "sample-mitoloji-055": {
+    "en": "Yggdrasil",
+    "az": "İqdrasil",
+    "es": "Yggdrasil",
+    "ru": "Иггдрасиль"
+  },
+  "sample-mitoloji-056": {
+    "en": "Temple of Delphi",
+    "az": "Delfi məbədi",
+    "es": "Templo de Delfos",
+    "ru": "Храм в Дельфах"
+  },
+  "sample-mitoloji-057": {
+    "en": "Karnak",
+    "az": "Karnak",
+    "es": "Karnak",
+    "ru": "Карнак"
+  },
+  "sample-mitoloji-058": {
+    "en": "Valhalla",
+    "az": "Valhalla",
+    "es": "Valhalla",
+    "ru": "Вальхалла"
+  },
+  "sample-mitoloji-059": {
+    "en": "Labyrinth of the Minotaur",
+    "az": "Minotavrın labirinti",
+    "es": "El laberinto del Minotauro",
+    "ru": "Лабиринт Минотавра"
+  },
+  "sample-mitoloji-060": {
+    "en": "Abu Simbel",
+    "az": "Əbu Simbel",
+    "es": "Abu Simbel",
+    "ru": "Абу-Симбел"
+  },
+  "sample-mitoloji-061": {
+    "en": "Bifröst",
+    "az": "Bifrost",
+    "es": "Bifröst",
+    "ru": "Биврёст"
+  },
+  "sample-mitoloji-062": {
+    "en": "Gate of Hades",
+    "az": "Hadesin qapısı",
+    "es": "La puerta del Hades",
+    "ru": "Врата Аида"
+  },
+  "sample-mitoloji-063": {
+    "en": "Dawn on the Nile",
+    "az": "Nildə şəfəq",
+    "es": "Amanecer en el Nilo",
+    "ru": "Рассвет на Ниле"
+  },
+  "sample-mitoloji-064": {
+    "en": "Nemean Forest",
+    "az": "Nemey meşəsi",
+    "es": "Bosque de Nemea",
+    "ru": "Немейский лес"
+  },
+  "sample-mitoloji-065": {
+    "en": "Ötüken",
+    "az": "Ötükən",
+    "es": "Ötüken",
+    "ru": "Отюкен"
+  },
+  "sample-mitoloji-066": {
+    "en": "Tepegöz the Cyclops",
+    "az": "Təpəgöz",
+    "es": "Tepegöz, el cíclope",
+    "ru": "Тепегёз"
+  },
+  "sample-mitoloji-067": {
+    "en": "Ergenekon",
+    "az": "Ərgənəkon",
+    "es": "Ergenekon",
+    "ru": "Эргенекон"
+  },
+  "sample-mitoloji-068": {
+    "en": "Dede Korkut",
+    "az": "Dədə Qorqud",
+    "es": "Dede Korkut",
+    "ru": "Деде Коркут"
+  },
+  "sample-mitoloji-069": {
+    "en": "Heracles and the Hydra",
+    "az": "Herakl və Hidra",
+    "es": "Heracles y la Hidra",
+    "ru": "Геракл и Гидра"
+  },
+  "sample-mitoloji-070": {
+    "en": "Isis and Osiris",
+    "az": "İsida və Osiris",
+    "es": "Isis y Osiris",
+    "ru": "Исида и Осирис"
+  },
+  "sample-mitoloji-071": {
+    "en": "Ragnarök",
+    "az": "Raqnarok",
+    "es": "Ragnarök",
+    "ru": "Рагнарёк"
+  },
+  "sample-mitoloji-072": {
+    "en": "Perseus",
+    "az": "Persey",
+    "es": "Perseo",
+    "ru": "Персей"
+  },
+  "sample-mitoloji-073": {
+    "en": "Weighing of the Heart",
+    "az": "Ürəyin çəkilməsi",
+    "es": "El pesaje del corazón",
+    "ru": "Взвешивание сердца"
+  },
+  "sample-mitoloji-074": {
+    "en": "Fenrir",
+    "az": "Fenrir",
+    "es": "Fenrir",
+    "ru": "Фенрир"
+  },
+  "sample-mitoloji-075": {
+    "en": "Theseus and the Minotaur",
+    "az": "Tesey və Minotavr",
+    "es": "Teseo y el Minotauro",
+    "ru": "Тесей и Минотавр"
+  },
+  "sample-mitoloji-076": {
+    "en": "Bennu Bird",
+    "az": "Bennu quşu",
+    "es": "El ave Bennu",
+    "ru": "Птица Бену"
+  },
+  "sample-mitoloji-077": {
+    "en": "Jörmungandr",
+    "az": "Yörmunqand",
+    "es": "Jörmungandr",
+    "ru": "Ёрмунганд"
+  },
+  "sample-mitoloji-078": {
+    "en": "Alp Eren",
+    "az": "Alp Ərən",
+    "es": "Alp Eren",
+    "ru": "Альп-Эрен"
+  },
+  "sample-mitoloji-079": {
+    "en": "Trojan Horse",
+    "az": "Troya atı",
+    "es": "Caballo de Troya",
+    "ru": "Троянский конь"
+  },
+  "sample-mitoloji-080": {
+    "en": "Asgard",
+    "az": "Asqard",
+    "es": "Asgard",
+    "ru": "Асгард"
+  },
+  "sample-mitoloji-081": {
+    "en": "Sky God",
+    "az": "Göy Tanrı",
+    "es": "Dios del Cielo",
+    "ru": "Небесный бог"
+  },
+  "sample-mitoloji-082": {
+    "en": "Council of Olympus",
+    "az": "Olimp məclisi",
+    "es": "Consejo del Olimpo",
+    "ru": "Совет Олимпа"
+  },
+  "sample-mitoloji-083": {
+    "en": "Duat",
+    "az": "Duat",
+    "es": "Duat",
+    "ru": "Дуат"
+  },
+  "sample-mitoloji-084": {
+    "en": "Battle of Ragnarök",
+    "az": "Raqnarok döyüşü",
+    "es": "Batalla del Ragnarök",
+    "ru": "Битва Рагнарёка"
+  },
+  "sample-mitoloji-085": {
+    "en": "The Golden Fleece",
+    "az": "Qızıl yun",
+    "es": "El vellocino de oro",
+    "ru": "Золотое руно"
+  },
+  "sample-mitoloji-086": {
+    "en": "Gods of the Nile",
+    "az": "Nil tanrıları",
+    "es": "Dioses del Nilo",
+    "ru": "Боги Нила"
+  },
+  "sample-mitoloji-087": {
+    "en": "The Nine Worlds",
+    "az": "Doqquz dünya",
+    "es": "Los nueve mundos",
+    "ru": "Девять миров"
+  },
+  "sample-mitoloji-088": {
+    "en": "The Trojan War",
+    "az": "Troya müharibəsi",
+    "es": "La guerra de Troya",
+    "ru": "Троянская война"
+  },
+  "sample-mitoloji-089": {
+    "en": "Judgment of Anubis",
+    "az": "Anubisin hökmü",
+    "es": "El juicio de Anubis",
+    "ru": "Суд Анубиса"
+  },
+  "sample-mitoloji-090": {
+    "en": "Odin's Sacrifice",
+    "az": "Odinin qurbanı",
+    "es": "El sacrificio de Odín",
+    "ru": "Жертва Одина"
+  },
+  "sample-mitoloji-091": {
+    "en": "Iron of Ergenekon",
+    "az": "Ərgənəkon dəmiri",
+    "es": "El hierro de Ergenekon",
+    "ru": "Железо Эргенекона"
+  }
 }
