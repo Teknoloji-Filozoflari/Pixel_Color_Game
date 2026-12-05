@@ -2428,5 +2428,71 @@
     "az": "İnterfeys ölçüsü",
     "es": "Tamaño de la interfaz",
     "ru": "Размер интерфейса"
+  },
+  "Rozetlerim": {
+    "en": "My badges",
+    "az": "Nişanlarım",
+    "es": "Mis insignias",
+    "ru": "Мои значки"
+  },
+  "{category} rozeti": {
+    "en": "{category} badge",
+    "az": "{category} nişanı",
+    "es": "Insignia de {category}",
+    "ru": "Значок «{category}»"
+  },
+  "Tamamlandı": {
+    "en": "Completed",
+    "az": "Tamamlandı",
+    "es": "Completada",
+    "ru": "Завершено"
+  },
+  "Bir kategorideki bütün resimleri boyadığında o kategorinin rozeti burada görünür.": {
+    "en": "When you paint every picture in a category, its badge appears here.",
+    "az": "Bir kateqoriyadakı bütün şəkilləri rənglədikdə o kateqoriyanın nişanı burada görünəcək.",
+    "es": "Cuando pintes todas las imágenes de una categoría, su insignia aparecerá aquí.",
+    "ru": "Когда вы раскрасите все картинки категории, её значок появится здесь."
+  },
+  "Yeni rozet": {
+    "en": "New badge",
+    "az": "Yeni nişan",
+    "es": "Nueva insignia",
+    "ru": "Новый значок"
+  },
+  "{category} tamamlandı!": {
+    "en": "{category} completed!",
+    "az": "{category} tamamlandı!",
+    "es": "¡{category} completada!",
+    "ru": "Категория «{category}» завершена!"
+  },
+  "YENİ ROZET": {
+    "en": "NEW BADGE",
+    "az": "YENİ NİŞAN",
+    "es": "NUEVA INSIGNIA",
+    "ru": "НОВЫЙ ЗНАЧОК"
+  },
+  "Bu kategorideki bütün resimleri boyadın. Rozet, Rozetlerim rafına eklendi.": {
+    "en": "You painted every picture in this category. The badge was added to My badges.",
+    "az": "Bu kateqoriyadakı bütün şəkilləri rənglədin. Nişan Nişanlarım rəfinə əlavə edildi.",
+    "es": "Pintaste todas las imágenes de esta categoría. La insignia se añadió a Mis insignias.",
+    "ru": "Вы раскрасили все картинки этой категории. Значок добавлен в «Мои значки»."
+  },
+  "Harika": {
+    "en": "Great",
+    "az": "Əla",
+    "es": "¡Genial!",
+    "ru": "Отлично"
+  },
+  "Rozetlerime bak": {
+    "en": "See my badges",
+    "az": "Nişanlarıma bax",
+    "es": "Ver mis insignias",
+    "ru": "Посмотреть мои значки"
+  },
+  "{category}, tamamlandı": {
+    "en": "{category}, completed",
+    "az": "{category}, tamamlandı",
+    "es": "{category}, completada",
+    "ru": "{category}, завершено"
   }
 }

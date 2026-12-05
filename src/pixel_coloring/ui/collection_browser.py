@@ -21,6 +21,7 @@ from ..importer.level_writer import read_level
 from ..rendering.tile_cache import rgb_image
 from ..services.pack_manager import PackManager
 from ..services.packs import category_order, is_bundled_category
+from . import badges
 from .home_actions import HomeAction
 from .i18n import LANGUAGES, number, painting_meaning, painting_title, search_key, tr
 from .progress_tile import ProgressTile
@@ -223,6 +224,7 @@ def build_collection(window, root):
     add_button = HomeAction('add', tr('Resim ekle'), None)
     add_button.setMenu(window.import_menu(add_button))
     head.addWidget(add_button)
+    head.addWidget(HomeAction('badges', tr('Rozetlerim'), window.show_badges))
     head.addWidget(HomeAction('settings', tr('Ayarlar'), window.show_settings))
     head.addWidget(HomeAction('store', tr('Mağaza'), window.show_pack_store))
     head.addWidget(HomeAction('exit', tr('Çıkış'), window.close))
@@ -257,6 +259,7 @@ def build_collection(window, root):
     group = QButtonGroup(category_bar)
     group.setExclusive(True)
     window.category_buttons = {}
+    earned_badges = badges.earned(window)
     for name in categories:
         if name == 'Tüm kategoriler':
             caption = tr('Tümü')
@@ -267,6 +270,12 @@ def build_collection(window, root):
         tab = QPushButton(caption)
         tab.setObjectName('categoryTab')
         tab.setAccessibleName(caption)
+        if name in earned_badges:  # only finished categories are marked; others show nothing extra
+            tab.setIcon(QIcon(badges.tab_icon()))
+            tab.setText(caption + '  ')  # a little room between the name and the mark
+            tab.setLayoutDirection(Qt.LayoutDirection.RightToLeft)
+            tab.setAccessibleName(tr('{category}, tamamlandı', category=caption))
+            tab.setProperty('badge', True)
         tab.setCheckable(True)
         tab.setChecked(name == window.collection_category)
         # Keep the caption on one line; grow tabs to fit instead of wrapping text.

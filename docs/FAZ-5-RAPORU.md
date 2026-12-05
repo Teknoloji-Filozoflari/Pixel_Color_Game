@@ -77,18 +77,28 @@
   - **Arayüz boyutu**: %100, %115, %130 veya %150. `QT_SCALE_FACTOR` ile bütün arayüzü büyütür ve yeniden
     başlatınca uygulanır.
 
+**Kategori tamamlama rozetleri (kullanıcı kararı: yalnız rozet, yalnız bitenler).**
+
+- Bir kategorideki bütün resimler %100 olunca o kategorinin rozeti kazanılır. İçe aktarılan resimler sayılmaz.
+- Biten kategorinin sekmesinde altın bir işaret var. Bitmeyen kategorilerde sayı, halka veya kilit yok.
+- Koleksiyon başlığındaki madalya düğmesi "Rozetlerim" penceresini açar; yalnız kazanılan rozetler görünür.
+- Kategorinin son resmi bitip koleksiyona dönülünce bir kez "Yeni rozet" penceresi çıkar.
+- Rozet ayarlar tablosunda (`badges`) tarihiyle saklanır; bir resmi baştan boyamak rozeti geri almaz.
+  Bu sürümden önce bitirilmiş kategoriler sessizce rozet alır, kutlama çıkmaz.
+- Günün resmi ve sakin mod kullanıcı kararıyla yapılmadı.
+
 **B-12 (karar: olduğu gibi kalsın).** Çekirdek resimlerin kullanıcı klasörüne kopyalanması değişmedi.
 Nedenleri ve ileride değiştirmek için gereken adımlar `docs/ARCHITECTURE.md` içinde ("Çekirdek resimlerin
 kopyası").
 
 ## 2. Değişen ve eklenen dosyalar
 
-- Arayüz: `ui/pack_store.py`, `ui/collection_browser.py`, `ui/main_window.py`, `ui/game.py`,
+- Arayüz: `ui/badges.py` (yeni), `ui/home_actions.py`, `ui/pack_store.py`, `ui/collection_browser.py`, `ui/main_window.py`, `ui/game.py`,
   `ui/controls_help.py`, `ui/theme.py`, `ui/i18n.py`
 - Diğer kod: `rendering/canvas.py`, `app.py`, `tools/catalog/build_index.py`
 - Veri: `resources/painting_titles.json` (33 resmin başlığı), `resources/translations.json` (24 yeni metin)
 - Testler:
-  - Yeni: `tests/test_store_experience.py` (7), `tests/test_accessibility.py` (7)
+  - Yeni: `tests/test_store_experience.py` (7), `tests/test_accessibility.py` (7), `tests/test_badges.py` (6)
   - Güncellenen: `tests/test_translations.py` (+5 test), `tests/test_category_plans.py`, `tests/test_cars.py`,
     `tests/test_wonders.py`
 - Belgeler: `docs/ARCHITECTURE.md`, bu rapor
@@ -97,13 +107,13 @@ kopyası").
 
 ```
 ruff check     -> All checks passed!
-pytest -q      -> 434 passed (Faz 4 sonu: 411)
+pytest -q      -> 440 passed (Faz 4 sonu: 411)
 ```
 
 ## 4. Açık riskler ve kullanıcıdan gerekenler
 
-1. **Önerilen küçük özellikler onay bekliyor:** günün resmi, kategori tamamlama rozetleri ve sakin mod
-   (ses ve animasyon kapalı, yumuşak renkler). Hiçbiri yapılmadı.
+1. **Küçük özellikler karara bağlandı:** kategori tamamlama rozetleri eklendi; günün resmi ve sakin mod
+   yapılmadı.
 2. **Yüksek kontrast kısmi.** Genel tema tamamen değişiyor. Bazı kartların kendi renkleri (mağaza kartı,
    kategori çubuğu) hâlâ kendi koyu temalarını kullanıyor. Okunur durumdalar ama tam siyah-beyaz değiller.
 3. Ekran okuyucuyla (Orca veya NVDA) gerçek bir deneme yapılmadı. Testler yalnız adların varlığını denetliyor.
