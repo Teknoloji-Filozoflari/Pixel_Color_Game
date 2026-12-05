@@ -27,6 +27,9 @@ PLANS = {
     "bilim": "Bilim Dünyası",
     "meslek": "Meslekler",
     "antik": "Antik Dünya",
+    "dinozor": "Dinozorlar ve Tarih Öncesi",
+    "mutfak": "Türk Mutfağı",
+    "mandala": "Mandala ve Desenler",
 }
 PLANNED = (*PLANS, "sualti")
 

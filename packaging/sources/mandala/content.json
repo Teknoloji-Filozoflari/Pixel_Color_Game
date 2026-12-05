@@ -1,0 +1,2054 @@
+{
+  "schema": 1,
+  "category": "Mandala ve Desenler",
+  "id_prefix": "sample-mandala-",
+  "interpretation": "Mandalaların ve geometrik desenlerin sanatsal piksel yorumu.",
+  "prompt_block": "A flat, perfectly symmetric pattern filling the frame, built from crisp color areas with clear edges. No text, no religious or political symbols, no traditional Turkish motifs (those belong to the Türk Motifleri category), and nothing in the manner of a specific living or modern artist's tessellations. Few colors and big shapes at easy levels; more rings and finer repeats at hard levels.",
+  "items": [
+    {
+      "id": "sample-mandala-001",
+      "file": "001-basit-cicek-mandalasi.png",
+      "tier": 1,
+      "titles": {
+        "tr": "Basit Çiçek Mandalası",
+        "en": "Simple Flower Mandala",
+        "az": "Sadə çiçək mandalası",
+        "es": "Mandala de flor sencilla",
+        "ru": "Простая цветочная мандала"
+      },
+      "subject": "an eight-petal flower mandala with one ring",
+      "tags": [
+        "mandala",
+        "çiçek"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-mandala-002",
+      "file": "002-dort-yaprakli-mandala.png",
+      "tier": 1,
+      "titles": {
+        "tr": "Dört Yapraklı Mandala",
+        "en": "Four-Leaf Mandala",
+        "az": "Dördyarpaqlı mandala",
+        "es": "Mandala de cuatro hojas",
+        "ru": "Мандала с четырьмя листьями"
+      },
+      "subject": "a mandala of four large leaves around a circle",
+      "tags": [
+        "mandala"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-mandala-003",
+      "file": "003-kalp-mandalasi.png",
+      "tier": 1,
+      "titles": {
+        "tr": "Kalp Mandalası",
+        "en": "Heart Mandala",
+        "az": "Ürək mandalası",
+        "es": "Mandala de corazones",
+        "ru": "Мандала из сердец"
+      },
+      "subject": "six hearts arranged in a circle",
+      "tags": [
+        "mandala"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-mandala-004",
+      "file": "004-gunes-mandalasi.png",
+      "tier": 1,
+      "titles": {
+        "tr": "Güneş Mandalası",
+        "en": "Sun Mandala",
+        "az": "Günəş mandalası",
+        "es": "Mandala del sol",
+        "ru": "Мандала солнца"
+      },
+      "subject": "a round sun with twelve simple rays",
+      "tags": [
+        "mandala",
+        "gökyüzü"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-mandala-005",
+      "file": "005-yildiz-mandalasi.png",
+      "tier": 1,
+      "titles": {
+        "tr": "Yıldız Mandalası",
+        "en": "Star Mandala",
+        "az": "Ulduz mandalası",
+        "es": "Mandala de estrella",
+        "ru": "Звёздная мандала"
+      },
+      "subject": "a five-point star inside two rings",
+      "tags": [
+        "mandala",
+        "gökyüzü"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-mandala-006",
+      "file": "006-daire-icinde-daire.png",
+      "tier": 1,
+      "titles": {
+        "tr": "Daire İçinde Daire",
+        "en": "Circles in Circles",
+        "az": "Dairə içində dairə",
+        "es": "Círculos dentro de círculos",
+        "ru": "Круги в кругах"
+      },
+      "subject": "five concentric colored circles",
+      "tags": [
+        "geometri"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-mandala-007",
+      "file": "007-dama-deseni.png",
+      "tier": 1,
+      "titles": {
+        "tr": "Dama Deseni",
+        "en": "Checkerboard Pattern",
+        "az": "Şahmat naxışı",
+        "es": "Patrón de damero",
+        "ru": "Шахматный узор"
+      },
+      "subject": "a large two-color checkerboard",
+      "tags": [
+        "geometri"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-mandala-008",
+      "file": "008-puantiye.png",
+      "tier": 1,
+      "titles": {
+        "tr": "Puantiye",
+        "en": "Polka Dots",
+        "az": "Xallı naxış",
+        "es": "Lunares",
+        "ru": "Горошек"
+      },
+      "subject": "big round dots in rows on a plain background",
+      "tags": [
+        "geometri"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-mandala-009",
+      "file": "009-cizgili-desen.png",
+      "tier": 1,
+      "titles": {
+        "tr": "Çizgili Desen",
+        "en": "Stripes",
+        "az": "Zolaqlı naxış",
+        "es": "Rayas",
+        "ru": "Полоски"
+      },
+      "subject": "wide diagonal stripes in four colors",
+      "tags": [
+        "geometri"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-mandala-010",
+      "file": "010-ucgen-mozaik.png",
+      "tier": 1,
+      "titles": {
+        "tr": "Üçgen Mozaik",
+        "en": "Triangle Mosaic",
+        "az": "Üçbucaq mozaikası",
+        "es": "Mosaico de triángulos",
+        "ru": "Мозаика из треугольников"
+      },
+      "subject": "large triangles in a few colors forming a grid",
+      "tags": [
+        "mozaik"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-mandala-011",
+      "file": "011-kare-spiral.png",
+      "tier": 1,
+      "titles": {
+        "tr": "Kare Spiral",
+        "en": "Square Spiral",
+        "az": "Kvadrat spiral",
+        "es": "Espiral cuadrada",
+        "ru": "Квадратная спираль"
+      },
+      "subject": "a thick square spiral from the edge to the center",
+      "tags": [
+        "geometri"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-mandala-012",
+      "file": "012-yaprak-mandalasi.png",
+      "tier": 1,
+      "titles": {
+        "tr": "Yaprak Mandalası",
+        "en": "Leaf Mandala",
+        "az": "Yarpaq mandalası",
+        "es": "Mandala de hojas",
+        "ru": "Мандала из листьев"
+      },
+      "subject": "eight green leaves in a ring",
+      "tags": [
+        "mandala",
+        "doğa"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-mandala-013",
+      "file": "013-ay-mandalasi.png",
+      "tier": 1,
+      "titles": {
+        "tr": "Ay Mandalası",
+        "en": "Moon Mandala",
+        "az": "Ay mandalası",
+        "es": "Mandala de la luna",
+        "ru": "Лунная мандала"
+      },
+      "subject": "a crescent in the middle of a ring of small circles",
+      "tags": [
+        "mandala",
+        "gökyüzü"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-mandala-014",
+      "file": "014-altigen-desen.png",
+      "tier": 2,
+      "titles": {
+        "tr": "Altıgen Desen",
+        "en": "Hexagon Pattern",
+        "az": "Altıbucaq naxışı",
+        "es": "Patrón hexagonal",
+        "ru": "Шестиугольный узор"
+      },
+      "subject": "a tiling of hexagons in three colors",
+      "tags": [
+        "geometri"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-mandala-015",
+      "file": "015-gokkusagi-mandalasi.png",
+      "tier": 2,
+      "titles": {
+        "tr": "Gökkuşağı Mandalası",
+        "en": "Rainbow Mandala",
+        "az": "Göy qurşağı mandalası",
+        "es": "Mandala arcoíris",
+        "ru": "Радужная мандала"
+      },
+      "subject": "rings of rainbow colors with petal edges",
+      "tags": [
+        "mandala"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-mandala-016",
+      "file": "016-kelebek-mandalasi.png",
+      "tier": 2,
+      "titles": {
+        "tr": "Kelebek Mandalası",
+        "en": "Butterfly Mandala",
+        "az": "Kəpənək mandalası",
+        "es": "Mandala de mariposa",
+        "ru": "Мандала-бабочка"
+      },
+      "subject": "a symmetric butterfly with patterned wings",
+      "tags": [
+        "mandala",
+        "doğa"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-mandala-017",
+      "file": "017-kar-tanesi-mandalasi.png",
+      "tier": 2,
+      "titles": {
+        "tr": "Kar Tanesi Mandalası",
+        "en": "Snowflake Mandala",
+        "az": "Qar dənəciyi mandalası",
+        "es": "Mandala de copo de nieve",
+        "ru": "Мандала-снежинка"
+      },
+      "subject": "a six-armed snowflake mandala in blues",
+      "tags": [
+        "mandala",
+        "kış"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-mandala-018",
+      "file": "018-zikzak-deseni.png",
+      "tier": 2,
+      "titles": {
+        "tr": "Zikzak Deseni",
+        "en": "Zigzag Pattern",
+        "az": "Ziqzaq naxışı",
+        "es": "Patrón en zigzag",
+        "ru": "Зигзагообразный узор"
+      },
+      "subject": "bold horizontal zigzag bands",
+      "tags": [
+        "geometri"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-mandala-019",
+      "file": "019-balik-pulu-deseni.png",
+      "tier": 2,
+      "titles": {
+        "tr": "Balık Pulu Deseni",
+        "en": "Fish Scale Pattern",
+        "az": "Balıq pulu naxışı",
+        "es": "Patrón de escamas",
+        "ru": "Узор чешуи"
+      },
+      "subject": "overlapping half-circle scales in rows",
+      "tags": [
+        "geometri",
+        "doğa"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-mandala-020",
+      "file": "020-dalgali-cizgiler.png",
+      "tier": 2,
+      "titles": {
+        "tr": "Dalgalı Çizgiler",
+        "en": "Wavy Lines",
+        "az": "Dalğalı xətlər",
+        "es": "Líneas onduladas",
+        "ru": "Волнистые линии"
+      },
+      "subject": "parallel wavy bands in ocean colors",
+      "tags": [
+        "geometri"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-mandala-021",
+      "file": "021-halkalar-deseni.png",
+      "tier": 2,
+      "titles": {
+        "tr": "Halkalar Deseni",
+        "en": "Interlocking Rings",
+        "az": "Halqalar naxışı",
+        "es": "Anillos entrelazados",
+        "ru": "Сплетённые кольца"
+      },
+      "subject": "overlapping circles forming a grid of lens shapes",
+      "tags": [
+        "geometri"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-mandala-022",
+      "file": "022-tangram-kedisi.png",
+      "tier": 2,
+      "titles": {
+        "tr": "Tangram Kedisi",
+        "en": "Tangram Cat",
+        "az": "Tanqram pişiyi",
+        "es": "Gato de tangram",
+        "ru": "Кошка из танграма"
+      },
+      "subject": "a cat shape made of seven tangram pieces",
+      "tags": [
+        "geometri"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-mandala-023",
+      "file": "023-ekose.png",
+      "tier": 2,
+      "titles": {
+        "tr": "Ekose",
+        "en": "Plaid",
+        "az": "Şotland naxışı",
+        "es": "Tela escocesa",
+        "ru": "Клетка"
+      },
+      "subject": "a simple plaid of crossing colored bands",
+      "tags": [
+        "tekstil"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-mandala-024",
+      "file": "024-kiremit-deseni.png",
+      "tier": 2,
+      "titles": {
+        "tr": "Kiremit Deseni",
+        "en": "Roof Tile Pattern",
+        "az": "Kirəmit naxışı",
+        "es": "Patrón de tejas",
+        "ru": "Узор черепицы"
+      },
+      "subject": "rows of rounded clay roof tiles",
+      "tags": [
+        "geometri"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-mandala-025",
+      "file": "025-lotus-mandalasi.png",
+      "tier": 2,
+      "titles": {
+        "tr": "Lotus Mandalası",
+        "en": "Lotus Mandala",
+        "az": "Lotos mandalası",
+        "es": "Mandala de loto",
+        "ru": "Мандала лотоса"
+      },
+      "subject": "a pink lotus-petal mandala with two rings",
+      "tags": [
+        "mandala",
+        "çiçek"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-mandala-026",
+      "file": "026-elmas-deseni.png",
+      "tier": 2,
+      "titles": {
+        "tr": "Elmas Deseni",
+        "en": "Diamond Pattern",
+        "az": "Almaz naxışı",
+        "es": "Patrón de rombos",
+        "ru": "Ромбовидный узор"
+      },
+      "subject": "a grid of colored diamond shapes",
+      "tags": [
+        "geometri"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-mandala-027",
+      "file": "027-cicek-bahcesi-mandalasi.png",
+      "tier": 3,
+      "titles": {
+        "tr": "Çiçek Bahçesi Mandalası",
+        "en": "Flower Garden Mandala",
+        "az": "Çiçək bağı mandalası",
+        "es": "Mandala de jardín",
+        "ru": "Мандала цветочного сада"
+      },
+      "subject": "a ring of different flowers around a central flower",
+      "tags": [
+        "mandala",
+        "çiçek"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-mandala-028",
+      "file": "028-kaleydoskop.png",
+      "tier": 3,
+      "titles": {
+        "tr": "Kaleydoskop",
+        "en": "Kaleidoscope",
+        "az": "Kaleydoskop",
+        "es": "Caleidoscopio",
+        "ru": "Калейдоскоп"
+      },
+      "subject": "a six-fold kaleidoscope view of colored glass pieces",
+      "tags": [
+        "kaleydoskop"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-mandala-029",
+      "file": "029-optik-illuzyon.png",
+      "tier": 3,
+      "titles": {
+        "tr": "Optik İllüzyon",
+        "en": "Optical Illusion",
+        "az": "Optik illüziya",
+        "es": "Ilusión óptica",
+        "ru": "Оптическая иллюзия"
+      },
+      "subject": "black and white curved stripes that seem to bulge",
+      "tags": [
+        "optik"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-mandala-030",
+      "file": "030-mozaik-kus.png",
+      "tier": 3,
+      "titles": {
+        "tr": "Mozaik Kuş",
+        "en": "Mosaic Bird",
+        "az": "Mozaika quş",
+        "es": "Pájaro de mosaico",
+        "ru": "Мозаичная птица"
+      },
+      "subject": "a bird made of small square tiles on a tiled background",
+      "tags": [
+        "mozaik",
+        "doğa"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-mandala-031",
+      "file": "031-sarmal-desen.png",
+      "tier": 3,
+      "titles": {
+        "tr": "Sarmal Desen",
+        "en": "Spiral Pattern",
+        "az": "Spiral naxış",
+        "es": "Patrón en espiral",
+        "ru": "Спиральный узор"
+      },
+      "subject": "many interlocking spirals in warm colors",
+      "tags": [
+        "geometri"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-mandala-032",
+      "file": "032-origami-kuslar.png",
+      "tier": 3,
+      "titles": {
+        "tr": "Origami Kuşlar",
+        "en": "Origami Birds",
+        "az": "Origami quşlar",
+        "es": "Pájaros de origami",
+        "ru": "Птицы-оригами"
+      },
+      "subject": "a repeating pattern of folded paper cranes",
+      "tags": [
+        "kâğıt"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-mandala-033",
+      "file": "033-yelpaze-deseni.png",
+      "tier": 3,
+      "titles": {
+        "tr": "Yelpaze Deseni",
+        "en": "Fan Pattern",
+        "az": "Yelpik naxışı",
+        "es": "Patrón de abanicos",
+        "ru": "Узор из вееров"
+      },
+      "subject": "rows of half-circle fans in alternating colors",
+      "tags": [
+        "geometri"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-mandala-034",
+      "file": "034-kagit-kesme-kar-tanesi.png",
+      "tier": 3,
+      "titles": {
+        "tr": "Kâğıt Kesme Kar Tanesi",
+        "en": "Paper-Cut Snowflake",
+        "az": "Kağız kəsmə qar dənəciyi",
+        "es": "Copo de nieve de papel",
+        "ru": "Бумажная снежинка"
+      },
+      "subject": "a white paper-cut snowflake on a blue background",
+      "tags": [
+        "kâğıt",
+        "kış"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-mandala-035",
+      "file": "035-vitray-pencere.png",
+      "tier": 3,
+      "titles": {
+        "tr": "Vitray Pencere",
+        "en": "Stained Glass Window",
+        "az": "Vitraj pəncərə",
+        "es": "Vidriera",
+        "ru": "Витраж"
+      },
+      "subject": "a round window of colored glass with dark lead lines, plain geometric",
+      "tags": [
+        "vitray"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-mandala-036",
+      "file": "036-kirkyama.png",
+      "tier": 3,
+      "titles": {
+        "tr": "Kırkyama",
+        "en": "Patchwork Quilt",
+        "az": "Yamaq yorğan",
+        "es": "Colcha de retales",
+        "ru": "Лоскутное одеяло"
+      },
+      "subject": "a patchwork quilt of colorful squares and triangles",
+      "tags": [
+        "tekstil"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-mandala-037",
+      "file": "037-hasir-orgu.png",
+      "tier": 3,
+      "titles": {
+        "tr": "Hasır Örgü",
+        "en": "Basket Weave",
+        "az": "Səbət hörgüsü",
+        "es": "Tejido de cesta",
+        "ru": "Плетение корзины"
+      },
+      "subject": "an over-under basket weave pattern",
+      "tags": [
+        "tekstil"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-mandala-038",
+      "file": "038-petek-mandalasi.png",
+      "tier": 3,
+      "titles": {
+        "tr": "Petek Mandalası",
+        "en": "Honeycomb Mandala",
+        "az": "Pətək mandalası",
+        "es": "Mandala de panal",
+        "ru": "Мандала из сот"
+      },
+      "subject": "a mandala of hexagon cells with small bees",
+      "tags": [
+        "mandala",
+        "doğa"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-mandala-039",
+      "file": "039-pusula-gulu-mandalasi.png",
+      "tier": 3,
+      "titles": {
+        "tr": "Pusula Gülü Mandalası",
+        "en": "Compass Rose Mandala",
+        "az": "Kompas gülü mandalası",
+        "es": "Mandala rosa de los vientos",
+        "ru": "Мандала розы ветров"
+      },
+      "subject": "a sixteen-point compass rose with rings, no letters",
+      "tags": [
+        "mandala"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-mandala-040",
+      "file": "040-doga-mandalasi.png",
+      "tier": 4,
+      "titles": {
+        "tr": "Doğa Mandalası",
+        "en": "Nature Mandala",
+        "az": "Təbiət mandalası",
+        "es": "Mandala de la naturaleza",
+        "ru": "Мандала природы"
+      },
+      "subject": "rings of leaves, flowers, acorns and feathers",
+      "tags": [
+        "mandala",
+        "doğa"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-mandala-041",
+      "file": "041-okyanus-mandalasi.png",
+      "tier": 4,
+      "titles": {
+        "tr": "Okyanus Mandalası",
+        "en": "Ocean Mandala",
+        "az": "Okean mandalası",
+        "es": "Mandala del océano",
+        "ru": "Мандала океана"
+      },
+      "subject": "rings of shells, fish and waves around a starfish",
+      "tags": [
+        "mandala",
+        "deniz"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-mandala-042",
+      "file": "042-orman-mandalasi.png",
+      "tier": 4,
+      "titles": {
+        "tr": "Orman Mandalası",
+        "en": "Forest Mandala",
+        "az": "Meşə mandalası",
+        "es": "Mandala del bosque",
+        "ru": "Мандала леса"
+      },
+      "subject": "rings of pine trees, mushrooms and ferns",
+      "tags": [
+        "mandala",
+        "doğa"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-mandala-043",
+      "file": "043-mevsimler-mandalasi.png",
+      "tier": 4,
+      "titles": {
+        "tr": "Mevsimler Mandalası",
+        "en": "Seasons Mandala",
+        "az": "Fəsillər mandalası",
+        "es": "Mandala de las estaciones",
+        "ru": "Мандала времён года"
+      },
+      "subject": "a mandala in four quarters: blossoms, sun, leaves and snow",
+      "tags": [
+        "mandala"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-mandala-044",
+      "file": "044-kuslar-mandalasi.png",
+      "tier": 4,
+      "titles": {
+        "tr": "Kuşlar Mandalası",
+        "en": "Birds Mandala",
+        "az": "Quşlar mandalası",
+        "es": "Mandala de pájaros",
+        "ru": "Мандала птиц"
+      },
+      "subject": "eight birds facing the center of a flower ring",
+      "tags": [
+        "mandala",
+        "doğa"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-mandala-045",
+      "file": "045-cicekli-kirkyama.png",
+      "tier": 4,
+      "titles": {
+        "tr": "Çiçekli Kırkyama",
+        "en": "Floral Patchwork",
+        "az": "Çiçəkli yamaq",
+        "es": "Retales de flores",
+        "ru": "Цветочный пэчворк"
+      },
+      "subject": "patchwork squares each with a different small flower",
+      "tags": [
+        "tekstil",
+        "çiçek"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-mandala-046",
+      "file": "046-on-iki-kollu-yildiz.png",
+      "tier": 4,
+      "titles": {
+        "tr": "On İki Kollu Yıldız",
+        "en": "Twelve-Point Star Pattern",
+        "az": "On iki şüalı ulduz",
+        "es": "Estrella de doce puntas",
+        "ru": "Двенадцатиконечная звезда"
+      },
+      "subject": "a geometric twelve-point star interlace in a square",
+      "tags": [
+        "geometri"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-mandala-047",
+      "file": "047-kaleydoskop-cicekleri.png",
+      "tier": 4,
+      "titles": {
+        "tr": "Kaleydoskop Çiçekleri",
+        "en": "Kaleidoscope Flowers",
+        "az": "Kaleydoskop çiçəkləri",
+        "es": "Flores de caleidoscopio",
+        "ru": "Цветы калейдоскопа"
+      },
+      "subject": "a kaleidoscope view made of flower petals",
+      "tags": [
+        "kaleydoskop",
+        "çiçek"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-mandala-048",
+      "file": "048-gul-pencere.png",
+      "tier": 4,
+      "titles": {
+        "tr": "Gül Pencere",
+        "en": "Rose Window",
+        "az": "Gül pəncərə",
+        "es": "Rosetón",
+        "ru": "Окно-роза"
+      },
+      "subject": "a round rose window of geometric colored glass, no figures",
+      "tags": [
+        "vitray"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-mandala-049",
+      "file": "049-mozaik-baliklar.png",
+      "tier": 4,
+      "titles": {
+        "tr": "Mozaik Balıklar",
+        "en": "Mosaic Fish",
+        "az": "Mozaika balıqlar",
+        "es": "Peces de mosaico",
+        "ru": "Мозаичные рыбы"
+      },
+      "subject": "fish made of small tiles swimming in a circle",
+      "tags": [
+        "mozaik",
+        "deniz"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-mandala-050",
+      "file": "050-uc-boyutlu-kupler.png",
+      "tier": 4,
+      "titles": {
+        "tr": "Üç Boyutlu Küpler",
+        "en": "3D Cubes Illusion",
+        "az": "Üçölçülü kublar",
+        "es": "Ilusión de cubos",
+        "ru": "Иллюзия кубов"
+      },
+      "subject": "a pattern of three-tone rhombs that look like stacked cubes",
+      "tags": [
+        "optik"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-mandala-051",
+      "file": "051-ebru-dalgalari.png",
+      "tier": 4,
+      "titles": {
+        "tr": "Ebru Dalgaları",
+        "en": "Marbled Waves",
+        "az": "Ebru dalğaları",
+        "es": "Ondas marmoladas",
+        "ru": "Мраморные волны"
+      },
+      "subject": "flowing marbled-paper waves in blue, red and ochre",
+      "tags": [
+        "ebru"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-mandala-052",
+      "file": "052-kaldirim-deseni.png",
+      "tier": 4,
+      "titles": {
+        "tr": "Kaldırım Deseni",
+        "en": "Cobblestone Pattern",
+        "az": "Səki naxışı",
+        "es": "Patrón de adoquines",
+        "ru": "Узор брусчатки"
+      },
+      "subject": "fan-shaped cobblestone arcs in grey and sand",
+      "tags": [
+        "geometri"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-mandala-053",
+      "file": "053-ayrintili-cicek-mandalasi.png",
+      "tier": 5,
+      "titles": {
+        "tr": "Ayrıntılı Çiçek Mandalası",
+        "en": "Detailed Flower Mandala",
+        "az": "Ətraflı çiçək mandalası",
+        "es": "Mandala floral detallado",
+        "ru": "Подробная цветочная мандала"
+      },
+      "subject": "a many-ringed flower mandala with fine petals",
+      "tags": [
+        "mandala",
+        "çiçek"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-mandala-054",
+      "file": "054-tavus-kusu-mandalasi.png",
+      "tier": 5,
+      "titles": {
+        "tr": "Tavus Kuşu Mandalası",
+        "en": "Peacock Mandala",
+        "az": "Tovuz quşu mandalası",
+        "es": "Mandala de pavo real",
+        "ru": "Мандала павлина"
+      },
+      "subject": "a peacock with a fanned tail of eye patterns forming a circle",
+      "tags": [
+        "mandala",
+        "doğa"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-mandala-055",
+      "file": "055-deniz-kabugu-mandalasi.png",
+      "tier": 5,
+      "titles": {
+        "tr": "Deniz Kabuğu Mandalası",
+        "en": "Seashell Mandala",
+        "az": "Dəniz qabığı mandalası",
+        "es": "Mandala de conchas",
+        "ru": "Мандала из ракушек"
+      },
+      "subject": "rings of different seashells around a spiral shell",
+      "tags": [
+        "mandala",
+        "deniz"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-mandala-056",
+      "file": "056-kaleydoskop-kelebekler.png",
+      "tier": 5,
+      "titles": {
+        "tr": "Kaleydoskop Kelebekler",
+        "en": "Kaleidoscope Butterflies",
+        "az": "Kaleydoskop kəpənəklər",
+        "es": "Mariposas de caleidoscopio",
+        "ru": "Бабочки калейдоскопа"
+      },
+      "subject": "butterflies repeated in a six-fold kaleidoscope",
+      "tags": [
+        "kaleydoskop",
+        "doğa"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-mandala-057",
+      "file": "057-gece-gokyuzu-mandalasi.png",
+      "tier": 5,
+      "titles": {
+        "tr": "Gece Gökyüzü Mandalası",
+        "en": "Night Sky Mandala",
+        "az": "Gecə səması mandalası",
+        "es": "Mandala del cielo nocturno",
+        "ru": "Мандала ночного неба"
+      },
+      "subject": "a mandala of moon phases, stars and clouds",
+      "tags": [
+        "mandala",
+        "gökyüzü"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-mandala-058",
+      "file": "058-mozaik-agac.png",
+      "tier": 5,
+      "titles": {
+        "tr": "Mozaik Ağaç",
+        "en": "Mosaic Tree",
+        "az": "Mozaika ağac",
+        "es": "Árbol de mosaico",
+        "ru": "Мозаичное дерево"
+      },
+      "subject": "a round tree made of small tiles with a tiled border",
+      "tags": [
+        "mozaik",
+        "doğa"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-mandala-059",
+      "file": "059-vitray-kuslar.png",
+      "tier": 5,
+      "titles": {
+        "tr": "Vitray Kuşlar",
+        "en": "Stained Glass Birds",
+        "az": "Vitraj quşlar",
+        "es": "Pájaros de vidriera",
+        "ru": "Витражные птицы"
+      },
+      "subject": "two birds on a branch in stained glass style",
+      "tags": [
+        "vitray",
+        "doğa"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-mandala-060",
+      "file": "060-kirkyama-hayvanlar.png",
+      "tier": 5,
+      "titles": {
+        "tr": "Kırkyama Hayvanlar",
+        "en": "Patchwork Animals",
+        "az": "Yamaq heyvanlar",
+        "es": "Animales de retales",
+        "ru": "Лоскутные животные"
+      },
+      "subject": "animal shapes sewn from patterned patches",
+      "tags": [
+        "tekstil"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-mandala-061",
+      "file": "061-ebru-cicekleri.png",
+      "tier": 5,
+      "titles": {
+        "tr": "Ebru Çiçekleri",
+        "en": "Marbled Flowers",
+        "az": "Ebru çiçəkləri",
+        "es": "Flores marmoladas",
+        "ru": "Мраморные цветы"
+      },
+      "subject": "marbled flower shapes combed into a repeating pattern",
+      "tags": [
+        "ebru",
+        "çiçek"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-mandala-062",
+      "file": "062-fraktal-agac.png",
+      "tier": 5,
+      "titles": {
+        "tr": "Fraktal Ağaç",
+        "en": "Fractal Tree",
+        "az": "Fraktal ağac",
+        "es": "Árbol fractal",
+        "ru": "Фрактальное дерево"
+      },
+      "subject": "a branching tree where each branch splits in two again and again",
+      "tags": [
+        "fraktal"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-mandala-063",
+      "file": "063-buz-kaleydoskobu.png",
+      "tier": 5,
+      "titles": {
+        "tr": "Buz Kaleydoskobu",
+        "en": "Ice Kaleidoscope",
+        "az": "Buz kaleydoskopu",
+        "es": "Caleidoscopio de hielo",
+        "ru": "Ледяной калейдоскоп"
+      },
+      "subject": "a kaleidoscope of ice crystals in blues and whites",
+      "tags": [
+        "kaleydoskop",
+        "kış"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-mandala-064",
+      "file": "064-kafes-pencere.png",
+      "tier": 5,
+      "titles": {
+        "tr": "Kafes Pencere",
+        "en": "Lattice Window",
+        "az": "Qəfəs pəncərə",
+        "es": "Ventana de celosía",
+        "ru": "Решётчатое окно"
+      },
+      "subject": "a wooden lattice screen with a repeating geometric pattern",
+      "tags": [
+        "geometri"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-mandala-065",
+      "file": "065-ic-ice-kareler.png",
+      "tier": 5,
+      "titles": {
+        "tr": "İç İçe Kareler",
+        "en": "Nested Squares",
+        "az": "İç-içə kvadratlar",
+        "es": "Cuadrados anidados",
+        "ru": "Вложенные квадраты"
+      },
+      "subject": "rotating nested squares forming a spiral",
+      "tags": [
+        "geometri",
+        "optik"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-mandala-066",
+      "file": "066-bin-yaprakli-mandala.png",
+      "tier": 6,
+      "titles": {
+        "tr": "Bin Yapraklı Mandala",
+        "en": "Thousand-Petal Mandala",
+        "az": "Min ləçəkli mandala",
+        "es": "Mandala de mil pétalos",
+        "ru": "Мандала тысячи лепестков"
+      },
+      "subject": "a dense mandala with many rings of small petals",
+      "tags": [
+        "mandala",
+        "çiçek"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-mandala-067",
+      "file": "067-fraktal-kar-tanesi.png",
+      "tier": 6,
+      "titles": {
+        "tr": "Fraktal Kar Tanesi",
+        "en": "Fractal Snowflake",
+        "az": "Fraktal qar dənəciyi",
+        "es": "Copo de nieve fractal",
+        "ru": "Фрактальная снежинка"
+      },
+      "subject": "a snowflake whose edges repeat in smaller and smaller triangles",
+      "tags": [
+        "fraktal",
+        "kış"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-mandala-068",
+      "file": "068-aycicegi-sarmali.png",
+      "tier": 6,
+      "titles": {
+        "tr": "Ayçiçeği Sarmalı",
+        "en": "Sunflower Spiral",
+        "az": "Günəbaxan spiralı",
+        "es": "Espiral de girasol",
+        "ru": "Спираль подсолнуха"
+      },
+      "subject": "the seed head of a sunflower with crossing spirals",
+      "tags": [
+        "fraktal",
+        "doğa"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-mandala-069",
+      "file": "069-mozaik-sehir.png",
+      "tier": 6,
+      "titles": {
+        "tr": "Mozaik Şehir",
+        "en": "Mosaic City",
+        "az": "Mozaika şəhər",
+        "es": "Ciudad de mosaico",
+        "ru": "Мозаичный город"
+      },
+      "subject": "rooftops and towers made of small colored tiles",
+      "tags": [
+        "mozaik"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-mandala-070",
+      "file": "070-vitray-orman.png",
+      "tier": 6,
+      "titles": {
+        "tr": "Vitray Orman",
+        "en": "Stained Glass Forest",
+        "az": "Vitraj meşə",
+        "es": "Bosque de vidriera",
+        "ru": "Витражный лес"
+      },
+      "subject": "a forest scene built of stained glass pieces",
+      "tags": [
+        "vitray",
+        "doğa"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-mandala-071",
+      "file": "071-kaleydoskop-bahce.png",
+      "tier": 6,
+      "titles": {
+        "tr": "Kaleydoskop Bahçe",
+        "en": "Kaleidoscope Garden",
+        "az": "Kaleydoskop bağı",
+        "es": "Jardín de caleidoscopio",
+        "ru": "Сад-калейдоскоп"
+      },
+      "subject": "a garden of flowers and leaves mirrored eight times",
+      "tags": [
+        "kaleydoskop",
+        "çiçek"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-mandala-072",
+      "file": "072-ebru-panosu.png",
+      "tier": 6,
+      "titles": {
+        "tr": "Ebru Panosu",
+        "en": "Marbling Board",
+        "az": "Ebru lövhəsi",
+        "es": "Tablero de marmoleado",
+        "ru": "Доска для эбру"
+      },
+      "subject": "a large marbled sheet with combed waves and drops",
+      "tags": [
+        "ebru"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-mandala-073",
+      "file": "073-yorgan-ustaligi.png",
+      "tier": 6,
+      "titles": {
+        "tr": "Yorgan Ustalığı",
+        "en": "Masterful Quilt",
+        "az": "Ustalıqla tikilmiş yorğan",
+        "es": "Colcha magistral",
+        "ru": "Искусное одеяло"
+      },
+      "subject": "a detailed quilt of small stars and squares",
+      "tags": [
+        "tekstil"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-mandala-074",
+      "file": "074-optik-tunel.png",
+      "tier": 6,
+      "titles": {
+        "tr": "Optik Tünel",
+        "en": "Optical Tunnel",
+        "az": "Optik tunel",
+        "es": "Túnel óptico",
+        "ru": "Оптический туннель"
+      },
+      "subject": "nested rings that seem to pull into a tunnel",
+      "tags": [
+        "optik"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-mandala-075",
+      "file": "075-mercan-mandalasi.png",
+      "tier": 6,
+      "titles": {
+        "tr": "Mercan Mandalası",
+        "en": "Coral Mandala",
+        "az": "Mərcan mandalası",
+        "es": "Mandala de coral",
+        "ru": "Мандала из кораллов"
+      },
+      "subject": "rings of coral branches, fish and bubbles",
+      "tags": [
+        "mandala",
+        "deniz"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-mandala-076",
+      "file": "076-gece-ve-gunduz-mandalasi.png",
+      "tier": 6,
+      "titles": {
+        "tr": "Gece ve Gündüz Mandalası",
+        "en": "Day and Night Mandala",
+        "az": "Gecə və gündüz mandalası",
+        "es": "Mandala del día y la noche",
+        "ru": "Мандала дня и ночи"
+      },
+      "subject": "a mandala split into a sunny half and a starry half",
+      "tags": [
+        "mandala",
+        "gökyüzü"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-mandala-077",
+      "file": "077-cark-mandalasi.png",
+      "tier": 6,
+      "titles": {
+        "tr": "Çark Mandalası",
+        "en": "Clockwork Mandala",
+        "az": "Çarx mandalası",
+        "es": "Mandala de engranajes",
+        "ru": "Мандала шестерёнок"
+      },
+      "subject": "interlocking gears forming a round mandala",
+      "tags": [
+        "mandala"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-mandala-078",
+      "file": "078-tuy-mandalasi.png",
+      "tier": 6,
+      "titles": {
+        "tr": "Tüy Mandalası",
+        "en": "Feather Mandala",
+        "az": "Lələk mandalası",
+        "es": "Mandala de plumas",
+        "ru": "Мандала из перьев"
+      },
+      "subject": "rings of patterned feathers around a center",
+      "tags": [
+        "mandala",
+        "doğa"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-mandala-079",
+      "file": "079-buyuk-mandala.png",
+      "tier": 7,
+      "titles": {
+        "tr": "Büyük Mandala",
+        "en": "Grand Mandala",
+        "az": "Böyük mandala",
+        "es": "Gran mandala",
+        "ru": "Большая мандала"
+      },
+      "subject": "a very detailed mandala with many rings filling the frame",
+      "tags": [
+        "mandala"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-mandala-080",
+      "file": "080-fraktal-dunyasi.png",
+      "tier": 7,
+      "titles": {
+        "tr": "Fraktal Dünyası",
+        "en": "Fractal World",
+        "az": "Fraktal dünyası",
+        "es": "Mundo fractal",
+        "ru": "Фрактальный мир"
+      },
+      "subject": "a landscape of fractal ferns, trees and spirals",
+      "tags": [
+        "fraktal"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-mandala-081",
+      "file": "081-sonsuz-kaleydoskop.png",
+      "tier": 7,
+      "titles": {
+        "tr": "Sonsuz Kaleydoskop",
+        "en": "Endless Kaleidoscope",
+        "az": "Sonsuz kaleydoskop",
+        "es": "Caleidoscopio infinito",
+        "ru": "Бесконечный калейдоскоп"
+      },
+      "subject": "a very detailed twelve-fold kaleidoscope",
+      "tags": [
+        "kaleydoskop"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-mandala-082",
+      "file": "082-dort-element-mandalasi.png",
+      "tier": 7,
+      "titles": {
+        "tr": "Dört Element Mandalası",
+        "en": "Four Elements Mandala",
+        "az": "Dörd ünsür mandalası",
+        "es": "Mandala de los cuatro elementos",
+        "ru": "Мандала четырёх стихий"
+      },
+      "subject": "a mandala of earth, water, air and fire in four quarters",
+      "tags": [
+        "mandala"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-mandala-083",
+      "file": "083-buyuk-vitray.png",
+      "tier": 7,
+      "titles": {
+        "tr": "Büyük Vitray",
+        "en": "Great Stained Glass",
+        "az": "Böyük vitraj",
+        "es": "Gran vidriera",
+        "ru": "Большой витраж"
+      },
+      "subject": "a large geometric stained glass window with flowers and birds, no figures",
+      "tags": [
+        "vitray"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-mandala-084",
+      "file": "084-mozaik-dunya.png",
+      "tier": 7,
+      "titles": {
+        "tr": "Mozaik Dünya",
+        "en": "Mosaic World",
+        "az": "Mozaika dünya",
+        "es": "Mundo de mosaico",
+        "ru": "Мозаичный мир"
+      },
+      "subject": "a landscape of hills, sea and sky made entirely of small tiles",
+      "tags": [
+        "mozaik"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-mandala-085",
+      "file": "085-kuslar-ve-cicekler-mandalasi.png",
+      "tier": 7,
+      "titles": {
+        "tr": "Kuşlar ve Çiçekler Mandalası",
+        "en": "Birds and Flowers Mandala",
+        "az": "Quşlar və çiçəklər mandalası",
+        "es": "Mandala de pájaros y flores",
+        "ru": "Мандала птиц и цветов"
+      },
+      "subject": "a detailed mandala of birds and flowers in many rings",
+      "tags": [
+        "mandala",
+        "doğa"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-mandala-086",
+      "file": "086-derin-deniz-mandalasi.png",
+      "tier": 7,
+      "titles": {
+        "tr": "Derin Deniz Mandalası",
+        "en": "Deep Sea Mandala",
+        "az": "Dərin dəniz mandalası",
+        "es": "Mandala de las profundidades",
+        "ru": "Мандала глубин"
+      },
+      "subject": "a mandala of jellyfish, whales and shells in deep blues",
+      "tags": [
+        "mandala",
+        "deniz"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-mandala-087",
+      "file": "087-gece-bahcesi-mandalasi.png",
+      "tier": 7,
+      "titles": {
+        "tr": "Gece Bahçesi Mandalası",
+        "en": "Night Garden Mandala",
+        "az": "Gecə bağı mandalası",
+        "es": "Mandala del jardín nocturno",
+        "ru": "Мандала ночного сада"
+      },
+      "subject": "moths, moonflowers and fireflies in a dark mandala",
+      "tags": [
+        "mandala",
+        "çiçek"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-mandala-088",
+      "file": "088-ayrintili-geometrik-yildiz.png",
+      "tier": 7,
+      "titles": {
+        "tr": "Ayrıntılı Geometrik Yıldız",
+        "en": "Intricate Geometric Star",
+        "az": "Mürəkkəb həndəsi ulduz",
+        "es": "Estrella geométrica intrincada",
+        "ru": "Сложная геометрическая звезда"
+      },
+      "subject": "a detailed geometric star interlace with many small tiles",
+      "tags": [
+        "geometri"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-mandala-089",
+      "file": "089-hayvanlar-alemi-mandalasi.png",
+      "tier": 7,
+      "titles": {
+        "tr": "Hayvanlar Âlemi Mandalası",
+        "en": "Animal Kingdom Mandala",
+        "az": "Heyvanlar aləmi mandalası",
+        "es": "Mandala del reino animal",
+        "ru": "Мандала животного мира"
+      },
+      "subject": "rings of animals from land, sea and air",
+      "tags": [
+        "mandala",
+        "doğa"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-mandala-090",
+      "file": "090-ebru-mandalasi.png",
+      "tier": 7,
+      "titles": {
+        "tr": "Ebru Mandalası",
+        "en": "Marbling Mandala",
+        "az": "Ebru mandalası",
+        "es": "Mandala marmoleado",
+        "ru": "Мандала эбру"
+      },
+      "subject": "a round mandala made of combed marbling patterns",
+      "tags": [
+        "ebru",
+        "mandala"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-mandala-091",
+      "file": "091-mandala-ve-desenler.png",
+      "tier": 7,
+      "titles": {
+        "tr": "Mandala ve Desenler",
+        "en": "Mandalas and Patterns",
+        "az": "Mandalalar və naxışlar",
+        "es": "Mandalas y patrones",
+        "ru": "Мандалы и узоры"
+      },
+      "subject": "a grand finale sheet combining a mandala, a mosaic, stained glass and a kaleidoscope",
+      "tags": [
+        "mandala"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    }
+  ]
+}

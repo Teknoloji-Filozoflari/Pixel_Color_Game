@@ -65,10 +65,25 @@ kategori bloğuna taşındı).
 5. Yeni başlıkların az/es/ru/en çevirileri yerli konuşur tarafından gözden geçirilmedi (Faz 5).
 6. Katalogda 32 tekrarlanan başlık var (28'i iki kategoride, 4'ü aynı kategoride). Faz 5'te
    ayırt edici hale getirilmeli.
-7. **364 görsel** (4 × 91) ve Su Altı'nın 91 görseli en sondaki görsel fazını bekliyor.
+7. **637 görsel** (7 × 91), Su Altı'nın 91 görseli ve 4 masal yenilemesi en sondaki görsel fazını bekliyor.
+
+## 4b. Ek: kullanıcı kararlarından sonra (5 Aralık 2026)
+
+Karar: "önerdiğin kategorileri ekle de telif riski olan masal karakterleri yerine yeni şeyler koy".
+
+| Görev | Sonuç |
+|---|---|
+| 4C'den önerilen üç kategori | Dinozorlar ve Tarih Öncesi, Türk Mutfağı, Mandala ve Desenler: 91'er öğe, 5 dilde başlık, istemler, mağaza kaydı. [DINOZORLAR.md](kategoriler/DINOZORLAR.md), [TURK-MUTFAGI.md](kategoriler/TURK-MUTFAGI.md), [MANDALA.md](kategoriler/MANDALA.md) |
+| Telif riskli masallar | Cin → Altın Balık, Çizmeli Kedi → Tavşan ile Kaplumbağa, Pamuk Prenses → Şahmeran, Lambadan Cin → Ağustos Böceği ile Karınca. Kimlik, kademe, ızgara ve renk sayısı aynı. `packaging/sources/masallar-yenileme/` |
+| Hat | Kısmi güncelleme (yayımlanmış kategorinin bir kısmı) artık kategorinin sırasını ve mağaza önizlemelerini korur. |
+| Testler | `tests/test_category_plans.py` 7 kategoriye genişledi; `tests/test_masal_replacements.py` (3) kısmi güncellemeyi uçtan uca deniyor. |
+
+Bulgu: Türkçe başlık seviye dosyasının içinden okunuyor (`painting_title` yalnız diğer dilleri çeviriyor).
+Bu yüzden başlık tek başına değiştirilemez; Ironman ve Olimpiyat başlıkları da görsel fazında yeni seviye
+dosyasıyla değişecek. Genişletme paketleri (Dünya Masalları, Orta Çağ, Gerçek Gökyüzü) başlatılmadı.
 
 ## 5. Sonraki faz için başlangıç noktası
 
-Faz 5 (mağaza deneyimi, çeviri ve erişilebilirlik). 21 kategoriye çıkan mağaza için `STORE_COLUMNS = 2`
+Faz 5 (mağaza deneyimi, çeviri ve erişilebilirlik). 24 kategoriye çıkan mağaza için `STORE_COLUMNS = 2`
 ölçeklenmeli. Çeviri tarafında B-07 kapandı. Kalan işler: tekrarlanan başlıklar ve `i18n.tr` eksik anahtar
 günlüğü.

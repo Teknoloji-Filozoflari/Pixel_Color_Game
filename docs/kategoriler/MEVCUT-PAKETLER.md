@@ -62,8 +62,15 @@ kategorilerine (Mimari, Bayraklar ve Haritalar) dağıtılabilir.
 
 ## Telif bulguları (mevcut görseller)
 
-Kimlikler değişmez. Başlıklar hemen düzeltilebilir. Görseller en sondaki görsel fazında yeniden
-üretilir; yeni görsel `revision` artışıyla gelir ve oyuncunun ilerlemesi korunur.
+Kimlikler değişmez. Yeni görsel `revision` artışıyla gelir ve oyuncunun ilerlemesi korunur.
+
+**Karar (kullanıcı, 5 Aralık 2026):** Cin, Çizmeli Kedi, Pamuk Prenses ve Lambadan Cin yeniden
+çizilmez, yerlerine yeni konular gelir: Altın Balık, Tavşan ile Kaplumbağa, Şahmeran, Ağustos Böceği ile
+Karınca. Plan ve istemler `packaging/sources/masallar-yenileme/` altında.
+
+Türkçe başlık seviye dosyasının içinden okunduğu için başlık değişikliği tek başına ekrana yansımaz; yeni
+başlık yeni seviye dosyasıyla gelir. Spor'daki üç marka başlığı da bu yüzden görsel fazında yeni seviyeyle
+birlikte değişecek.
 
 | Risk | Resim | Kimlik | Bulgu | Öneri |
 |---|---|---|---|---|
@@ -74,8 +81,8 @@ Kimlikler değişmez. Başlıklar hemen düzeltilebilir. Görseller en sondaki g
 | Orta-yüksek | Kupa Gecesi | sample-spor-088 | Kupa FIFA Dünya Kupası'na benziyor | Yeniden üret (genel, sade kupa) |
 | Orta-yüksek | Çizmeli Kedi | sample-masallar-046 | Turuncu tekir, iri gözler, tüylü şapka ve kılıç DreamWorks karakterini çağrıştırıyor | Yeniden üret (gri ya da siyah kedi, Perrault gravürleri havası) |
 | Orta | Formula Pisti | sample-spor-069 | Araç boyaları F1 takımlarını çağrıştırıyor | Yeniden üret (düz renkler, numarasız) |
-| Orta | Ironman Triatlon | sample-spor-084 | "Ironman" tescilli marka | Başlığı "Uzun Mesafe Triatlonu" yap |
-| Orta | Olimpiyat Stadyumu, Olimpiyat Açılışı | sample-spor-066, -082 | "Olimpiyat" sözcüğü ve halkalar korunuyor | Başlıkları "Büyük Stadyum" ve "Açılış Töreni" yap; görselde halka varsa yeniden üret |
+| Orta | Ironman Triatlon | sample-spor-084 | "Ironman" tescilli marka | Görsel fazında başlığı "Uzun Mesafe Triatlonu" yap |
+| Orta | Olimpiyat Stadyumu, Olimpiyat Açılışı | sample-spor-066, -082 | "Olimpiyat" sözcüğü ve halkalar korunuyor | Görsel fazında başlıkları "Büyük Stadyum" ve "Açılış Töreni" yap; görselde halka varsa yeniden üret |
 | Düşük | Thor, Mjölnir | sample-mitoloji-038, -003 | Kısa saplı, ilmekli çekiç Marvel tasarımına yakın ama mitteki biçim de bu | Görsel fazında gözden geçir |
 | Düşük | Prenses, Alaaddin Sarayı | sample-masallar-043, -074 | Genel masal görünümü; belirgin bir karaktere benzemiyor | İşlem gerekmez |
 

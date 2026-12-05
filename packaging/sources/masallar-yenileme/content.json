@@ -1,0 +1,125 @@
+{
+  "schema": 1,
+  "category": "Masallar ve Efsaneler",
+  "id_prefix": "sample-masallar-",
+  "pack_id": "cat-masallar",
+  "interpretation": "Masalların ve efsanelerin sanatsal piksel yorumu.",
+  "prompt_block": "Storybook illustration of a folk tale, fable or legend in the public domain. Original character designs inspired by folk art and old book engravings; not based on any film, animation studio, toy or game. Friendly and calm, no scary or violent moments, no readable text.",
+  "items": [
+    {
+      "id": "sample-masallar-020",
+      "file": "020-altin-balik.png",
+      "tier": 2,
+      "titles": {
+        "tr": "Altın Balık",
+        "en": "Golden Fish",
+        "az": "Qızıl balıq",
+        "es": "El pez dorado",
+        "ru": "Золотая рыбка"
+      },
+      "subject": "a golden fish leaping from a blue fairy-tale wave near a rocky shore",
+      "tags": [
+        "Rus masalı",
+        "deniz"
+      ],
+      "grid": [
+        110,
+        88
+      ],
+      "colors": 18,
+      "replaces": "Cin",
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-masallar-046",
+      "file": "046-tavsan-ile-kaplumbaga.png",
+      "tier": 4,
+      "titles": {
+        "tr": "Tavşan ile Kaplumbağa",
+        "en": "The Tortoise and the Hare",
+        "az": "Tısbağa və dovşan",
+        "es": "La liebre y la tortuga",
+        "ru": "Черепаха и заяц"
+      },
+      "subject": "a tortoise walking steadily along a country path while a hare naps under a tree",
+      "tags": [
+        "fabl",
+        "hayvan"
+      ],
+      "grid": [
+        235,
+        188
+      ],
+      "colors": 30,
+      "replaces": "Çizmeli Kedi",
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-masallar-047",
+      "file": "047-sahmeran.png",
+      "tier": 4,
+      "titles": {
+        "tr": "Şahmeran",
+        "en": "Shahmaran",
+        "az": "Şahmaran",
+        "es": "Shahmaran",
+        "ru": "Шахмаран"
+      },
+      "subject": "Shahmaran, the kind queen of snakes from Anatolian legend: a friendly, fully clothed woman with a long patterned snake body instead of legs and a small crown, resting in a flowering cave garden",
+      "tags": [
+        "Anadolu efsanesi"
+      ],
+      "grid": [
+        200,
+        160
+      ],
+      "colors": 27,
+      "replaces": "Pamuk Prenses",
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-masallar-049",
+      "file": "049-agustos-bocegi-ile-karinca.png",
+      "tier": 4,
+      "titles": {
+        "tr": "Ağustos Böceği ile Karınca",
+        "en": "The Ant and the Cicada",
+        "az": "Cırcırama və qarışqa",
+        "es": "La cigarra y la hormiga",
+        "ru": "Стрекоза и муравей"
+      },
+      "subject": "an ant carrying a grain of wheat past a cicada playing a tiny lute on a sunflower",
+      "tags": [
+        "fabl",
+        "hayvan"
+      ],
+      "grid": [
+        200,
+        160
+      ],
+      "colors": 27,
+      "replaces": "Lambadan Cin",
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    }
+  ]
+}

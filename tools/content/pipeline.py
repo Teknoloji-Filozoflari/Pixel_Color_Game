@@ -167,6 +167,10 @@ def install(out: Path, root: Path, replace: bool = False) -> list[str]:
     new_entries = read_json(out / "catalog.json", [])
     catalog = read_json(gallery / "catalog.json", [])
     known = {entry["id"]: entry for entry in catalog}
+    incoming = {entry["id"] for entry in new_entries}
+    # A partial update (some pictures of a shipped category) keeps the category's order and previews.
+    partial = any(entry["category"] == item["category"] and entry["id"] not in incoming
+                  for entry in catalog for item in new_entries[:1])
     for entry in new_entries:
         old = known.get(entry["id"])
         if old is None:
@@ -178,6 +182,8 @@ def install(out: Path, root: Path, replace: bool = False) -> list[str]:
         # Same ID, new pixels: bump the revision so saved progress is migrated, never mixed.
         same = old.get("source_sha256") == entry["source_sha256"]
         entry["revision"] = int(old.get("revision", 1) or 1) + (0 if same else 1)
+        if partial:
+            entry["order"] = old.get("order", entry["order"])
     for entry in new_entries:
         source = out / "levels" / f"{entry['id']}.pcolor"
         staged = gallery / f"{entry['id']}.pcolor.tmp"
@@ -189,7 +195,7 @@ def install(out: Path, root: Path, replace: bool = False) -> list[str]:
 
     pack = read_json(out / "pack.json", {})
     previews = sorted((out / "previews").glob("*.webp"))
-    if pack.get("pack_id") and previews:
+    if pack.get("pack_id") and previews and not partial:
         folder = res / "packs/previews" / pack["pack_id"]
         folder.mkdir(parents=True, exist_ok=True)
         for old in folder.glob("*.webp"):
