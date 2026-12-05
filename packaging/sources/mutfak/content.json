@@ -1,0 +1,2035 @@
+{
+  "schema": 1,
+  "category": "Türk Mutfağı",
+  "id_prefix": "sample-mutfak-",
+  "interpretation": "Türk mutfağının, sofralarının ve lezzetlerinin sanatsal piksel yorumu.",
+  "prompt_block": "Turkish food, tables and kitchens drawn appetizing and true to the real dish: correct shapes, colors and serving ware. No brand names, packaging, shop signs, logos or readable text. People appear small, generic or seen from behind; hands only in close-ups. Cooking shown safely. Regional dishes respect their region; no alcohol.",
+  "items": [
+    {
+      "id": "sample-mutfak-001",
+      "file": "001-simit.png",
+      "tier": 1,
+      "titles": {
+        "tr": "Simit",
+        "en": "Simit",
+        "az": "Simit",
+        "es": "Simit",
+        "ru": "Симит"
+      },
+      "subject": "one sesame-covered simit ring",
+      "tags": [
+        "sokak lezzeti",
+        "ekmek"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-mutfak-002",
+      "file": "002-cay-bardagi.png",
+      "tier": 1,
+      "titles": {
+        "tr": "Çay Bardağı",
+        "en": "Tea Glass",
+        "az": "Çay stəkanı",
+        "es": "Vaso de té",
+        "ru": "Стакан чая"
+      },
+      "subject": "one tulip-shaped tea glass of red tea on a saucer",
+      "tags": [
+        "içecek"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-mutfak-003",
+      "file": "003-turk-kahvesi.png",
+      "tier": 1,
+      "titles": {
+        "tr": "Türk Kahvesi",
+        "en": "Turkish Coffee",
+        "az": "Türk qəhvəsi",
+        "es": "Café turco",
+        "ru": "Турецкий кофе"
+      },
+      "subject": "one small coffee cup with foam and a glass of water",
+      "tags": [
+        "içecek"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-mutfak-004",
+      "file": "004-lokum.png",
+      "tier": 1,
+      "titles": {
+        "tr": "Lokum",
+        "en": "Turkish Delight",
+        "az": "Lokum",
+        "es": "Delicias turcas",
+        "ru": "Рахат-лукум"
+      },
+      "subject": "a few cubes of pink and white lokum dusted with sugar",
+      "tags": [
+        "tatlı"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-mutfak-005",
+      "file": "005-fistikli-baklava.png",
+      "tier": 1,
+      "titles": {
+        "tr": "Fıstıklı Baklava",
+        "en": "Pistachio Baklava",
+        "az": "Püstəli paxlava",
+        "es": "Baklava de pistacho",
+        "ru": "Пахлава с фисташками"
+      },
+      "subject": "three pieces of pistachio baklava on a plate",
+      "tags": [
+        "tatlı"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-mutfak-006",
+      "file": "006-pide.png",
+      "tier": 1,
+      "titles": {
+        "tr": "Pide",
+        "en": "Pide",
+        "az": "Pide",
+        "es": "Pide",
+        "ru": "Пиде"
+      },
+      "subject": "one boat-shaped pide with melted cheese",
+      "tags": [
+        "ekmek"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-mutfak-007",
+      "file": "007-gozleme.png",
+      "tier": 1,
+      "titles": {
+        "tr": "Gözleme",
+        "en": "Gözleme",
+        "az": "Qözləmə",
+        "es": "Gözleme",
+        "ru": "Гёзлеме"
+      },
+      "subject": "one folded gözleme on a round griddle",
+      "tags": [
+        "ekmek"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-mutfak-008",
+      "file": "008-ayran.png",
+      "tier": 1,
+      "titles": {
+        "tr": "Ayran",
+        "en": "Ayran",
+        "az": "Ayran",
+        "es": "Ayran",
+        "ru": "Айран"
+      },
+      "subject": "one copper cup of foamy ayran",
+      "tags": [
+        "içecek"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-mutfak-009",
+      "file": "009-manti.png",
+      "tier": 1,
+      "titles": {
+        "tr": "Mantı",
+        "en": "Mantı",
+        "az": "Mantı",
+        "es": "Mantı",
+        "ru": "Манты"
+      },
+      "subject": "a plate of tiny mantı with yogurt and red pepper butter",
+      "tags": [
+        "ana yemek"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-mutfak-010",
+      "file": "010-maras-dondurmasi.png",
+      "tier": 1,
+      "titles": {
+        "tr": "Maraş Dondurması",
+        "en": "Maraş Ice Cream",
+        "az": "Maraş dondurması",
+        "es": "Helado de Maraş",
+        "ru": "Марашское мороженое"
+      },
+      "subject": "one cone of stretchy white Maraş ice cream",
+      "tags": [
+        "tatlı"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-mutfak-011",
+      "file": "011-pismaniye.png",
+      "tier": 1,
+      "titles": {
+        "tr": "Pişmaniye",
+        "en": "Pişmaniye",
+        "az": "Pişmaniyə",
+        "es": "Pişmaniye",
+        "ru": "Пишмание"
+      },
+      "subject": "a small pile of fluffy white pişmaniye threads",
+      "tags": [
+        "tatlı"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-mutfak-012",
+      "file": "012-zeytin-tabagi.png",
+      "tier": 1,
+      "titles": {
+        "tr": "Zeytin Tabağı",
+        "en": "Olive Plate",
+        "az": "Zeytun boşqabı",
+        "es": "Plato de aceitunas",
+        "ru": "Тарелка оливок"
+      },
+      "subject": "a small bowl of green and black olives",
+      "tags": [
+        "kahvaltı"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-mutfak-013",
+      "file": "013-cezve.png",
+      "tier": 1,
+      "titles": {
+        "tr": "Cezve",
+        "en": "Coffee Pot",
+        "az": "Cəzvə",
+        "es": "Cezve",
+        "ru": "Джезва"
+      },
+      "subject": "one copper cezve with a long handle",
+      "tags": [
+        "içecek"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-mutfak-014",
+      "file": "014-kahvalti-tabagi.png",
+      "tier": 2,
+      "titles": {
+        "tr": "Kahvaltı Tabağı",
+        "en": "Breakfast Plate",
+        "az": "Səhər yeməyi boşqabı",
+        "es": "Plato de desayuno",
+        "ru": "Тарелка завтрака"
+      },
+      "subject": "white cheese, olives, tomato, cucumber and a boiled egg on a plate",
+      "tags": [
+        "kahvaltı"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-mutfak-015",
+      "file": "015-menemen.png",
+      "tier": 2,
+      "titles": {
+        "tr": "Menemen",
+        "en": "Menemen",
+        "az": "Menemen",
+        "es": "Menemen",
+        "ru": "Менемен"
+      },
+      "subject": "menemen of eggs, tomato and pepper in a small pan",
+      "tags": [
+        "kahvaltı"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-mutfak-016",
+      "file": "016-caydanlik.png",
+      "tier": 2,
+      "titles": {
+        "tr": "Çaydanlık",
+        "en": "Double Teapot",
+        "az": "Çaydan",
+        "es": "Tetera doble",
+        "ru": "Двойной чайник"
+      },
+      "subject": "a double stacked Turkish teapot on a small stove",
+      "tags": [
+        "içecek"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-mutfak-017",
+      "file": "017-lahmacun.png",
+      "tier": 2,
+      "titles": {
+        "tr": "Lahmacun",
+        "en": "Lahmacun",
+        "az": "Lahmacun",
+        "es": "Lahmacun",
+        "ru": "Лахмаджун"
+      },
+      "subject": "a lahmacun with parsley and a lemon wedge",
+      "tags": [
+        "sokak lezzeti"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-mutfak-018",
+      "file": "018-biber-dolmasi.png",
+      "tier": 2,
+      "titles": {
+        "tr": "Biber Dolması",
+        "en": "Stuffed Peppers",
+        "az": "Bibər dolması",
+        "es": "Pimientos rellenos",
+        "ru": "Фаршированный перец"
+      },
+      "subject": "stuffed green peppers in a pot",
+      "tags": [
+        "ana yemek"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-mutfak-019",
+      "file": "019-yaprak-sarma.png",
+      "tier": 2,
+      "titles": {
+        "tr": "Yaprak Sarma",
+        "en": "Vine Leaf Rolls",
+        "az": "Yarpaq dolması",
+        "es": "Hojas de parra rellenas",
+        "ru": "Голубцы из виноградных листьев"
+      },
+      "subject": "a plate of rolled vine leaves with lemon",
+      "tags": [
+        "zeytinyağlı"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-mutfak-020",
+      "file": "020-mercimek-corbasi.png",
+      "tier": 2,
+      "titles": {
+        "tr": "Mercimek Çorbası",
+        "en": "Lentil Soup",
+        "az": "Mərci şorbası",
+        "es": "Sopa de lentejas",
+        "ru": "Чечевичный суп"
+      },
+      "subject": "a bowl of orange lentil soup with lemon and bread",
+      "tags": [
+        "çorba"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-mutfak-021",
+      "file": "021-kunefe.png",
+      "tier": 2,
+      "titles": {
+        "tr": "Künefe",
+        "en": "Künefe",
+        "az": "Künefə",
+        "es": "Künefe",
+        "ru": "Кюнефе"
+      },
+      "subject": "a round künefe with pistachio on a copper plate",
+      "tags": [
+        "tatlı"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-mutfak-022",
+      "file": "022-asure.png",
+      "tier": 2,
+      "titles": {
+        "tr": "Aşure",
+        "en": "Aşure",
+        "az": "Aşura",
+        "es": "Ashure",
+        "ru": "Ашуре"
+      },
+      "subject": "a bowl of aşure topped with pomegranate, nuts and figs",
+      "tags": [
+        "tatlı"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-mutfak-023",
+      "file": "023-firin-sutlac.png",
+      "tier": 2,
+      "titles": {
+        "tr": "Fırın Sütlaç",
+        "en": "Baked Rice Pudding",
+        "az": "Sobada südlü düyü",
+        "es": "Arroz con leche al horno",
+        "ru": "Запечённый рисовый пудинг"
+      },
+      "subject": "a clay bowl of baked rice pudding with a browned top",
+      "tags": [
+        "tatlı"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-mutfak-024",
+      "file": "024-su-boregi.png",
+      "tier": 2,
+      "titles": {
+        "tr": "Su Böreği",
+        "en": "Water Börek",
+        "az": "Su börəyi",
+        "es": "Börek de agua",
+        "ru": "Су бёрек"
+      },
+      "subject": "a tray of layered börek cut into squares",
+      "tags": [
+        "ekmek"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-mutfak-025",
+      "file": "025-kestane-kebap.png",
+      "tier": 2,
+      "titles": {
+        "tr": "Kestane Kebap",
+        "en": "Roasted Chestnuts",
+        "az": "Qovrulmuş şabalıd",
+        "es": "Castañas asadas",
+        "ru": "Жареные каштаны"
+      },
+      "subject": "a street cart pan of roasted chestnuts",
+      "tags": [
+        "sokak lezzeti"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-mutfak-026",
+      "file": "026-kozde-misir.png",
+      "tier": 2,
+      "titles": {
+        "tr": "Közde Mısır",
+        "en": "Grilled Corn",
+        "az": "Közdə qarğıdalı",
+        "es": "Maíz asado",
+        "ru": "Кукуруза на углях"
+      },
+      "subject": "corn cobs grilling over coals",
+      "tags": [
+        "sokak lezzeti"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-mutfak-027",
+      "file": "027-simit-tablasi.png",
+      "tier": 3,
+      "titles": {
+        "tr": "Simit Tablası",
+        "en": "Simit Tray",
+        "az": "Simit taxtası",
+        "es": "Bandeja de simits",
+        "ru": "Лоток с симитами"
+      },
+      "subject": "a round tray of simits on a wooden stand, seller seen from behind",
+      "tags": [
+        "sokak lezzeti",
+        "ekmek"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-mutfak-028",
+      "file": "028-cay-bahcesi.png",
+      "tier": 3,
+      "titles": {
+        "tr": "Çay Bahçesi",
+        "en": "Tea Garden",
+        "az": "Çay bağı",
+        "es": "Jardín de té",
+        "ru": "Чайный сад"
+      },
+      "subject": "tables with tea glasses under trees by the sea",
+      "tags": [
+        "içecek"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-mutfak-029",
+      "file": "029-baharat-tezgahi.png",
+      "tier": 3,
+      "titles": {
+        "tr": "Baharat Tezgâhı",
+        "en": "Spice Stall",
+        "az": "Ədviyyat piştaxtası",
+        "es": "Puesto de especias",
+        "ru": "Прилавок со специями"
+      },
+      "subject": "heaps of colorful spices in sacks, no labels",
+      "tags": [
+        "pazar"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-mutfak-030",
+      "file": "030-koyde-tandir.png",
+      "tier": 3,
+      "titles": {
+        "tr": "Köyde Tandır",
+        "en": "Village Tandır",
+        "az": "Kənddə təndir",
+        "es": "Tandır de pueblo",
+        "ru": "Деревенский тандыр"
+      },
+      "subject": "flatbread baking in a clay tandır in a village yard",
+      "tags": [
+        "ekmek"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-mutfak-031",
+      "file": "031-yufka-acmak.png",
+      "tier": 3,
+      "titles": {
+        "tr": "Yufka Açmak",
+        "en": "Rolling Yufka",
+        "az": "Yuxa açmaq",
+        "es": "Estirando yufka",
+        "ru": "Раскатка юфки"
+      },
+      "subject": "hands rolling thin yufka with a long rolling pin on a round low table",
+      "tags": [
+        "ekmek"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-mutfak-032",
+      "file": "032-pekmez-kazani.png",
+      "tier": 3,
+      "titles": {
+        "tr": "Pekmez Kazanı",
+        "en": "Molasses Cauldron",
+        "az": "Doşab qazanı",
+        "es": "Caldero de melaza",
+        "ru": "Котёл для пекмеза"
+      },
+      "subject": "grape molasses boiling in a big copper cauldron outdoors",
+      "tags": [
+        "tatlı"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-mutfak-033",
+      "file": "033-kumda-kahve.png",
+      "tier": 3,
+      "titles": {
+        "tr": "Kumda Kahve",
+        "en": "Coffee on Hot Sand",
+        "az": "Qumda qəhvə",
+        "es": "Café en arena caliente",
+        "ru": "Кофе на песке"
+      },
+      "subject": "cezves brewing coffee in a tray of hot sand",
+      "tags": [
+        "içecek"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-mutfak-034",
+      "file": "034-tencere-yemekleri.png",
+      "tier": 3,
+      "titles": {
+        "tr": "Tencere Yemekleri",
+        "en": "Home-Style Stews",
+        "az": "Qazan yeməkləri",
+        "es": "Guisos caseros",
+        "ru": "Домашние блюда"
+      },
+      "subject": "a counter with pots of stews, beans and rice, no signs",
+      "tags": [
+        "ana yemek"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-mutfak-035",
+      "file": "035-doner.png",
+      "tier": 3,
+      "titles": {
+        "tr": "Döner",
+        "en": "Döner",
+        "az": "Dönər",
+        "es": "Döner",
+        "ru": "Донер"
+      },
+      "subject": "a döner spit with a long knife, no shop sign",
+      "tags": [
+        "sokak lezzeti"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-mutfak-036",
+      "file": "036-adana-kebabi.png",
+      "tier": 3,
+      "titles": {
+        "tr": "Adana Kebabı",
+        "en": "Adana Kebab",
+        "az": "Adana kababı",
+        "es": "Kebab de Adana",
+        "ru": "Адана-кебаб"
+      },
+      "subject": "Adana kebab on lavaş with onion, parsley and grilled pepper",
+      "tags": [
+        "kebap"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-mutfak-037",
+      "file": "037-kumpir.png",
+      "tier": 3,
+      "titles": {
+        "tr": "Kumpir",
+        "en": "Kumpir",
+        "az": "Kumpir",
+        "es": "Kumpir",
+        "ru": "Кумпир"
+      },
+      "subject": "a stuffed baked potato with colorful toppings",
+      "tags": [
+        "sokak lezzeti"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-mutfak-038",
+      "file": "038-balik-ekmek.png",
+      "tier": 3,
+      "titles": {
+        "tr": "Balık Ekmek",
+        "en": "Fish Sandwich",
+        "az": "Balıq çörəyi",
+        "es": "Bocadillo de pescado",
+        "ru": "Бутерброд с рыбой"
+      },
+      "subject": "grilled fish sandwiches being made on a boat by the shore",
+      "tags": [
+        "sokak lezzeti",
+        "deniz"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-mutfak-039",
+      "file": "039-midye-dolma.png",
+      "tier": 3,
+      "titles": {
+        "tr": "Midye Dolma",
+        "en": "Stuffed Mussels",
+        "az": "Midyə dolması",
+        "es": "Mejillones rellenos",
+        "ru": "Фаршированные мидии"
+      },
+      "subject": "a plate of stuffed mussels with lemon",
+      "tags": [
+        "sokak lezzeti",
+        "deniz"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-mutfak-040",
+      "file": "040-serpme-kahvalti.png",
+      "tier": 4,
+      "titles": {
+        "tr": "Serpme Kahvaltı",
+        "en": "Spread Breakfast",
+        "az": "Geniş səhər süfrəsi",
+        "es": "Desayuno turco completo",
+        "ru": "Турецкий завтрак"
+      },
+      "subject": "a table filled with many small breakfast dishes and tea",
+      "tags": [
+        "kahvaltı"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-mutfak-041",
+      "file": "041-sarma-sarmak.png",
+      "tier": 4,
+      "titles": {
+        "tr": "Sarma Sarmak",
+        "en": "Rolling Vine Leaves",
+        "az": "Dolma bükmək",
+        "es": "Enrollando hojas de parra",
+        "ru": "Заворачивание долмы"
+      },
+      "subject": "several hands rolling vine leaves together at a table",
+      "tags": [
+        "zeytinyağlı",
+        "aile"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-mutfak-042",
+      "file": "042-firindan-pide.png",
+      "tier": 4,
+      "titles": {
+        "tr": "Fırından Pide",
+        "en": "Pide from the Oven",
+        "az": "Sobadan pide",
+        "es": "Pide recién horneada",
+        "ru": "Пиде из печи"
+      },
+      "subject": "a long peel sliding pides out of a stone oven",
+      "tags": [
+        "ekmek"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-mutfak-043",
+      "file": "043-karadeniz-sofrasi.png",
+      "tier": 4,
+      "titles": {
+        "tr": "Karadeniz Sofrası",
+        "en": "Black Sea Table",
+        "az": "Qara dəniz süfrəsi",
+        "es": "Mesa del mar Negro",
+        "ru": "Черноморский стол"
+      },
+      "subject": "fried hamsi, cornbread, kale soup and tea on a table",
+      "tags": [
+        "yöresel",
+        "deniz"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-mutfak-044",
+      "file": "044-ege-zeytinyaglilari.png",
+      "tier": 4,
+      "titles": {
+        "tr": "Ege Zeytinyağlıları",
+        "en": "Aegean Olive Oil Dishes",
+        "az": "Egey zeytun yağlı yeməkləri",
+        "es": "Platos al aceite del Egeo",
+        "ru": "Эгейские блюда на оливковом масле"
+      },
+      "subject": "olive oil dishes with wild greens and artichokes",
+      "tags": [
+        "yöresel",
+        "zeytinyağlı"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-mutfak-045",
+      "file": "045-guneydogu-sofrasi.png",
+      "tier": 4,
+      "titles": {
+        "tr": "Güneydoğu Sofrası",
+        "en": "Southeastern Table",
+        "az": "Cənub-şərq süfrəsi",
+        "es": "Mesa del sureste",
+        "ru": "Стол юго-востока"
+      },
+      "subject": "kebabs, lavaş, salads and şalgam on a low table",
+      "tags": [
+        "yöresel",
+        "kebap"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-mutfak-046",
+      "file": "046-lokumcu-dukkani.png",
+      "tier": 4,
+      "titles": {
+        "tr": "Lokumcu Dükkânı",
+        "en": "Lokum Shop",
+        "az": "Lokum dükanı",
+        "es": "Tienda de lokum",
+        "ru": "Лавка лукума"
+      },
+      "subject": "shelves and trays of colorful lokum, no labels",
+      "tags": [
+        "tatlı"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-mutfak-047",
+      "file": "047-baklavaci-tezgahi.png",
+      "tier": 4,
+      "titles": {
+        "tr": "Baklavacı Tezgâhı",
+        "en": "Baklava Counter",
+        "az": "Paxlava piştaxtası",
+        "es": "Mostrador de baklava",
+        "ru": "Прилавок с пахлавой"
+      },
+      "subject": "round trays of different baklava behind glass, no signs",
+      "tags": [
+        "tatlı"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-mutfak-048",
+      "file": "048-kahve-kavurma.png",
+      "tier": 4,
+      "titles": {
+        "tr": "Kahve Kavurma",
+        "en": "Roasting Coffee",
+        "az": "Qəhvə qovurma",
+        "es": "Tostando café",
+        "ru": "Обжарка кофе"
+      },
+      "subject": "coffee beans roasting in a drum roaster in an old shop",
+      "tags": [
+        "içecek"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-mutfak-049",
+      "file": "049-pestil-kurutma.png",
+      "tier": 4,
+      "titles": {
+        "tr": "Pestil Kurutma",
+        "en": "Drying Pestil",
+        "az": "Pestil qurutma",
+        "es": "Secando pestil",
+        "ru": "Сушка пестиля"
+      },
+      "subject": "sheets of fruit leather drying in the sun on cloths",
+      "tags": [
+        "tatlı",
+        "yöresel"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-mutfak-050",
+      "file": "050-eriste-kurutma.png",
+      "tier": 4,
+      "titles": {
+        "tr": "Erişte Kurutma",
+        "en": "Drying Erişte",
+        "az": "Əriştə qurutma",
+        "es": "Secando erişte",
+        "ru": "Сушка эриште"
+      },
+      "subject": "homemade noodles drying on a sheet in a sunny yard",
+      "tags": [
+        "yöresel"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-mutfak-051",
+      "file": "051-salca-gunu.png",
+      "tier": 4,
+      "titles": {
+        "tr": "Salça Günü",
+        "en": "Tomato Paste Day",
+        "az": "Pomidor pastası günü",
+        "es": "Día de la pasta de tomate",
+        "ru": "День томатной пасты"
+      },
+      "subject": "trays of tomato paste drying on a rooftop in summer sun",
+      "tags": [
+        "yöresel",
+        "aile"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-mutfak-052",
+      "file": "052-bayram-sekerleri.png",
+      "tier": 4,
+      "titles": {
+        "tr": "Bayram Şekerleri",
+        "en": "Holiday Sweets",
+        "az": "Bayram şirniyyatları",
+        "es": "Dulces de fiesta",
+        "ru": "Праздничные сладости"
+      },
+      "subject": "a crystal bowl of candies and lokum on a lace cloth",
+      "tags": [
+        "tatlı",
+        "bayram"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-mutfak-053",
+      "file": "053-mahalle-pazari.png",
+      "tier": 5,
+      "titles": {
+        "tr": "Mahalle Pazarı",
+        "en": "Neighborhood Market",
+        "az": "Məhəllə bazarı",
+        "es": "Mercado del barrio",
+        "ru": "Рынок в квартале"
+      },
+      "subject": "a street market with fruit, vegetables, cheese and bread stalls",
+      "tags": [
+        "pazar"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-mutfak-054",
+      "file": "054-pazar-kahvaltisi.png",
+      "tier": 5,
+      "titles": {
+        "tr": "Pazar Kahvaltısı",
+        "en": "Sunday Breakfast",
+        "az": "Bazar günü səhər yeməyi",
+        "es": "Desayuno del domingo",
+        "ru": "Воскресный завтрак"
+      },
+      "subject": "a family breakfast on a balcony with tea and simit",
+      "tags": [
+        "kahvaltı",
+        "aile"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-mutfak-055",
+      "file": "055-iftar-sofrasi.png",
+      "tier": 5,
+      "titles": {
+        "tr": "İftar Sofrası",
+        "en": "Iftar Table",
+        "az": "İftar süfrəsi",
+        "es": "Mesa de iftar",
+        "ru": "Стол ифтара"
+      },
+      "subject": "a family table at sunset with soup, round pide and dates",
+      "tags": [
+        "bayram",
+        "aile"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-mutfak-056",
+      "file": "056-keskek-dovme.png",
+      "tier": 5,
+      "titles": {
+        "tr": "Keşkek Dövme",
+        "en": "Making Keşkek",
+        "az": "Keşkək döymək",
+        "es": "Preparando keşkek",
+        "ru": "Приготовление кешкека"
+      },
+      "subject": "people pounding keşkek in a big cauldron at a village feast",
+      "tags": [
+        "yöresel"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-mutfak-057",
+      "file": "057-kis-sokak-lezzetleri.png",
+      "tier": 5,
+      "titles": {
+        "tr": "Kış Sokak Lezzetleri",
+        "en": "Winter Street Treats",
+        "az": "Qış küçə yeməkləri",
+        "es": "Delicias callejeras de invierno",
+        "ru": "Зимние уличные лакомства"
+      },
+      "subject": "salep, roasted chestnuts and simit on a snowy street",
+      "tags": [
+        "sokak lezzeti"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-mutfak-058",
+      "file": "058-boza-aksami.png",
+      "tier": 5,
+      "titles": {
+        "tr": "Boza Akşamı",
+        "en": "Boza Evening",
+        "az": "Boza axşamı",
+        "es": "Tarde de boza",
+        "ru": "Вечер бозы"
+      },
+      "subject": "a glass of boza with cinnamon and roasted chickpeas on a winter evening",
+      "tags": [
+        "içecek"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-mutfak-059",
+      "file": "059-hamsi-mevsimi.png",
+      "tier": 5,
+      "titles": {
+        "tr": "Hamsi Mevsimi",
+        "en": "Anchovy Season",
+        "az": "Hamsi mövsümü",
+        "es": "Temporada de anchoas",
+        "ru": "Сезон хамсы"
+      },
+      "subject": "a pan of fried hamsi with cornbread and onion",
+      "tags": [
+        "yöresel",
+        "deniz"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-mutfak-060",
+      "file": "060-yayla-mutfagi.png",
+      "tier": 5,
+      "titles": {
+        "tr": "Yayla Mutfağı",
+        "en": "Highland Kitchen",
+        "az": "Yayla mətbəxi",
+        "es": "Cocina de montaña",
+        "ru": "Кухня на высокогорье"
+      },
+      "subject": "a mountain hut with a butter churn, cheese wheels and bread",
+      "tags": [
+        "yöresel"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-mutfak-061",
+      "file": "061-kebap-ocagi.png",
+      "tier": 5,
+      "titles": {
+        "tr": "Kebap Ocağı",
+        "en": "Kebab Grill",
+        "az": "Kabab ocağı",
+        "es": "Parrilla de kebab",
+        "ru": "Мангал с кебабами"
+      },
+      "subject": "skewers over charcoal in an open kitchen",
+      "tags": [
+        "kebap"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-mutfak-062",
+      "file": "062-tatlici-vitrini.png",
+      "tier": 5,
+      "titles": {
+        "tr": "Tatlıcı Vitrini",
+        "en": "Dessert Shop Window",
+        "az": "Şirniyyat vitrini",
+        "es": "Escaparate de postres",
+        "ru": "Витрина кондитерской"
+      },
+      "subject": "a glass display of milk puddings and syrup desserts, no text",
+      "tags": [
+        "tatlı"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-mutfak-063",
+      "file": "063-peynir-yapimi.png",
+      "tier": 5,
+      "titles": {
+        "tr": "Peynir Yapımı",
+        "en": "Cheese Making",
+        "az": "Pendir hazırlanması",
+        "es": "Elaboración de queso",
+        "ru": "Изготовление сыра"
+      },
+      "subject": "milk pots, cheese molds and fresh white cheese on a farm table",
+      "tags": [
+        "kahvaltı",
+        "yöresel"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-mutfak-064",
+      "file": "064-zeytin-hasadi.png",
+      "tier": 5,
+      "titles": {
+        "tr": "Zeytin Hasadı",
+        "en": "Olive Harvest",
+        "az": "Zeytun yığımı",
+        "es": "Cosecha de aceitunas",
+        "ru": "Сбор оливок"
+      },
+      "subject": "olives falling onto cloths under silver-green trees",
+      "tags": [
+        "zeytinyağlı"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-mutfak-065",
+      "file": "065-bag-bozumu.png",
+      "tier": 5,
+      "titles": {
+        "tr": "Bağ Bozumu",
+        "en": "Grape Harvest",
+        "az": "Üzüm yığımı",
+        "es": "Vendimia",
+        "ru": "Сбор винограда"
+      },
+      "subject": "families picking table grapes into baskets in a vineyard",
+      "tags": [
+        "yöresel",
+        "aile"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-mutfak-066",
+      "file": "066-baharat-carsisi.png",
+      "tier": 6,
+      "titles": {
+        "tr": "Baharat Çarşısı",
+        "en": "Spice Bazaar",
+        "az": "Ədviyyat bazarı",
+        "es": "Bazar de las especias",
+        "ru": "Рынок специй"
+      },
+      "subject": "a vaulted bazaar hall with spices, dried fruit and lokum, no signs",
+      "tags": [
+        "pazar"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-mutfak-067",
+      "file": "067-ramazan-pidesi-sirasi.png",
+      "tier": 6,
+      "titles": {
+        "tr": "Ramazan Pidesi Sırası",
+        "en": "Ramadan Pide Line",
+        "az": "Ramazan pidesi növbəsi",
+        "es": "Cola del pan de Ramadán",
+        "ru": "Очередь за рамазан-пиде"
+      },
+      "subject": "people waiting at a bakery for round pide at dusk",
+      "tags": [
+        "ekmek",
+        "bayram"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-mutfak-068",
+      "file": "068-dugun-kazanlari.png",
+      "tier": 6,
+      "titles": {
+        "tr": "Düğün Kazanları",
+        "en": "Wedding Cauldrons",
+        "az": "Toy qazanları",
+        "es": "Calderos de boda",
+        "ru": "Свадебные котлы"
+      },
+      "subject": "big copper cauldrons cooking rice and meat for a village wedding",
+      "tags": [
+        "yöresel"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-mutfak-069",
+      "file": "069-hidirellez-piknigi.png",
+      "tier": 6,
+      "titles": {
+        "tr": "Hıdırellez Pikniği",
+        "en": "Hıdırellez Picnic",
+        "az": "Xıdır İlyas pikniki",
+        "es": "Picnic de Hıdırellez",
+        "ru": "Пикник Хыдырэллез"
+      },
+      "subject": "families picnicking under blossoming trees in spring",
+      "tags": [
+        "bayram",
+        "aile"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-mutfak-070",
+      "file": "070-bayram-sabahi.png",
+      "tier": 6,
+      "titles": {
+        "tr": "Bayram Sabahı",
+        "en": "Holiday Morning",
+        "az": "Bayram səhəri",
+        "es": "Mañana de fiesta",
+        "ru": "Праздничное утро"
+      },
+      "subject": "a family breakfast table on a holiday morning with sweets",
+      "tags": [
+        "bayram",
+        "aile"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-mutfak-071",
+      "file": "071-kahvehane.png",
+      "tier": 6,
+      "titles": {
+        "tr": "Kahvehane",
+        "en": "Coffeehouse",
+        "az": "Qəhvəxana",
+        "es": "Café tradicional",
+        "ru": "Кофейня"
+      },
+      "subject": "a traditional coffeehouse with tea, coffee and backgammon on tables",
+      "tags": [
+        "içecek"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-mutfak-072",
+      "file": "072-lokanta-mutfagi.png",
+      "tier": 6,
+      "titles": {
+        "tr": "Lokanta Mutfağı",
+        "en": "Lokanta Kitchen",
+        "az": "Lokanta mətbəxi",
+        "es": "Cocina de lokanta",
+        "ru": "Кухня локанты"
+      },
+      "subject": "cooks preparing many pots of home-style food in a lokanta",
+      "tags": [
+        "ana yemek"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-mutfak-073",
+      "file": "073-konak-mutfagi.png",
+      "tier": 6,
+      "titles": {
+        "tr": "Konak Mutfağı",
+        "en": "Mansion Kitchen",
+        "az": "Malikanə mətbəxi",
+        "es": "Cocina de mansión",
+        "ru": "Кухня особняка"
+      },
+      "subject": "an old stone kitchen with copper pots and a big hearth",
+      "tags": [
+        "ana yemek"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-mutfak-074",
+      "file": "074-helvahane.png",
+      "tier": 6,
+      "titles": {
+        "tr": "Helvahane",
+        "en": "Halva Workshop",
+        "az": "Halva emalatxanası",
+        "es": "Taller de halva",
+        "ru": "Халвичная"
+      },
+      "subject": "halva being stirred in big pans and shaped into blocks",
+      "tags": [
+        "tatlı"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-mutfak-075",
+      "file": "075-tahin-degirmeni.png",
+      "tier": 6,
+      "titles": {
+        "tr": "Tahin Değirmeni",
+        "en": "Tahini Mill",
+        "az": "Tahin dəyirmanı",
+        "es": "Molino de tahini",
+        "ru": "Мельница тахини"
+      },
+      "subject": "a stone mill grinding sesame into tahini",
+      "tags": [
+        "yöresel"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-mutfak-076",
+      "file": "076-kiyida-piknik.png",
+      "tier": 6,
+      "titles": {
+        "tr": "Kıyıda Piknik",
+        "en": "Seaside Picnic",
+        "az": "Sahildə piknik",
+        "es": "Picnic junto al mar",
+        "ru": "Пикник у моря"
+      },
+      "subject": "a picnic blanket with food and tea by the sea",
+      "tags": [
+        "aile"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-mutfak-077",
+      "file": "077-yoresel-ekmekler.png",
+      "tier": 6,
+      "titles": {
+        "tr": "Yöresel Ekmekler",
+        "en": "Regional Breads",
+        "az": "Yerli çörəklər",
+        "es": "Panes regionales",
+        "ru": "Региональный хлеб"
+      },
+      "subject": "shelves with many kinds of Turkish bread",
+      "tags": [
+        "ekmek",
+        "yöresel"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-mutfak-078",
+      "file": "078-testi-kebabi.png",
+      "tier": 6,
+      "titles": {
+        "tr": "Testi Kebabı",
+        "en": "Pottery Kebab",
+        "az": "Küpə kababı",
+        "es": "Kebab en vasija",
+        "ru": "Кебаб в кувшине"
+      },
+      "subject": "a sealed clay pot being opened at a table",
+      "tags": [
+        "kebap",
+        "yöresel"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-mutfak-079",
+      "file": "079-yedi-bolgenin-sofrasi.png",
+      "tier": 7,
+      "titles": {
+        "tr": "Yedi Bölgenin Sofrası",
+        "en": "A Table from Seven Regions",
+        "az": "Yeddi bölgənin süfrəsi",
+        "es": "La mesa de siete regiones",
+        "ru": "Стол семи регионов"
+      },
+      "subject": "a long table with famous dishes from every region of Turkey, no map or text",
+      "tags": [
+        "yöresel"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-mutfak-080",
+      "file": "080-buyuk-kahvalti-sofrasi.png",
+      "tier": 7,
+      "titles": {
+        "tr": "Büyük Kahvaltı Sofrası",
+        "en": "The Great Breakfast Table",
+        "az": "Böyük səhər süfrəsi",
+        "es": "La gran mesa del desayuno",
+        "ru": "Большой стол завтрака"
+      },
+      "subject": "a huge breakfast table in a garden with many dishes and tea",
+      "tags": [
+        "kahvaltı"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-mutfak-081",
+      "file": "081-ramazan-aksami.png",
+      "tier": 7,
+      "titles": {
+        "tr": "Ramazan Akşamı",
+        "en": "Ramadan Evening",
+        "az": "Ramazan axşamı",
+        "es": "Tarde de Ramadán",
+        "ru": "Вечер Рамадана"
+      },
+      "subject": "a square at dusk with iftar tables and lanterns",
+      "tags": [
+        "bayram"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-mutfak-082",
+      "file": "082-baharat-yolu-carsisi.png",
+      "tier": 7,
+      "titles": {
+        "tr": "Baharat Yolu Çarşısı",
+        "en": "Spice Road Bazaar",
+        "az": "Ədviyyat yolu bazarı",
+        "es": "Bazar de la ruta de las especias",
+        "ru": "Базар на пути специй"
+      },
+      "subject": "a large bazaar full of spices, sweets, coffee and dried fruit",
+      "tags": [
+        "pazar"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-mutfak-083",
+      "file": "083-saray-mutfagi.png",
+      "tier": 7,
+      "titles": {
+        "tr": "Saray Mutfağı",
+        "en": "Palace Kitchen",
+        "az": "Saray mətbəxi",
+        "es": "Cocina del palacio",
+        "ru": "Дворцовая кухня"
+      },
+      "subject": "an old palace kitchen with tall chimneys and many cooks",
+      "tags": [
+        "ana yemek"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-mutfak-084",
+      "file": "084-bayram-sofrasi.png",
+      "tier": 7,
+      "titles": {
+        "tr": "Bayram Sofrası",
+        "en": "Holiday Feast",
+        "az": "Bayram süfrəsi",
+        "es": "Banquete de fiesta",
+        "ru": "Праздничный стол"
+      },
+      "subject": "a big family holiday table with dishes and desserts",
+      "tags": [
+        "bayram",
+        "aile"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-mutfak-085",
+      "file": "085-sokak-lezzetleri-senligi.png",
+      "tier": 7,
+      "titles": {
+        "tr": "Sokak Lezzetleri Şenliği",
+        "en": "Street Food Festival",
+        "az": "Küçə yeməkləri festivalı",
+        "es": "Festival de comida callejera",
+        "ru": "Фестиваль уличной еды"
+      },
+      "subject": "a lively square with carts of simit, kumpir, corn and chestnuts",
+      "tags": [
+        "sokak lezzeti"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-mutfak-086",
+      "file": "086-bag-evinde-hasat.png",
+      "tier": 7,
+      "titles": {
+        "tr": "Bağ Evinde Hasat",
+        "en": "Harvest at the Vineyard House",
+        "az": "Bağ evində məhsul",
+        "es": "Cosecha en la casa del viñedo",
+        "ru": "Урожай в доме у виноградника"
+      },
+      "subject": "grapes, molasses cauldrons and pestil drying around a farmhouse",
+      "tags": [
+        "yöresel"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-mutfak-087",
+      "file": "087-yayla-senligi.png",
+      "tier": 7,
+      "titles": {
+        "tr": "Yayla Şenliği",
+        "en": "Highland Festival",
+        "az": "Yayla şənliyi",
+        "es": "Fiesta en la meseta",
+        "ru": "Праздник на высокогорье"
+      },
+      "subject": "a highland festival with cooking pots, bread and tea",
+      "tags": [
+        "yöresel"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-mutfak-088",
+      "file": "088-ege-pazari.png",
+      "tier": 7,
+      "titles": {
+        "tr": "Ege Pazarı",
+        "en": "Aegean Market",
+        "az": "Egey bazarı",
+        "es": "Mercado del Egeo",
+        "ru": "Эгейский рынок"
+      },
+      "subject": "a market with olives, herbs, figs and cheese under awnings",
+      "tags": [
+        "pazar",
+        "zeytinyağlı"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-mutfak-089",
+      "file": "089-guneydogu-carsisi.png",
+      "tier": 7,
+      "titles": {
+        "tr": "Güneydoğu Çarşısı",
+        "en": "Southeastern Bazaar",
+        "az": "Cənub-şərq bazarı",
+        "es": "Bazar del sureste",
+        "ru": "Базар юго-востока"
+      },
+      "subject": "a stone bazaar with pistachio, peppers, coppersmiths and kebab grills",
+      "tags": [
+        "pazar",
+        "yöresel"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-mutfak-090",
+      "file": "090-mutfakta-uc-kusak.png",
+      "tier": 7,
+      "titles": {
+        "tr": "Mutfakta Üç Kuşak",
+        "en": "Three Generations in the Kitchen",
+        "az": "Mətbəxdə üç nəsil",
+        "es": "Tres generaciones en la cocina",
+        "ru": "Три поколения на кухне"
+      },
+      "subject": "a grandmother, a parent and a child cooking together, child seen from behind",
+      "tags": [
+        "aile"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-mutfak-091",
+      "file": "091-turk-mutfagi.png",
+      "tier": 7,
+      "titles": {
+        "tr": "Türk Mutfağı",
+        "en": "Turkish Cuisine",
+        "az": "Türk mətbəxi",
+        "es": "Cocina turca",
+        "ru": "Турецкая кухня"
+      },
+      "subject": "a grand finale scene of a festive table with dishes from all over Turkey",
+      "tags": [
+        "yöresel"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    }
+  ]
+}

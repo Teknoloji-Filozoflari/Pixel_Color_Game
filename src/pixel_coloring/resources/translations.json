@@ -2128,5 +2128,41 @@
     "az": "Qədim dünya: keçmişin gündəlik həyatı, sənətləri və az tanınan sivilizasiyaları.",
     "es": "Mundo antiguo: vida cotidiana, oficios y civilizaciones menos conocidas del pasado.",
     "ru": "Древний мир: повседневная жизнь, ремёсла и малоизвестные цивилизации прошлого."
+  },
+  "Dinozorlar ve Tarih Öncesi": {
+    "en": "Dinosaurs and Prehistory",
+    "az": "Dinozavrlar və tarixdən əvvəlki dövr",
+    "es": "Dinosaurios y prehistoria",
+    "ru": "Динозавры и доисторический мир"
+  },
+  "Dinozorlar ve tarih öncesi: dinozorlar, buzul çağı ve ilk canlılar.": {
+    "en": "Dinosaurs and prehistory: dinosaurs, the ice age and early life.",
+    "az": "Dinozavrlar və tarixdən əvvəlki dövr: dinozavrlar, buzlaq dövrü və ilk canlılar.",
+    "es": "Dinosaurios y prehistoria: dinosaurios, la edad de hielo y la vida primitiva.",
+    "ru": "Динозавры и доисторический мир: динозавры, ледниковый период и древняя жизнь."
+  },
+  "Türk Mutfağı": {
+    "en": "Turkish Cuisine",
+    "az": "Türk mətbəxi",
+    "es": "Cocina turca",
+    "ru": "Турецкая кухня"
+  },
+  "Türk mutfağı: kahvaltı, sokak lezzetleri, yöresel yemekler ve tatlılar.": {
+    "en": "Turkish cuisine: breakfast, street food, regional dishes and desserts.",
+    "az": "Türk mətbəxi: səhər yeməyi, küçə yeməkləri, yerli yeməklər və şirniyyatlar.",
+    "es": "Cocina turca: desayuno, comida callejera, platos regionales y postres.",
+    "ru": "Турецкая кухня: завтрак, уличная еда, региональные блюда и сладости."
+  },
+  "Mandala ve Desenler": {
+    "en": "Mandalas and Patterns",
+    "az": "Mandalalar və naxışlar",
+    "es": "Mandalas y patrones",
+    "ru": "Мандалы и узоры"
+  },
+  "Mandala ve desenler: mandalalar, kaleydoskop, mozaik ve geometrik desenler.": {
+    "en": "Mandalas and patterns: mandalas, kaleidoscopes, mosaics and geometric patterns.",
+    "az": "Mandalalar və naxışlar: mandalalar, kaleydoskop, mozaika və həndəsi naxışlar.",
+    "es": "Mandalas y patrones: mandalas, caleidoscopios, mosaicos y patrones geométricos.",
+    "ru": "Мандалы и узоры: мандалы, калейдоскопы, мозаики и геометрические узоры."
   }
 }

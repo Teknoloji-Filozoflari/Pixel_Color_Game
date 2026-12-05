@@ -31,6 +31,9 @@ REMOTE_CATEGORIES = frozenset(
         "Bilim Dünyası",
         "Meslekler",
         "Antik Dünya",
+        "Dinozorlar ve Tarih Öncesi",
+        "Türk Mutfağı",
+        "Mandala ve Desenler",
     }
 )
 
@@ -56,6 +59,9 @@ CATEGORY_ORDER = [
     "Bilim Dünyası",
     "Meslekler",
     "Antik Dünya",
+    "Dinozorlar ve Tarih Öncesi",
+    "Türk Mutfağı",
+    "Mandala ve Desenler",
 ]
 
 

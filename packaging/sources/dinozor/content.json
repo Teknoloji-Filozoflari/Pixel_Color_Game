@@ -1,0 +1,2031 @@
+{
+  "schema": 1,
+  "category": "Dinozorlar ve Tarih Öncesi",
+  "id_prefix": "sample-dinozor-",
+  "interpretation": "Dinozorların ve tarih öncesi yaşamın sanatsal piksel yorumu.",
+  "prompt_block": "Prehistoric life shown as current science understands it: many small theropods with feathers, sauropods with necks held forward, accurate proportions, simplified. Animals calm and natural; no hunting, fighting, blood or open roaring jaws. Not based on any film or toy designs. Early humans, when present, are small, generic and seen from a distance. No text, labels or timelines with numbers.",
+  "items": [
+    {
+      "id": "sample-dinozor-001",
+      "file": "001-triseratops.png",
+      "tier": 1,
+      "titles": {
+        "tr": "Triseratops",
+        "en": "Triceratops",
+        "az": "Triseratops",
+        "es": "Tricerátops",
+        "ru": "Трицератопс"
+      },
+      "subject": "one green triceratops, side view, calm",
+      "tags": [
+        "dinozor"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-dinozor-002",
+      "file": "002-stegozor.png",
+      "tier": 1,
+      "titles": {
+        "tr": "Stegozor",
+        "en": "Stegosaurus",
+        "az": "Steqozavr",
+        "es": "Estegosaurio",
+        "ru": "Стегозавр"
+      },
+      "subject": "one stegosaurus with orange back plates, side view",
+      "tags": [
+        "dinozor"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-dinozor-003",
+      "file": "003-uzun-boyunlu-dinozor.png",
+      "tier": 1,
+      "titles": {
+        "tr": "Uzun Boyunlu Dinozor",
+        "en": "Long-Necked Dinosaur",
+        "az": "Uzunboyunlu dinozavr",
+        "es": "Dinosaurio de cuello largo",
+        "ru": "Длинношеий динозавр"
+      },
+      "subject": "one sauropod with a long neck held forward, side view",
+      "tags": [
+        "dinozor"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-dinozor-004",
+      "file": "004-dinozor-yumurtasi.png",
+      "tier": 1,
+      "titles": {
+        "tr": "Dinozor Yumurtası",
+        "en": "Dinosaur Egg",
+        "az": "Dinozavr yumurtası",
+        "es": "Huevo de dinosaurio",
+        "ru": "Яйцо динозавра"
+      },
+      "subject": "one large speckled egg in a sandy nest",
+      "tags": [
+        "dinozor",
+        "yuva"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-dinozor-005",
+      "file": "005-pterozor.png",
+      "tier": 1,
+      "titles": {
+        "tr": "Pterozor",
+        "en": "Pterosaur",
+        "az": "Pterozavr",
+        "es": "Pterosaurio",
+        "ru": "Птерозавр"
+      },
+      "subject": "one pterosaur gliding with wide wings",
+      "tags": [
+        "uçan sürüngen"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-dinozor-006",
+      "file": "006-ankilozor.png",
+      "tier": 1,
+      "titles": {
+        "tr": "Ankilozor",
+        "en": "Ankylosaurus",
+        "az": "Ankilozavr",
+        "es": "Anquilosaurio",
+        "ru": "Анкилозавр"
+      },
+      "subject": "one armored ankylosaurus with a club tail",
+      "tags": [
+        "dinozor"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-dinozor-007",
+      "file": "007-yumurtadan-cikan-yavru.png",
+      "tier": 1,
+      "titles": {
+        "tr": "Yumurtadan Çıkan Yavru",
+        "en": "Hatchling",
+        "az": "Yumurtadan çıxan bala",
+        "es": "Cría saliendo del huevo",
+        "ru": "Вылупившийся детёныш"
+      },
+      "subject": "one baby dinosaur hatching from an egg",
+      "tags": [
+        "dinozor",
+        "yuva"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-dinozor-008",
+      "file": "008-tuylu-dinozor.png",
+      "tier": 1,
+      "titles": {
+        "tr": "Tüylü Dinozor",
+        "en": "Feathered Dinosaur",
+        "az": "Lələkli dinozavr",
+        "es": "Dinosaurio con plumas",
+        "ru": "Пернатый динозавр"
+      },
+      "subject": "one small colorful feathered dinosaur with a long tail",
+      "tags": [
+        "dinozor",
+        "tüylü"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-dinozor-009",
+      "file": "009-dinozor-ayak-izi.png",
+      "tier": 1,
+      "titles": {
+        "tr": "Dinozor Ayak İzi",
+        "en": "Dinosaur Footprint",
+        "az": "Dinozavr izi",
+        "es": "Huella de dinosaurio",
+        "ru": "След динозавра"
+      },
+      "subject": "one big three-toed footprint pressed in mud",
+      "tags": [
+        "iz"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-dinozor-010",
+      "file": "010-yunlu-mamut.png",
+      "tier": 1,
+      "titles": {
+        "tr": "Yünlü Mamut",
+        "en": "Woolly Mammoth",
+        "az": "Yunlu mamont",
+        "es": "Mamut lanudo",
+        "ru": "Шерстистый мамонт"
+      },
+      "subject": "one woolly mammoth with curved tusks",
+      "tags": [
+        "buzul çağı"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-dinozor-011",
+      "file": "011-parazorolofus.png",
+      "tier": 1,
+      "titles": {
+        "tr": "Parazorolofus",
+        "en": "Parasaurolophus",
+        "az": "Parazavrolof",
+        "es": "Parasaurolophus",
+        "ru": "Паразауролоф"
+      },
+      "subject": "one parasaurolophus with a long head crest",
+      "tags": [
+        "dinozor"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-dinozor-012",
+      "file": "012-kubbe-kafali-dinozor.png",
+      "tier": 1,
+      "titles": {
+        "tr": "Kubbe Kafalı Dinozor",
+        "en": "Dome-Headed Dinosaur",
+        "az": "Günbəzbaşlı dinozavr",
+        "es": "Dinosaurio de cabeza abovedada",
+        "ru": "Купологоловый динозавр"
+      },
+      "subject": "one pachycephalosaurus with a round domed head",
+      "tags": [
+        "dinozor"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-dinozor-013",
+      "file": "013-trilobit.png",
+      "tier": 1,
+      "titles": {
+        "tr": "Trilobit",
+        "en": "Trilobite",
+        "az": "Trilobit",
+        "es": "Trilobites",
+        "ru": "Трилобит"
+      },
+      "subject": "one trilobite on a sandy sea floor",
+      "tags": [
+        "ilk canlılar"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-dinozor-014",
+      "file": "014-tiranozor.png",
+      "tier": 2,
+      "titles": {
+        "tr": "Tiranozor",
+        "en": "Tyrannosaurus",
+        "az": "Tiranozavr",
+        "es": "Tiranosaurio",
+        "ru": "Тираннозавр"
+      },
+      "subject": "a tyrannosaurus walking calmly through ferns, mouth closed",
+      "tags": [
+        "dinozor"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-dinozor-015",
+      "file": "015-diplodokus.png",
+      "tier": 2,
+      "titles": {
+        "tr": "Diplodokus",
+        "en": "Diplodocus",
+        "az": "Diplodok",
+        "es": "Diplodocus",
+        "ru": "Диплодок"
+      },
+      "subject": "a diplodocus eating leaves from a tall conifer",
+      "tags": [
+        "dinozor"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-dinozor-016",
+      "file": "016-velosiraptor.png",
+      "tier": 2,
+      "titles": {
+        "tr": "Velosiraptor",
+        "en": "Velociraptor",
+        "az": "Velosiraptor",
+        "es": "Velociraptor",
+        "ru": "Велоцираптор"
+      },
+      "subject": "a small turkey-sized feathered velociraptor standing on a rock",
+      "tags": [
+        "dinozor",
+        "tüylü"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-dinozor-017",
+      "file": "017-pleziozor.png",
+      "tier": 2,
+      "titles": {
+        "tr": "Pleziozor",
+        "en": "Plesiosaur",
+        "az": "Pleziozavr",
+        "es": "Plesiosaurio",
+        "ru": "Плезиозавр"
+      },
+      "subject": "a plesiosaur swimming with four flippers",
+      "tags": [
+        "deniz sürüngeni"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-dinozor-018",
+      "file": "018-yuvadaki-yumurtalar.png",
+      "tier": 2,
+      "titles": {
+        "tr": "Yuvadaki Yumurtalar",
+        "en": "Nest of Eggs",
+        "az": "Yuvadakı yumurtalar",
+        "es": "Nido de huevos",
+        "ru": "Гнездо с яйцами"
+      },
+      "subject": "a mother maiasaura standing beside a nest of eggs",
+      "tags": [
+        "dinozor",
+        "yuva"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-dinozor-019",
+      "file": "019-kilic-disli-kedi.png",
+      "tier": 2,
+      "titles": {
+        "tr": "Kılıç Dişli Kedi",
+        "en": "Sabre-Toothed Cat",
+        "az": "Qılıncdişli pişik",
+        "es": "Felino dientes de sable",
+        "ru": "Саблезубая кошка"
+      },
+      "subject": "a smilodon resting on a rock, calm, mouth closed",
+      "tags": [
+        "buzul çağı"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-dinozor-020",
+      "file": "020-dev-yusufcuk.png",
+      "tier": 2,
+      "titles": {
+        "tr": "Dev Yusufçuk",
+        "en": "Giant Dragonfly",
+        "az": "Nəhəng iynəcə",
+        "es": "Libélula gigante",
+        "ru": "Гигантская стрекоза"
+      },
+      "subject": "a giant meganeura dragonfly over a swamp",
+      "tags": [
+        "ilk canlılar"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-dinozor-021",
+      "file": "021-spinozor.png",
+      "tier": 2,
+      "titles": {
+        "tr": "Spinozor",
+        "en": "Spinosaurus",
+        "az": "Spinozavr",
+        "es": "Espinosaurio",
+        "ru": "Спинозавр"
+      },
+      "subject": "a spinosaurus wading in a river with its back sail",
+      "tags": [
+        "dinozor"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-dinozor-022",
+      "file": "022-iguanodon.png",
+      "tier": 2,
+      "titles": {
+        "tr": "İguanodon",
+        "en": "Iguanodon",
+        "az": "İquanodon",
+        "es": "Iguanodonte",
+        "ru": "Игуанодон"
+      },
+      "subject": "an iguanodon with thumb spikes eating plants",
+      "tags": [
+        "dinozor"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-dinozor-023",
+      "file": "023-ilk-kus.png",
+      "tier": 2,
+      "titles": {
+        "tr": "İlk Kuş",
+        "en": "First Bird",
+        "az": "İlk quş",
+        "es": "Primera ave",
+        "ru": "Первая птица"
+      },
+      "subject": "an archaeopteryx perched on a branch",
+      "tags": [
+        "tüylü"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-dinozor-024",
+      "file": "024-arkelon.png",
+      "tier": 2,
+      "titles": {
+        "tr": "Arkelon",
+        "en": "Archelon",
+        "az": "Arxelon",
+        "es": "Archelon",
+        "ru": "Архелон"
+      },
+      "subject": "an archelon, a giant ancient sea turtle, swimming",
+      "tags": [
+        "deniz sürüngeni"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-dinozor-025",
+      "file": "025-mamut-yavrusu.png",
+      "tier": 2,
+      "titles": {
+        "tr": "Mamut Yavrusu",
+        "en": "Baby Mammoth",
+        "az": "Mamont balası",
+        "es": "Cría de mamut",
+        "ru": "Мамонтёнок"
+      },
+      "subject": "a baby mammoth standing in light snow",
+      "tags": [
+        "buzul çağı"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-dinozor-026",
+      "file": "026-egrelti-ormani.png",
+      "tier": 2,
+      "titles": {
+        "tr": "Eğrelti Ormanı",
+        "en": "Fern Forest",
+        "az": "Qıjı meşəsi",
+        "es": "Bosque de helechos",
+        "ru": "Папоротниковый лес"
+      },
+      "subject": "giant ferns with a small dinosaur peeking out",
+      "tags": [
+        "bitki",
+        "dinozor"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-dinozor-027",
+      "file": "027-triseratops-surusu.png",
+      "tier": 3,
+      "titles": {
+        "tr": "Triseratops Sürüsü",
+        "en": "Triceratops Herd",
+        "az": "Triseratops sürüsü",
+        "es": "Manada de tricerátops",
+        "ru": "Стадо трицератопсов"
+      },
+      "subject": "three triceratops grazing on a plain",
+      "tags": [
+        "dinozor"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-dinozor-028",
+      "file": "028-nehir-kiyisinda-sauropodlar.png",
+      "tier": 3,
+      "titles": {
+        "tr": "Nehir Kıyısında Sauropodlar",
+        "en": "Sauropods by the River",
+        "az": "Çay sahilində zavropodlar",
+        "es": "Saurópodos junto al río",
+        "ru": "Завроподы у реки"
+      },
+      "subject": "two sauropods drinking at a river bend",
+      "tags": [
+        "dinozor"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-dinozor-029",
+      "file": "029-pterozor-kolonisi.png",
+      "tier": 3,
+      "titles": {
+        "tr": "Pterozor Kolonisi",
+        "en": "Pterosaur Colony",
+        "az": "Pterozavr koloniyası",
+        "es": "Colonia de pterosaurios",
+        "ru": "Колония птерозавров"
+      },
+      "subject": "pterosaurs nesting on sea cliffs",
+      "tags": [
+        "uçan sürüngen",
+        "yuva"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-dinozor-030",
+      "file": "030-yuva-alani.png",
+      "tier": 3,
+      "titles": {
+        "tr": "Yuva Alanı",
+        "en": "Nesting Ground",
+        "az": "Yuva sahəsi",
+        "es": "Zona de anidación",
+        "ru": "Гнездовье"
+      },
+      "subject": "several maiasaura nests with hatchlings and parents",
+      "tags": [
+        "dinozor",
+        "yuva"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-dinozor-031",
+      "file": "031-yavru-tiranozor.png",
+      "tier": 3,
+      "titles": {
+        "tr": "Yavru Tiranozor",
+        "en": "Young Tyrannosaurus",
+        "az": "Tiranozavr balası",
+        "es": "Tiranosaurio joven",
+        "ru": "Юный тираннозавр"
+      },
+      "subject": "a fluffy young tyrannosaurus exploring ferns",
+      "tags": [
+        "dinozor",
+        "tüylü"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-dinozor-032",
+      "file": "032-mamut-ailesi.png",
+      "tier": 3,
+      "titles": {
+        "tr": "Mamut Ailesi",
+        "en": "Mammoth Family",
+        "az": "Mamont ailəsi",
+        "es": "Familia de mamuts",
+        "ru": "Семья мамонтов"
+      },
+      "subject": "an adult mammoth and two calves walking in snow",
+      "tags": [
+        "buzul çağı"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-dinozor-033",
+      "file": "033-buzul-cagi-bozkiri.png",
+      "tier": 3,
+      "titles": {
+        "tr": "Buzul Çağı Bozkırı",
+        "en": "Ice Age Steppe",
+        "az": "Buzlaq dövrü çölü",
+        "es": "Estepa de la edad de hielo",
+        "ru": "Степь ледникового периода"
+      },
+      "subject": "woolly rhinos, mammoths and wild horses on a cold grassland",
+      "tags": [
+        "buzul çağı"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-dinozor-034",
+      "file": "034-magara-ayisi.png",
+      "tier": 3,
+      "titles": {
+        "tr": "Mağara Ayısı",
+        "en": "Cave Bear",
+        "az": "Mağara ayısı",
+        "es": "Oso cavernario",
+        "ru": "Пещерный медведь"
+      },
+      "subject": "a cave bear resting at a cave mouth",
+      "tags": [
+        "buzul çağı"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-dinozor-035",
+      "file": "035-bataklik-ormani.png",
+      "tier": 3,
+      "titles": {
+        "tr": "Bataklık Ormanı",
+        "en": "Swamp Forest",
+        "az": "Bataqlıq meşəsi",
+        "es": "Bosque pantanoso",
+        "ru": "Болотный лес"
+      },
+      "subject": "giant horsetail trees and a large early amphibian in a swamp",
+      "tags": [
+        "ilk canlılar",
+        "bitki"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-dinozor-036",
+      "file": "036-dev-yer-tembeli.png",
+      "tier": 3,
+      "titles": {
+        "tr": "Dev Yer Tembeli",
+        "en": "Giant Ground Sloth",
+        "az": "Nəhəng yer tənbəli",
+        "es": "Perezoso terrestre gigante",
+        "ru": "Гигантский ленивец"
+      },
+      "subject": "a megatherium standing to reach leaves, realistic, not cartoonish",
+      "tags": [
+        "buzul çağı"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-dinozor-037",
+      "file": "037-ankilozor-ve-yavrusu.png",
+      "tier": 3,
+      "titles": {
+        "tr": "Ankilozor ve Yavrusu",
+        "en": "Ankylosaurus and Calf",
+        "az": "Ankilozavr və balası",
+        "es": "Anquilosaurio y su cría",
+        "ru": "Анкилозавр с детёнышем"
+      },
+      "subject": "an ankylosaurus and its young among low plants",
+      "tags": [
+        "dinozor"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-dinozor-038",
+      "file": "038-sicrayan-iktiyozorlar.png",
+      "tier": 3,
+      "titles": {
+        "tr": "Sıçrayan İktiyozorlar",
+        "en": "Leaping Ichthyosaurs",
+        "az": "Sıçrayan ixtiozavrlar",
+        "es": "Ictiosaurios saltando",
+        "ru": "Прыгающие ихтиозавры"
+      },
+      "subject": "dolphin-like ichthyosaurs leaping from a blue sea",
+      "tags": [
+        "deniz sürüngeni"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-dinozor-039",
+      "file": "039-camurdaki-izler.png",
+      "tier": 3,
+      "titles": {
+        "tr": "Çamurdaki İzler",
+        "en": "Tracks in the Mud",
+        "az": "Palçıqdakı izlər",
+        "es": "Huellas en el barro",
+        "ru": "Следы в грязи"
+      },
+      "subject": "trackways of several dinosaurs crossing a mudflat at sunset",
+      "tags": [
+        "iz"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-dinozor-040",
+      "file": "040-kretase-ormani.png",
+      "tier": 4,
+      "titles": {
+        "tr": "Kretase Ormanı",
+        "en": "Cretaceous Forest",
+        "az": "Təbaşir meşəsi",
+        "es": "Bosque del Cretácico",
+        "ru": "Меловой лес"
+      },
+      "subject": "dinosaurs among early flowering trees and ferns",
+      "tags": [
+        "dinozor",
+        "bitki"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-dinozor-041",
+      "file": "041-jura-ovasi.png",
+      "tier": 4,
+      "titles": {
+        "tr": "Jura Ovası",
+        "en": "Jurassic Plain",
+        "az": "Yura düzənliyi",
+        "es": "Llanura jurásica",
+        "ru": "Юрская равнина"
+      },
+      "subject": "stegosaurs and sauropods under tall conifers",
+      "tags": [
+        "dinozor"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-dinozor-042",
+      "file": "042-su-basinda.png",
+      "tier": 4,
+      "titles": {
+        "tr": "Su Başında",
+        "en": "At the Watering Hole",
+        "az": "Su başında",
+        "es": "En el abrevadero",
+        "ru": "У водопоя"
+      },
+      "subject": "several kinds of dinosaurs drinking peacefully at a pond",
+      "tags": [
+        "dinozor"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-dinozor-043",
+      "file": "043-tuylu-arkadaslar.png",
+      "tier": 4,
+      "titles": {
+        "tr": "Tüylü Arkadaşlar",
+        "en": "Feathered Friends",
+        "az": "Lələkli dostlar",
+        "es": "Amigos emplumados",
+        "ru": "Пернатые друзья"
+      },
+      "subject": "several small feathered dinosaurs of different colors on branches",
+      "tags": [
+        "tüylü"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-dinozor-044",
+      "file": "044-dinozor-gocu.png",
+      "tier": 4,
+      "titles": {
+        "tr": "Dinozor Göçü",
+        "en": "Dinosaur Migration",
+        "az": "Dinozavr köçü",
+        "es": "Migración de dinosaurios",
+        "ru": "Миграция динозавров"
+      },
+      "subject": "a long line of hadrosaurs crossing a plain",
+      "tags": [
+        "dinozor"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-dinozor-045",
+      "file": "045-magara-ressamlari.png",
+      "tier": 4,
+      "titles": {
+        "tr": "Mağara Ressamları",
+        "en": "Cave Painters",
+        "az": "Mağara rəssamları",
+        "es": "Pintores de cavernas",
+        "ru": "Пещерные художники"
+      },
+      "subject": "early humans seen from behind painting animals on a cave wall by torchlight",
+      "tags": [
+        "buzul çağı",
+        "insan"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-dinozor-046",
+      "file": "046-triyas-colu.png",
+      "tier": 4,
+      "titles": {
+        "tr": "Triyas Çölü",
+        "en": "Triassic Desert",
+        "az": "Trias səhrası",
+        "es": "Desierto triásico",
+        "ru": "Триасовая пустыня"
+      },
+      "subject": "small early dinosaurs and plants in a red desert",
+      "tags": [
+        "dinozor"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-dinozor-047",
+      "file": "047-kambriyen-denizi.png",
+      "tier": 4,
+      "titles": {
+        "tr": "Kambriyen Denizi",
+        "en": "Cambrian Sea",
+        "az": "Kembri dənizi",
+        "es": "Mar cámbrico",
+        "ru": "Кембрийское море"
+      },
+      "subject": "strange early sea creatures with trilobites on the sea floor, not frightening",
+      "tags": [
+        "ilk canlılar"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-dinozor-048",
+      "file": "048-kutup-dinozorlari.png",
+      "tier": 4,
+      "titles": {
+        "tr": "Kutup Dinozorları",
+        "en": "Polar Dinosaurs",
+        "az": "Qütb dinozavrları",
+        "es": "Dinosaurios polares",
+        "ru": "Полярные динозавры"
+      },
+      "subject": "small feathered dinosaurs in a snowy forest",
+      "tags": [
+        "dinozor",
+        "tüylü"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-dinozor-049",
+      "file": "049-sisli-sabah.png",
+      "tier": 4,
+      "titles": {
+        "tr": "Sisli Sabah",
+        "en": "Misty Morning",
+        "az": "Dumanlı səhər",
+        "es": "Mañana con niebla",
+        "ru": "Туманное утро"
+      },
+      "subject": "long sauropod necks rising from morning mist over a lake",
+      "tags": [
+        "dinozor"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-dinozor-050",
+      "file": "050-buzulun-kenarinda.png",
+      "tier": 4,
+      "titles": {
+        "tr": "Buzulun Kenarında",
+        "en": "At the Glacier's Edge",
+        "az": "Buzlağın kənarında",
+        "es": "Al borde del glaciar",
+        "ru": "У края ледника"
+      },
+      "subject": "mammoths walking along a glacier beside a river",
+      "tags": [
+        "buzul çağı"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-dinozor-051",
+      "file": "051-kumullarda-protoseratops.png",
+      "tier": 4,
+      "titles": {
+        "tr": "Kumullarda Protoseratops",
+        "en": "Protoceratops in the Dunes",
+        "az": "Qumluqlarda protoseratops",
+        "es": "Protoceratops en las dunas",
+        "ru": "Протоцератопсы в дюнах"
+      },
+      "subject": "protoceratops among desert dunes and nests",
+      "tags": [
+        "dinozor",
+        "yuva"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-dinozor-052",
+      "file": "052-kretase-gecesi.png",
+      "tier": 4,
+      "titles": {
+        "tr": "Kretase Gecesi",
+        "en": "Cretaceous Night",
+        "az": "Təbaşir gecəsi",
+        "es": "Noche del Cretácico",
+        "ru": "Меловая ночь"
+      },
+      "subject": "a starry night with sleeping dinosaurs and fireflies",
+      "tags": [
+        "dinozor"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-dinozor-053",
+      "file": "053-kretase-nehri.png",
+      "tier": 5,
+      "titles": {
+        "tr": "Kretase Nehri",
+        "en": "Cretaceous River",
+        "az": "Təbaşir çayı",
+        "es": "Río del Cretácico",
+        "ru": "Меловая река"
+      },
+      "subject": "a winding river with dinosaurs on both banks and pterosaurs above",
+      "tags": [
+        "dinozor",
+        "uçan sürüngen"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-dinozor-054",
+      "file": "054-yanardagli-vadi.png",
+      "tier": 5,
+      "titles": {
+        "tr": "Yanardağlı Vadi",
+        "en": "Volcanic Valley",
+        "az": "Vulkanlı vadi",
+        "es": "Valle volcánico",
+        "ru": "Вулканическая долина"
+      },
+      "subject": "dinosaurs grazing far from a gently smoking volcano",
+      "tags": [
+        "dinozor"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-dinozor-055",
+      "file": "055-sauropod-surusu.png",
+      "tier": 5,
+      "titles": {
+        "tr": "Sauropod Sürüsü",
+        "en": "Sauropod Herd",
+        "az": "Zavropod sürüsü",
+        "es": "Manada de saurópodos",
+        "ru": "Стадо завроподов"
+      },
+      "subject": "a herd of sauropods walking through a valley",
+      "tags": [
+        "dinozor"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-dinozor-056",
+      "file": "056-kayaliktaki-yuvalar.png",
+      "tier": 5,
+      "titles": {
+        "tr": "Kayalıktaki Yuvalar",
+        "en": "Cliffside Nests",
+        "az": "Qayalıqdakı yuvalar",
+        "es": "Nidos en el acantilado",
+        "ru": "Гнёзда на скалах"
+      },
+      "subject": "pterosaurs and their chicks on cliff ledges above the sea",
+      "tags": [
+        "uçan sürüngen",
+        "yuva"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-dinozor-057",
+      "file": "057-ilk-memeliler.png",
+      "tier": 5,
+      "titles": {
+        "tr": "İlk Memeliler",
+        "en": "Early Mammals",
+        "az": "İlk məməlilər",
+        "es": "Primeros mamíferos",
+        "ru": "Первые млекопитающие"
+      },
+      "subject": "tiny early mammals at night near a dinosaur's feet",
+      "tags": [
+        "ilk canlılar"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-dinozor-058",
+      "file": "058-jura-denizi.png",
+      "tier": 5,
+      "titles": {
+        "tr": "Jura Denizi",
+        "en": "Jurassic Sea",
+        "az": "Yura dənizi",
+        "es": "Mar jurásico",
+        "ru": "Юрское море"
+      },
+      "subject": "ichthyosaurs, plesiosaurs and ammonites in a blue sea",
+      "tags": [
+        "deniz sürüngeni"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-dinozor-059",
+      "file": "059-mamut-bozkiri.png",
+      "tier": 5,
+      "titles": {
+        "tr": "Mamut Bozkırı",
+        "en": "Mammoth Steppe",
+        "az": "Mamont çölü",
+        "es": "Estepa de mamuts",
+        "ru": "Мамонтовая степь"
+      },
+      "subject": "a wide steppe with herds of mammoths, bison and horses",
+      "tags": [
+        "buzul çağı"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-dinozor-060",
+      "file": "060-buzul-cagi-golu.png",
+      "tier": 5,
+      "titles": {
+        "tr": "Buzul Çağı Gölü",
+        "en": "Ice Age Lake",
+        "az": "Buzlaq dövrü gölü",
+        "es": "Lago de la edad de hielo",
+        "ru": "Озеро ледникового периода"
+      },
+      "subject": "animals of the ice age drinking at a frozen-edged lake",
+      "tags": [
+        "buzul çağı"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-dinozor-061",
+      "file": "061-dinozor-ailesi.png",
+      "tier": 5,
+      "titles": {
+        "tr": "Dinozor Ailesi",
+        "en": "Dinosaur Family",
+        "az": "Dinozavr ailəsi",
+        "es": "Familia de dinosaurios",
+        "ru": "Семья динозавров"
+      },
+      "subject": "a hadrosaur family with young walking together",
+      "tags": [
+        "dinozor"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-dinozor-062",
+      "file": "062-yagmurdan-sonra.png",
+      "tier": 5,
+      "titles": {
+        "tr": "Yağmurdan Sonra",
+        "en": "After the Rain",
+        "az": "Yağışdan sonra",
+        "es": "Después de la lluvia",
+        "ru": "После дождя"
+      },
+      "subject": "dinosaurs in a fresh green valley with a rainbow",
+      "tags": [
+        "dinozor"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-dinozor-063",
+      "file": "063-gun-batiminda-gol.png",
+      "tier": 5,
+      "titles": {
+        "tr": "Gün Batımında Göl",
+        "en": "Lake at Sunset",
+        "az": "Gün batımında göl",
+        "es": "Lago al atardecer",
+        "ru": "Озеро на закате"
+      },
+      "subject": "dinosaur silhouettes at a lake under an orange sunset",
+      "tags": [
+        "dinozor"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-dinozor-064",
+      "file": "064-patagonya-devleri.png",
+      "tier": 5,
+      "titles": {
+        "tr": "Patagonya Devleri",
+        "en": "Giants of Patagonia",
+        "az": "Pataqoniya nəhəngləri",
+        "es": "Gigantes de la Patagonia",
+        "ru": "Гиганты Патагонии"
+      },
+      "subject": "a giant titanosaur beside much smaller animals",
+      "tags": [
+        "dinozor"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-dinozor-065",
+      "file": "065-gobi-gecesi.png",
+      "tier": 5,
+      "titles": {
+        "tr": "Gobi Gecesi",
+        "en": "Night in the Gobi",
+        "az": "Qobi gecəsi",
+        "es": "Noche en el Gobi",
+        "ru": "Ночь в Гоби"
+      },
+      "subject": "feathered dinosaurs sitting on nests under stars",
+      "tags": [
+        "tüylü",
+        "yuva"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-dinozor-066",
+      "file": "066-yagmur-ormaninda-dinozorlar.png",
+      "tier": 6,
+      "titles": {
+        "tr": "Yağmur Ormanında Dinozorlar",
+        "en": "Dinosaurs in the Rainforest",
+        "az": "Yağış meşəsində dinozavrlar",
+        "es": "Dinosaurios en la selva",
+        "ru": "Динозавры в тропическом лесу"
+      },
+      "subject": "a dense prehistoric forest with dinosaurs at every level",
+      "tags": [
+        "dinozor",
+        "bitki"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-dinozor-067",
+      "file": "067-kretase-deltasi.png",
+      "tier": 6,
+      "titles": {
+        "tr": "Kretase Deltası",
+        "en": "Cretaceous Delta",
+        "az": "Təbaşir deltası",
+        "es": "Delta del Cretácico",
+        "ru": "Меловая дельта"
+      },
+      "subject": "a wide delta with channels, sandbars, dinosaurs and pterosaurs",
+      "tags": [
+        "dinozor"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-dinozor-068",
+      "file": "068-buyuk-goc.png",
+      "tier": 6,
+      "titles": {
+        "tr": "Büyük Göç",
+        "en": "The Great Migration",
+        "az": "Böyük köç",
+        "es": "La gran migración",
+        "ru": "Великая миграция"
+      },
+      "subject": "huge herds of horned dinosaurs crossing a river plain",
+      "tags": [
+        "dinozor"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-dinozor-069",
+      "file": "069-buzul-cagi-vadisi.png",
+      "tier": 6,
+      "titles": {
+        "tr": "Buzul Çağı Vadisi",
+        "en": "Ice Age Valley",
+        "az": "Buzlaq dövrü vadisi",
+        "es": "Valle de la edad de hielo",
+        "ru": "Долина ледникового периода"
+      },
+      "subject": "a valley with glaciers, mammoths, deer and woolly rhinos",
+      "tags": [
+        "buzul çağı"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-dinozor-070",
+      "file": "070-kiyi-lagunu.png",
+      "tier": 6,
+      "titles": {
+        "tr": "Kıyı Lagünü",
+        "en": "Coastal Lagoon",
+        "az": "Sahil laqunu",
+        "es": "Laguna costera",
+        "ru": "Прибрежная лагуна"
+      },
+      "subject": "pterosaurs fishing and small dinosaurs on a sandy shore",
+      "tags": [
+        "uçan sürüngen"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-dinozor-071",
+      "file": "071-firtina-oncesi.png",
+      "tier": 6,
+      "titles": {
+        "tr": "Fırtına Öncesi",
+        "en": "Before the Storm",
+        "az": "Fırtınadan əvvəl",
+        "es": "Antes de la tormenta",
+        "ru": "Перед грозой"
+      },
+      "subject": "dark clouds gathering over grazing dinosaurs, calm",
+      "tags": [
+        "dinozor"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-dinozor-072",
+      "file": "072-ilk-cicekler.png",
+      "tier": 6,
+      "titles": {
+        "tr": "İlk Çiçekler",
+        "en": "The First Flowers",
+        "az": "İlk çiçəklər",
+        "es": "Las primeras flores",
+        "ru": "Первые цветы"
+      },
+      "subject": "early flowering plants with small dinosaurs and insects",
+      "tags": [
+        "bitki"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-dinozor-073",
+      "file": "073-buzul-cagi-kampi.png",
+      "tier": 6,
+      "titles": {
+        "tr": "Buzul Çağı Kampı",
+        "en": "Ice Age Camp",
+        "az": "Buzlaq dövrü düşərgəsi",
+        "es": "Campamento de la edad de hielo",
+        "ru": "Стоянка ледникового периода"
+      },
+      "subject": "early humans in furs by hide tents, mammoths far away",
+      "tags": [
+        "buzul çağı",
+        "insan"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-dinozor-074",
+      "file": "074-devin-golgesinde.png",
+      "tier": 6,
+      "titles": {
+        "tr": "Devin Gölgesinde",
+        "en": "In the Shadow of a Giant",
+        "az": "Nəhəngin kölgəsində",
+        "es": "A la sombra de un gigante",
+        "ru": "В тени гиганта"
+      },
+      "subject": "a huge sauropod leg and body above smaller animals in shade",
+      "tags": [
+        "dinozor"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-dinozor-075",
+      "file": "075-pterozor-gokyuzu.png",
+      "tier": 6,
+      "titles": {
+        "tr": "Pterozor Gökyüzü",
+        "en": "Sky of Pterosaurs",
+        "az": "Pterozavr səması",
+        "es": "Cielo de pterosaurios",
+        "ru": "Небо птерозавров"
+      },
+      "subject": "many pterosaurs of different sizes flying over a coast",
+      "tags": [
+        "uçan sürüngen"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-dinozor-076",
+      "file": "076-devoniyen-denizi.png",
+      "tier": 6,
+      "titles": {
+        "tr": "Devoniyen Denizi",
+        "en": "Devonian Sea",
+        "az": "Devon dənizi",
+        "es": "Mar devónico",
+        "ru": "Девонское море"
+      },
+      "subject": "armored fish and early sharks among sea lilies, calm",
+      "tags": [
+        "ilk canlılar"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-dinozor-077",
+      "file": "077-ilk-ormanlar.png",
+      "tier": 6,
+      "titles": {
+        "tr": "İlk Ormanlar",
+        "en": "The First Forests",
+        "az": "İlk meşələr",
+        "es": "Los primeros bosques",
+        "ru": "Первые леса"
+      },
+      "subject": "tall early trees, ferns and the first land animals",
+      "tags": [
+        "ilk canlılar",
+        "bitki"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-dinozor-078",
+      "file": "078-ay-isiginda-dinozorlar.png",
+      "tier": 6,
+      "titles": {
+        "tr": "Ay Işığında Dinozorlar",
+        "en": "Dinosaurs by Moonlight",
+        "az": "Ay işığında dinozavrlar",
+        "es": "Dinosaurios a la luz de la luna",
+        "ru": "Динозавры при луне"
+      },
+      "subject": "sauropods and small dinosaurs in silver moonlight",
+      "tags": [
+        "dinozor"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-dinozor-079",
+      "file": "079-tarih-oncesi-panorama.png",
+      "tier": 7,
+      "titles": {
+        "tr": "Tarih Öncesi Panorama",
+        "en": "Prehistoric Panorama",
+        "az": "Tarixdən əvvəlki panorama",
+        "es": "Panorama prehistórico",
+        "ru": "Доисторическая панорама"
+      },
+      "subject": "a wide landscape full of dinosaurs, pterosaurs and plants",
+      "tags": [
+        "dinozor"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-dinozor-080",
+      "file": "080-kretase-dunyasi.png",
+      "tier": 7,
+      "titles": {
+        "tr": "Kretase Dünyası",
+        "en": "The Cretaceous World",
+        "az": "Təbaşir dünyası",
+        "es": "El mundo del Cretácico",
+        "ru": "Мир мелового периода"
+      },
+      "subject": "a rich Cretaceous landscape from sea to mountains",
+      "tags": [
+        "dinozor"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-dinozor-081",
+      "file": "081-jura-doneminde-bir-gun.png",
+      "tier": 7,
+      "titles": {
+        "tr": "Jura Döneminde Bir Gün",
+        "en": "A Day in the Jurassic",
+        "az": "Yura dövründə bir gün",
+        "es": "Un día en el Jurásico",
+        "ru": "День в юрском периоде"
+      },
+      "subject": "a busy Jurassic valley with many kinds of dinosaurs",
+      "tags": [
+        "dinozor"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-dinozor-082",
+      "file": "082-triyas-doneminde-bir-gun.png",
+      "tier": 7,
+      "titles": {
+        "tr": "Triyas Döneminde Bir Gün",
+        "en": "A Day in the Triassic",
+        "az": "Trias dövründə bir gün",
+        "es": "Un día en el Triásico",
+        "ru": "День в триасовом периоде"
+      },
+      "subject": "early dinosaurs, reptiles and cycads in a dry landscape",
+      "tags": [
+        "dinozor"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-dinozor-083",
+      "file": "083-buzul-cagi-panoramasi.png",
+      "tier": 7,
+      "titles": {
+        "tr": "Buzul Çağı Panoraması",
+        "en": "Ice Age Panorama",
+        "az": "Buzlaq dövrü panoraması",
+        "es": "Panorama de la edad de hielo",
+        "ru": "Панорама ледникового периода"
+      },
+      "subject": "a vast snowy landscape with mammoths, bison, cave bears and early humans far away",
+      "tags": [
+        "buzul çağı"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-dinozor-084",
+      "file": "084-eski-okyanuslar.png",
+      "tier": 7,
+      "titles": {
+        "tr": "Eski Okyanuslar",
+        "en": "Ancient Oceans",
+        "az": "Qədim okeanlar",
+        "es": "Océanos antiguos",
+        "ru": "Древние океаны"
+      },
+      "subject": "marine reptiles, ammonites and fish from surface to sea floor",
+      "tags": [
+        "deniz sürüngeni"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-dinozor-085",
+      "file": "085-yasamin-zaman-yolu.png",
+      "tier": 7,
+      "titles": {
+        "tr": "Yaşamın Zaman Yolu",
+        "en": "The Path of Life",
+        "az": "Həyatın zaman yolu",
+        "es": "El camino de la vida",
+        "ru": "Путь жизни"
+      },
+      "subject": "a spiral path from early sea life to dinosaurs to mammoths, no text",
+      "tags": [
+        "ilk canlılar"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-dinozor-086",
+      "file": "086-buyuk-nehir-vadisi.png",
+      "tier": 7,
+      "titles": {
+        "tr": "Büyük Nehir Vadisi",
+        "en": "Great River Valley",
+        "az": "Böyük çay vadisi",
+        "es": "Gran valle fluvial",
+        "ru": "Великая речная долина"
+      },
+      "subject": "a huge valley with a river, forests, herds and flying reptiles",
+      "tags": [
+        "dinozor"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-dinozor-087",
+      "file": "087-yanardaglar-diyari.png",
+      "tier": 7,
+      "titles": {
+        "tr": "Yanardağlar Diyarı",
+        "en": "Land of Volcanoes",
+        "az": "Vulkanlar diyarı",
+        "es": "Tierra de volcanes",
+        "ru": "Земля вулканов"
+      },
+      "subject": "distant smoking volcanoes over a green plain full of dinosaurs",
+      "tags": [
+        "dinozor"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-dinozor-088",
+      "file": "088-yuvalar-vadisi.png",
+      "tier": 7,
+      "titles": {
+        "tr": "Yuvalar Vadisi",
+        "en": "Valley of Nests",
+        "az": "Yuvalar vadisi",
+        "es": "Valle de los nidos",
+        "ru": "Долина гнёзд"
+      },
+      "subject": "a valley floor covered with dinosaur nests, parents and hatchlings",
+      "tags": [
+        "yuva"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-dinozor-089",
+      "file": "089-gokyuzu-kara-ve-deniz.png",
+      "tier": 7,
+      "titles": {
+        "tr": "Gökyüzü, Kara ve Deniz",
+        "en": "Sky, Land and Sea",
+        "az": "Səma, quru və dəniz",
+        "es": "Cielo, tierra y mar",
+        "ru": "Небо, суша и море"
+      },
+      "subject": "pterosaurs, dinosaurs and marine reptiles in one coastal scene",
+      "tags": [
+        "dinozor"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-dinozor-090",
+      "file": "090-kutup-ormaninda-gece.png",
+      "tier": 7,
+      "titles": {
+        "tr": "Kutup Ormanında Gece",
+        "en": "Night in the Polar Forest",
+        "az": "Qütb meşəsində gecə",
+        "es": "Noche en el bosque polar",
+        "ru": "Ночь в полярном лесу"
+      },
+      "subject": "polar dinosaurs under an aurora in a snowy forest",
+      "tags": [
+        "dinozor"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-dinozor-091",
+      "file": "091-dinozorlar-dunyasi.png",
+      "tier": 7,
+      "titles": {
+        "tr": "Dinozorlar Dünyası",
+        "en": "World of Dinosaurs",
+        "az": "Dinozavrlar dünyası",
+        "es": "Mundo de los dinosaurios",
+        "ru": "Мир динозавров"
+      },
+      "subject": "a grand finale scene with dinosaurs of every kind in one landscape",
+      "tags": [
+        "dinozor"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    }
+  ]
+}

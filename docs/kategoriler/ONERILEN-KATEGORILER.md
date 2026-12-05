@@ -1,6 +1,6 @@
 # Önerilen 10 kategori: plan tablosu (Faz 4C, Aralık 2026)
 
-Bu tablo karar içindir, üretim değildir. Hiçbirine henüz kaynak klasörü açılmadı. Onaylanan kategori, Su
+Bu tablo karar içindir. 1, 2 ve 7'nin planı hazır; diğerlerine kaynak klasörü açılmadı. Onaylanan kategori, Su
 Altı ve Faz 4 kategorileriyle aynı yoldan geçer: `tools/new_category.py` → `content.json` (91 öğe, 5
 dilde başlık) → istemler → görseller en sonda.
 
@@ -26,8 +26,11 @@ Ortak varsayımlar:
 | 9 | Kuşlar ve Böcekler | Türkiye kuşları, göçmen kuşlar, kelebekler, arılar, böcek dünyası yakından | Hayvanlar'ın alt koleksiyonu: Hayvanlar'daki kuş ve böcek başlıkları tekrar edilmez; Bilim Dünyası'ndaki yaşam döngüleri orada | Düşük: tür doğruluğu | Önerilir: tür adı | ~10 MB |
 | 10 | Gökyüzü ve Hava Olayları | Bulutlar, gökkuşağı, kutup ışıkları, sis, kar, fırtına, gün doğumu ve batımı | Bilim Dünyası'nda Bulut Çeşitleri, Yıldırım ve Atmosferin Katmanları var; bu kategori onaylanırsa bu üç öğe henüz yayımlanmadığı için yer değiştirebilir. Uzay'daki gökyüzü cisimleri orada | Düşük | İsteğe bağlı | ~9 MB |
 
-## Öneri
+## Öneri ve karar
 
-Önce 1 (Dinozorlar), 2 (Türk Mutfağı) ve 7 (Mandala): çocuklar için çekici, telif riski düşük, mevcut
-kategorilerle az çakışıyor. 6 (Sevimli Dostlar) ve 8 (Bayraklar ve Haritalar) en riskli olanlar; bunlar
-ayrı bir kontrol adımı olmadan başlamamalı.
+Önerim 1 (Dinozorlar), 2 (Türk Mutfağı) ve 7 (Mandala) idi: çocuklar için çekici, telif riski düşük,
+mevcut kategorilerle az çakışıyor. Kullanıcı bunları onayladı (5 Aralık 2026); üçünün planı hazır:
+[DINOZORLAR.md](DINOZORLAR.md), [TURK-MUTFAGI.md](TURK-MUTFAGI.md), [MANDALA.md](MANDALA.md).
+
+6 (Sevimli Dostlar) ve 8 (Bayraklar ve Haritalar) en riskli olanlar; bunlar ayrı bir kontrol adımı
+olmadan başlamamalı. Kalan 3, 4, 5, 9 ve 10 karar bekliyor.
