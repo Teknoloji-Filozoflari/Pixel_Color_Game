@@ -1,0 +1,100 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" shape-rendering="crispEdges" viewBox="0 0 800 600" width="800" height="600">
+  <!-- Kambur Balina · kademe 4 (221x166 hücre, 26–30 renk). 1 hücre ≈ 3,6 birim; en ince ayrıntı ≈ 8 birim.
+       Ana konu + 3–5 yan öğe (balık sürüsü, kayalar ve mercanlar, yosun, sarı balıklar), iki arka plan katmanı. -->
+  <defs>
+    <path id="whale" d="M700,300 C692,272 652,252 600,246 C520,238 420,236 330,250 C250,262 180,285 120,305 L84,313 L86,327 C150,335 240,352 330,362 C430,371 540,367 620,346 C670,333 700,318 700,300 Z"/>
+    <clipPath id="wclip"><use xlink:href="#whale"/></clipPath>
+    <g id="fish">
+      <path d="M0,0 C8,-9 26,-9 34,0 C26,9 8,9 0,0 Z M2,0 L-10,-8 L-10,8 Z" fill="#c4d6e2"/>
+      <path d="M2,-2 C10,-9 26,-9 34,-1 C24,-4 12,-4 2,-2 Z" fill="#6d8aa6"/>
+    </g>
+    <g id="yfish">
+      <path d="M0,0 C10,-12 34,-12 44,0 C34,12 10,12 0,0 Z M2,0 L-14,-11 L-14,11 Z" fill="#f2c230"/>
+      <circle cx="34" cy="-2" r="3.5" fill="#141821"/>
+    </g>
+  </defs>
+  <!-- su: yukarıdan aşağı düz bantlar -->
+  <rect width="800" height="600" fill="#2f78a8"/>
+  <rect width="800" height="470" fill="#3f93c2"/>
+  <rect width="800" height="340" fill="#5aaed6"/>
+  <rect width="800" height="210" fill="#7cc6e4"/>
+  <rect width="800" height="95" fill="#a3dcf0"/>
+  <path d="M0,0 L800,0 L800,26 C760,34 720,22 680,30 C640,38 600,24 560,32 C520,40 480,26 440,32 C400,38 360,24 320,32 C280,40 240,26 200,32 C160,38 120,24 80,32 C40,40 20,28 0,32 Z" fill="#d4f1fa"/>
+  <!-- ışık bantları -->
+  <g fill="#b8e5f4">
+    <path d="M90,30 L170,30 L70,300 L20,300 Z"/>
+    <path d="M430,30 L480,30 L400,260 L370,260 Z"/>
+    <path d="M640,30 L730,30 L650,300 L590,300 Z"/>
+  </g>
+  <!-- uzak resif silueti: iki katman -->
+  <path d="M0,470 C40,430 80,440 110,410 C140,380 170,420 210,405 C250,390 270,430 320,425 C370,420 400,395 450,410 C500,425 530,400 570,395 C620,388 650,420 700,410 C740,402 770,420 800,415 L800,520 L0,520 Z" fill="#4a86a8"/>
+  <path d="M0,500 C50,470 100,485 150,465 C200,445 230,480 290,470 C350,460 380,485 440,478 C500,470 540,450 600,462 C660,474 700,455 800,465 L800,530 L0,530 Z" fill="#3c7397"/>
+  <!-- kum -->
+  <path d="M0,525 C120,505 260,515 400,512 C540,509 680,498 800,505 L800,600 L0,600 Z" fill="#e6cf98"/>
+  <path d="M0,570 C160,556 360,566 560,558 C660,554 740,550 800,552 L800,600 L0,600 Z" fill="#c9ab6e"/>
+  <!-- sol: kaya ve mercanlar -->
+  <path d="M20,530 C30,470 90,445 150,455 C200,463 230,500 238,530 Z" fill="#7a8290"/>
+  <path d="M110,530 C120,500 160,488 190,496 C214,503 228,516 232,530 Z" fill="#555d6b"/>
+  <g fill="#ef7f8f">
+    <path d="M60,470 L52,420 L64,420 L68,445 L78,405 L90,405 L82,450 L96,432 L106,436 L88,470 Z"/>
+  </g>
+  <path d="M150,456 C140,430 150,410 172,408 C194,410 204,430 196,458 Z" fill="#f29a4a"/>
+  <g fill="#9a6fb0"><circle cx="158" cy="422" r="6"/><circle cx="180" cy="420" r="6"/><circle cx="170" cy="438" r="6"/></g>
+  <!-- sağ: yosun -->
+  <g fill="#4f9f62">
+    <path d="M700,520 C690,450 700,380 730,320 C725,390 724,460 728,520 Z"/>
+    <path d="M745,520 C750,440 770,380 795,340 C785,410 776,470 772,520 Z"/>
+  </g>
+  <g fill="#2f7a4a">
+    <path d="M722,520 C722,460 735,410 760,372 C750,430 748,480 750,520 Z"/>
+    <path d="M660,525 C662,480 672,450 690,430 C684,470 684,500 686,525 Z"/>
+  </g>
+  <path d="M600,530 C606,500 640,488 668,496 C690,503 702,516 706,530 Z" fill="#7a8290"/>
+  <path d="M630,530 C640,515 660,510 676,514 C688,518 694,524 696,530 Z" fill="#555d6b"/>
+  <circle cx="610" cy="500" r="13" fill="#ef7f8f"/>
+  <!-- balık sürüsü (sağ üst) -->
+  <g>
+    <use xlink:href="#fish" x="560" y="100"/><use xlink:href="#fish" x="610" y="86"/><use xlink:href="#fish" x="660" y="102"/>
+    <use xlink:href="#fish" x="590" y="130"/><use xlink:href="#fish" x="640" y="124"/><use xlink:href="#fish" x="690" y="138"/>
+    <use xlink:href="#fish" x="620" y="160"/><use xlink:href="#fish" x="670" y="170"/><use xlink:href="#fish" x="720" y="112"/>
+    <use xlink:href="#fish" x="730" y="156"/><use xlink:href="#fish" x="560" y="156"/>
+  </g>
+  <use xlink:href="#yfish" x="270" y="470"/>
+  <use xlink:href="#yfish" x="320" y="495"/>
+
+  <!-- balina -->
+  <g transform="translate(418 285) scale(0.96) rotate(-14) translate(-400 -300)">
+    <!-- uzak göğüs yüzgeci (gölgede) -->
+    <path d="M540,262 C500,220 450,180 392,152 C400,168 420,190 444,214 C470,238 494,256 512,268 Z" fill="#9aa8b8"/>
+    <!-- kuyruk yüzgeci -->
+    <path d="M96,318 C70,290 44,262 10,246 C8,262 18,276 30,286 C20,292 22,306 34,306 C50,306 72,312 96,318 Z" fill="#344257"/>
+    <path d="M96,322 C70,344 46,374 16,398 C12,382 20,368 32,356 C22,350 24,338 36,338 C52,336 74,328 96,322 Z" fill="#4f6077"/>
+    <!-- sırt yüzgeci (küçük tümsek) -->
+    <path d="M318,254 C300,236 288,228 272,226 C270,240 268,250 262,262 Z" fill="#344257"/>
+    <use xlink:href="#whale" fill="#4f6077"/>
+    <g clip-path="url(#wclip)">
+      <!-- koyu sırt -->
+      <path d="M60,200 L720,200 L720,264 C640,262 560,262 480,268 C380,276 250,290 70,318 Z" fill="#344257"/>
+      <!-- açık gırtlak ve karın -->
+      <path d="M704,302 C650,322 590,336 520,344 C440,352 360,352 250,346 L250,400 L720,400 Z" fill="#c9d3dd"/>
+      <!-- gırtlak çizgileri -->
+      <g fill="#9aa8b8">
+        <path d="M690,318 C620,340 540,352 450,356 L450,362 C540,358 620,346 690,324 Z"/>
+        <path d="M680,328 C610,350 530,362 450,366 L450,372 C530,368 610,356 680,334 Z"/>
+        <path d="M664,338 C600,358 530,370 460,374 L460,380 C530,376 600,364 664,344 Z"/>
+      </g>
+      <!-- açık yan lekesi -->
+      <path d="M360,300 C390,292 430,292 460,300 C430,308 390,308 360,300 Z" fill="#9aa8b8"/>
+    </g>
+    <!-- kafa yumruları -->
+    <g fill="#26303f">
+      <circle cx="640" cy="262" r="5"/><circle cx="662" cy="270" r="5"/><circle cx="618" cy="256" r="5"/>
+      <circle cx="680" cy="282" r="4.5"/><circle cx="600" cy="252" r="4.5"/><circle cx="650" cy="282" r="4.5"/>
+    </g>
+    <!-- göz -->
+    <circle cx="566" cy="312" r="6" fill="#141821"/>
+    <!-- yakın göğüs yüzgeci: uzun, beyaz, tırtıklı ön kenar -->
+    <path d="M560,340 C540,372 500,410 450,440 C410,464 370,480 334,488 C330,480 336,474 344,470 C338,462 344,454 354,452 C350,444 356,436 366,434 C364,426 372,418 382,418 C382,410 390,404 400,404 C440,388 482,368 520,344 Z" fill="#eef2f5"/>
+    <path d="M520,344 C482,370 440,392 400,408 C420,394 460,370 500,344 Z" fill="#c9d3dd"/>
+  </g>
+</svg>

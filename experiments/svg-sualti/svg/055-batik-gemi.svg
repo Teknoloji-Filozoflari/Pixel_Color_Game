@@ -1,0 +1,129 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" shape-rendering="crispEdges" viewBox="0 0 800 600" width="800" height="600">
+  <!-- Batık Gemi · kademe 5 (276x207 hücre, 31–35 renk). 1 hücre ≈ 2,9 birim; en ince ayrıntı ≈ 6 birim.
+       Katmanlı zemin, mercanla kaplı kırık ahşap tekne, orta boy ayrıntılar. -->
+  <defs>
+    <path id="hull" d="M120,392 L620,326 C650,322 676,310 700,292 C700,330 684,380 650,420 C610,462 540,480 440,486 C340,492 220,488 150,470 C128,446 118,420 120,392 Z"/>
+    <clipPath id="hclip"><use xlink:href="#hull"/></clipPath>
+    <g id="tang">
+      <path d="M0,0 C10,-18 40,-20 54,0 C40,20 10,18 0,0 Z" fill="#3d6fd1"/>
+      <path d="M2,0 L-14,-12 L-10,0 L-14,12 Z" fill="#f2c230"/>
+      <path d="M10,-6 C22,-12 36,-12 44,-4 C32,-6 20,-4 10,-6 Z" fill="#141821"/>
+      <circle cx="42" cy="-3" r="3.5" fill="#141821"/>
+    </g>
+    <g id="yfish">
+      <path d="M0,0 C8,-11 28,-11 36,0 C28,11 8,11 0,0 Z M2,0 L-12,-9 L-12,9 Z" fill="#f2c230"/>
+      <circle cx="28" cy="-2" r="3" fill="#141821"/>
+    </g>
+  </defs>
+  <!-- su bantları -->
+  <rect width="800" height="600" fill="#2f78a8"/>
+  <rect width="800" height="420" fill="#3f93c2"/>
+  <rect width="800" height="290" fill="#5aaed6"/>
+  <rect width="800" height="170" fill="#7cc6e4"/>
+  <rect width="800" height="70" fill="#a3dcf0"/>
+  <g fill="#b8e5f4">
+    <path d="M200,0 L270,0 L170,280 L120,280 Z"/>
+    <path d="M520,0 L600,0 L520,240 L460,240 Z"/>
+  </g>
+  <!-- uzak kayalık: iki katman -->
+  <path d="M0,430 C30,370 70,360 100,380 C130,330 190,340 210,390 C240,370 280,380 300,410 L300,470 L0,470 Z" fill="#477f9f"/>
+  <path d="M560,420 C590,360 640,350 670,380 C700,340 760,345 800,380 L800,470 L560,470 Z" fill="#477f9f"/>
+  <path d="M0,470 C60,430 120,440 170,450 C230,425 290,445 330,458 C400,440 470,450 520,452 C580,430 660,440 720,446 C760,438 790,442 800,444 L800,500 L0,500 Z" fill="#3a6d8e"/>
+  <!-- kum -->
+  <path d="M0,490 C140,470 300,482 450,478 C600,474 720,464 800,470 L800,600 L0,600 Z" fill="#e6cf98"/>
+  <path d="M0,560 C180,546 380,556 560,548 C680,543 760,540 800,542 L800,600 L0,600 Z" fill="#d2b57b"/>
+  <g fill="#f0dcae">
+    <path d="M40,520 C90,512 140,512 180,518 C140,524 90,525 40,520 Z"/>
+    <path d="M560,512 C610,504 660,504 700,510 C660,516 610,517 560,512 Z"/>
+    <path d="M300,580 C350,572 400,572 440,578 C400,584 350,585 300,580 Z"/>
+  </g>
+  <!-- devrik direk parçası kumda -->
+  <path d="M520,520 L740,488 L744,502 L524,534 Z" fill="#6d4528"/>
+  <path d="M520,520 L740,488 L741,493 L521,525 Z" fill="#93623c"/>
+
+  <!-- gemi (hafif yan yatmış) -->
+  <g transform="rotate(-5 400 420) translate(0 18)">
+    <!-- kırık direk -->
+    <path d="M384,350 L372,170 L380,150 L388,166 L396,148 L402,172 L410,346 Z" fill="#93623c"/>
+    <path d="M396,348 L390,170 L396,148 L402,172 L410,346 Z" fill="#6d4528"/>
+    <path d="M340,236 L450,222 L452,234 L342,248 Z" fill="#6d4528"/>
+    <!-- yosun parçaları direkte -->
+    <path d="M372,260 C362,252 360,240 370,232 C374,244 380,250 384,258 Z" fill="#7aa35a"/>
+    <path d="M406,300 C416,290 418,278 410,270 C406,282 402,290 400,298 Z" fill="#4d7a3e"/>
+    <!-- güverte korkuluğu -->
+    <path d="M140,388 L610,326 L612,312 L142,374 Z" fill="#6d4528"/>
+    <g fill="#6d4528">
+      <rect x="170" y="370" width="8" height="18"/><rect x="250" y="360" width="8" height="18"/>
+      <rect x="330" y="349" width="8" height="18"/><rect x="460" y="332" width="8" height="18"/>
+      <rect x="540" y="321" width="8" height="18"/>
+    </g>
+    <!-- gövde: tahta bantları -->
+    <use xlink:href="#hull" fill="#b98455"/>
+    <g clip-path="url(#hclip)">
+      <g fill="#93623c">
+        <path d="M100,412 L720,330 L720,352 L100,434 Z"/>
+        <path d="M100,456 L720,374 L720,396 L100,478 Z"/>
+        <path d="M100,500 L720,418 L720,440 L100,522 Z"/>
+      </g>
+      <g fill="#6d4528">
+        <path d="M100,430 L720,348 L720,352 L100,434 Z"/>
+        <path d="M100,474 L720,392 L720,396 L100,478 Z"/>
+        <path d="M100,518 L720,436 L720,440 L100,522 Z"/>
+      </g>
+      <!-- gövdenin alt gölgesi ve kuma gömülen kıç -->
+      <path d="M100,470 C300,500 520,480 720,400 L720,520 L100,520 Z" fill="#6d4528"/>
+      <!-- kırık bölüm: karanlık iç ve kaburgalar -->
+      <path d="M250,372 L300,366 L292,396 L318,410 L300,440 L326,470 L300,520 L210,520 L230,470 L206,440 L232,410 L214,392 Z" fill="#452c1a"/>
+      <g fill="#c99a68">
+        <path d="M232,384 L240,384 L236,520 L228,520 Z"/>
+        <path d="M262,372 L270,372 L268,520 L260,520 Z"/>
+        <path d="M292,380 L300,380 L298,520 L290,520 Z"/>
+      </g>
+    </g>
+    <!-- lomboz pencereler -->
+    <g fill="#c9a440">
+      <circle cx="400" cy="384" r="13"/><circle cx="470" cy="374" r="13"/><circle cx="540" cy="364" r="13"/><circle cx="160" cy="420" r="12"/>
+    </g>
+    <g fill="#1f2a33">
+      <circle cx="400" cy="384" r="7"/><circle cx="470" cy="374" r="7"/><circle cx="540" cy="364" r="7"/><circle cx="160" cy="420" r="6.5"/>
+    </g>
+    <!-- gövde üstündeki mercan ve yosunlar -->
+    <path d="M600,330 C590,306 606,290 626,296 C640,284 664,290 664,312 C660,318 640,322 600,330 Z" fill="#ef7f8f"/>
+    <g fill="#d6474f"><circle cx="612" cy="306" r="5"/><circle cx="630" cy="298" r="5"/><circle cx="648" cy="304" r="5"/></g>
+    <path d="M440,342 C432,322 444,306 462,310 C474,300 494,306 494,326 C482,334 462,338 440,342 Z" fill="#f29a4a"/>
+    <path d="M150,382 C140,362 152,348 168,352 C176,342 196,346 198,366 C188,372 170,378 150,382 Z" fill="#7aa35a"/>
+    <path d="M580,450 C590,430 610,426 626,436 C640,428 660,434 662,452 C640,460 610,460 580,450 Z" fill="#7aa35a"/>
+    <path d="M600,452 C606,440 618,438 628,444 C636,440 648,444 648,454 Z" fill="#4d7a3e"/>
+    <g fill="#f4efe2">
+      <path d="M330,470 L326,446 L334,446 L336,462 L342,440 L350,440 L344,466 L352,454 L360,456 L348,474 Z"/>
+    </g>
+  </g>
+
+  <!-- ön plan sol: deniz yelpazesi ve kaya -->
+  <path d="M10,540 C20,490 70,470 120,478 C160,484 186,510 194,540 Z" fill="#7a8290"/>
+  <path d="M90,540 C100,514 130,504 156,510 C176,515 188,528 192,540 Z" fill="#555d6b"/>
+  <path d="M60,484 C30,450 24,400 40,360 C60,330 100,320 120,340 C140,370 120,430 76,484 Z" fill="#9a6fb0"/>
+  <g fill="#6e4a8a">
+    <path d="M64,484 L48,380 L54,378 L70,482 Z"/><path d="M68,482 L92,350 L98,352 L74,484 Z"/><path d="M72,484 L112,390 L118,394 L78,486 Z"/>
+  </g>
+  <!-- sağ ön: tüp süngerler ve yosun -->
+  <g fill="#f2c230">
+    <path d="M690,540 L690,470 C690,462 712,462 712,470 L712,540 Z"/>
+    <path d="M718,540 L718,440 C718,432 740,432 740,440 L740,540 Z"/>
+    <path d="M746,540 L746,486 C746,478 766,478 766,486 L766,540 Z"/>
+  </g>
+  <g fill="#c9a440"><rect x="694" y="466" width="14" height="8"/><rect x="722" y="436" width="14" height="8"/><rect x="750" y="482" width="12" height="8"/></g>
+  <g fill="#4f9f62">
+    <path d="M770,540 C764,470 772,400 790,350 C788,420 788,480 792,540 Z"/>
+    <path d="M640,520 C636,480 644,450 660,428 C656,466 656,494 660,520 Z"/>
+  </g>
+  <path d="M780,540 C786,480 796,440 800,420 L800,540 Z" fill="#2f7a4a"/>
+  <!-- kumda deniz yıldızı -->
+  <path d="M250,560 L258,542 L262,560 L280,562 L264,570 L270,588 L256,576 L242,588 L248,570 L232,562 Z" fill="#d6474f"/>
+  <!-- balıklar -->
+  <use xlink:href="#tang" x="560" y="200"/>
+  <use xlink:href="#tang" x="640" y="240"/>
+  <use xlink:href="#yfish" x="200" y="250"/>
+  <use xlink:href="#yfish" x="240" y="280"/>
+  <use xlink:href="#yfish" x="180" y="300"/>
+</svg>

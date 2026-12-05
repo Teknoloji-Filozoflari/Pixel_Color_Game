@@ -1,0 +1,160 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" shape-rendering="crispEdges" viewBox="0 0 800 600" width="800" height="600">
+  <!-- Hareketli Resif · kademe 6 (356x267 hücre, 36–40 renk). 1 hücre ≈ 2,25 birim; en ince ayrıntı ≈ 5 birim.
+       Ön plan (kaya, müren, karides, anemon, mercanlar), orta plan (kaplumbağalar, balıklar), arka plan (resif silueti, ışık). -->
+  <defs>
+    <g id="turtle">
+      <path d="M-70,22 C-100,30 -120,48 -128,66 C-104,62 -84,50 -66,36 Z" fill="#6f8f6a"/>
+      <path d="M-74,-18 C-104,-30 -124,-48 -130,-64 C-106,-60 -86,-46 -70,-30 Z" fill="#6f8f6a"/>
+      <path d="M30,-34 C10,-84 -30,-112 -74,-124 C-46,-92 -14,-62 6,-30 Z" fill="#6f8f6a"/>
+      <path d="M78,-10 C92,-28 128,-28 142,-8 C142,10 116,20 84,14 Z" fill="#6f8f6a"/>
+      <ellipse cx="0" cy="0" rx="96" ry="62" fill="#8a6a3a"/>
+      <g fill="#b08d4e">
+        <path d="M-24,-22 L6,-34 L34,-22 L30,6 L4,16 L-22,6 Z"/>
+        <path d="M40,-20 L70,-24 L84,-4 L72,18 L40,10 Z"/>
+        <path d="M-32,-24 L-62,-30 L-82,-8 L-66,16 L-30,10 Z"/>
+        <path d="M-20,14 L4,24 L32,14 L40,22 L30,48 L-24,48 L-30,22 Z"/>
+        <path d="M-20,-30 L6,-42 L32,-30 L40,-38 L28,-56 L-22,-56 L-30,-38 Z"/>
+        <path d="M46,-28 L70,-32 L62,-48 L40,-50 Z"/>
+        <path d="M-38,-32 L-64,-38 L-56,-52 L-34,-54 Z"/>
+      </g>
+      <path d="M30,32 C22,82 -6,120 -48,144 C-30,104 -6,72 4,36 Z" fill="#6f8f6a"/>
+      <g fill="#a9c08a">
+        <path d="M100,-18 C108,-22 118,-22 124,-18 C118,-14 108,-14 100,-18 Z"/>
+        <path d="M96,6 C104,2 114,2 120,6 C114,10 104,10 96,6 Z"/>
+        <path d="M10,70 C14,66 22,66 26,70 C22,74 14,74 10,70 Z"/>
+        <path d="M-20,104 C-16,100 -8,100 -4,104 C-8,108 -16,108 -20,104 Z"/>
+        <path d="M-8,-72 C-4,-76 4,-76 8,-72 C4,-68 -4,-68 -8,-72 Z"/>
+      </g>
+      <circle cx="126" cy="-8" r="5" fill="#141821"/>
+    </g>
+    <g id="silver">
+      <path d="M0,0 C8,-8 24,-8 30,0 C24,8 8,8 0,0 Z M2,0 L-9,-7 L-9,7 Z" fill="#c4d6e2"/>
+      <path d="M3,-2 C10,-8 24,-8 30,-1 C22,-4 12,-4 3,-2 Z" fill="#3f93c2"/>
+    </g>
+    <g id="tang">
+      <path d="M0,0 C10,-18 40,-20 54,0 C40,20 10,18 0,0 Z" fill="#3d6fd1"/>
+      <path d="M2,0 L-14,-12 L-10,0 L-14,12 Z" fill="#f2c230"/>
+      <path d="M10,-6 C22,-12 36,-12 44,-4 C32,-6 20,-4 10,-6 Z" fill="#141821"/>
+      <circle cx="42" cy="-3" r="3.5" fill="#141821"/>
+    </g>
+    <g id="yfish">
+      <path d="M0,0 C8,-11 28,-11 36,0 C28,11 8,11 0,0 Z M2,0 L-12,-9 L-12,9 Z" fill="#f2c230"/>
+      <circle cx="28" cy="-2" r="3" fill="#141821"/>
+    </g>
+    <g id="clown">
+      <path d="M0,0 C8,-13 30,-13 40,0 C30,13 8,13 0,0 Z M2,0 L-10,-9 L-10,9 Z" fill="#f47b20"/>
+      <rect x="10" y="-12" width="6" height="24" fill="#ffffff"/>
+      <rect x="25" y="-12" width="6" height="24" fill="#ffffff"/>
+      <circle cx="34" cy="-2" r="2.6" fill="#141821"/>
+    </g>
+  </defs>
+
+  <!-- arka plan: su bantları ve ışık -->
+  <rect width="800" height="600" fill="#2f78a8"/>
+  <rect width="800" height="430" fill="#3f93c2"/>
+  <rect width="800" height="300" fill="#5aaed6"/>
+  <rect width="800" height="180" fill="#7cc6e4"/>
+  <rect width="800" height="75" fill="#a3dcf0"/>
+  <g fill="#b8e5f4">
+    <path d="M300,0 L360,0 L280,250 L235,250 Z"/>
+    <path d="M560,0 L640,0 L570,220 L510,220 Z"/>
+  </g>
+  <!-- arka plan: resif silueti iki katman -->
+  <path d="M0,380 C30,340 60,350 80,330 C100,300 140,320 160,345 C190,320 230,330 250,360 C290,340 330,355 360,370 C400,340 440,330 470,360 C500,330 560,320 590,350 C620,330 680,320 710,345 C740,325 780,330 800,340 L800,460 L0,460 Z" fill="#4f8bab"/>
+  <path d="M0,420 C40,395 90,405 130,398 C180,380 220,400 270,404 C320,390 370,396 420,402 C470,388 520,392 570,400 C620,386 680,392 730,398 C760,394 790,396 800,398 L800,480 L0,480 Z" fill="#3e7899"/>
+  <!-- kum -->
+  <path d="M0,500 C150,482 300,492 450,488 C600,484 720,474 800,480 L800,600 L0,600 Z" fill="#e6cf98"/>
+  <path d="M0,566 C200,552 420,562 600,554 C700,550 770,548 800,550 L800,600 L0,600 Z" fill="#d2b57b"/>
+
+  <!-- orta plan: kaplumbağalar -->
+  <use xlink:href="#turtle" transform="translate(270 175) rotate(-12) scale(0.95)"/>
+  <use xlink:href="#turtle" transform="translate(675 95) rotate(-4) scale(0.42)"/>
+  <!-- orta plan: balıklar -->
+  <g>
+    <use xlink:href="#silver" x="430" y="240"/><use xlink:href="#silver" x="470" y="228"/><use xlink:href="#silver" x="510" y="244"/>
+    <use xlink:href="#silver" x="450" y="266"/><use xlink:href="#silver" x="492" y="262"/><use xlink:href="#silver" x="534" y="272"/>
+    <use xlink:href="#silver" x="470" y="292"/><use xlink:href="#silver" x="514" y="296"/><use xlink:href="#silver" x="556" y="250"/>
+    <use xlink:href="#silver" x="420" y="282"/><use xlink:href="#silver" x="560" y="290"/><use xlink:href="#silver" x="596" y="268"/>
+  </g>
+  <use xlink:href="#tang" x="520" y="150"/>
+  <use xlink:href="#tang" x="590" y="180"/>
+  <use xlink:href="#yfish" x="360" y="330"/>
+  <use xlink:href="#yfish" x="400" y="356"/>
+  <use xlink:href="#yfish" x="330" y="362"/>
+  <!-- papağan balığı -->
+  <g transform="translate(660 330)">
+    <path d="M-6,0 L-30,-20 L-24,0 L-30,20 Z" fill="#ef7f8f"/>
+    <path d="M0,0 C14,-34 70,-38 96,-8 C102,0 102,6 96,12 C70,38 14,34 0,0 Z" fill="#2aa58a"/>
+    <path d="M20,-26 C40,-40 70,-36 84,-24 C64,-28 40,-28 20,-22 Z" fill="#ef7f8f"/>
+    <path d="M86,-12 C94,-6 100,0 98,8 C92,6 86,0 86,-12 Z" fill="#7fc7b8"/>
+    <path d="M40,6 C50,4 60,6 66,14 C56,16 46,14 40,6 Z" fill="#7fc7b8"/>
+    <circle cx="80" cy="-8" r="4" fill="#141821"/>
+  </g>
+
+  <!-- ön plan sol: deniz yelpazesi, kaya, müren ve karides -->
+  <path d="M40,420 C10,380 6,320 30,280 C56,246 110,240 130,270 C150,310 120,380 70,430 Z" fill="#9a6fb0"/>
+  <g fill="#6e4a8a">
+    <path d="M56,428 L36,300 L42,298 L62,426 Z"/><path d="M60,428 L84,262 L90,264 L66,430 Z"/><path d="M64,428 L120,300 L126,304 L70,432 Z"/>
+  </g>
+  <path d="M0,540 C0,440 60,390 140,392 C220,394 270,450 280,540 Z" fill="#7a8290"/>
+  <path d="M150,540 C160,490 200,470 240,480 C266,488 278,512 280,540 Z" fill="#555d6b"/>
+  <path d="M30,470 C40,436 90,420 130,436 C160,450 168,480 150,500 C120,520 50,512 30,470 Z" fill="#3b414d"/>
+  <!-- müren -->
+  <path d="M70,500 C66,460 90,420 130,394 C150,380 180,372 200,378 C212,384 214,398 204,406 C190,404 176,404 162,410 C130,424 110,452 108,500 Z" fill="#9aa63a"/>
+  <path d="M200,378 C214,384 220,396 214,408 L200,410 C206,400 204,392 196,388 Z" fill="#3b414d"/>
+  <g fill="#5c6324">
+    <circle cx="96" cy="470" r="5"/><circle cx="104" cy="446" r="4.5"/><circle cx="120" cy="424" r="4.5"/>
+    <circle cx="140" cy="404" r="4.5"/><circle cx="160" cy="392" r="4"/><circle cx="84" cy="490" r="4"/>
+  </g>
+  <circle cx="182" cy="384" r="5" fill="#ffffff"/>
+  <circle cx="183" cy="384" r="2.6" fill="#141821"/>
+  <!-- temizlikçi karides -->
+  <g transform="translate(232 432) rotate(-20)">
+    <path d="M0,0 C10,-14 34,-16 46,-6 C52,0 50,8 44,10 C30,6 14,8 0,10 Z" fill="#e8603c"/>
+    <path d="M4,-2 C16,-10 32,-12 44,-4 L44,0 C32,-6 16,-6 4,2 Z" fill="#ffffff"/>
+    <path d="M44,-6 C60,-22 80,-30 100,-34 L100,-30 C80,-26 62,-18 46,-2 Z" fill="#ffffff"/>
+    <path d="M44,-2 C64,-10 84,-12 102,-10 L102,-6 C84,-8 64,-6 46,2 Z" fill="#ffffff"/>
+    <path d="M0,4 L-16,-6 L-14,12 Z" fill="#e8603c"/>
+    <g fill="#e8603c"><rect x="12" y="8" width="4" height="12"/><rect x="24" y="8" width="4" height="12"/><rect x="36" y="8" width="4" height="12"/></g>
+  </g>
+  <!-- beyin mercanı -->
+  <path d="M290,545 C290,490 330,466 380,466 C430,466 470,490 470,545 Z" fill="#c9b25a"/>
+  <g fill="#a08a3c">
+    <path d="M304,520 C330,500 360,510 380,496 C400,482 430,490 456,510 L456,516 C430,496 400,490 382,504 C360,518 330,508 306,526 Z"/>
+    <path d="M300,540 C330,520 360,532 384,520 C410,506 436,516 462,532 L462,538 C436,522 410,514 386,528 C360,540 330,528 302,546 Z"/>
+    <path d="M330,488 C350,480 370,486 384,478 C400,472 420,476 436,486 L432,490 C418,482 400,480 386,486 C370,494 350,488 332,494 Z"/>
+  </g>
+  <!-- geyik boynuzu mercanı -->
+  <g fill="#f29a4a">
+    <path d="M490,520 L486,470 L456,440 L464,434 L488,458 L486,410 L496,410 L498,452 L520,420 L528,426 L502,470 L504,520 Z"/>
+    <path d="M520,520 L522,486 L546,456 L554,462 L534,490 L534,520 Z"/>
+  </g>
+  <!-- masa mercanı -->
+  <path d="M556,470 C570,450 650,446 690,462 C680,474 600,478 556,470 Z" fill="#7fc7b8"/>
+  <rect x="616" y="470" width="14" height="40" fill="#5c8f86"/>
+  <!-- anemon ve palyaço balıkları -->
+  <g fill="#f4efe2">
+    <path d="M610,540 C600,500 590,470 600,452 C610,470 616,500 622,540 Z"/>
+    <path d="M630,540 C630,500 636,464 650,446 C652,476 644,506 642,540 Z"/>
+    <path d="M654,540 C660,500 676,468 694,452 C690,484 674,510 666,540 Z"/>
+    <path d="M674,540 C690,508 712,486 734,478 C722,506 700,526 686,540 Z"/>
+    <path d="M594,540 C578,510 566,488 552,478 C556,506 572,526 584,540 Z"/>
+  </g>
+  <g fill="#ef7f8f">
+    <circle cx="600" cy="454" r="6"/><circle cx="650" cy="448" r="6"/><circle cx="694" cy="454" r="6"/><circle cx="734" cy="480" r="6"/><circle cx="552" cy="480" r="6"/>
+  </g>
+  <path d="M580,560 C580,530 600,520 640,520 C690,520 710,532 712,560 Z" fill="#d6474f"/>
+  <use xlink:href="#clown" x="602" y="500"/>
+  <use xlink:href="#clown" transform="translate(704 506) scale(-1 1)"/>
+  <!-- yosunlar -->
+  <g fill="#4f9f62">
+    <path d="M760,560 C750,480 760,400 785,330 C780,410 780,490 784,560 Z"/>
+    <path d="M300,500 C292,460 296,420 310,390 C308,430 310,470 314,500 Z"/>
+  </g>
+  <g fill="#2f7a4a">
+    <path d="M736,560 C736,500 746,456 766,420 C758,470 756,520 760,560 Z"/>
+    <path d="M788,560 C790,500 796,460 800,440 L800,560 Z"/>
+  </g>
+  <!-- kumda kırmızı deniz yıldızı -->
+  <path d="M500,570 L508,552 L512,570 L530,572 L514,580 L520,598 L506,586 L492,598 L498,580 L482,572 Z" fill="#d6474f"/>
+</svg>
