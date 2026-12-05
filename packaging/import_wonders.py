@@ -12,30 +12,13 @@ import numpy as np
 from PIL import Image, ImageDraw, ImageOps
 
 from pixel_coloring.core.painting import Painting
+from pixel_coloring.importer.cleanup import simplify_isolated_pixels
 from pixel_coloring.importer.level_writer import read_level, write_level
 
 ROOT = Path(__file__).resolve().parents[1]
 GALLERY = ROOT / 'src/pixel_coloring/resources/paintings'
 TARGETS = {1: (80, 60, 14), 2: (120, 90, 20), 3: (160, 120, 25),
            4: (200, 150, 28), 5: (280, 210, 35), 6: (400, 300, 40), 7: (800, 600, 52)}
-
-
-def simplify_isolated_pixels(raw, passes):
-    """Remove isolated specks only when five neighboring cells agree on a replacement."""
-    result = raw.copy()
-    for _ in range(passes):
-        padded = np.pad(result, 1, mode='edge')
-        neighbors = np.stack([padded[y:y + result.shape[0], x:x + result.shape[1]]
-                              for y in range(3) for x in range(3) if (y, x) != (1, 1)])
-        same = (neighbors == result).sum(axis=0)
-        winner, votes = result.copy(), np.zeros(result.shape, dtype=np.uint8)
-        for color in np.unique(result):
-            count = (neighbors == color).sum(axis=0)
-            better = count > votes
-            winner[better], votes[better] = color, count[better]
-        replace = (same <= 1) & (votes >= 5)
-        result[replace] = winner[replace]
-    return result
 
 
 def convert(source, item):

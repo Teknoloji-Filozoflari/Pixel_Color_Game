@@ -3,7 +3,7 @@
     python tools/new_category.py "Su Altı" sualti --description "Su altı dünyası sahneleri." \\
         --name-en Underwater --name-az "Sualtı" --name-es "Bajo el agua" --name-ru "Под водой"
 
-Creates ``packaging/sources/<slug>/`` (README, empty ``titles.json`` and ``envanter.csv``),
+Creates ``packaging/sources/<slug>/`` (README and an empty ``content.json`` for tools/content/pipeline.py),
 adds the category name to ``translations.json`` and drafts the manifest entry in
 ``packaging/sources/<slug>/pack-entry.json``. The shipped manifest is not touched until the
 levels exist and validate, so a half-made category can never reach the store.
@@ -22,16 +22,19 @@ BUNDLED = {"Doğa", "Hayvanlar", "Fantastik", "Manzaralar", "Şehirler"}
 
 README = """# {name} — kaynaklar
 
-Bu klasör `{name}` kategorisinin üretim kaynaklarını tutar (ham PNG'ler burada değil, `work/` altında
-tutulabilir). Akış:
+Bu klasör `{name}` kategorisinin ham görsellerini ve `content.json` dosyasını tutar.
+Kurallar ve ayrıntılar: docs/STIL-REHBERI.md ve docs/TELIF-KONTROL-LISTESI.md.
 
-1. Ham görselleri üret ve `envanter.csv` dosyasına kaydet (`id,title,file,sha256,source_width,source_height`).
-2. `titles.json`: her kimlik için `{{"en": …, "az": …, "es": …, "ru": …}}` sözlüğü (düz metin değil).
-3. Seviyeleri `.pcolor`'a dönüştür (Faz 2 hattı) ve `src/pixel_coloring/resources/paintings/` altına koy;
-   `catalog.json` girdilerini ekle.
-4. `python tools/validate_category.py "{name}"` hatasız geçmeli.
-5. `python packaging/build_content_packs.py --pack cat-{slug}` → ZIP ve manifest bytes/sha256.
-6. ZIP'i içerik sürümüne yükle; `publish-catalog` iş akışıyla yeni seri numarasıyla katalogu imzala.
+1. `content.json` içine her görsel için bir öğe ekle: `id` (sample-{slug}-NNN), `file`, `tier` (1–7),
+   beş dilde `titles` (tr/en/az/es/ru), `subject` (İngilizce konu), `note.tool`.
+2. `python tools/content/pipeline.py prompts packaging/sources/{slug}` → istemler `work/content/{slug}/prompts/`.
+3. Görselleri üret, PNG'leri bu klasöre koy, telif kontrol listesini doldur.
+4. `python tools/content/pipeline.py build packaging/sources/{slug} --install` → seviyeler, katalog, başlıklar
+   ve kalite raporu (`work/content/{slug}/report.md`).
+5. `pack-entry.json` girdisini seviye kimlikleriyle `manifest.json`'a ekle;
+   `python tools/validate_category.py "{name}"` hatasız geçmeli.
+6. `python packaging/build_content_packs.py --pack cat-{slug}` → ZIP ve manifest bytes/sha256.
+7. ZIP'i içerik sürümüne yükle; `publish-catalog` iş akışıyla yeni seri numarasıyla katalogu imzala.
 """
 
 
@@ -65,8 +68,10 @@ def main() -> int:
 
     folder.mkdir(parents=True)
     (folder / "README.md").write_text(README.format(name=args.name, slug=args.slug), encoding="utf-8")
-    write_json(folder / "titles.json", {})
-    (folder / "envanter.csv").write_text("id,title,file,sha256,source_width,source_height\n", encoding="utf-8")
+    write_json(folder / "content.json", {
+        "schema": 1, "category": args.name, "id_prefix": f"sample-{args.slug}-",
+        "interpretation": "", "prompt_block": "", "items": [],
+    })
 
     translations_path = RESOURCES / "translations.json"
     translations = json.loads(translations_path.read_text(encoding="utf-8"))
@@ -84,8 +89,8 @@ def main() -> int:
 
     print(f"Created {folder.relative_to(ROOT)} (draft manifest entry: pack-entry.json).")
     print("Next:")
-    print(f"  1. fill packaging/sources/{args.slug}/ (see README.md)")
-    print("  2. add levels + catalog.json entries + painting_titles.json (5 languages);")
+    print(f"  1. fill packaging/sources/{args.slug}/content.json and add the PNGs (see README.md)")
+    print(f"  2. python tools/content/pipeline.py build packaging/sources/{args.slug} --install;")
     print("     then copy pack-entry.json into manifest.json with the level IDs")
     if not all(described.values()):
         print("  3. translate the store description in translations.json")

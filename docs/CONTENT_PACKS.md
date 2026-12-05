@@ -92,7 +92,9 @@ python tools/catalog/build_index.py --serial 2026120501 --out dist/catalog
 ```bash
 python tools/new_category.py "Su Altı" sualti --description "Su altı dünyası sahneleri." \
   --name-en Underwater --name-az Sualtı --name-es "Bajo el agua" --name-ru "Под водой"
-# … seviyeler, catalog.json, painting_titles.json (5 dil), manifest girdisi …
+# packaging/sources/sualti/content.json + ham PNG'ler (docs/STIL-REHBERI.md)
+python tools/content/pipeline.py build packaging/sources/sualti --install   # seviyeler + kalite raporu
+# … pack-entry.json girdisini manifest.json'a ekle …
 python tools/validate_category.py "Su Altı"
 python packaging/build_content_packs.py --pack cat-sualti
 ```
