@@ -1,0 +1,2039 @@
+{
+  "schema": 1,
+  "category": "Meslekler",
+  "id_prefix": "sample-meslek-",
+  "interpretation": "Mesleklerin ve çalışan insanların sanatsal piksel yorumu.",
+  "prompt_block": "Friendly, child-appropriate scenes of people at work. Generic people with simple faces and no identifiable features; mixed genders, ages and skin tones, and women and men in every kind of job. No stereotypes or jokes about any group. Uniforms are plain with no insignia, badges, flags, logos or text. Work is shown safely and calmly; nobody is hurt or in danger.",
+  "items": [
+    {
+      "id": "sample-meslek-001",
+      "file": "001-doktor-cantasi.png",
+      "tier": 1,
+      "titles": {
+        "tr": "Doktor Çantası",
+        "en": "Doctor's Bag",
+        "az": "Həkim çantası",
+        "es": "Maletín de médico",
+        "ru": "Докторский чемоданчик"
+      },
+      "subject": "one leather doctor's bag with a stethoscope",
+      "tags": [
+        "sağlık",
+        "araç gereç"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-meslek-002",
+      "file": "002-asci-sapkasi.png",
+      "tier": 1,
+      "titles": {
+        "tr": "Aşçı Şapkası",
+        "en": "Chef's Hat",
+        "az": "Aşpaz papağı",
+        "es": "Gorro de chef",
+        "ru": "Поварской колпак"
+      },
+      "subject": "one white chef's hat with a wooden spoon",
+      "tags": [
+        "mutfak",
+        "araç gereç"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-meslek-003",
+      "file": "003-itfaiyeci-kaski.png",
+      "tier": 1,
+      "titles": {
+        "tr": "İtfaiyeci Kaskı",
+        "en": "Firefighter's Helmet",
+        "az": "Yanğınsöndürən dəbilqəsi",
+        "es": "Casco de bombero",
+        "ru": "Каска пожарного"
+      },
+      "subject": "one plain red firefighter helmet, no insignia",
+      "tags": [
+        "acil",
+        "araç gereç"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-meslek-004",
+      "file": "004-ressam-paleti.png",
+      "tier": 1,
+      "titles": {
+        "tr": "Ressam Paleti",
+        "en": "Painter's Palette",
+        "az": "Rəssam palitrası",
+        "es": "Paleta de pintor",
+        "ru": "Палитра художника"
+      },
+      "subject": "one wooden palette with paint dabs and a brush",
+      "tags": [
+        "sanat",
+        "araç gereç"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-meslek-005",
+      "file": "005-cekic-ve-ingiliz-anahtari.png",
+      "tier": 1,
+      "titles": {
+        "tr": "Çekiç ve İngiliz Anahtarı",
+        "en": "Hammer and Wrench",
+        "az": "Çəkic və açar",
+        "es": "Martillo y llave inglesa",
+        "ru": "Молоток и гаечный ключ"
+      },
+      "subject": "a hammer and a wrench crossed",
+      "tags": [
+        "zanaat",
+        "araç gereç"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-meslek-006",
+      "file": "006-makas-ve-tarak.png",
+      "tier": 1,
+      "titles": {
+        "tr": "Makas ve Tarak",
+        "en": "Scissors and Comb",
+        "az": "Qayçı və daraq",
+        "es": "Tijeras y peine",
+        "ru": "Ножницы и расчёска"
+      },
+      "subject": "a hairdresser's scissors and comb",
+      "tags": [
+        "hizmet",
+        "araç gereç"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-meslek-007",
+      "file": "007-postaci-cantasi.png",
+      "tier": 1,
+      "titles": {
+        "tr": "Postacı Çantası",
+        "en": "Mail Bag",
+        "az": "Poçtalyon çantası",
+        "es": "Bolsa de cartero",
+        "ru": "Почтовая сумка"
+      },
+      "subject": "a leather mail bag with envelopes, no writing",
+      "tags": [
+        "hizmet",
+        "araç gereç"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-meslek-008",
+      "file": "008-firinci-sepeti.png",
+      "tier": 1,
+      "titles": {
+        "tr": "Fırıncı Sepeti",
+        "en": "Baker's Basket",
+        "az": "Çörəkçi zənbili",
+        "es": "Cesta del panadero",
+        "ru": "Корзина пекаря"
+      },
+      "subject": "a basket of fresh bread loaves and a rolling pin",
+      "tags": [
+        "mutfak",
+        "araç gereç"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-meslek-009",
+      "file": "009-bahcivan-eldivenleri.png",
+      "tier": 1,
+      "titles": {
+        "tr": "Bahçıvan Eldivenleri",
+        "en": "Gardener's Gloves",
+        "az": "Bağban əlcəkləri",
+        "es": "Guantes de jardinero",
+        "ru": "Перчатки садовника"
+      },
+      "subject": "gardening gloves, a trowel and a seedling pot",
+      "tags": [
+        "doğa",
+        "araç gereç"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-meslek-010",
+      "file": "010-baret.png",
+      "tier": 1,
+      "titles": {
+        "tr": "Baret",
+        "en": "Hard Hat",
+        "az": "Kaska",
+        "es": "Casco de obra",
+        "ru": "Строительная каска"
+      },
+      "subject": "one yellow hard hat on a rolled plan",
+      "tags": [
+        "inşaat",
+        "araç gereç"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-meslek-011",
+      "file": "011-terzi-mezurasi.png",
+      "tier": 1,
+      "titles": {
+        "tr": "Terzi Mezurası",
+        "en": "Tailor's Tape",
+        "az": "Dərzi santimetri",
+        "es": "Cinta de sastre",
+        "ru": "Портновский сантиметр"
+      },
+      "subject": "a tailor's measuring tape without numbers, pins and a spool of thread",
+      "tags": [
+        "zanaat",
+        "araç gereç"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-meslek-012",
+      "file": "012-tebesir-ve-kara-tahta.png",
+      "tier": 1,
+      "titles": {
+        "tr": "Tebeşir ve Kara Tahta",
+        "en": "Chalk and Blackboard",
+        "az": "Təbaşir və lövhə",
+        "es": "Tiza y pizarra",
+        "ru": "Мел и доска"
+      },
+      "subject": "a small blackboard with drawn simple shapes and a piece of chalk, no letters",
+      "tags": [
+        "eğitim",
+        "araç gereç"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-meslek-013",
+      "file": "013-pilot-sapkasi.png",
+      "tier": 1,
+      "titles": {
+        "tr": "Pilot Şapkası",
+        "en": "Pilot's Cap",
+        "az": "Pilot papağı",
+        "es": "Gorra de piloto",
+        "ru": "Фуражка пилота"
+      },
+      "subject": "a plain pilot's cap and sunglasses, plain with no badge",
+      "tags": [
+        "ulaşım",
+        "araç gereç"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-meslek-014",
+      "file": "014-doktor.png",
+      "tier": 2,
+      "titles": {
+        "tr": "Doktor",
+        "en": "Doctor",
+        "az": "Həkim",
+        "es": "Médica",
+        "ru": "Врач"
+      },
+      "subject": "a friendly woman doctor with a stethoscope",
+      "tags": [
+        "sağlık"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-meslek-015",
+      "file": "015-hemsire.png",
+      "tier": 2,
+      "titles": {
+        "tr": "Hemşire",
+        "en": "Nurse",
+        "az": "Tibb işçisi",
+        "es": "Enfermero",
+        "ru": "Медбрат"
+      },
+      "subject": "a friendly man nurse holding a clipboard with no text",
+      "tags": [
+        "sağlık"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-meslek-016",
+      "file": "016-asci.png",
+      "tier": 2,
+      "titles": {
+        "tr": "Aşçı",
+        "en": "Cook",
+        "az": "Aşpaz",
+        "es": "Cocinero",
+        "ru": "Повар"
+      },
+      "subject": "a cook stirring a big soup pot",
+      "tags": [
+        "mutfak"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-meslek-017",
+      "file": "017-itfaiyeci.png",
+      "tier": 2,
+      "titles": {
+        "tr": "İtfaiyeci",
+        "en": "Firefighter",
+        "az": "Yanğınsöndürən",
+        "es": "Bombera",
+        "ru": "Пожарный"
+      },
+      "subject": "a woman firefighter holding a hose, calm, no fire",
+      "tags": [
+        "acil"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-meslek-018",
+      "file": "018-postaci.png",
+      "tier": 2,
+      "titles": {
+        "tr": "Postacı",
+        "en": "Mail Carrier",
+        "az": "Poçtalyon",
+        "es": "Cartero",
+        "ru": "Почтальон"
+      },
+      "subject": "a mail carrier riding a bicycle with a bag",
+      "tags": [
+        "hizmet"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-meslek-019",
+      "file": "019-firinci.png",
+      "tier": 2,
+      "titles": {
+        "tr": "Fırıncı",
+        "en": "Baker",
+        "az": "Çörəkçi",
+        "es": "Panadero",
+        "ru": "Пекарь"
+      },
+      "subject": "a baker taking bread out of a stone oven with a long peel",
+      "tags": [
+        "mutfak"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-meslek-020",
+      "file": "020-bahcivan.png",
+      "tier": 2,
+      "titles": {
+        "tr": "Bahçıvan",
+        "en": "Gardener",
+        "az": "Bağban",
+        "es": "Jardinera",
+        "ru": "Садовница"
+      },
+      "subject": "an older woman gardener watering flowers",
+      "tags": [
+        "doğa"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-meslek-021",
+      "file": "021-ogretmen.png",
+      "tier": 2,
+      "titles": {
+        "tr": "Öğretmen",
+        "en": "Teacher",
+        "az": "Müəllim",
+        "es": "Maestro",
+        "ru": "Учитель"
+      },
+      "subject": "a man teacher pointing at a board with drawn shapes, no letters",
+      "tags": [
+        "eğitim"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-meslek-022",
+      "file": "022-veteriner.png",
+      "tier": 2,
+      "titles": {
+        "tr": "Veteriner",
+        "en": "Vet",
+        "az": "Baytar",
+        "es": "Veterinaria",
+        "ru": "Ветеринар"
+      },
+      "subject": "a vet checking a puppy on a table",
+      "tags": [
+        "sağlık",
+        "hayvan"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-meslek-023",
+      "file": "023-pilot.png",
+      "tier": 2,
+      "titles": {
+        "tr": "Pilot",
+        "en": "Pilot",
+        "az": "Pilot",
+        "es": "Piloto",
+        "ru": "Пилот"
+      },
+      "subject": "a woman pilot standing beside a small propeller plane, no markings",
+      "tags": [
+        "ulaşım"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-meslek-024",
+      "file": "024-kuafor.png",
+      "tier": 2,
+      "titles": {
+        "tr": "Kuaför",
+        "en": "Hairdresser",
+        "az": "Saç ustası",
+        "es": "Peluquero",
+        "ru": "Парикмахер"
+      },
+      "subject": "a hairdresser cutting hair, the customer seen from behind",
+      "tags": [
+        "hizmet"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-meslek-025",
+      "file": "025-balikci.png",
+      "tier": 2,
+      "titles": {
+        "tr": "Balıkçı",
+        "en": "Fisher",
+        "az": "Balıqçı",
+        "es": "Pescadora",
+        "ru": "Рыбачка"
+      },
+      "subject": "a woman fisher pulling a net into a small wooden boat",
+      "tags": [
+        "doğa"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-meslek-026",
+      "file": "026-terzi.png",
+      "tier": 2,
+      "titles": {
+        "tr": "Terzi",
+        "en": "Tailor",
+        "az": "Dərzi",
+        "es": "Sastre",
+        "ru": "Портной"
+      },
+      "subject": "a tailor at a sewing machine with colorful fabric",
+      "tags": [
+        "zanaat"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-meslek-027",
+      "file": "027-ciftci.png",
+      "tier": 3,
+      "titles": {
+        "tr": "Çiftçi",
+        "en": "Farmer",
+        "az": "Fermer",
+        "es": "Agricultora",
+        "ru": "Фермер"
+      },
+      "subject": "a farmer picking tomatoes into a basket in a garden",
+      "tags": [
+        "doğa"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-meslek-028",
+      "file": "028-arici.png",
+      "tier": 3,
+      "titles": {
+        "tr": "Arıcı",
+        "en": "Beekeeper",
+        "az": "Arıçı",
+        "es": "Apicultor",
+        "ru": "Пчеловод"
+      },
+      "subject": "a beekeeper in a veiled suit holding a honey frame, face hidden by the veil",
+      "tags": [
+        "doğa",
+        "hayvan"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-meslek-029",
+      "file": "029-marangoz.png",
+      "tier": 3,
+      "titles": {
+        "tr": "Marangoz",
+        "en": "Carpenter",
+        "az": "Dülgər",
+        "es": "Carpintera",
+        "ru": "Плотник"
+      },
+      "subject": "a woman carpenter planing a wooden board in a workshop",
+      "tags": [
+        "zanaat"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-meslek-030",
+      "file": "030-comlekci.png",
+      "tier": 3,
+      "titles": {
+        "tr": "Çömlekçi",
+        "en": "Potter",
+        "az": "Dulusçu",
+        "es": "Alfarero",
+        "ru": "Гончар"
+      },
+      "subject": "a potter shaping clay on a wheel",
+      "tags": [
+        "zanaat",
+        "sanat"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-meslek-031",
+      "file": "031-kutuphaneci.png",
+      "tier": 3,
+      "titles": {
+        "tr": "Kütüphaneci",
+        "en": "Librarian",
+        "az": "Kitabxanaçı",
+        "es": "Bibliotecario",
+        "ru": "Библиотекарь"
+      },
+      "subject": "a man librarian pushing a cart of books between shelves",
+      "tags": [
+        "eğitim"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-meslek-032",
+      "file": "032-eczaci.png",
+      "tier": 3,
+      "titles": {
+        "tr": "Eczacı",
+        "en": "Pharmacist",
+        "az": "Əczaçı",
+        "es": "Farmacéutica",
+        "ru": "Фармацевт"
+      },
+      "subject": "a pharmacist behind a counter with medicine shelves, no labels",
+      "tags": [
+        "sağlık"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-meslek-033",
+      "file": "033-dis-hekimi.png",
+      "tier": 3,
+      "titles": {
+        "tr": "Diş Hekimi",
+        "en": "Dentist",
+        "az": "Diş həkimi",
+        "es": "Dentista",
+        "ru": "Стоматолог"
+      },
+      "subject": "a dentist showing a child how to brush on a big tooth model",
+      "tags": [
+        "sağlık"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-meslek-034",
+      "file": "034-elektrikci.png",
+      "tier": 3,
+      "titles": {
+        "tr": "Elektrikçi",
+        "en": "Electrician",
+        "az": "Elektrik ustası",
+        "es": "Electricista",
+        "ru": "Электрик"
+      },
+      "subject": "a woman electrician on a ladder fixing a street lamp",
+      "tags": [
+        "inşaat"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-meslek-035",
+      "file": "035-tesisatci.png",
+      "tier": 3,
+      "titles": {
+        "tr": "Tesisatçı",
+        "en": "Plumber",
+        "az": "Santexnik",
+        "es": "Fontanero",
+        "ru": "Сантехник"
+      },
+      "subject": "a plumber fixing a pipe under a sink with a wrench",
+      "tags": [
+        "inşaat"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-meslek-036",
+      "file": "036-ayakkabi-tamircisi.png",
+      "tier": 3,
+      "titles": {
+        "tr": "Ayakkabı Tamircisi",
+        "en": "Shoemaker",
+        "az": "Çəkməçi",
+        "es": "Zapatero",
+        "ru": "Сапожник"
+      },
+      "subject": "an old shoemaker repairing a boot at a small bench",
+      "tags": [
+        "zanaat"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-meslek-037",
+      "file": "037-fotografci.png",
+      "tier": 3,
+      "titles": {
+        "tr": "Fotoğrafçı",
+        "en": "Photographer",
+        "az": "Fotoqraf",
+        "es": "Fotógrafa",
+        "ru": "Фотограф"
+      },
+      "subject": "a woman photographer with a plain camera on a tripod in a park",
+      "tags": [
+        "sanat"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-meslek-038",
+      "file": "038-sokak-muzisyeni.png",
+      "tier": 3,
+      "titles": {
+        "tr": "Sokak Müzisyeni",
+        "en": "Street Musician",
+        "az": "Küçə musiqiçisi",
+        "es": "Músico callejero",
+        "ru": "Уличный музыкант"
+      },
+      "subject": "a street musician playing a long-necked saz on a square",
+      "tags": [
+        "sanat"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-meslek-039",
+      "file": "039-orman-bekcisi.png",
+      "tier": 3,
+      "titles": {
+        "tr": "Orman Bekçisi",
+        "en": "Forest Ranger",
+        "az": "Meşəbəyi",
+        "es": "Guardabosques",
+        "ru": "Лесник"
+      },
+      "subject": "a ranger with binoculars on a wooden forest lookout",
+      "tags": [
+        "doğa"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-meslek-040",
+      "file": "040-cocuk-doktoru.png",
+      "tier": 4,
+      "titles": {
+        "tr": "Çocuk Doktoru",
+        "en": "Children's Doctor",
+        "az": "Uşaq həkimi",
+        "es": "Pediatra",
+        "ru": "Детский врач"
+      },
+      "subject": "a colorful clinic room where a doctor listens to a teddy bear held by a child seen from behind",
+      "tags": [
+        "sağlık"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-meslek-041",
+      "file": "041-restoran-mutfagi.png",
+      "tier": 4,
+      "titles": {
+        "tr": "Restoran Mutfağı",
+        "en": "Restaurant Kitchen",
+        "az": "Restoran mətbəxi",
+        "es": "Cocina de restaurante",
+        "ru": "Кухня ресторана"
+      },
+      "subject": "three cooks working at stoves and a long counter",
+      "tags": [
+        "mutfak"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-meslek-042",
+      "file": "042-itfaiye-merkezi.png",
+      "tier": 4,
+      "titles": {
+        "tr": "İtfaiye Merkezi",
+        "en": "Fire Station",
+        "az": "Yanğınsöndürmə məntəqəsi",
+        "es": "Estación de bomberos",
+        "ru": "Пожарная часть"
+      },
+      "subject": "a fire station with an open door, a red truck and firefighters checking hoses, no insignia",
+      "tags": [
+        "acil"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-meslek-043",
+      "file": "043-insaat-alani.png",
+      "tier": 4,
+      "titles": {
+        "tr": "İnşaat Alanı",
+        "en": "Building Site",
+        "az": "Tikinti sahəsi",
+        "es": "Obra",
+        "ru": "Стройка"
+      },
+      "subject": "builders in hard hats, a small crane and brick walls",
+      "tags": [
+        "inşaat"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-meslek-044",
+      "file": "044-firin-dukkani.png",
+      "tier": 4,
+      "titles": {
+        "tr": "Fırın Dükkânı",
+        "en": "Bakery",
+        "az": "Çörək dükanı",
+        "es": "Panadería",
+        "ru": "Пекарня"
+      },
+      "subject": "a bakery counter with bakers and shelves of bread and simit",
+      "tags": [
+        "mutfak"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-meslek-045",
+      "file": "045-veteriner-klinigi.png",
+      "tier": 4,
+      "titles": {
+        "tr": "Veteriner Kliniği",
+        "en": "Vet Clinic",
+        "az": "Baytar klinikası",
+        "es": "Clínica veterinaria",
+        "ru": "Ветклиника"
+      },
+      "subject": "a waiting room with a cat, a dog and a rabbit and a vet at the door",
+      "tags": [
+        "sağlık",
+        "hayvan"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-meslek-046",
+      "file": "046-sinif.png",
+      "tier": 4,
+      "titles": {
+        "tr": "Sınıf",
+        "en": "Classroom",
+        "az": "Sinif",
+        "es": "Aula",
+        "ru": "Класс"
+      },
+      "subject": "a teacher and pupils seen from behind at desks, drawings on the wall, no text",
+      "tags": [
+        "eğitim"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-meslek-047",
+      "file": "047-cicekci.png",
+      "tier": 4,
+      "titles": {
+        "tr": "Çiçekçi",
+        "en": "Florist",
+        "az": "Gül satan",
+        "es": "Florista",
+        "ru": "Флорист"
+      },
+      "subject": "a florist arranging a bouquet in a shop full of flowers",
+      "tags": [
+        "hizmet"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-meslek-048",
+      "file": "048-manav-tezgahi.png",
+      "tier": 4,
+      "titles": {
+        "tr": "Manav Tezgâhı",
+        "en": "Greengrocer's Stall",
+        "az": "Göyərti piştaxtası",
+        "es": "Puesto de verduras",
+        "ru": "Овощной прилавок"
+      },
+      "subject": "a greengrocer at a colorful fruit and vegetable stall",
+      "tags": [
+        "hizmet"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-meslek-049",
+      "file": "049-saatci.png",
+      "tier": 4,
+      "titles": {
+        "tr": "Saatçi",
+        "en": "Watchmaker",
+        "az": "Saatsaz",
+        "es": "Relojera",
+        "ru": "Часовщица"
+      },
+      "subject": "a watchmaker with a loupe repairing a clock among many clocks",
+      "tags": [
+        "zanaat"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-meslek-050",
+      "file": "050-arkeolog.png",
+      "tier": 4,
+      "titles": {
+        "tr": "Arkeolog",
+        "en": "Archaeologist",
+        "az": "Arxeoloq",
+        "es": "Arqueóloga",
+        "ru": "Археолог"
+      },
+      "subject": "an archaeologist brushing pottery pieces at a dig",
+      "tags": [
+        "bilim"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-meslek-051",
+      "file": "051-deniz-biyologu.png",
+      "tier": 4,
+      "titles": {
+        "tr": "Deniz Biyoloğu",
+        "en": "Marine Biologist",
+        "az": "Dəniz bioloqu",
+        "es": "Biólogo marino",
+        "ru": "Морской биолог"
+      },
+      "subject": "a marine biologist on a boat measuring a sea turtle before letting it go",
+      "tags": [
+        "bilim",
+        "hayvan"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-meslek-052",
+      "file": "052-hayvan-bakicisi.png",
+      "tier": 4,
+      "titles": {
+        "tr": "Hayvan Bakıcısı",
+        "en": "Animal Keeper",
+        "az": "Heyvan baxıcısı",
+        "es": "Cuidadora de animales",
+        "ru": "Смотритель животных"
+      },
+      "subject": "a keeper feeding a giraffe from a wooden platform",
+      "tags": [
+        "hayvan"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-meslek-053",
+      "file": "053-ambulans-ekibi.png",
+      "tier": 5,
+      "titles": {
+        "tr": "Ambulans Ekibi",
+        "en": "Ambulance Crew",
+        "az": "Təcili yardım briqadası",
+        "es": "Equipo de ambulancia",
+        "ru": "Бригада скорой помощи"
+      },
+      "subject": "two paramedics with an empty stretcher beside a plain ambulance, no text",
+      "tags": [
+        "sağlık",
+        "acil"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-meslek-054",
+      "file": "054-yangin-tatbikati.png",
+      "tier": 5,
+      "titles": {
+        "tr": "Yangın Tatbikatı",
+        "en": "Fire Drill",
+        "az": "Yanğın təlimi",
+        "es": "Simulacro de incendio",
+        "ru": "Пожарные учения"
+      },
+      "subject": "firefighters showing children seen from behind how a hose works on a training yard",
+      "tags": [
+        "acil",
+        "eğitim"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-meslek-055",
+      "file": "055-matbaa.png",
+      "tier": 5,
+      "titles": {
+        "tr": "Matbaa",
+        "en": "Printing House",
+        "az": "Mətbəə",
+        "es": "Imprenta",
+        "ru": "Типография"
+      },
+      "subject": "printers at a big printing press with paper rolls, no readable text",
+      "tags": [
+        "zanaat"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-meslek-056",
+      "file": "056-tekne-ustalari.png",
+      "tier": 5,
+      "titles": {
+        "tr": "Tekne Ustaları",
+        "en": "Boatbuilders",
+        "az": "Qayıq ustaları",
+        "es": "Carpinteros de ribera",
+        "ru": "Корабелы"
+      },
+      "subject": "workers building a wooden boat on a slipway by the sea",
+      "tags": [
+        "zanaat"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-meslek-057",
+      "file": "057-cay-hasadi.png",
+      "tier": 5,
+      "titles": {
+        "tr": "Çay Hasadı",
+        "en": "Tea Harvest",
+        "az": "Çay yığımı",
+        "es": "Cosecha de té",
+        "ru": "Сбор чая"
+      },
+      "subject": "tea pickers with baskets on green terraced hills by the Black Sea",
+      "tags": [
+        "doğa",
+        "Türkiye"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-meslek-058",
+      "file": "058-kilim-dokuyucusu.png",
+      "tier": 5,
+      "titles": {
+        "tr": "Kilim Dokuyucusu",
+        "en": "Kilim Weaver",
+        "az": "Kilim toxuyan",
+        "es": "Tejedora de kilims",
+        "ru": "Ткачиха килимов"
+      },
+      "subject": "a weaver at a big upright loom with a half-finished patterned kilim",
+      "tags": [
+        "zanaat",
+        "Türkiye"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-meslek-059",
+      "file": "059-cam-ustasi.png",
+      "tier": 5,
+      "titles": {
+        "tr": "Cam Ustası",
+        "en": "Glassblower",
+        "az": "Şüşə üfürən usta",
+        "es": "Soplador de vidrio",
+        "ru": "Стеклодув"
+      },
+      "subject": "a glassblower shaping a glowing vase at a furnace, safe distance",
+      "tags": [
+        "zanaat"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-meslek-060",
+      "file": "060-ucus-kulesi.png",
+      "tier": 5,
+      "titles": {
+        "tr": "Uçuş Kulesi",
+        "en": "Control Tower",
+        "az": "Uçuş qülləsi",
+        "es": "Torre de control",
+        "ru": "Диспетчерская вышка"
+      },
+      "subject": "air traffic controllers seen from behind in a tower watching planes on a runway",
+      "tags": [
+        "ulaşım"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-meslek-061",
+      "file": "061-kutuphanede-masal-saati.png",
+      "tier": 5,
+      "titles": {
+        "tr": "Kütüphanede Masal Saati",
+        "en": "Library Story Time",
+        "az": "Kitabxanada nağıl saatı",
+        "es": "Hora del cuento",
+        "ru": "Час сказки в библиотеке"
+      },
+      "subject": "a librarian reading to children on cushions, children seen from behind",
+      "tags": [
+        "eğitim"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-meslek-062",
+      "file": "062-bisiklet-atolyesi.png",
+      "tier": 5,
+      "titles": {
+        "tr": "Bisiklet Atölyesi",
+        "en": "Bike Repair Shop",
+        "az": "Velosiped emalatxanası",
+        "es": "Reparación de bicicletas",
+        "ru": "Веломастерская"
+      },
+      "subject": "a mechanic fixing a bicycle in a small shop with tyres on the wall",
+      "tags": [
+        "zanaat"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-meslek-063",
+      "file": "063-vapur-kaptani.png",
+      "tier": 5,
+      "titles": {
+        "tr": "Vapur Kaptanı",
+        "en": "Ferry Captain",
+        "az": "Bərə kapitanı",
+        "es": "Capitana de ferry",
+        "ru": "Капитан парома"
+      },
+      "subject": "a woman captain at the wheel on a ferry bridge looking out to sea",
+      "tags": [
+        "ulaşım"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-meslek-064",
+      "file": "064-hayvan-barinagi.png",
+      "tier": 5,
+      "titles": {
+        "tr": "Hayvan Barınağı",
+        "en": "Animal Shelter",
+        "az": "Heyvan sığınacağı",
+        "es": "Refugio de animales",
+        "ru": "Приют для животных"
+      },
+      "subject": "volunteers caring for dogs and cats in a bright shelter",
+      "tags": [
+        "hayvan"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-meslek-065",
+      "file": "065-ciftlikte-sabah.png",
+      "tier": 5,
+      "titles": {
+        "tr": "Çiftlikte Sabah",
+        "en": "Morning on the Farm",
+        "az": "Fermada səhər",
+        "es": "Mañana en la granja",
+        "ru": "Утро на ферме"
+      },
+      "subject": "farmers feeding hens, milking a cow and carrying hay at sunrise",
+      "tags": [
+        "doğa",
+        "hayvan"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-meslek-066",
+      "file": "066-cocuk-hastanesi.png",
+      "tier": 6,
+      "titles": {
+        "tr": "Çocuk Hastanesi",
+        "en": "Children's Hospital",
+        "az": "Uşaq xəstəxanası",
+        "es": "Hospital infantil",
+        "ru": "Детская больница"
+      },
+      "subject": "a cheerful ward with nurses, doctors, balloons and painted walls, patients small or seen from behind",
+      "tags": [
+        "sağlık"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-meslek-067",
+      "file": "067-film-seti.png",
+      "tier": 6,
+      "titles": {
+        "tr": "Film Seti",
+        "en": "Film Set",
+        "az": "Film çəkilişi",
+        "es": "Rodaje",
+        "ru": "Съёмочная площадка"
+      },
+      "subject": "a film crew with a camera, lights and a boom microphone filming a scene",
+      "tags": [
+        "sanat"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-meslek-068",
+      "file": "068-tiyatro-kulisi.png",
+      "tier": 6,
+      "titles": {
+        "tr": "Tiyatro Kulisi",
+        "en": "Backstage",
+        "az": "Səhnə arxası",
+        "es": "Entre bastidores",
+        "ru": "За кулисами"
+      },
+      "subject": "costume makers, a stage manager and set painters working backstage",
+      "tags": [
+        "sanat"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-meslek-069",
+      "file": "069-kalabalik-lokanta.png",
+      "tier": 6,
+      "titles": {
+        "tr": "Kalabalık Lokanta",
+        "en": "Busy Restaurant",
+        "az": "Gur restoran",
+        "es": "Restaurante lleno",
+        "ru": "Многолюдный ресторан"
+      },
+      "subject": "waiters, cooks and a cashier in a busy restaurant, kitchen visible through a window",
+      "tags": [
+        "mutfak",
+        "hizmet"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-meslek-070",
+      "file": "070-liman-iscileri.png",
+      "tier": 6,
+      "titles": {
+        "tr": "Liman İşçileri",
+        "en": "Harbor Workers",
+        "az": "Liman işçiləri",
+        "es": "Trabajadores del puerto",
+        "ru": "Портовые рабочие"
+      },
+      "subject": "crane operators and dock workers loading plain containers",
+      "tags": [
+        "ulaşım"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-meslek-071",
+      "file": "071-bir-ev-yapiliyor.png",
+      "tier": 6,
+      "titles": {
+        "tr": "Bir Ev Yapılıyor",
+        "en": "Building a House",
+        "az": "Ev tikilir",
+        "es": "Construyendo una casa",
+        "ru": "Строим дом"
+      },
+      "subject": "carpenters, a roofer, a bricklayer and an electrician working on one house",
+      "tags": [
+        "inşaat"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-meslek-072",
+      "file": "072-arama-kopegi-egitimi.png",
+      "tier": 6,
+      "titles": {
+        "tr": "Arama Köpeği Eğitimi",
+        "en": "Rescue Dog Training",
+        "az": "Axtarış iti təlimi",
+        "es": "Adiestramiento de perros de rescate",
+        "ru": "Дрессировка поисковых собак"
+      },
+      "subject": "trainers and dogs on an obstacle course in a field",
+      "tags": [
+        "acil",
+        "hayvan"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-meslek-073",
+      "file": "073-haber-studyosu.png",
+      "tier": 6,
+      "titles": {
+        "tr": "Haber Stüdyosu",
+        "en": "News Studio",
+        "az": "Xəbər studiyası",
+        "es": "Estudio de noticias",
+        "ru": "Новостная студия"
+      },
+      "subject": "a TV studio with cameras, a presenter desk and a weather map with no text",
+      "tags": [
+        "iletişim"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-meslek-074",
+      "file": "074-posta-ayirma.png",
+      "tier": 6,
+      "titles": {
+        "tr": "Posta Ayırma",
+        "en": "Mail Sorting",
+        "az": "Poçt çeşidləmə",
+        "es": "Clasificación del correo",
+        "ru": "Сортировка почты"
+      },
+      "subject": "postal workers sorting parcels and letters on shelves, no text",
+      "tags": [
+        "hizmet"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-meslek-075",
+      "file": "075-cini-atolyesi.png",
+      "tier": 6,
+      "titles": {
+        "tr": "Çini Atölyesi",
+        "en": "Tile Workshop",
+        "az": "Kaşı emalatxanası",
+        "es": "Taller de azulejos",
+        "ru": "Мастерская изразцов"
+      },
+      "subject": "artisans painting tiles with tulip patterns and a kiln at the back",
+      "tags": [
+        "zanaat",
+        "Türkiye"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-meslek-076",
+      "file": "076-orkestra-provasi.png",
+      "tier": 6,
+      "titles": {
+        "tr": "Orkestra Provası",
+        "en": "Orchestra Rehearsal",
+        "az": "Orkestr məşqi",
+        "es": "Ensayo de orquesta",
+        "ru": "Репетиция оркестра"
+      },
+      "subject": "musicians with strings and winds and a conductor seen from behind",
+      "tags": [
+        "sanat"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-meslek-077",
+      "file": "077-sehri-temizleyenler.png",
+      "tier": 6,
+      "titles": {
+        "tr": "Şehri Temizleyenler",
+        "en": "Keeping the City Clean",
+        "az": "Şəhəri təmizləyənlər",
+        "es": "Limpieza de la ciudad",
+        "ru": "Чистота города"
+      },
+      "subject": "street sweepers and recycling workers on a morning street",
+      "tags": [
+        "hizmet"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-meslek-078",
+      "file": "078-dag-kurtarma-ekibi.png",
+      "tier": 6,
+      "titles": {
+        "tr": "Dağ Kurtarma Ekibi",
+        "en": "Mountain Rescue Team",
+        "az": "Dağ xilasetmə qrupu",
+        "es": "Equipo de rescate de montaña",
+        "ru": "Горноспасатели"
+      },
+      "subject": "rescuers with ropes and a stretcher training calmly on a snowy slope",
+      "tags": [
+        "acil"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-meslek-079",
+      "file": "079-meslekler-kasabasi.png",
+      "tier": 7,
+      "titles": {
+        "tr": "Meslekler Kasabası",
+        "en": "Town of Jobs",
+        "az": "Peşələr qəsəbəsi",
+        "es": "Pueblo de oficios",
+        "ru": "Город профессий"
+      },
+      "subject": "a busy town cut-away with dozens of workers in shops, a clinic, a school and a fire station",
+      "tags": [
+        "şehir"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-meslek-080",
+      "file": "080-havalimaninda-bir-gun.png",
+      "tier": 7,
+      "titles": {
+        "tr": "Havalimanında Bir Gün",
+        "en": "A Day at the Airport",
+        "az": "Hava limanında bir gün",
+        "es": "Un día en el aeropuerto",
+        "ru": "День в аэропорту"
+      },
+      "subject": "pilots, cabin crew, baggage handlers, mechanics and caterers around a plain plane",
+      "tags": [
+        "ulaşım"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-meslek-081",
+      "file": "081-carsi-esnafi.png",
+      "tier": 7,
+      "titles": {
+        "tr": "Çarşı Esnafı",
+        "en": "Bazaar Craftspeople",
+        "az": "Bazar sənətkarları",
+        "es": "Artesanos del bazar",
+        "ru": "Ремесленники базара"
+      },
+      "subject": "a covered bazaar lane with a coppersmith, a spice seller, a tailor and a shoemaker",
+      "tags": [
+        "zanaat",
+        "Türkiye"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-meslek-082",
+      "file": "082-buyuk-santiye.png",
+      "tier": 7,
+      "titles": {
+        "tr": "Büyük Şantiye",
+        "en": "Big Construction Site",
+        "az": "Böyük tikinti meydançası",
+        "es": "Gran obra",
+        "ru": "Большая стройка"
+      },
+      "subject": "a large site with cranes, an excavator, surveyors, welders and builders",
+      "tags": [
+        "inşaat"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-meslek-083",
+      "file": "083-okulda-bir-gun.png",
+      "tier": 7,
+      "titles": {
+        "tr": "Okulda Bir Gün",
+        "en": "A Day at School",
+        "az": "Məktəbdə bir gün",
+        "es": "Un día en la escuela",
+        "ru": "День в школе"
+      },
+      "subject": "a school cut-away: teachers, a cook, a caretaker, a nurse and a librarian at work",
+      "tags": [
+        "eğitim"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-meslek-084",
+      "file": "084-tiyatro-gecesi.png",
+      "tier": 7,
+      "titles": {
+        "tr": "Tiyatro Gecesi",
+        "en": "Theatre Night",
+        "az": "Teatr gecəsi",
+        "es": "Noche de teatro",
+        "ru": "Театральный вечер"
+      },
+      "subject": "a play on stage with actors, a lighting crew above and musicians in the pit, audience from behind",
+      "tags": [
+        "sanat"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-meslek-085",
+      "file": "085-tarladan-pazara.png",
+      "tier": 7,
+      "titles": {
+        "tr": "Tarladan Pazara",
+        "en": "From Field to Market",
+        "az": "Tarladan bazara",
+        "es": "Del campo al mercado",
+        "ru": "С поля на рынок"
+      },
+      "subject": "a panorama from fields and orchards to a truck and a lively market",
+      "tags": [
+        "doğa",
+        "hizmet"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-meslek-086",
+      "file": "086-gece-vardiyasi.png",
+      "tier": 7,
+      "titles": {
+        "tr": "Gece Vardiyası",
+        "en": "Night Shift",
+        "az": "Gecə növbəsi",
+        "es": "Turno de noche",
+        "ru": "Ночная смена"
+      },
+      "subject": "a moonlit town cut-away with a nurse, a baker, a guard, a bus driver and a cleaner at work",
+      "tags": [
+        "şehir"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-meslek-087",
+      "file": "087-balikci-limaninda-sabah.png",
+      "tier": 7,
+      "titles": {
+        "tr": "Balıkçı Limanında Sabah",
+        "en": "Morning at the Fishing Harbor",
+        "az": "Balıqçı limanında səhər",
+        "es": "Mañana en el puerto pesquero",
+        "ru": "Утро в рыбацкой гавани"
+      },
+      "subject": "fishers unloading crates, net menders, a fish seller and gulls",
+      "tags": [
+        "doğa"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-meslek-088",
+      "file": "088-atolyeler-sokagi.png",
+      "tier": 7,
+      "titles": {
+        "tr": "Atölyeler Sokağı",
+        "en": "Street of Workshops",
+        "az": "Emalatxanalar küçəsi",
+        "es": "Calle de los talleres",
+        "ru": "Улица мастерских"
+      },
+      "subject": "a street of open workshops: a blacksmith, a potter, a weaver and a carpenter",
+      "tags": [
+        "zanaat"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-meslek-089",
+      "file": "089-senlik-hazirligi.png",
+      "tier": 7,
+      "titles": {
+        "tr": "Şenlik Hazırlığı",
+        "en": "Getting Ready for the Fair",
+        "az": "Şənliyə hazırlıq",
+        "es": "Preparando la fiesta",
+        "ru": "Подготовка к празднику"
+      },
+      "subject": "decorators, electricians, cooks and musicians setting up a town square fair",
+      "tags": [
+        "şehir"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-meslek-090",
+      "file": "090-hayalimdeki-meslek.png",
+      "tier": 7,
+      "titles": {
+        "tr": "Hayalimdeki Meslek",
+        "en": "My Dream Job",
+        "az": "Arzumdakı peşə",
+        "es": "El oficio de mis sueños",
+        "ru": "Профессия моей мечты"
+      },
+      "subject": "a child seen from behind facing a wall of open doors, each showing a different job",
+      "tags": [
+        "eğitim"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-meslek-091",
+      "file": "091-meslekler-dunyasi.png",
+      "tier": 7,
+      "titles": {
+        "tr": "Meslekler Dünyası",
+        "en": "World of Jobs",
+        "az": "Peşələr dünyası",
+        "es": "Mundo de los oficios",
+        "ru": "Мир профессий"
+      },
+      "subject": "workers from many jobs together on a hill over a town at sunrise",
+      "tags": [
+        "şehir"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    }
+  ]
+}

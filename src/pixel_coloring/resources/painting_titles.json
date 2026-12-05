@@ -7036,5 +7036,1643 @@
     "az": "Liman sivilizasiyaları",
     "es": "Civilizaciones portuarias",
     "ru": "Портовые цивилизации"
+  },
+  "sample-masallar-001": {
+    "en": "Royal Crown",
+    "az": "Kral tacı",
+    "es": "Corona real",
+    "ru": "Королевская корона"
+  },
+  "sample-masallar-002": {
+    "en": "Magic Lamp",
+    "az": "Sehrli çıraq",
+    "es": "Lámpara mágica",
+    "ru": "Волшебная лампа"
+  },
+  "sample-masallar-003": {
+    "en": "Glass Slipper",
+    "az": "Şüşə başmaq",
+    "es": "Zapatito de cristal",
+    "ru": "Хрустальная туфелька"
+  },
+  "sample-masallar-004": {
+    "en": "Enchanted Ring",
+    "az": "Sehrli üzük",
+    "es": "Anillo encantado",
+    "ru": "Волшебное кольцо"
+  },
+  "sample-masallar-005": {
+    "en": "Golden Key",
+    "az": "Qızıl açar",
+    "es": "Llave dorada",
+    "ru": "Золотой ключик"
+  },
+  "sample-masallar-006": {
+    "en": "Magic Wand",
+    "az": "Sehrli əsa",
+    "es": "Varita mágica",
+    "ru": "Волшебная палочка"
+  },
+  "sample-masallar-007": {
+    "en": "Enchanted Mirror",
+    "az": "Sehrli güzgü",
+    "es": "Espejo encantado",
+    "ru": "Волшебное зеркало"
+  },
+  "sample-masallar-008": {
+    "en": "Poisoned Apple",
+    "az": "Zəhərli alma",
+    "es": "Manzana envenenada",
+    "ru": "Отравленное яблоко"
+  },
+  "sample-masallar-009": {
+    "en": "Spell Book",
+    "az": "Sehrli kitab",
+    "es": "Libro de hechizos",
+    "ru": "Волшебная книга"
+  },
+  "sample-masallar-010": {
+    "en": "Crystal Ball",
+    "az": "Büllur kürə",
+    "es": "Bola de cristal",
+    "ru": "Хрустальный шар"
+  },
+  "sample-masallar-011": {
+    "en": "Enchanted Pouch",
+    "az": "Sehrli kisə",
+    "es": "Bolsa encantada",
+    "ru": "Волшебный мешочек"
+  },
+  "sample-masallar-012": {
+    "en": "Fairy Dust",
+    "az": "Pəri tozu",
+    "es": "Polvo de hadas",
+    "ru": "Волшебная пыльца"
+  },
+  "sample-masallar-013": {
+    "en": "Golden Egg",
+    "az": "Qızıl yumurta",
+    "es": "Huevo de oro",
+    "ru": "Золотое яйцо"
+  },
+  "sample-masallar-014": {
+    "en": "Fairy",
+    "az": "Pəri",
+    "es": "Hada",
+    "ru": "Фея"
+  },
+  "sample-masallar-015": {
+    "en": "Frog Prince",
+    "az": "Qurbağa şahzadə",
+    "es": "Príncipe rana",
+    "ru": "Принц-лягушка"
+  },
+  "sample-masallar-016": {
+    "en": "Fairy-Tale Wolf",
+    "az": "Nağıl canavarı",
+    "es": "Lobo de cuento",
+    "ru": "Сказочный волк"
+  },
+  "sample-masallar-017": {
+    "en": "White Rabbit",
+    "az": "Ağ dovşan",
+    "es": "Conejo blanco",
+    "ru": "Белый кролик"
+  },
+  "sample-masallar-018": {
+    "en": "Wise Owl",
+    "az": "Müdrik bayquş",
+    "es": "Búho sabio",
+    "ru": "Мудрая сова"
+  },
+  "sample-masallar-019": {
+    "en": "Unicorn",
+    "az": "Təkbuynuz",
+    "es": "Unicornio",
+    "ru": "Единорог"
+  },
+  "sample-masallar-020": {
+    "en": "Genie",
+    "az": "Cin",
+    "es": "Genio",
+    "ru": "Джинн"
+  },
+  "sample-masallar-021": {
+    "en": "Forest Gnome",
+    "az": "Meşə cırtdanı",
+    "es": "Gnomo del bosque",
+    "ru": "Лесной гном"
+  },
+  "sample-masallar-022": {
+    "en": "Swan",
+    "az": "Qu quşu",
+    "es": "Cisne",
+    "ru": "Лебедь"
+  },
+  "sample-masallar-023": {
+    "en": "Fairy-Tale Fox",
+    "az": "Nağıl tülküsü",
+    "es": "Zorro de cuento",
+    "ru": "Сказочная лиса"
+  },
+  "sample-masallar-024": {
+    "en": "Phoenix Chick",
+    "az": "Simurq balası",
+    "es": "Cría de fénix",
+    "ru": "Птенец феникса"
+  },
+  "sample-masallar-025": {
+    "en": "Baby Dragon",
+    "az": "Əjdaha balası",
+    "es": "Dragoncito",
+    "ru": "Дракончик"
+  },
+  "sample-masallar-026": {
+    "en": "Ghoul",
+    "az": "Div",
+    "es": "Espectro del desierto",
+    "ru": "Гуль"
+  },
+  "sample-masallar-027": {
+    "en": "Forest Cottage",
+    "az": "Meşə daxması",
+    "es": "Cabaña del bosque",
+    "ru": "Лесная избушка"
+  },
+  "sample-masallar-028": {
+    "en": "Fairy Tower",
+    "az": "Pəri qülləsi",
+    "es": "Torre de las hadas",
+    "ru": "Башня феи"
+  },
+  "sample-masallar-029": {
+    "en": "Mermaid",
+    "az": "Su pərisi",
+    "es": "Sirena",
+    "ru": "Русалка"
+  },
+  "sample-masallar-030": {
+    "en": "Enchanted Bridge",
+    "az": "Sehrli körpü",
+    "es": "Puente encantado",
+    "ru": "Волшебный мост"
+  },
+  "sample-masallar-031": {
+    "en": "Fairy-Tale Mill",
+    "az": "Nağıl dəyirmanı",
+    "es": "Molino de cuento",
+    "ru": "Сказочная мельница"
+  },
+  "sample-masallar-032": {
+    "en": "Secret Garden",
+    "az": "Gizli bağ",
+    "es": "Jardín secreto",
+    "ru": "Тайный сад"
+  },
+  "sample-masallar-033": {
+    "en": "Mysterious Cave",
+    "az": "Sirli mağara",
+    "es": "Cueva misteriosa",
+    "ru": "Таинственная пещера"
+  },
+  "sample-masallar-034": {
+    "en": "Enchanted Lake",
+    "az": "Sehrli göl",
+    "es": "Lago encantado",
+    "ru": "Волшебное озеро"
+  },
+  "sample-masallar-035": {
+    "en": "Stone Gate",
+    "az": "Daş qapı",
+    "es": "Puerta de piedra",
+    "ru": "Каменные ворота"
+  },
+  "sample-masallar-036": {
+    "en": "Forest Path",
+    "az": "Meşə yolu",
+    "es": "Sendero del bosque",
+    "ru": "Лесная тропа"
+  },
+  "sample-masallar-037": {
+    "en": "Fairy Ring",
+    "az": "Pəri halqası",
+    "es": "Anillo de hadas",
+    "ru": "Ведьмин круг"
+  },
+  "sample-masallar-038": {
+    "en": "Wishing Well",
+    "az": "Arzu quyusu",
+    "es": "Pozo de los deseos",
+    "ru": "Колодец желаний"
+  },
+  "sample-masallar-039": {
+    "en": "Glass Pavilion",
+    "az": "Şüşə köşk",
+    "es": "Pabellón de cristal",
+    "ru": "Стеклянный павильон"
+  },
+  "sample-masallar-040": {
+    "en": "Dragon",
+    "az": "Əjdaha",
+    "es": "Dragón",
+    "ru": "Дракон"
+  },
+  "sample-masallar-041": {
+    "en": "Witch",
+    "az": "Cadugər",
+    "es": "Bruja",
+    "ru": "Ведьма"
+  },
+  "sample-masallar-042": {
+    "en": "Hero Warrior",
+    "az": "Qəhrəman döyüşçü",
+    "es": "Guerrero heroico",
+    "ru": "Отважный воин"
+  },
+  "sample-masallar-043": {
+    "en": "Princess",
+    "az": "Şahzadə qız",
+    "es": "Princesa",
+    "ru": "Принцесса"
+  },
+  "sample-masallar-044": {
+    "en": "Prince",
+    "az": "Şahzadə",
+    "es": "Príncipe",
+    "ru": "Принц"
+  },
+  "sample-masallar-045": {
+    "en": "Wizard",
+    "az": "Sehrbaz",
+    "es": "Mago",
+    "ru": "Волшебник"
+  },
+  "sample-masallar-046": {
+    "en": "Puss in Boots",
+    "az": "Çəkməli pişik",
+    "es": "El gato con botas",
+    "ru": "Кот в сапогах"
+  },
+  "sample-masallar-047": {
+    "en": "Snow White",
+    "az": "Qar qız",
+    "es": "Blancanieves",
+    "ru": "Белоснежка"
+  },
+  "sample-masallar-048": {
+    "en": "Little Red Riding Hood",
+    "az": "Qırmızı papaq",
+    "es": "Caperucita Roja",
+    "ru": "Красная Шапочка"
+  },
+  "sample-masallar-049": {
+    "en": "Genie of the Lamp",
+    "az": "Çıraqdan çıxan cin",
+    "es": "Genio de la lámpara",
+    "ru": "Джинн из лампы"
+  },
+  "sample-masallar-050": {
+    "en": "Phoenix",
+    "az": "Simurq",
+    "es": "Fénix",
+    "ru": "Феникс"
+  },
+  "sample-masallar-051": {
+    "en": "Griffin",
+    "az": "Qrifon",
+    "es": "Grifo",
+    "ru": "Грифон"
+  },
+  "sample-masallar-052": {
+    "en": "Sea Monster",
+    "az": "Dəniz canavarı",
+    "es": "Monstruo marino",
+    "ru": "Морское чудовище"
+  },
+  "sample-masallar-053": {
+    "en": "Enchanted Forest",
+    "az": "Sehrli meşə",
+    "es": "Bosque encantado",
+    "ru": "Волшебный лес"
+  },
+  "sample-masallar-054": {
+    "en": "Flying Carpet",
+    "az": "Uçan xalça",
+    "es": "Alfombra voladora",
+    "ru": "Ковёр-самолёт"
+  },
+  "sample-masallar-055": {
+    "en": "Fairy Palace",
+    "az": "Pəri sarayı",
+    "es": "Palacio de las hadas",
+    "ru": "Дворец фей"
+  },
+  "sample-masallar-056": {
+    "en": "Enchanted Castle",
+    "az": "Sehrli qala",
+    "es": "Castillo encantado",
+    "ru": "Волшебный замок"
+  },
+  "sample-masallar-057": {
+    "en": "Lake Castle",
+    "az": "Göl qalası",
+    "es": "Castillo del lago",
+    "ru": "Замок на озере"
+  },
+  "sample-masallar-058": {
+    "en": "Forest Temple",
+    "az": "Meşə məbədi",
+    "es": "Templo del bosque",
+    "ru": "Лесной храм"
+  },
+  "sample-masallar-059": {
+    "en": "Floating Island",
+    "az": "Üzən ada",
+    "es": "Isla flotante",
+    "ru": "Парящий остров"
+  },
+  "sample-masallar-060": {
+    "en": "Underground Palace",
+    "az": "Yeraltı saray",
+    "es": "Palacio subterráneo",
+    "ru": "Подземный дворец"
+  },
+  "sample-masallar-061": {
+    "en": "Ice Palace",
+    "az": "Buz sarayı",
+    "es": "Palacio de hielo",
+    "ru": "Ледяной дворец"
+  },
+  "sample-masallar-062": {
+    "en": "Fire Mountain",
+    "az": "Od dağı",
+    "es": "Montaña de fuego",
+    "ru": "Огненная гора"
+  },
+  "sample-masallar-063": {
+    "en": "Misty Valley",
+    "az": "Dumanlı dərə",
+    "es": "Valle brumoso",
+    "ru": "Туманная долина"
+  },
+  "sample-masallar-064": {
+    "en": "Bridge City",
+    "az": "Körpülər şəhəri",
+    "es": "Ciudad de puentes",
+    "ru": "Город мостов"
+  },
+  "sample-masallar-065": {
+    "en": "Star Tower",
+    "az": "Ulduz qülləsi",
+    "es": "Torre de las estrellas",
+    "ru": "Звёздная башня"
+  },
+  "sample-masallar-066": {
+    "en": "Keloğlan",
+    "az": "Keçəl",
+    "es": "Keloğlan",
+    "ru": "Келоглан"
+  },
+  "sample-masallar-067": {
+    "en": "Nasreddin Hodja",
+    "az": "Molla Nəsrəddin",
+    "es": "Nasreddín Hodja",
+    "ru": "Ходжа Насреддин"
+  },
+  "sample-masallar-068": {
+    "en": "Ali Baba's Cave",
+    "az": "Əli Babanın mağarası",
+    "es": "La cueva de Alí Babá",
+    "ru": "Пещера Али-Бабы"
+  },
+  "sample-masallar-069": {
+    "en": "Dede Korkut",
+    "az": "Dədə Qorqud",
+    "es": "Dede Korkut",
+    "ru": "Деде Коркут"
+  },
+  "sample-masallar-070": {
+    "en": "Tepegöz the Cyclops",
+    "az": "Təpəgöz",
+    "es": "Tepegöz, el cíclope",
+    "ru": "Тепегёз"
+  },
+  "sample-masallar-071": {
+    "en": "Âşık Garip",
+    "az": "Aşıq Qərib",
+    "es": "Âşık Garip",
+    "ru": "Ашик-Кериб"
+  },
+  "sample-masallar-072": {
+    "en": "The Forty Thieves",
+    "az": "Qırx quldur",
+    "es": "Los cuarenta ladrones",
+    "ru": "Сорок разбойников"
+  },
+  "sample-masallar-073": {
+    "en": "Sinbad's Ship",
+    "az": "Sindbadın gəmisi",
+    "es": "El barco de Simbad",
+    "ru": "Корабль Синдбада"
+  },
+  "sample-masallar-074": {
+    "en": "Aladdin's Palace",
+    "az": "Ələddinin sarayı",
+    "es": "Palacio de Aladino",
+    "ru": "Дворец Аладдина"
+  },
+  "sample-masallar-075": {
+    "en": "The Rose and the Nightingale",
+    "az": "Gül və bülbül",
+    "es": "La rosa y el ruiseñor",
+    "ru": "Роза и соловей"
+  },
+  "sample-masallar-076": {
+    "en": "Karagöz Shadow Play",
+    "az": "Qaragöz kölgə oyunu",
+    "es": "Teatro de sombras Karagöz",
+    "ru": "Театр теней Карагёз"
+  },
+  "sample-masallar-077": {
+    "en": "Seven-Headed Dragon",
+    "az": "Yeddibaşlı əjdaha",
+    "es": "Dragón de siete cabezas",
+    "ru": "Семиглавый дракон"
+  },
+  "sample-masallar-078": {
+    "en": "Giant's Tower",
+    "az": "Div qülləsi",
+    "es": "Torre del gigante",
+    "ru": "Башня великана"
+  },
+  "sample-masallar-079": {
+    "en": "Dragon Battle",
+    "az": "Əjdaha döyüşü",
+    "es": "Batalla del dragón",
+    "ru": "Битва с драконом"
+  },
+  "sample-masallar-080": {
+    "en": "Legendary Kingdom",
+    "az": "Əfsanəvi krallıq",
+    "es": "Reino legendario",
+    "ru": "Легендарное королевство"
+  },
+  "sample-masallar-081": {
+    "en": "One Thousand and One Nights",
+    "az": "Min bir gecə",
+    "es": "Las mil y una noches",
+    "ru": "Тысяча и одна ночь"
+  },
+  "sample-masallar-082": {
+    "en": "Trojan Horse",
+    "az": "Troya atı",
+    "es": "Caballo de Troya",
+    "ru": "Троянский конь"
+  },
+  "sample-masallar-083": {
+    "en": "Phoenix Nest",
+    "az": "Simurq yuvası",
+    "es": "Nido del fénix",
+    "ru": "Гнездо феникса"
+  },
+  "sample-masallar-084": {
+    "en": "Enchanted Battle",
+    "az": "Sehrli döyüş",
+    "es": "Batalla encantada",
+    "ru": "Волшебная битва"
+  },
+  "sample-masallar-085": {
+    "en": "Legendary Harbor",
+    "az": "Əfsanəvi liman",
+    "es": "Puerto legendario",
+    "ru": "Легендарная гавань"
+  },
+  "sample-masallar-086": {
+    "en": "Fairyland",
+    "az": "Pərilər diyarı",
+    "es": "País de las hadas",
+    "ru": "Страна фей"
+  },
+  "sample-masallar-087": {
+    "en": "Dark Castle",
+    "az": "Qaranlıq qala",
+    "es": "Castillo oscuro",
+    "ru": "Тёмный замок"
+  },
+  "sample-masallar-088": {
+    "en": "Golden City",
+    "az": "Qızıl şəhər",
+    "es": "Ciudad dorada",
+    "ru": "Золотой город"
+  },
+  "sample-masallar-089": {
+    "en": "Legendary Mountain",
+    "az": "Əfsanəvi dağ",
+    "es": "Montaña legendaria",
+    "ru": "Легендарная гора"
+  },
+  "sample-masallar-090": {
+    "en": "Enchanted Island",
+    "az": "Sehrli ada",
+    "es": "Isla encantada",
+    "ru": "Волшебный остров"
+  },
+  "sample-masallar-091": {
+    "en": "The Last Legend",
+    "az": "Son əfsanə",
+    "es": "La última leyenda",
+    "ru": "Последняя легенда"
+  },
+  "sample-mitoloji-001": {
+    "en": "Zeus's Thunderbolt",
+    "az": "Zevsin ildırımı",
+    "es": "El rayo de Zeus",
+    "ru": "Молния Зевса"
+  },
+  "sample-mitoloji-002": {
+    "en": "Ankh",
+    "az": "Anx",
+    "es": "Anj",
+    "ru": "Анх"
+  },
+  "sample-mitoloji-003": {
+    "en": "Mjölnir",
+    "az": "Myolnir",
+    "es": "Mjölnir",
+    "ru": "Мьёльнир"
+  },
+  "sample-mitoloji-004": {
+    "en": "Trident",
+    "az": "Üçdişli nizə",
+    "es": "Tridente",
+    "ru": "Трезубец"
+  },
+  "sample-mitoloji-005": {
+    "en": "Winged Sandals",
+    "az": "Qanadlı səndəllər",
+    "es": "Sandalias aladas",
+    "ru": "Крылатые сандалии"
+  },
+  "sample-mitoloji-006": {
+    "en": "Lotus",
+    "az": "Lotos",
+    "es": "Loto",
+    "ru": "Лотос"
+  },
+  "sample-mitoloji-007": {
+    "en": "Rune Stone",
+    "az": "Run daşı",
+    "es": "Piedra rúnica",
+    "ru": "Рунический камень"
+  },
+  "sample-mitoloji-008": {
+    "en": "Turkic Arrow",
+    "az": "Türk oxu",
+    "es": "Flecha túrquica",
+    "ru": "Тюркская стрела"
+  },
+  "sample-mitoloji-009": {
+    "en": "Athena's Shield",
+    "az": "Afinanın qalxanı",
+    "es": "El escudo de Atenea",
+    "ru": "Щит Афины"
+  },
+  "sample-mitoloji-010": {
+    "en": "Moon Disc",
+    "az": "Ay diski",
+    "es": "Disco lunar",
+    "ru": "Лунный диск"
+  },
+  "sample-mitoloji-011": {
+    "en": "Aphrodite's Rose",
+    "az": "Afroditanın gülü",
+    "es": "La rosa de Afrodita",
+    "ru": "Роза Афродиты"
+  },
+  "sample-mitoloji-012": {
+    "en": "Viking Helmet",
+    "az": "Vikinq dəbilqəsi",
+    "es": "Casco vikingo",
+    "ru": "Шлем викинга"
+  },
+  "sample-mitoloji-013": {
+    "en": "Turkic Tug Standard",
+    "az": "Türk tuğu",
+    "es": "Estandarte túrquico",
+    "ru": "Тюркский бунчук"
+  },
+  "sample-mitoloji-014": {
+    "en": "Athena's Owl",
+    "az": "Afinanın bayquşu",
+    "es": "La lechuza de Atenea",
+    "ru": "Сова Афины"
+  },
+  "sample-mitoloji-015": {
+    "en": "Scarab",
+    "az": "Skarab",
+    "es": "Escarabajo sagrado",
+    "ru": "Скарабей"
+  },
+  "sample-mitoloji-016": {
+    "en": "Grey Wolf",
+    "az": "Boz qurd",
+    "es": "Lobo gris",
+    "ru": "Серый волк"
+  },
+  "sample-mitoloji-017": {
+    "en": "Pegasus",
+    "az": "Peqas",
+    "es": "Pegaso",
+    "ru": "Пегас"
+  },
+  "sample-mitoloji-018": {
+    "en": "Bastet's Cat",
+    "az": "Bastetin pişiyi",
+    "es": "La gata de Bastet",
+    "ru": "Кошка Бастет"
+  },
+  "sample-mitoloji-019": {
+    "en": "Odin's Raven",
+    "az": "Odinin qarğası",
+    "es": "El cuervo de Odín",
+    "ru": "Ворон Одина"
+  },
+  "sample-mitoloji-020": {
+    "en": "Zeus's Eagle",
+    "az": "Zevsin qartalı",
+    "es": "El águila de Zeus",
+    "ru": "Орёл Зевса"
+  },
+  "sample-mitoloji-021": {
+    "en": "Thoth's Ibis",
+    "az": "Totun ibisi",
+    "es": "El ibis de Thot",
+    "ru": "Ибис Тота"
+  },
+  "sample-mitoloji-022": {
+    "en": "Sacred Deer",
+    "az": "Müqəddəs maral",
+    "es": "Ciervo sagrado",
+    "ru": "Священный олень"
+  },
+  "sample-mitoloji-023": {
+    "en": "Cerberus Pup",
+    "az": "Kerber balası",
+    "es": "Cachorro de Cerbero",
+    "ru": "Щенок Цербера"
+  },
+  "sample-mitoloji-024": {
+    "en": "Sekhmet's Lion",
+    "az": "Səxmetin aslanı",
+    "es": "El león de Sejmet",
+    "ru": "Лев Сехмет"
+  },
+  "sample-mitoloji-025": {
+    "en": "Sleipnir",
+    "az": "Sleypnir",
+    "es": "Sleipnir",
+    "ru": "Слейпнир"
+  },
+  "sample-mitoloji-026": {
+    "en": "Phoenix Feather",
+    "az": "Feniks lələyi",
+    "es": "Pluma de fénix",
+    "ru": "Перо феникса"
+  },
+  "sample-mitoloji-027": {
+    "en": "Medusa",
+    "az": "Meduza",
+    "es": "Medusa",
+    "ru": "Медуза Горгона"
+  },
+  "sample-mitoloji-028": {
+    "en": "Anubis",
+    "az": "Anubis",
+    "es": "Anubis",
+    "ru": "Анубис"
+  },
+  "sample-mitoloji-029": {
+    "en": "Valkyrie",
+    "az": "Valkiriya",
+    "es": "Valquiria",
+    "ru": "Валькирия"
+  },
+  "sample-mitoloji-030": {
+    "en": "Athena",
+    "az": "Afina",
+    "es": "Atenea",
+    "ru": "Афина"
+  },
+  "sample-mitoloji-031": {
+    "en": "Bastet",
+    "az": "Bastet",
+    "es": "Bastet",
+    "ru": "Бастет"
+  },
+  "sample-mitoloji-032": {
+    "en": "Freya",
+    "az": "Freyya",
+    "es": "Freyja",
+    "ru": "Фрейя"
+  },
+  "sample-mitoloji-033": {
+    "en": "Artemis",
+    "az": "Artemida",
+    "es": "Artemisa",
+    "ru": "Артемида"
+  },
+  "sample-mitoloji-034": {
+    "en": "Isis",
+    "az": "İsida",
+    "es": "Isis",
+    "ru": "Исида"
+  },
+  "sample-mitoloji-035": {
+    "en": "Loki",
+    "az": "Loki",
+    "es": "Loki",
+    "ru": "Локи"
+  },
+  "sample-mitoloji-036": {
+    "en": "Hera",
+    "az": "Hera",
+    "es": "Hera",
+    "ru": "Гера"
+  },
+  "sample-mitoloji-037": {
+    "en": "Horus",
+    "az": "Hor",
+    "es": "Horus",
+    "ru": "Гор"
+  },
+  "sample-mitoloji-038": {
+    "en": "Thor",
+    "az": "Tor",
+    "es": "Thor",
+    "ru": "Тор"
+  },
+  "sample-mitoloji-039": {
+    "en": "Asena",
+    "az": "Asena",
+    "es": "Asena",
+    "ru": "Асена"
+  },
+  "sample-mitoloji-040": {
+    "en": "Poseidon",
+    "az": "Poseydon",
+    "es": "Poseidón",
+    "ru": "Посейдон"
+  },
+  "sample-mitoloji-041": {
+    "en": "Ra's Sun Boat",
+    "az": "Ranın günəş qayığı",
+    "es": "La barca solar de Ra",
+    "ru": "Солнечная ладья Ра"
+  },
+  "sample-mitoloji-042": {
+    "en": "Odin",
+    "az": "Odin",
+    "es": "Odín",
+    "ru": "Один"
+  },
+  "sample-mitoloji-043": {
+    "en": "Zeus",
+    "az": "Zevs",
+    "es": "Zeus",
+    "ru": "Зевс"
+  },
+  "sample-mitoloji-044": {
+    "en": "Osiris",
+    "az": "Osiris",
+    "es": "Osiris",
+    "ru": "Осирис"
+  },
+  "sample-mitoloji-045": {
+    "en": "Heimdall",
+    "az": "Heymdal",
+    "es": "Heimdall",
+    "ru": "Хеймдалль"
+  },
+  "sample-mitoloji-046": {
+    "en": "Apollo",
+    "az": "Apollon",
+    "es": "Apolo",
+    "ru": "Аполлон"
+  },
+  "sample-mitoloji-047": {
+    "en": "Set",
+    "az": "Set",
+    "es": "Set",
+    "ru": "Сет"
+  },
+  "sample-mitoloji-048": {
+    "en": "Tyr",
+    "az": "Tür",
+    "es": "Tyr",
+    "ru": "Тюр"
+  },
+  "sample-mitoloji-049": {
+    "en": "Aphrodite",
+    "az": "Afrodita",
+    "es": "Afrodita",
+    "ru": "Афродита"
+  },
+  "sample-mitoloji-050": {
+    "en": "Neith",
+    "az": "Neyt",
+    "es": "Neit",
+    "ru": "Нейт"
+  },
+  "sample-mitoloji-051": {
+    "en": "Freyr",
+    "az": "Freyr",
+    "es": "Frey",
+    "ru": "Фрейр"
+  },
+  "sample-mitoloji-052": {
+    "en": "Demeter",
+    "az": "Demetra",
+    "es": "Deméter",
+    "ru": "Деметра"
+  },
+  "sample-mitoloji-053": {
+    "en": "Mount Olympus",
+    "az": "Olimp",
+    "es": "Monte Olimpo",
+    "ru": "Олимп"
+  },
+  "sample-mitoloji-054": {
+    "en": "Sphinx",
+    "az": "Sfinks",
+    "es": "Esfinge",
+    "ru": "Сфинкс"
+  },
+  "sample-mitoloji-055": {
+    "en": "Yggdrasil",
+    "az": "İqdrasil",
+    "es": "Yggdrasil",
+    "ru": "Иггдрасиль"
+  },
+  "sample-mitoloji-056": {
+    "en": "Temple of Delphi",
+    "az": "Delfi məbədi",
+    "es": "Templo de Delfos",
+    "ru": "Храм в Дельфах"
+  },
+  "sample-mitoloji-057": {
+    "en": "Karnak",
+    "az": "Karnak",
+    "es": "Karnak",
+    "ru": "Карнак"
+  },
+  "sample-mitoloji-058": {
+    "en": "Valhalla",
+    "az": "Valhalla",
+    "es": "Valhalla",
+    "ru": "Вальхалла"
+  },
+  "sample-mitoloji-059": {
+    "en": "Labyrinth of the Minotaur",
+    "az": "Minotavrın labirinti",
+    "es": "El laberinto del Minotauro",
+    "ru": "Лабиринт Минотавра"
+  },
+  "sample-mitoloji-060": {
+    "en": "Abu Simbel",
+    "az": "Əbu Simbel",
+    "es": "Abu Simbel",
+    "ru": "Абу-Симбел"
+  },
+  "sample-mitoloji-061": {
+    "en": "Bifröst",
+    "az": "Bifrost",
+    "es": "Bifröst",
+    "ru": "Биврёст"
+  },
+  "sample-mitoloji-062": {
+    "en": "Gate of Hades",
+    "az": "Hadesin qapısı",
+    "es": "La puerta del Hades",
+    "ru": "Врата Аида"
+  },
+  "sample-mitoloji-063": {
+    "en": "Dawn on the Nile",
+    "az": "Nildə şəfəq",
+    "es": "Amanecer en el Nilo",
+    "ru": "Рассвет на Ниле"
+  },
+  "sample-mitoloji-064": {
+    "en": "Nemean Forest",
+    "az": "Nemey meşəsi",
+    "es": "Bosque de Nemea",
+    "ru": "Немейский лес"
+  },
+  "sample-mitoloji-065": {
+    "en": "Ötüken",
+    "az": "Ötükən",
+    "es": "Ötüken",
+    "ru": "Отюкен"
+  },
+  "sample-mitoloji-066": {
+    "en": "Tepegöz the Cyclops",
+    "az": "Təpəgöz",
+    "es": "Tepegöz, el cíclope",
+    "ru": "Тепегёз"
+  },
+  "sample-mitoloji-067": {
+    "en": "Ergenekon",
+    "az": "Ərgənəkon",
+    "es": "Ergenekon",
+    "ru": "Эргенекон"
+  },
+  "sample-mitoloji-068": {
+    "en": "Dede Korkut",
+    "az": "Dədə Qorqud",
+    "es": "Dede Korkut",
+    "ru": "Деде Коркут"
+  },
+  "sample-mitoloji-069": {
+    "en": "Heracles and the Hydra",
+    "az": "Herakl və Hidra",
+    "es": "Heracles y la Hidra",
+    "ru": "Геракл и Гидра"
+  },
+  "sample-mitoloji-070": {
+    "en": "Isis and Osiris",
+    "az": "İsida və Osiris",
+    "es": "Isis y Osiris",
+    "ru": "Исида и Осирис"
+  },
+  "sample-mitoloji-071": {
+    "en": "Ragnarök",
+    "az": "Raqnarok",
+    "es": "Ragnarök",
+    "ru": "Рагнарёк"
+  },
+  "sample-mitoloji-072": {
+    "en": "Perseus",
+    "az": "Persey",
+    "es": "Perseo",
+    "ru": "Персей"
+  },
+  "sample-mitoloji-073": {
+    "en": "Weighing of the Heart",
+    "az": "Ürəyin çəkilməsi",
+    "es": "El pesaje del corazón",
+    "ru": "Взвешивание сердца"
+  },
+  "sample-mitoloji-074": {
+    "en": "Fenrir",
+    "az": "Fenrir",
+    "es": "Fenrir",
+    "ru": "Фенрир"
+  },
+  "sample-mitoloji-075": {
+    "en": "Theseus and the Minotaur",
+    "az": "Tesey və Minotavr",
+    "es": "Teseo y el Minotauro",
+    "ru": "Тесей и Минотавр"
+  },
+  "sample-mitoloji-076": {
+    "en": "Bennu Bird",
+    "az": "Bennu quşu",
+    "es": "El ave Bennu",
+    "ru": "Птица Бену"
+  },
+  "sample-mitoloji-077": {
+    "en": "Jörmungandr",
+    "az": "Yörmunqand",
+    "es": "Jörmungandr",
+    "ru": "Ёрмунганд"
+  },
+  "sample-mitoloji-078": {
+    "en": "Alp Eren",
+    "az": "Alp Ərən",
+    "es": "Alp Eren",
+    "ru": "Альп-Эрен"
+  },
+  "sample-mitoloji-079": {
+    "en": "Trojan Horse",
+    "az": "Troya atı",
+    "es": "Caballo de Troya",
+    "ru": "Троянский конь"
+  },
+  "sample-mitoloji-080": {
+    "en": "Asgard",
+    "az": "Asqard",
+    "es": "Asgard",
+    "ru": "Асгард"
+  },
+  "sample-mitoloji-081": {
+    "en": "Sky God",
+    "az": "Göy Tanrı",
+    "es": "Dios del Cielo",
+    "ru": "Небесный бог"
+  },
+  "sample-mitoloji-082": {
+    "en": "Council of Olympus",
+    "az": "Olimp məclisi",
+    "es": "Consejo del Olimpo",
+    "ru": "Совет Олимпа"
+  },
+  "sample-mitoloji-083": {
+    "en": "Duat",
+    "az": "Duat",
+    "es": "Duat",
+    "ru": "Дуат"
+  },
+  "sample-mitoloji-084": {
+    "en": "Battle of Ragnarök",
+    "az": "Raqnarok döyüşü",
+    "es": "Batalla del Ragnarök",
+    "ru": "Битва Рагнарёка"
+  },
+  "sample-mitoloji-085": {
+    "en": "The Golden Fleece",
+    "az": "Qızıl yun",
+    "es": "El vellocino de oro",
+    "ru": "Золотое руно"
+  },
+  "sample-mitoloji-086": {
+    "en": "Gods of the Nile",
+    "az": "Nil tanrıları",
+    "es": "Dioses del Nilo",
+    "ru": "Боги Нила"
+  },
+  "sample-mitoloji-087": {
+    "en": "The Nine Worlds",
+    "az": "Doqquz dünya",
+    "es": "Los nueve mundos",
+    "ru": "Девять миров"
+  },
+  "sample-mitoloji-088": {
+    "en": "The Trojan War",
+    "az": "Troya müharibəsi",
+    "es": "La guerra de Troya",
+    "ru": "Троянская война"
+  },
+  "sample-mitoloji-089": {
+    "en": "Judgment of Anubis",
+    "az": "Anubisin hökmü",
+    "es": "El juicio de Anubis",
+    "ru": "Суд Анубиса"
+  },
+  "sample-mitoloji-090": {
+    "en": "Odin's Sacrifice",
+    "az": "Odinin qurbanı",
+    "es": "El sacrificio de Odín",
+    "ru": "Жертва Одина"
+  },
+  "sample-mitoloji-091": {
+    "en": "Iron of Ergenekon",
+    "az": "Ərgənəkon dəmiri",
+    "es": "El hierro de Ergenekon",
+    "ru": "Железо Эргенекона"
+  },
+  "sample-kasifler-001": {
+    "en": "Compass",
+    "az": "Kompas",
+    "es": "Brújula",
+    "ru": "Компас"
+  },
+  "sample-kasifler-002": {
+    "en": "Map Scroll",
+    "az": "Xəritə tumarı",
+    "es": "Rollo de mapa",
+    "ru": "Свиток карты"
+  },
+  "sample-kasifler-003": {
+    "en": "Binoculars",
+    "az": "Durbin",
+    "es": "Prismáticos",
+    "ru": "Бинокль"
+  },
+  "sample-kasifler-004": {
+    "en": "Anchor",
+    "az": "Lövbər",
+    "es": "Ancla",
+    "ru": "Якорь"
+  },
+  "sample-kasifler-005": {
+    "en": "Hourglass",
+    "az": "Qum saatı",
+    "es": "Reloj de arena",
+    "ru": "Песочные часы"
+  },
+  "sample-kasifler-006": {
+    "en": "Sextant",
+    "az": "Sekstant",
+    "es": "Sextante",
+    "ru": "Секстант"
+  },
+  "sample-kasifler-007": {
+    "en": "Magnifying Glass",
+    "az": "Böyüdücü şüşə",
+    "es": "Lupa",
+    "ru": "Лупа"
+  },
+  "sample-kasifler-008": {
+    "en": "Travel Journal",
+    "az": "Səyahət dəftəri",
+    "es": "Diario de viaje",
+    "ru": "Путевой дневник"
+  },
+  "sample-kasifler-009": {
+    "en": "Rope Knot",
+    "az": "İp düyünü",
+    "es": "Nudo de cuerda",
+    "ru": "Морской узел"
+  },
+  "sample-kasifler-010": {
+    "en": "Expedition Pennant",
+    "az": "Ekspedisiya bayrağı",
+    "es": "Banderín de expedición",
+    "ru": "Вымпел экспедиции"
+  },
+  "sample-kasifler-011": {
+    "en": "Leather Pouch",
+    "az": "Dəri torba",
+    "es": "Bolsa de cuero",
+    "ru": "Кожаная сумка"
+  },
+  "sample-kasifler-012": {
+    "en": "Sundial",
+    "az": "Günəş saatı",
+    "es": "Reloj de sol",
+    "ru": "Солнечные часы"
+  },
+  "sample-kasifler-013": {
+    "en": "Map Pin",
+    "az": "Xəritə sancağı",
+    "es": "Chincheta de mapa",
+    "ru": "Булавка на карте"
+  },
+  "sample-kasifler-014": {
+    "en": "Ship's Mast",
+    "az": "Gəmi dirəyi",
+    "es": "Mástil",
+    "ru": "Мачта"
+  },
+  "sample-kasifler-015": {
+    "en": "Travel Bag",
+    "az": "Səyahət çantası",
+    "es": "Bolsa de viaje",
+    "ru": "Дорожная сумка"
+  },
+  "sample-kasifler-016": {
+    "en": "Lantern",
+    "az": "Fənər",
+    "es": "Farol de mano",
+    "ru": "Фонарь"
+  },
+  "sample-kasifler-017": {
+    "en": "Oar",
+    "az": "Avar",
+    "es": "Remo",
+    "ru": "Весло"
+  },
+  "sample-kasifler-018": {
+    "en": "Rowboat",
+    "az": "Qayıq",
+    "es": "Bote de remos",
+    "ru": "Шлюпка"
+  },
+  "sample-kasifler-019": {
+    "en": "Tent",
+    "az": "Çadır",
+    "es": "Tienda de campaña",
+    "ru": "Палатка"
+  },
+  "sample-kasifler-020": {
+    "en": "Campfire",
+    "az": "Tonqal",
+    "es": "Fogata",
+    "ru": "Костёр"
+  },
+  "sample-kasifler-021": {
+    "en": "Water Skin",
+    "az": "Su tuluğu",
+    "es": "Odre de agua",
+    "ru": "Бурдюк"
+  },
+  "sample-kasifler-022": {
+    "en": "Mountain Boot",
+    "az": "Dağ çəkməsi",
+    "es": "Bota de montaña",
+    "ru": "Горный ботинок"
+  },
+  "sample-kasifler-023": {
+    "en": "Telescope",
+    "az": "Teleskop",
+    "es": "Telescopio",
+    "ru": "Телескоп"
+  },
+  "sample-kasifler-024": {
+    "en": "Chart Table",
+    "az": "Xəritə masası",
+    "es": "Mesa de cartas",
+    "ru": "Штурманский стол"
+  },
+  "sample-kasifler-025": {
+    "en": "Flagpole",
+    "az": "Bayraq dirəyi",
+    "es": "Asta de bandera",
+    "ru": "Флагшток"
+  },
+  "sample-kasifler-026": {
+    "en": "Harbor Light",
+    "az": "Liman mayakı",
+    "es": "Faro del puerto",
+    "ru": "Портовый маяк"
+  },
+  "sample-kasifler-027": {
+    "en": "Explorer",
+    "az": "Kəşfiyyatçı",
+    "es": "Explorador",
+    "ru": "Исследователь"
+  },
+  "sample-kasifler-028": {
+    "en": "Caravan",
+    "az": "Karvan",
+    "es": "Caravana",
+    "ru": "Караван"
+  },
+  "sample-kasifler-029": {
+    "en": "Harbor Pier",
+    "az": "Liman körpüsü",
+    "es": "Muelle del puerto",
+    "ru": "Портовый причал"
+  },
+  "sample-kasifler-030": {
+    "en": "Camel Driver",
+    "az": "Dəvəçi",
+    "es": "Camellero",
+    "ru": "Погонщик верблюдов"
+  },
+  "sample-kasifler-031": {
+    "en": "Mapmaker",
+    "az": "Xəritəçi",
+    "es": "Cartógrafo",
+    "ru": "Картограф"
+  },
+  "sample-kasifler-032": {
+    "en": "Sailor",
+    "az": "Dənizçi",
+    "es": "Marinero",
+    "ru": "Моряк"
+  },
+  "sample-kasifler-033": {
+    "en": "Mountaineer",
+    "az": "Alpinist",
+    "es": "Alpinista",
+    "ru": "Альпинист"
+  },
+  "sample-kasifler-034": {
+    "en": "Jungle Guide",
+    "az": "Meşə bələdçisi",
+    "es": "Guía de la selva",
+    "ru": "Проводник в джунглях"
+  },
+  "sample-kasifler-035": {
+    "en": "Polar Traveler",
+    "az": "Qütb səyyahı",
+    "es": "Viajero polar",
+    "ru": "Полярный путешественник"
+  },
+  "sample-kasifler-036": {
+    "en": "Desert Traveler",
+    "az": "Səhra yolçusu",
+    "es": "Viajero del desierto",
+    "ru": "Путник в пустыне"
+  },
+  "sample-kasifler-037": {
+    "en": "River Boat",
+    "az": "Çay qayığı",
+    "es": "Barca de río",
+    "ru": "Речная лодка"
+  },
+  "sample-kasifler-038": {
+    "en": "Bridge Crossing",
+    "az": "Körpüdən keçid",
+    "es": "Cruce del puente",
+    "ru": "Переправа по мосту"
+  },
+  "sample-kasifler-039": {
+    "en": "Watchtower",
+    "az": "Gözətçi qülləsi",
+    "es": "Torre de vigía",
+    "ru": "Сторожевая башня"
+  },
+  "sample-kasifler-040": {
+    "en": "Sailing Ship",
+    "az": "Yelkənli gəmi",
+    "es": "Velero",
+    "ru": "Парусник"
+  },
+  "sample-kasifler-041": {
+    "en": "Mountain Pass",
+    "az": "Dağ keçidi",
+    "es": "Paso de montaña",
+    "ru": "Горный перевал"
+  },
+  "sample-kasifler-042": {
+    "en": "Oasis",
+    "az": "Vaha",
+    "es": "Oasis",
+    "ru": "Оазис"
+  },
+  "sample-kasifler-043": {
+    "en": "Caravel",
+    "az": "Karavella",
+    "es": "Carabela",
+    "ru": "Каравелла"
+  },
+  "sample-kasifler-044": {
+    "en": "Volcano Island",
+    "az": "Vulkan adası",
+    "es": "Isla volcánica",
+    "ru": "Вулканический остров"
+  },
+  "sample-kasifler-045": {
+    "en": "Glacier Edge",
+    "az": "Buzlaq kənarı",
+    "es": "Borde del glaciar",
+    "ru": "Край ледника"
+  },
+  "sample-kasifler-046": {
+    "en": "Tropical Cove",
+    "az": "Tropik körfəz",
+    "es": "Cala tropical",
+    "ru": "Тропическая бухта"
+  },
+  "sample-kasifler-047": {
+    "en": "Desert Canyon",
+    "az": "Səhra kanyonu",
+    "es": "Cañón del desierto",
+    "ru": "Пустынный каньон"
+  },
+  "sample-kasifler-048": {
+    "en": "Rainforest Trail",
+    "az": "Yağış meşəsi cığırı",
+    "es": "Sendero de la selva tropical",
+    "ru": "Тропа в тропическом лесу"
+  },
+  "sample-kasifler-049": {
+    "en": "Ancient Ruins",
+    "az": "Qədim xarabalıqlar",
+    "es": "Ruinas antiguas",
+    "ru": "Древние руины"
+  },
+  "sample-kasifler-050": {
+    "en": "Lighthouse",
+    "az": "Mayak",
+    "es": "Faro",
+    "ru": "Маяк"
+  },
+  "sample-kasifler-051": {
+    "en": "Caravanserai",
+    "az": "Karvansaray",
+    "es": "Caravasar",
+    "ru": "Караван-сарай"
+  },
+  "sample-kasifler-052": {
+    "en": "River Delta",
+    "az": "Çay deltası",
+    "es": "Delta del río",
+    "ru": "Дельта реки"
+  },
+  "sample-kasifler-053": {
+    "en": "Ancient Map",
+    "az": "Qədim xəritə",
+    "es": "Mapa antiguo",
+    "ru": "Старинная карта"
+  },
+  "sample-kasifler-054": {
+    "en": "Polar Camp",
+    "az": "Qütb düşərgəsi",
+    "es": "Campamento polar",
+    "ru": "Полярный лагерь"
+  },
+  "sample-kasifler-055": {
+    "en": "Forest Expedition",
+    "az": "Meşə ekspedisiyası",
+    "es": "Expedición al bosque",
+    "ru": "Лесная экспедиция"
+  },
+  "sample-kasifler-056": {
+    "en": "African Savanna",
+    "az": "Afrika savannası",
+    "es": "Sabana africana",
+    "ru": "Африканская саванна"
+  },
+  "sample-kasifler-057": {
+    "en": "Amazon River",
+    "az": "Amazon çayı",
+    "es": "Río Amazonas",
+    "ru": "Река Амазонка"
+  },
+  "sample-kasifler-058": {
+    "en": "Himalayan Pass",
+    "az": "Himalay keçidi",
+    "es": "Paso del Himalaya",
+    "ru": "Гималайский перевал"
+  },
+  "sample-kasifler-059": {
+    "en": "Grand Canyon",
+    "az": "Böyük Kanyon",
+    "es": "Gran Cañón",
+    "ru": "Большой каньон"
+  },
+  "sample-kasifler-060": {
+    "en": "Pacific Atoll",
+    "az": "Sakit okean atolu",
+    "es": "Atolón del Pacífico",
+    "ru": "Тихоокеанский атолл"
+  },
+  "sample-kasifler-061": {
+    "en": "Silk Road Inn",
+    "az": "İpək Yolu karvansarası",
+    "es": "Posada de la Ruta de la Seda",
+    "ru": "Постоялый двор на Шёлковом пути"
+  },
+  "sample-kasifler-062": {
+    "en": "Expedition Camp",
+    "az": "Ekspedisiya düşərgəsi",
+    "es": "Campamento de expedición",
+    "ru": "Лагерь экспедиции"
+  },
+  "sample-kasifler-063": {
+    "en": "Cave Mouth",
+    "az": "Mağara ağzı",
+    "es": "Boca de la cueva",
+    "ru": "Вход в пещеру"
+  },
+  "sample-kasifler-064": {
+    "en": "Stormy Cape",
+    "az": "Fırtınalı burun",
+    "es": "Cabo tormentoso",
+    "ru": "Штормовой мыс"
+  },
+  "sample-kasifler-065": {
+    "en": "Green Island",
+    "az": "Yaşıl ada",
+    "es": "Isla verde",
+    "ru": "Зелёный остров"
+  },
+  "sample-kasifler-066": {
+    "en": "The New World",
+    "az": "Yeni Dünya",
+    "es": "El Nuevo Mundo",
+    "ru": "Новый Свет"
+  },
+  "sample-kasifler-067": {
+    "en": "The Silk Road",
+    "az": "İpək Yolu",
+    "es": "La Ruta de la Seda",
+    "ru": "Шёлковый путь"
+  },
+  "sample-kasifler-068": {
+    "en": "Cave Exploration",
+    "az": "Mağara kəşfi",
+    "es": "Exploración de cuevas",
+    "ru": "Исследование пещеры"
+  },
+  "sample-kasifler-069": {
+    "en": "Return from the Pole",
+    "az": "Qütbdən qayıdış",
+    "es": "Regreso del polo",
+    "ru": "Возвращение с полюса"
+  },
+  "sample-kasifler-070": {
+    "en": "African Coast",
+    "az": "Afrika sahili",
+    "es": "Costa africana",
+    "ru": "Африканское побережье"
+  },
+  "sample-kasifler-071": {
+    "en": "American Coast",
+    "az": "Amerika sahili",
+    "es": "Costa americana",
+    "ru": "Американское побережье"
+  },
+  "sample-kasifler-072": {
+    "en": "Australian Coast",
+    "az": "Avstraliya sahili",
+    "es": "Costa australiana",
+    "ru": "Австралийское побережье"
+  },
+  "sample-kasifler-073": {
+    "en": "Great Wall Road",
+    "az": "Çin səddi yolu",
+    "es": "Camino de la Gran Muralla",
+    "ru": "Дорога вдоль Великой стены"
+  },
+  "sample-kasifler-074": {
+    "en": "Crossing the Great Ocean",
+    "az": "Böyük okeanı keçid",
+    "es": "Travesía del gran océano",
+    "ru": "Переход через океан"
+  },
+  "sample-kasifler-075": {
+    "en": "Sahara Crossing",
+    "az": "Səhradan keçid",
+    "es": "Travesía del Sahara",
+    "ru": "Переход через Сахару"
+  },
+  "sample-kasifler-076": {
+    "en": "Antarctic Expedition",
+    "az": "Antarktida ekspedisiyası",
+    "es": "Expedición antártica",
+    "ru": "Антарктическая экспедиция"
+  },
+  "sample-kasifler-077": {
+    "en": "Exploration Fleet",
+    "az": "Kəşf donanması",
+    "es": "Flota de exploración",
+    "ru": "Флот исследователей"
+  },
+  "sample-kasifler-078": {
+    "en": "The Lost City",
+    "az": "İtmiş şəhər",
+    "es": "La ciudad perdida",
+    "ru": "Затерянный город"
+  },
+  "sample-kasifler-079": {
+    "en": "Around the World",
+    "az": "Dünya səyahəti",
+    "es": "La vuelta al mundo",
+    "ru": "Кругосветное путешествие"
+  },
+  "sample-kasifler-080": {
+    "en": "The Great Discovery",
+    "az": "Böyük kəşf",
+    "es": "El gran descubrimiento",
+    "ru": "Великое открытие"
+  },
+  "sample-kasifler-081": {
+    "en": "Map Room",
+    "az": "Xəritə otağı",
+    "es": "Sala de mapas",
+    "ru": "Картографический зал"
+  },
+  "sample-kasifler-082": {
+    "en": "Seven Continents",
+    "az": "Yeddi qitə",
+    "es": "Siete continentes",
+    "ru": "Семь континентов"
+  },
+  "sample-kasifler-083": {
+    "en": "Strait of Magellan",
+    "az": "Magellan boğazı",
+    "es": "Estrecho de Magallanes",
+    "ru": "Магелланов пролив"
+  },
+  "sample-kasifler-084": {
+    "en": "Arctic Ocean",
+    "az": "Şimal Buzlu okeanı",
+    "es": "Océano Ártico",
+    "ru": "Северный Ледовитый океан"
+  },
+  "sample-kasifler-085": {
+    "en": "Silk Road Panorama",
+    "az": "İpək Yolu panoraması",
+    "es": "Panorama de la Ruta de la Seda",
+    "ru": "Панорама Шёлкового пути"
+  },
+  "sample-kasifler-086": {
+    "en": "Horizon of a New Continent",
+    "az": "Yeni qitənin üfüqü",
+    "es": "Horizonte de un nuevo continente",
+    "ru": "Горизонт нового континента"
+  },
+  "sample-kasifler-087": {
+    "en": "The Grand Exploration Fleet",
+    "az": "Böyük kəşf donanması",
+    "es": "La gran flota exploradora",
+    "ru": "Великий флот исследователей"
+  },
+  "sample-kasifler-088": {
+    "en": "World Map Hall",
+    "az": "Dünya xəritəsi salonu",
+    "es": "Sala del mapamundi",
+    "ru": "Зал карты мира"
+  },
+  "sample-kasifler-089": {
+    "en": "Golden Age of Exploration",
+    "az": "Kəşflərin qızıl dövrü",
+    "es": "Edad de oro de los descubrimientos",
+    "ru": "Золотой век открытий"
+  },
+  "sample-kasifler-090": {
+    "en": "Intercontinental Journey",
+    "az": "Qitələrarası səyahət",
+    "es": "Viaje intercontinental",
+    "ru": "Межконтинентальное путешествие"
+  },
+  "sample-kasifler-091": {
+    "en": "Endless Horizon",
+    "az": "Sonsuz üfüq",
+    "es": "Horizonte infinito",
+    "ru": "Бесконечный горизонт"
   }
 }

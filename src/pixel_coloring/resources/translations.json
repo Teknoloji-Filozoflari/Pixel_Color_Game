@@ -2080,5 +2080,53 @@
     "az": "Sualtı dünyası: riflər, dəniz canlıları və batmış gəmilər.",
     "es": "El mundo submarino: arrecifes, vida marina y naufragios.",
     "ru": "Подводный мир: рифы, морские обитатели и затонувшие корабли."
+  },
+  "Oyuncaklar ve Oyunlar": {
+    "en": "Toys and Games",
+    "az": "Oyuncaqlar və oyunlar",
+    "es": "Juguetes y juegos",
+    "ru": "Игрушки и игры"
+  },
+  "Oyuncaklar ve oyunlar: geleneksel oyunlar, oyuncaklar ve masa oyunları.": {
+    "en": "Toys and games: traditional games, toys and board games.",
+    "az": "Oyuncaqlar və oyunlar: ənənəvi oyunlar, oyuncaqlar və stolüstü oyunlar.",
+    "es": "Juguetes y juegos: juegos tradicionales, juguetes y juegos de mesa.",
+    "ru": "Игрушки и игры: народные игры, игрушки и настольные игры."
+  },
+  "Bilim Dünyası": {
+    "en": "World of Science",
+    "az": "Elm dünyası",
+    "es": "Mundo de la ciencia",
+    "ru": "Мир науки"
+  },
+  "Bilim dünyası: doğa olayları, yaşam döngüleri ve basit deneyler.": {
+    "en": "World of science: natural phenomena, life cycles and simple experiments.",
+    "az": "Elm dünyası: təbiət hadisələri, həyat dövrləri və sadə təcrübələr.",
+    "es": "Mundo de la ciencia: fenómenos naturales, ciclos de vida y experimentos sencillos.",
+    "ru": "Мир науки: явления природы, жизненные циклы и простые опыты."
+  },
+  "Meslekler": {
+    "en": "Jobs",
+    "az": "Peşələr",
+    "es": "Oficios",
+    "ru": "Профессии"
+  },
+  "Meslekler: çalışan insanlar, araçları ve iş yerleri.": {
+    "en": "Jobs: people at work, their tools and workplaces.",
+    "az": "Peşələr: işləyən insanlar, onların alətləri və iş yerləri.",
+    "es": "Oficios: personas trabajando, sus herramientas y lugares de trabajo.",
+    "ru": "Профессии: люди за работой, их инструменты и рабочие места."
+  },
+  "Antik Dünya": {
+    "en": "Ancient World",
+    "az": "Qədim dünya",
+    "es": "Mundo antiguo",
+    "ru": "Древний мир"
+  },
+  "Antik Dünya: eski çağlarda günlük yaşam, zanaatlar ve az bilinen uygarlıklar.": {
+    "en": "Ancient World: everyday life, crafts and lesser-known civilizations of the past.",
+    "az": "Qədim dünya: keçmişin gündəlik həyatı, sənətləri və az tanınan sivilizasiyaları.",
+    "es": "Mundo antiguo: vida cotidiana, oficios y civilizaciones menos conocidas del pasado.",
+    "ru": "Древний мир: повседневная жизнь, ремёсла и малоизвестные цивилизации прошлого."
   }
 }

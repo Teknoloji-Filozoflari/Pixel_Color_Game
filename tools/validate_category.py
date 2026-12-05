@@ -8,7 +8,7 @@ Errors (exit code 1): unreadable or mismatched .pcolor files, duplicate IDs, cat
 inconsistencies, cell/color counts outside the difficulty ladder, missing titles in any of the
 five languages, untranslated category name or store description.
 Warnings: uneven difficulty distribution, missing store previews, missing source inventory.
-Use --allow-missing-translations only for categories already listed as known gaps (Faz 5).
+--allow-missing-translations exists for work in progress; every shipped category passes without it.
 """
 
 from __future__ import annotations

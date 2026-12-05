@@ -1,0 +1,14 @@
+Asset type: one full-color landscape 4:3 artwork for "Piksel Atölyesi", a numbered pixel color-by-number game. Category: Antik Dünya. Difficulty: Kolay-Orta (tier 3 of 7), later reduced to about 169x127 cells and 23 colors.
+
+Subject: a riverside camp with hide shelters, a fire and people making stone tools.
+
+Composition for this difficulty: a main subject in a simple scene with a few supporting elements and a clear ground line.
+Keep the main subject large, centered and entirely inside the frame, with breathing space on every side (about 6 percent margin). Simple, readable silhouette that stays recognizable at 169x127.
+
+Style: polished retro pixel-art storybook illustration. Broad flat color areas, crisp stepped pixel-cluster contours, connected color regions, a limited palette of about 23 clearly different colors. Simple soft daylight with at most one shadow tone per color; no strong gradients, no glow, no lens effects. Background calmer and less detailed than the subject.
+
+Ancient everyday life, crafts and lesser-known civilizations, drawn respectfully and as accurately as known: Anatolian Neolithic sites, Phrygia, Lydia, Urartu, ancient China, the Indus Valley, the Maya, the Olmec, the Andes and others. Not Egyptian, Greek or Roman monuments. People are generic and dignified, never caricatures, and no war or violence. No readable inscriptions or invented scripts; patterns stay simple. Museum objects are shown as reconstructions, not photographs of a specific exhibit.
+
+Must not contain: any writing, letters, numerals, signatures, logos, brand names, watermarks, borders, frames, UI, collage, coloring grid, dithering, grain, noise, photographic textures, smooth gradients. No real or identifiable people, no celebrities, no sports clubs, teams or league emblems, no flags of organizations, no characters from films, cartoons, books or games, no imitation of a living artist's style, no copy of an existing artwork or photograph.
+
+Fully opaque finished colored artwork, landscape 4:3, about 1448x1086 pixels.

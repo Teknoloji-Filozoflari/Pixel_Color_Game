@@ -1,0 +1,2050 @@
+{
+  "schema": 1,
+  "category": "Bilim Dünyası",
+  "id_prefix": "sample-bilim-",
+  "interpretation": "Doğa olaylarının ve basit deneylerin sanatsal piksel yorumu.",
+  "prompt_block": "Science shown through natural phenomena, life cycles and simple classroom experiments. Classic glassware and hand tools, no branded equipment, no screens or robots, no outer space. No portraits of real scientists. People appear small, generic or seen from behind; children experiment safely with an adult nearby. Diagrams are drawn as pictures with no text, numbers or labels.",
+  "items": [
+    {
+      "id": "sample-bilim-001",
+      "file": "001-miknatis.png",
+      "tier": 1,
+      "titles": {
+        "tr": "Mıknatıs",
+        "en": "Magnet",
+        "az": "Maqnit",
+        "es": "Imán",
+        "ru": "Магнит"
+      },
+      "subject": "one red-and-silver horseshoe magnet",
+      "tags": [
+        "fizik"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-bilim-002",
+      "file": "002-deney-tupu.png",
+      "tier": 1,
+      "titles": {
+        "tr": "Deney Tüpü",
+        "en": "Test Tube",
+        "az": "Sınaq şüşəsi",
+        "es": "Tubo de ensayo",
+        "ru": "Пробирка"
+      },
+      "subject": "one glass test tube with green liquid",
+      "tags": [
+        "kimya"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-bilim-003",
+      "file": "003-erlenmeyer.png",
+      "tier": 1,
+      "titles": {
+        "tr": "Erlenmeyer",
+        "en": "Conical Flask",
+        "az": "Konusvari kolba",
+        "es": "Matraz Erlenmeyer",
+        "ru": "Коническая колба"
+      },
+      "subject": "one glass conical flask with blue liquid",
+      "tags": [
+        "kimya"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-bilim-004",
+      "file": "004-prizma.png",
+      "tier": 1,
+      "titles": {
+        "tr": "Prizma",
+        "en": "Prism",
+        "az": "Prizma",
+        "es": "Prisma",
+        "ru": "Призма"
+      },
+      "subject": "one glass triangular prism splitting a white beam into a rainbow",
+      "tags": [
+        "ışık"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-bilim-005",
+      "file": "005-atom-modeli.png",
+      "tier": 1,
+      "titles": {
+        "tr": "Atom Modeli",
+        "en": "Atom Model",
+        "az": "Atom modeli",
+        "es": "Modelo de átomo",
+        "ru": "Модель атома"
+      },
+      "subject": "one simple atom model with three orbit rings around a round nucleus",
+      "tags": [
+        "fizik"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-bilim-006",
+      "file": "006-dna-sarmali.png",
+      "tier": 1,
+      "titles": {
+        "tr": "DNA Sarmalı",
+        "en": "DNA Helix",
+        "az": "DNT spiralı",
+        "es": "Hélice de ADN",
+        "ru": "Спираль ДНК"
+      },
+      "subject": "one colorful DNA double helix",
+      "tags": [
+        "biyoloji"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-bilim-007",
+      "file": "007-termometre.png",
+      "tier": 1,
+      "titles": {
+        "tr": "Termometre",
+        "en": "Thermometer",
+        "az": "Termometr",
+        "es": "Termómetro",
+        "ru": "Термометр"
+      },
+      "subject": "one glass thermometer with red liquid, no numbers",
+      "tags": [
+        "fizik"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-bilim-008",
+      "file": "008-kuvars-kristali.png",
+      "tier": 1,
+      "titles": {
+        "tr": "Kuvars Kristali",
+        "en": "Quartz Crystal",
+        "az": "Kvars kristalı",
+        "es": "Cristal de cuarzo",
+        "ru": "Кристалл кварца"
+      },
+      "subject": "one purple quartz crystal cluster",
+      "tags": [
+        "yer bilimi"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-bilim-009",
+      "file": "009-ammonit-fosili.png",
+      "tier": 1,
+      "titles": {
+        "tr": "Ammonit Fosili",
+        "en": "Ammonite Fossil",
+        "az": "Ammonit fosili",
+        "es": "Fósil de amonites",
+        "ru": "Окаменелость аммонита"
+      },
+      "subject": "one spiral ammonite fossil in stone",
+      "tags": [
+        "yer bilimi",
+        "fosil"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-bilim-010",
+      "file": "010-dusen-damla.png",
+      "tier": 1,
+      "titles": {
+        "tr": "Düşen Damla",
+        "en": "Falling Drop",
+        "az": "Düşən damcı",
+        "es": "Gota que cae",
+        "ru": "Падающая капля"
+      },
+      "subject": "one big water drop with a highlight above a ripple",
+      "tags": [
+        "su"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-bilim-011",
+      "file": "011-pil.png",
+      "tier": 1,
+      "titles": {
+        "tr": "Pil",
+        "en": "Battery",
+        "az": "Batareya",
+        "es": "Pila",
+        "ru": "Батарейка"
+      },
+      "subject": "one cylindrical battery with plain plus and minus ends",
+      "tags": [
+        "elektrik"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-bilim-012",
+      "file": "012-ampul.png",
+      "tier": 1,
+      "titles": {
+        "tr": "Ampul",
+        "en": "Light Bulb",
+        "az": "Lampa",
+        "es": "Bombilla",
+        "ru": "Лампочка"
+      },
+      "subject": "one glowing old-style light bulb",
+      "tags": [
+        "elektrik"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-bilim-013",
+      "file": "013-kar-kristali.png",
+      "tier": 1,
+      "titles": {
+        "tr": "Kar Kristali",
+        "en": "Snow Crystal",
+        "az": "Qar kristalı",
+        "es": "Cristal de nieve",
+        "ru": "Кристалл снега"
+      },
+      "subject": "one six-sided symmetric snowflake crystal",
+      "tags": [
+        "su"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-bilim-014",
+      "file": "014-bitki-hucresi.png",
+      "tier": 2,
+      "titles": {
+        "tr": "Bitki Hücresi",
+        "en": "Plant Cell",
+        "az": "Bitki hüceyrəsi",
+        "es": "Célula vegetal",
+        "ru": "Растительная клетка"
+      },
+      "subject": "a simplified plant cell with green chloroplasts and a nucleus",
+      "tags": [
+        "biyoloji"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-bilim-015",
+      "file": "015-miknatis-ve-civiler.png",
+      "tier": 2,
+      "titles": {
+        "tr": "Mıknatıs ve Çiviler",
+        "en": "Magnet and Nails",
+        "az": "Maqnit və mismarlar",
+        "es": "Imán y clavos",
+        "ru": "Магнит и гвозди"
+      },
+      "subject": "a horseshoe magnet lifting small iron nails",
+      "tags": [
+        "fizik",
+        "deney"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-bilim-016",
+      "file": "016-dev-kopuk.png",
+      "tier": 2,
+      "titles": {
+        "tr": "Dev Köpük",
+        "en": "Giant Bubble",
+        "az": "Nəhəng köpük",
+        "es": "Burbuja gigante",
+        "ru": "Гигантский пузырь"
+      },
+      "subject": "one big soap bubble with rainbow swirls drifting over grass",
+      "tags": [
+        "ışık",
+        "deney"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-bilim-017",
+      "file": "017-soda-yanardagi.png",
+      "tier": 2,
+      "titles": {
+        "tr": "Soda Yanardağı",
+        "en": "Baking Soda Volcano",
+        "az": "Soda vulkanı",
+        "es": "Volcán de bicarbonato",
+        "ru": "Вулкан из соды"
+      },
+      "subject": "a small clay model volcano foaming over on a table",
+      "tags": [
+        "kimya",
+        "deney"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-bilim-018",
+      "file": "018-cimlenen-fasulye.png",
+      "tier": 2,
+      "titles": {
+        "tr": "Çimlenen Fasulye",
+        "en": "Sprouting Bean",
+        "az": "Cücərən lobya",
+        "es": "Judía germinando",
+        "ru": "Прорастающая фасоль"
+      },
+      "subject": "a bean sprouting in a clear jar with cotton, roots visible",
+      "tags": [
+        "biyoloji",
+        "deney"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-bilim-019",
+      "file": "019-basit-devre.png",
+      "tier": 2,
+      "titles": {
+        "tr": "Basit Devre",
+        "en": "Simple Circuit",
+        "az": "Sadə dövrə",
+        "es": "Circuito simple",
+        "ru": "Простая цепь"
+      },
+      "subject": "a battery, wires and a small glowing bulb on a wooden board",
+      "tags": [
+        "elektrik",
+        "deney"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-bilim-020",
+      "file": "020-kelebek-kanadi-yakindan.png",
+      "tier": 2,
+      "titles": {
+        "tr": "Kelebek Kanadı Yakından",
+        "en": "Butterfly Wing Close-up",
+        "az": "Kəpənək qanadı yaxından",
+        "es": "Ala de mariposa de cerca",
+        "ru": "Крыло бабочки вблизи"
+      },
+      "subject": "close-up of a butterfly wing showing its tile-like scales",
+      "tags": [
+        "biyoloji"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-bilim-021",
+      "file": "021-bal-petegi.png",
+      "tier": 2,
+      "titles": {
+        "tr": "Bal Peteği",
+        "en": "Honeycomb",
+        "az": "Bal pətəyi",
+        "es": "Panal de miel",
+        "ru": "Медовые соты"
+      },
+      "subject": "hexagonal honeycomb cells with honey and one bee",
+      "tags": [
+        "biyoloji",
+        "desen"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-bilim-022",
+      "file": "022-yaprak-damarlari.png",
+      "tier": 2,
+      "titles": {
+        "tr": "Yaprak Damarları",
+        "en": "Leaf Veins",
+        "az": "Yarpaq damarları",
+        "es": "Nervaduras de la hoja",
+        "ru": "Прожилки листа"
+      },
+      "subject": "a single backlit leaf showing its branching veins",
+      "tags": [
+        "biyoloji"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-bilim-023",
+      "file": "023-eski-terazi.png",
+      "tier": 2,
+      "titles": {
+        "tr": "Eski Terazi",
+        "en": "Old Balance Scale",
+        "az": "Köhnə tərəzi",
+        "es": "Balanza antigua",
+        "ru": "Старинные весы"
+      },
+      "subject": "an old brass balance scale with round weights",
+      "tags": [
+        "fizik"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-bilim-024",
+      "file": "024-huni-ve-suzgec.png",
+      "tier": 2,
+      "titles": {
+        "tr": "Huni ve Süzgeç",
+        "en": "Funnel and Filter",
+        "az": "Huni və süzgəc",
+        "es": "Embudo y filtro",
+        "ru": "Воронка с фильтром"
+      },
+      "subject": "a glass funnel with folded filter paper dripping clear water into a beaker",
+      "tags": [
+        "kimya",
+        "deney"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-bilim-025",
+      "file": "025-damladaki-canlilar.png",
+      "tier": 2,
+      "titles": {
+        "tr": "Damladaki Canlılar",
+        "en": "Life in a Drop",
+        "az": "Damcıdakı canlılar",
+        "es": "Vida en una gota",
+        "ru": "Жизнь в капле"
+      },
+      "subject": "a round magnified view of a water drop with tiny paramecia and green algae",
+      "tags": [
+        "biyoloji"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-bilim-026",
+      "file": "026-renk-carki.png",
+      "tier": 2,
+      "titles": {
+        "tr": "Renk Çarkı",
+        "en": "Color Wheel",
+        "az": "Rəng çarxı",
+        "es": "Rueda de colores",
+        "ru": "Цветовой круг"
+      },
+      "subject": "a spinning disc with seven colored segments on a stick",
+      "tags": [
+        "ışık",
+        "deney"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-bilim-027",
+      "file": "027-kelebegin-yasam-dongusu.png",
+      "tier": 3,
+      "titles": {
+        "tr": "Kelebeğin Yaşam Döngüsü",
+        "en": "Butterfly Life Cycle",
+        "az": "Kəpənəyin həyat dövrü",
+        "es": "Ciclo de vida de la mariposa",
+        "ru": "Жизненный цикл бабочки"
+      },
+      "subject": "egg, caterpillar, chrysalis and butterfly arranged in a circle on a branch, no arrows with text",
+      "tags": [
+        "biyoloji",
+        "döngü"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-bilim-028",
+      "file": "028-kurbaganin-yasam-dongusu.png",
+      "tier": 3,
+      "titles": {
+        "tr": "Kurbağanın Yaşam Döngüsü",
+        "en": "Frog Life Cycle",
+        "az": "Qurbağanın həyat dövrü",
+        "es": "Ciclo de vida de la rana",
+        "ru": "Жизненный цикл лягушки"
+      },
+      "subject": "frogspawn, tadpole, froglet and frog around a pond",
+      "tags": [
+        "biyoloji",
+        "döngü"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-bilim-029",
+      "file": "029-su-dongusu.png",
+      "tier": 3,
+      "titles": {
+        "tr": "Su Döngüsü",
+        "en": "Water Cycle",
+        "az": "Suyun dövranı",
+        "es": "Ciclo del agua",
+        "ru": "Круговорот воды"
+      },
+      "subject": "sea, rising vapor, a cloud, rain on a mountain and a river back to the sea, no text",
+      "tags": [
+        "su",
+        "döngü"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-bilim-030",
+      "file": "030-fotosentez.png",
+      "tier": 3,
+      "titles": {
+        "tr": "Fotosentez",
+        "en": "Photosynthesis",
+        "az": "Fotosintez",
+        "es": "Fotosíntesis",
+        "ru": "Фотосинтез"
+      },
+      "subject": "a plant in sunlight with simple picture arrows for light, water and air, no text",
+      "tags": [
+        "biyoloji",
+        "ışık"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-bilim-031",
+      "file": "031-golge-deneyi.png",
+      "tier": 3,
+      "titles": {
+        "tr": "Gölge Deneyi",
+        "en": "Shadow Experiment",
+        "az": "Kölgə təcrübəsi",
+        "es": "Experimento de sombras",
+        "ru": "Опыт с тенями"
+      },
+      "subject": "a flashlight casting shadows of toy animals onto a wall, only hands visible",
+      "tags": [
+        "ışık",
+        "deney"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-bilim-032",
+      "file": "032-mercek-ve-isik.png",
+      "tier": 3,
+      "titles": {
+        "tr": "Mercek ve Işık",
+        "en": "Lens and Light",
+        "az": "Linza və işıq",
+        "es": "Lente y luz",
+        "ru": "Линза и свет"
+      },
+      "subject": "a convex lens on a stand focusing parallel light beams to one point",
+      "tags": [
+        "ışık"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-bilim-033",
+      "file": "033-bardakta-gokkusagi.png",
+      "tier": 3,
+      "titles": {
+        "tr": "Bardakta Gökkuşağı",
+        "en": "Rainbow from a Glass",
+        "az": "Stəkanda göy qurşağı",
+        "es": "Arcoíris en un vaso",
+        "ru": "Радуга из стакана"
+      },
+      "subject": "a glass of water on a sunny windowsill casting a rainbow on paper",
+      "tags": [
+        "ışık",
+        "deney"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-bilim-034",
+      "file": "034-kristal-buyutme.png",
+      "tier": 3,
+      "titles": {
+        "tr": "Kristal Büyütme",
+        "en": "Growing Crystals",
+        "az": "Kristal yetişdirmə",
+        "es": "Cultivar cristales",
+        "ru": "Выращивание кристаллов"
+      },
+      "subject": "salt crystals growing on a string hanging in a jar",
+      "tags": [
+        "kimya",
+        "deney"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-bilim-035",
+      "file": "035-kayac-koleksiyonu.png",
+      "tier": 3,
+      "titles": {
+        "tr": "Kayaç Koleksiyonu",
+        "en": "Rock Collection",
+        "az": "Süxur kolleksiyası",
+        "es": "Colección de rocas",
+        "ru": "Коллекция горных пород"
+      },
+      "subject": "a wooden box with compartments of different rocks and minerals, no labels",
+      "tags": [
+        "yer bilimi"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-bilim-036",
+      "file": "036-fosil-kazisi.png",
+      "tier": 3,
+      "titles": {
+        "tr": "Fosil Kazısı",
+        "en": "Fossil Dig",
+        "az": "Fosil qazıntısı",
+        "es": "Excavación de fósiles",
+        "ru": "Раскопки окаменелостей"
+      },
+      "subject": "a dinosaur skeleton partly uncovered in rock with brushes and a trowel",
+      "tags": [
+        "yer bilimi",
+        "fosil"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-bilim-037",
+      "file": "037-statik-elektrik.png",
+      "tier": 3,
+      "titles": {
+        "tr": "Statik Elektrik",
+        "en": "Static Electricity",
+        "az": "Statik elektrik",
+        "es": "Electricidad estática",
+        "ru": "Статическое электричество"
+      },
+      "subject": "a balloon rubbed on a wool sweater lifting small paper pieces",
+      "tags": [
+        "elektrik",
+        "deney"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-bilim-038",
+      "file": "038-yogunluk-kulesi.png",
+      "tier": 3,
+      "titles": {
+        "tr": "Yoğunluk Kulesi",
+        "en": "Density Tower",
+        "az": "Sıxlıq qülləsi",
+        "es": "Torre de densidad",
+        "ru": "Башня плотности"
+      },
+      "subject": "a tall glass with stacked colorful liquid layers and floating small objects",
+      "tags": [
+        "kimya",
+        "deney"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-bilim-039",
+      "file": "039-kaldirac.png",
+      "tier": 3,
+      "titles": {
+        "tr": "Kaldıraç",
+        "en": "Lever",
+        "az": "Ling",
+        "es": "Palanca",
+        "ru": "Рычаг"
+      },
+      "subject": "a wooden plank on a triangle lifting a big stone with a small weight",
+      "tags": [
+        "fizik"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-bilim-040",
+      "file": "040-makara-sistemi.png",
+      "tier": 4,
+      "titles": {
+        "tr": "Makara Sistemi",
+        "en": "Pulley System",
+        "az": "Blok sistemi",
+        "es": "Sistema de poleas",
+        "ru": "Система блоков"
+      },
+      "subject": "two pulleys and a rope lifting a bucket in a courtyard",
+      "tags": [
+        "fizik"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-bilim-041",
+      "file": "041-besin-zinciri.png",
+      "tier": 4,
+      "titles": {
+        "tr": "Besin Zinciri",
+        "en": "Food Chain",
+        "az": "Qida zənciri",
+        "es": "Cadena alimenticia",
+        "ru": "Пищевая цепь"
+      },
+      "subject": "grass, a grasshopper, a frog and a heron in one meadow scene, gentle and non-violent",
+      "tags": [
+        "biyoloji",
+        "ekoloji"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-bilim-042",
+      "file": "042-arilar-ve-tozlasma.png",
+      "tier": 4,
+      "titles": {
+        "tr": "Arılar ve Tozlaşma",
+        "en": "Bees and Pollination",
+        "az": "Arılar və tozlanma",
+        "es": "Abejas y polinización",
+        "ru": "Пчёлы и опыление"
+      },
+      "subject": "bees carrying yellow pollen between big flowers",
+      "tags": [
+        "biyoloji",
+        "ekoloji"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-bilim-043",
+      "file": "043-tohumdan-agaca.png",
+      "tier": 4,
+      "titles": {
+        "tr": "Tohumdan Ağaca",
+        "en": "From Seed to Tree",
+        "az": "Toxumdan ağaca",
+        "es": "De semilla a árbol",
+        "ru": "От семени к дереву"
+      },
+      "subject": "a row showing a seed, a sprout, a sapling and a grown tree",
+      "tags": [
+        "biyoloji",
+        "döngü"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-bilim-044",
+      "file": "044-mantar-agi.png",
+      "tier": 4,
+      "titles": {
+        "tr": "Mantar Ağı",
+        "en": "Fungi Network",
+        "az": "Göbələk şəbəkəsi",
+        "es": "Red de hongos",
+        "ru": "Грибная сеть"
+      },
+      "subject": "mushrooms above ground and white threads linking tree roots below, cross-section",
+      "tags": [
+        "biyoloji",
+        "ekoloji"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-bilim-045",
+      "file": "045-topragin-katmanlari.png",
+      "tier": 4,
+      "titles": {
+        "tr": "Toprağın Katmanları",
+        "en": "Soil Layers",
+        "az": "Torpaq qatları",
+        "es": "Capas del suelo",
+        "ru": "Слои почвы"
+      },
+      "subject": "a soil cross-section with roots, earthworms, stones and bedrock",
+      "tags": [
+        "yer bilimi"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-bilim-046",
+      "file": "046-sarkitlar-ve-dikitler.png",
+      "tier": 4,
+      "titles": {
+        "tr": "Sarkıtlar ve Dikitler",
+        "en": "Stalactites and Stalagmites",
+        "az": "Stalaktitlər və stalaqmitlər",
+        "es": "Estalactitas y estalagmitas",
+        "ru": "Сталактиты и сталагмиты"
+      },
+      "subject": "dripping stalactites and stalagmites in a lit cave chamber",
+      "tags": [
+        "yer bilimi",
+        "su"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-bilim-047",
+      "file": "047-yerin-katmanlari.png",
+      "tier": 4,
+      "titles": {
+        "tr": "Yerin Katmanları",
+        "en": "Layers of the Earth",
+        "az": "Yerin qatları",
+        "es": "Capas de la Tierra",
+        "ru": "Слои Земли"
+      },
+      "subject": "a cut-away Earth showing crust, mantle, outer core and inner core",
+      "tags": [
+        "yer bilimi"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-bilim-048",
+      "file": "048-yanardag-kesiti.png",
+      "tier": 4,
+      "titles": {
+        "tr": "Yanardağ Kesiti",
+        "en": "Volcano Cross-Section",
+        "az": "Vulkanın kəsiyi",
+        "es": "Corte de un volcán",
+        "ru": "Вулкан в разрезе"
+      },
+      "subject": "a volcano cut in half showing the magma chamber and vent",
+      "tags": [
+        "yer bilimi"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-bilim-049",
+      "file": "049-bulut-cesitleri.png",
+      "tier": 4,
+      "titles": {
+        "tr": "Bulut Çeşitleri",
+        "en": "Kinds of Clouds",
+        "az": "Bulud növləri",
+        "es": "Tipos de nubes",
+        "ru": "Виды облаков"
+      },
+      "subject": "a sky with puffy, layered and wispy clouds at different heights over hills",
+      "tags": [
+        "hava"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-bilim-050",
+      "file": "050-yildirim.png",
+      "tier": 4,
+      "titles": {
+        "tr": "Yıldırım",
+        "en": "Thunderbolt",
+        "az": "İldırım",
+        "es": "Rayo",
+        "ru": "Молния"
+      },
+      "subject": "a lightning bolt from a dark cloud over fields, a farmhouse safe in the distance",
+      "tags": [
+        "hava",
+        "elektrik"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-bilim-051",
+      "file": "051-ses-dalgalari.png",
+      "tier": 4,
+      "titles": {
+        "tr": "Ses Dalgaları",
+        "en": "Sound Waves",
+        "az": "Səs dalğaları",
+        "es": "Ondas de sonido",
+        "ru": "Звуковые волны"
+      },
+      "subject": "a vibrating tuning fork making ripples in a bowl of water",
+      "tags": [
+        "fizik",
+        "deney"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-bilim-052",
+      "file": "052-herbaryum.png",
+      "tier": 4,
+      "titles": {
+        "tr": "Herbaryum",
+        "en": "Herbarium",
+        "az": "Herbari",
+        "es": "Herbario",
+        "ru": "Гербарий"
+      },
+      "subject": "pressed leaves and flowers mounted on paper sheets in an open folder, no text",
+      "tags": [
+        "biyoloji"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-bilim-053",
+      "file": "053-okul-bilim-fuari.png",
+      "tier": 5,
+      "titles": {
+        "tr": "Okul Bilim Fuarı",
+        "en": "School Science Fair",
+        "az": "Məktəb elm sərgisi",
+        "es": "Feria de ciencias escolar",
+        "ru": "Школьная научная ярмарка"
+      },
+      "subject": "tables with a model volcano, a plant project and a circuit, children seen from behind",
+      "tags": [
+        "deney"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-bilim-054",
+      "file": "054-kimya-tezgahi.png",
+      "tier": 5,
+      "titles": {
+        "tr": "Kimya Tezgâhı",
+        "en": "Chemistry Bench",
+        "az": "Kimya masası",
+        "es": "Mesa de química",
+        "ru": "Химический стол"
+      },
+      "subject": "a lab bench with flasks, a small burner and colorful solutions",
+      "tags": [
+        "kimya"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-bilim-055",
+      "file": "055-fide-serasi.png",
+      "tier": 5,
+      "titles": {
+        "tr": "Fide Serası",
+        "en": "Seedling Greenhouse",
+        "az": "Şitil istixanası",
+        "es": "Invernadero de plantones",
+        "ru": "Оранжерея с рассадой"
+      },
+      "subject": "a glass greenhouse with pots of seedlings and watering cans",
+      "tags": [
+        "biyoloji"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-bilim-056",
+      "file": "056-doga-tarihi-galerisi.png",
+      "tier": 5,
+      "titles": {
+        "tr": "Doğa Tarihi Galerisi",
+        "en": "Natural History Gallery",
+        "az": "Təbiət tarixi qalereyası",
+        "es": "Galería de historia natural",
+        "ru": "Галерея естествознания"
+      },
+      "subject": "a museum hall with a dinosaur skeleton and mineral cases, visitors seen from behind",
+      "tags": [
+        "fosil",
+        "müze"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-bilim-057",
+      "file": "057-golette-ornek-toplama.png",
+      "tier": 5,
+      "titles": {
+        "tr": "Gölette Örnek Toplama",
+        "en": "Pond Dipping",
+        "az": "Gölməçədən nümunə götürmə",
+        "es": "Muestreo en el estanque",
+        "ru": "Изучение пруда"
+      },
+      "subject": "children seen from behind with nets and jars at a pond, a magnifier and notebook on a rock",
+      "tags": [
+        "biyoloji",
+        "deney"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-bilim-058",
+      "file": "058-kelebek-evi.png",
+      "tier": 5,
+      "titles": {
+        "tr": "Kelebek Evi",
+        "en": "Butterfly House",
+        "az": "Kəpənək evi",
+        "es": "Mariposario",
+        "ru": "Дом бабочек"
+      },
+      "subject": "a tropical glass butterfly house with many butterflies and flowers",
+      "tags": [
+        "biyoloji"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-bilim-059",
+      "file": "059-kovanin-ici.png",
+      "tier": 5,
+      "titles": {
+        "tr": "Kovanın İçi",
+        "en": "Inside a Beehive",
+        "az": "Pətəyin içi",
+        "es": "Dentro de una colmena",
+        "ru": "Внутри улья"
+      },
+      "subject": "cross-section of a wooden hive showing frames, comb, bees and the queen",
+      "tags": [
+        "biyoloji"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-bilim-060",
+      "file": "060-karinca-yuvasi-kesiti.png",
+      "tier": 5,
+      "titles": {
+        "tr": "Karınca Yuvası Kesiti",
+        "en": "Ant Nest Cross-Section",
+        "az": "Qarışqa yuvasının kəsiyi",
+        "es": "Hormiguero en corte",
+        "ru": "Муравейник в разрезе"
+      },
+      "subject": "underground tunnels and chambers with ants carrying food and eggs",
+      "tags": [
+        "biyoloji"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-bilim-061",
+      "file": "061-jeot.png",
+      "tier": 5,
+      "titles": {
+        "tr": "Jeot",
+        "en": "Geode",
+        "az": "Jeod",
+        "es": "Geoda",
+        "ru": "Жеода"
+      },
+      "subject": "a big split geode with layered agate rings and amethyst crystals, detailed",
+      "tags": [
+        "yer bilimi"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-bilim-062",
+      "file": "062-fosilli-kaya-katmanlari.png",
+      "tier": 5,
+      "titles": {
+        "tr": "Fosilli Kaya Katmanları",
+        "en": "Fossil Rock Layers",
+        "az": "Fosilli süxur qatları",
+        "es": "Estratos con fósiles",
+        "ru": "Слои с окаменелостями"
+      },
+      "subject": "a cliff face with colored rock strata and fossils at different depths",
+      "tags": [
+        "yer bilimi",
+        "fosil"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-bilim-063",
+      "file": "063-yagmur-ormaninin-katlari.png",
+      "tier": 5,
+      "titles": {
+        "tr": "Yağmur Ormanının Katları",
+        "en": "Rainforest Layers",
+        "az": "Yağış meşəsinin qatları",
+        "es": "Estratos de la selva",
+        "ru": "Ярусы тропического леса"
+      },
+      "subject": "a rainforest from floor to treetops with animals in each layer",
+      "tags": [
+        "biyoloji",
+        "ekoloji"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-bilim-064",
+      "file": "064-kar-kristalleri-albumu.png",
+      "tier": 5,
+      "titles": {
+        "tr": "Kar Kristalleri Albümü",
+        "en": "Snow Crystal Album",
+        "az": "Qar kristalları albomu",
+        "es": "Álbum de cristales de nieve",
+        "ru": "Альбом снежинок"
+      },
+      "subject": "a grid of nine different six-sided snow crystals",
+      "tags": [
+        "su",
+        "desen"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-bilim-065",
+      "file": "065-dort-mevsim-agaci.png",
+      "tier": 5,
+      "titles": {
+        "tr": "Dört Mevsim Ağacı",
+        "en": "A Tree in Four Seasons",
+        "az": "Dörd fəsil ağacı",
+        "es": "Un árbol en cuatro estaciones",
+        "ru": "Дерево в четыре сезона"
+      },
+      "subject": "one tree split into four quarters: spring, summer, autumn and winter",
+      "tags": [
+        "biyoloji",
+        "döngü"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-bilim-066",
+      "file": "066-bilim-merkezi-salonu.png",
+      "tier": 6,
+      "titles": {
+        "tr": "Bilim Merkezi Salonu",
+        "en": "Science Center Hall",
+        "az": "Elm mərkəzi zalı",
+        "es": "Sala del centro de ciencias",
+        "ru": "Зал научного центра"
+      },
+      "subject": "an interactive science hall with a pendulum, a giant bubble ring and a light wall, visitors seen from behind",
+      "tags": [
+        "deney",
+        "müze"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-bilim-067",
+      "file": "067-buyuk-sarkac.png",
+      "tier": 6,
+      "titles": {
+        "tr": "Büyük Sarkaç",
+        "en": "Great Pendulum",
+        "az": "Böyük rəqqas",
+        "es": "Gran péndulo",
+        "ru": "Большой маятник"
+      },
+      "subject": "a long pendulum swinging over a round floor, knocking over small pegs",
+      "tags": [
+        "fizik"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-bilim-068",
+      "file": "068-kus-gozlem-kulubesi.png",
+      "tier": 6,
+      "titles": {
+        "tr": "Kuş Gözlem Kulübesi",
+        "en": "Birdwatching Hide",
+        "az": "Quş müşahidə daxması",
+        "es": "Observatorio de aves",
+        "ru": "Укрытие для наблюдения за птицами"
+      },
+      "subject": "a wooden hide at a wetland with binoculars on the sill and many wading birds",
+      "tags": [
+        "biyoloji"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-bilim-069",
+      "file": "069-yanardag-gozlemi.png",
+      "tier": 6,
+      "titles": {
+        "tr": "Yanardağ Gözlemi",
+        "en": "Volcano Watch",
+        "az": "Vulkan müşahidəsi",
+        "es": "Observación de un volcán",
+        "ru": "Наблюдение за вулканом"
+      },
+      "subject": "researchers in orange suits seen from behind measuring at a safe distance from a lava field",
+      "tags": [
+        "yer bilimi"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-bilim-070",
+      "file": "070-buzul-arastirmasi.png",
+      "tier": 6,
+      "titles": {
+        "tr": "Buzul Araştırması",
+        "en": "Glacier Research",
+        "az": "Buzlaq tədqiqatı",
+        "es": "Investigación de glaciares",
+        "ru": "Исследование ледника"
+      },
+      "subject": "researchers seen from behind drilling an ice core on a glacier",
+      "tags": [
+        "yer bilimi",
+        "su"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-bilim-071",
+      "file": "071-magara-bilimcileri.png",
+      "tier": 6,
+      "titles": {
+        "tr": "Mağara Bilimcileri",
+        "en": "Cave Scientists",
+        "az": "Mağara alimləri",
+        "es": "Científicos de cuevas",
+        "ru": "Учёные-спелеологи"
+      },
+      "subject": "cavers with headlamps seen from behind mapping a cave with stalactites and an underground lake",
+      "tags": [
+        "yer bilimi"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-bilim-072",
+      "file": "072-tohum-bankasi.png",
+      "tier": 6,
+      "titles": {
+        "tr": "Tohum Bankası",
+        "en": "Seed Bank",
+        "az": "Toxum bankı",
+        "es": "Banco de semillas",
+        "ru": "Банк семян"
+      },
+      "subject": "rows of shelves with seed jars in many colors in a cool room, no labels",
+      "tags": [
+        "biyoloji"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-bilim-073",
+      "file": "073-orman-tepesi-yuruyus-yolu.png",
+      "tier": 6,
+      "titles": {
+        "tr": "Orman Tepesi Yürüyüş Yolu",
+        "en": "Canopy Walkway",
+        "az": "Ağac zirvəsi körpüsü",
+        "es": "Pasarela del dosel",
+        "ru": "Тропа в кронах"
+      },
+      "subject": "a rope walkway high in rainforest trees with researchers seen from behind watching birds and monkeys",
+      "tags": [
+        "biyoloji",
+        "ekoloji"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-bilim-074",
+      "file": "074-kivilcim-makinesi.png",
+      "tier": 6,
+      "titles": {
+        "tr": "Kıvılcım Makinesi",
+        "en": "Spark Machine",
+        "az": "Qığılcım maşını",
+        "es": "Máquina de chispas",
+        "ru": "Электрофорная машина"
+      },
+      "subject": "a classic glass-disc electrostatic machine making a blue spark in a dim room",
+      "tags": [
+        "elektrik"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-bilim-075",
+      "file": "075-isik-ve-renk-odasi.png",
+      "tier": 6,
+      "titles": {
+        "tr": "Işık ve Renk Odası",
+        "en": "Light and Color Room",
+        "az": "İşıq və rəng otağı",
+        "es": "Sala de luz y color",
+        "ru": "Комната света и цвета"
+      },
+      "subject": "a dark room where prisms and mirrors split beams into rainbow paths",
+      "tags": [
+        "ışık"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-bilim-076",
+      "file": "076-palmiye-serasi.png",
+      "tier": 6,
+      "titles": {
+        "tr": "Palmiye Serası",
+        "en": "Palm House",
+        "az": "Palma istixanası",
+        "es": "Invernadero de palmeras",
+        "ru": "Пальмовая оранжерея"
+      },
+      "subject": "a large glass palm house with giant water lilies and tropical plants",
+      "tags": [
+        "biyoloji"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-bilim-077",
+      "file": "077-gelgit.png",
+      "tier": 6,
+      "titles": {
+        "tr": "Gelgit",
+        "en": "Tides",
+        "az": "Qabarma və çəkilmə",
+        "es": "Las mareas",
+        "ru": "Приливы и отливы"
+      },
+      "subject": "the same rocky bay shown at high tide and at low tide side by side",
+      "tags": [
+        "su"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-bilim-078",
+      "file": "078-fosil-hazirlama-odasi.png",
+      "tier": 6,
+      "titles": {
+        "tr": "Fosil Hazırlama Odası",
+        "en": "Fossil Preparation Lab",
+        "az": "Fosil hazırlama otağı",
+        "es": "Laboratorio de preparación de fósiles",
+        "ru": "Лаборатория препарирования окаменелостей"
+      },
+      "subject": "a workroom with a big dinosaur skull being cleaned with brushes, tools on shelves",
+      "tags": [
+        "fosil"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-bilim-079",
+      "file": "079-doga-bilimleri-muzesi.png",
+      "tier": 7,
+      "titles": {
+        "tr": "Doğa Bilimleri Müzesi",
+        "en": "Museum of Natural Sciences",
+        "az": "Təbiət elmləri muzeyi",
+        "es": "Museo de ciencias naturales",
+        "ru": "Музей естественных наук"
+      },
+      "subject": "a grand museum atrium with a hanging whale skeleton, a dinosaur and minerals, visitors seen from behind",
+      "tags": [
+        "müze",
+        "fosil"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-bilim-080",
+      "file": "080-canlilarin-soy-agaci.png",
+      "tier": 7,
+      "titles": {
+        "tr": "Canlıların Soy Ağacı",
+        "en": "Family Tree of Life",
+        "az": "Canlıların şəcərə ağacı",
+        "es": "Árbol genealógico de la vida",
+        "ru": "Родословное древо жизни"
+      },
+      "subject": "a great branching tree whose branches end in different animal and plant groups, no text",
+      "tags": [
+        "biyoloji"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-bilim-081",
+      "file": "081-bir-damlada-dunya.png",
+      "tier": 7,
+      "titles": {
+        "tr": "Bir Damlada Dünya",
+        "en": "A World in a Drop",
+        "az": "Bir damcıda dünya",
+        "es": "Un mundo en una gota",
+        "ru": "Мир в капле"
+      },
+      "subject": "a huge magnified circle filled with diatoms, rotifers, algae and other tiny life in detail",
+      "tags": [
+        "biyoloji"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-bilim-082",
+      "file": "082-gol-ekosistemi.png",
+      "tier": 7,
+      "titles": {
+        "tr": "Göl Ekosistemi",
+        "en": "Lake Ecosystem",
+        "az": "Göl ekosistemi",
+        "es": "Ecosistema del lago",
+        "ru": "Экосистема озера"
+      },
+      "subject": "cross-section of a lake from shore to bottom with plants, fish, insects and birds",
+      "tags": [
+        "ekoloji",
+        "su"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-bilim-083",
+      "file": "083-orman-ekosistemi.png",
+      "tier": 7,
+      "titles": {
+        "tr": "Orman Ekosistemi",
+        "en": "Forest Ecosystem",
+        "az": "Meşə ekosistemi",
+        "es": "Ecosistema del bosque",
+        "ru": "Лесная экосистема"
+      },
+      "subject": "a forest from treetops to soil with animals, fungi and roots",
+      "tags": [
+        "ekoloji"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-bilim-084",
+      "file": "084-mineraller-salonu.png",
+      "tier": 7,
+      "titles": {
+        "tr": "Mineraller Salonu",
+        "en": "Hall of Minerals",
+        "az": "Minerallar zalı",
+        "es": "Sala de minerales",
+        "ru": "Зал минералов"
+      },
+      "subject": "a museum room with glowing display cases of many colorful minerals and crystals",
+      "tags": [
+        "yer bilimi",
+        "müze"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-bilim-085",
+      "file": "085-bilim-senligi.png",
+      "tier": 7,
+      "titles": {
+        "tr": "Bilim Şenliği",
+        "en": "Science Festival",
+        "az": "Elm festivalı",
+        "es": "Festival de ciencia",
+        "ru": "Научный фестиваль"
+      },
+      "subject": "an outdoor festival with tents, giant bubbles, water-bottle rockets and a weather balloon, people seen from behind",
+      "tags": [
+        "deney"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-bilim-086",
+      "file": "086-eski-laboratuvar.png",
+      "tier": 7,
+      "titles": {
+        "tr": "Eski Laboratuvar",
+        "en": "The Old Laboratory",
+        "az": "Köhnə laboratoriya",
+        "es": "El viejo laboratorio",
+        "ru": "Старинная лаборатория"
+      },
+      "subject": "a 19th-century style laboratory with glassware, distillation coils, shelves and a tall window",
+      "tags": [
+        "kimya"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-bilim-087",
+      "file": "087-yerin-derinliklerine.png",
+      "tier": 7,
+      "titles": {
+        "tr": "Yerin Derinliklerine",
+        "en": "Into the Deep Earth",
+        "az": "Yerin dərinliklərinə",
+        "es": "Hacia el interior de la Tierra",
+        "ru": "В глубины Земли"
+      },
+      "subject": "a tall cut-away from a mountain top down through rock layers, caves and magma to the glowing core",
+      "tags": [
+        "yer bilimi"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-bilim-088",
+      "file": "088-goc-yollari.png",
+      "tier": 7,
+      "titles": {
+        "tr": "Göç Yolları",
+        "en": "Migration Routes",
+        "az": "Köç yolları",
+        "es": "Rutas migratorias",
+        "ru": "Пути миграции"
+      },
+      "subject": "a wide landscape with birds, whales and butterflies following curved migration paths, no text",
+      "tags": [
+        "biyoloji"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-bilim-089",
+      "file": "089-atmosferin-katmanlari.png",
+      "tier": 7,
+      "titles": {
+        "tr": "Atmosferin Katmanları",
+        "en": "Layers of the Atmosphere",
+        "az": "Atmosferin qatları",
+        "es": "Capas de la atmósfera",
+        "ru": "Слои атмосферы"
+      },
+      "subject": "a tall view from the ground through clouds, a plane, a weather balloon and auroras to dark blue sky",
+      "tags": [
+        "hava"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-bilim-090",
+      "file": "090-doganin-desenleri.png",
+      "tier": 7,
+      "titles": {
+        "tr": "Doğanın Desenleri",
+        "en": "Patterns of Nature",
+        "az": "Təbiətin naxışları",
+        "es": "Patrones de la naturaleza",
+        "ru": "Узоры природы"
+      },
+      "subject": "a mosaic of natural spirals and hexagons: sunflower, shell, honeycomb, snow crystal and fern",
+      "tags": [
+        "desen"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-bilim-091",
+      "file": "091-bilim-dunyasi.png",
+      "tier": 7,
+      "titles": {
+        "tr": "Bilim Dünyası",
+        "en": "World of Science",
+        "az": "Elm dünyası",
+        "es": "Mundo de la ciencia",
+        "ru": "Мир науки"
+      },
+      "subject": "a grand scene joining a lab, a garden, a museum and a field station in one landscape",
+      "tags": [
+        "deney",
+        "müze"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    }
+  ]
+}

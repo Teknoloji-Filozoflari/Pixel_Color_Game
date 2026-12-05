@@ -27,6 +27,10 @@ REMOTE_CATEGORIES = frozenset(
         "Mitoloji",
         "Keşifler",
         "Su Altı",
+        "Oyuncaklar ve Oyunlar",
+        "Bilim Dünyası",
+        "Meslekler",
+        "Antik Dünya",
     }
 )
 
@@ -48,6 +52,10 @@ CATEGORY_ORDER = [
     "Mitoloji",
     "Keşifler",
     "Su Altı",
+    "Oyuncaklar ve Oyunlar",
+    "Bilim Dünyası",
+    "Meslekler",
+    "Antik Dünya",
 ]
 
 

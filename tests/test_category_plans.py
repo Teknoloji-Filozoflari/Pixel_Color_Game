@@ -1,0 +1,101 @@
+"""Faz 4: the plans of the new downloadable categories (images come later).
+
+Each plan is a complete content.json: 91 items on the 7-tier ladder, titles in five
+languages, committed prompts, the category wired into the store but not shipped yet.
+"""
+
+import json
+import re
+import sys
+from collections import Counter
+from pathlib import Path
+
+import pytest
+
+from pixel_coloring.services.packs import CATEGORY_ORDER, REMOTE_CATEGORIES
+
+ROOT = Path(__file__).parents[1]
+SOURCES = ROOT / "packaging/sources"
+RES = ROOT / "src/pixel_coloring/resources"
+sys.path.insert(0, str(ROOT / "tools/content"))
+
+import content_meta  # noqa: E402
+import content_prompts  # noqa: E402
+
+PLANS = {
+    "oyuncak": "Oyuncaklar ve Oyunlar",
+    "bilim": "Bilim Dünyası",
+    "meslek": "Meslekler",
+    "antik": "Antik Dünya",
+}
+PLANNED = (*PLANS, "sualti")
+
+
+def package(slug):
+    return content_meta.load_package(SOURCES / slug)
+
+
+@pytest.mark.parametrize("slug", PLANS)
+def test_plan_has_91_items_on_the_ladder(slug):
+    plan = package(slug)
+    assert plan.category == PLANS[slug] and plan.pack_id == f"cat-{slug}"
+    assert [item.id for item in plan.items] == [f"sample-{slug}-{n:03d}" for n in range(1, 92)]
+    assert Counter(item.tier for item in plan.items) == {tier: 13 for tier in range(1, 8)}
+    errors, _ = content_meta.check_package(plan, require_files=False)
+    assert errors == []
+
+
+@pytest.mark.parametrize("slug", PLANS)
+def test_titles_are_unique_within_the_plan(slug):
+    plan = package(slug)
+    for lang in content_meta.LANGUAGES:
+        assert len({item.titles[lang] for item in plan.items}) == 91, lang
+
+
+def test_titles_do_not_repeat_other_categories_or_plans():
+    catalog = json.loads((RES / "paintings/catalog.json").read_text("utf-8"))
+    titles = json.loads((RES / "painting_titles.json").read_text("utf-8"))
+    for lang in ("tr", "en"):
+        owner = {}
+        for entry in catalog:
+            name = entry["title"] if lang == "tr" else titles.get(entry["id"], {}).get(lang)
+            if name:
+                owner.setdefault(name.casefold(), entry["category"])
+        for slug in PLANNED:
+            for item in package(slug).items:
+                key = item.titles[lang].casefold()
+                assert key not in owner, (lang, item.id, owner.get(key))
+                owner[key] = slug
+
+
+@pytest.mark.parametrize("slug", PLANS)
+def test_prompts_are_committed_and_safe(slug):
+    plan = package(slug)
+    files = sorted(path.name for path in (SOURCES / slug / "prompts").glob("*.txt"))
+    assert files == sorted(f"{item.id}.txt" for item in plan.items)
+    for item in plan.items:
+        text = (SOURCES / slug / "prompts" / f"{item.id}.txt").read_text(encoding="utf-8")
+        assert text == content_prompts.render(plan, item)
+        assert content_prompts.subject_problems(item.subject) == [], item.id
+        words = {word for title in item.titles.values() for word in re.findall(r"\w+", title.casefold())}
+        assert not words & {"lego", "barbie", "disney", "pixar", "marvel", "pokemon", "fifa", "nba"}, item.id
+
+
+@pytest.mark.parametrize("slug", PLANS)
+def test_category_is_registered_and_translated_but_not_shipped(slug):
+    name = PLANS[slug]
+    assert name in REMOTE_CATEGORIES and name in CATEGORY_ORDER
+    translations = json.loads((RES / "translations.json").read_text("utf-8"))
+    entry = json.loads((SOURCES / slug / "pack-entry.json").read_text("utf-8"))
+    assert entry["id"] == f"cat-{slug}" and entry["category"] == name and not entry["bundled"]
+    for key in (name, entry["description"]):
+        assert all(translations[key][lang] for lang in ("en", "az", "es", "ru")), key
+    shipped = json.loads((RES / "packs/manifest.json").read_text("utf-8"))
+    assert entry["id"] not in {pack["id"] for pack in shipped["packs"]}
+
+
+def test_ancient_world_does_not_repeat_tarih_monuments():
+    """Antik Dünya fills gaps; Egyptian, Greek and Roman monuments stay in Tarih ve Uygarlıklar."""
+    words = ("egypt", "pharaoh", "pyramid of giza", "roman", "greek", "parthenon", "colosseum", "acropolis")
+    for item in package("antik").items:
+        assert not any(word in item.subject.lower() for word in words), item.id

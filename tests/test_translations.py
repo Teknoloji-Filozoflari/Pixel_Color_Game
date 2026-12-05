@@ -11,7 +11,7 @@ from pixel_coloring.ui import i18n
 RESOURCES = Path(__file__).parents[1] / "src/pixel_coloring/resources"
 FOREIGN = ("en", "az", "es", "ru")
 # Faz 5 (B-07) fills these; the list may only shrink.
-KNOWN_UNTRANSLATED_CATEGORIES = {"Masallar ve Efsaneler", "Mitoloji", "Keşifler"}
+KNOWN_UNTRANSLATED_CATEGORIES: set[str] = set()  # B-07 closed in Faz 4
 
 
 @pytest.fixture(autouse=True)

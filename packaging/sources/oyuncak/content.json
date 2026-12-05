@@ -1,0 +1,2026 @@
+{
+  "schema": 1,
+  "category": "Oyuncaklar ve Oyunlar",
+  "id_prefix": "sample-oyuncak-",
+  "interpretation": "Oyuncakların ve oyunların sanatsal piksel yorumu.",
+  "prompt_block": "Toys and games with no brand, logo, licensed character or recognizable commercial product. Generic, timeless designs (wood, cloth, tin, paper). Children shown from behind or small and generic, never identifiable. Board games with plain symbols only, no printed text or numbers.",
+  "items": [
+    {
+      "id": "sample-oyuncak-001",
+      "file": "001-topac.png",
+      "tier": 1,
+      "titles": {
+        "tr": "Topaç",
+        "en": "Spinning Top",
+        "az": "Fırfıra",
+        "es": "Peonza",
+        "ru": "Юла"
+      },
+      "subject": "one wooden spinning top with painted stripes",
+      "tags": [
+        "geleneksel"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-oyuncak-002",
+      "file": "002-tahta-at.png",
+      "tier": 1,
+      "titles": {
+        "tr": "Tahta At",
+        "en": "Rocking Horse",
+        "az": "Taxta at",
+        "es": "Caballito de madera",
+        "ru": "Лошадка-качалка"
+      },
+      "subject": "one wooden rocking horse",
+      "tags": [
+        "oyuncak"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-oyuncak-003",
+      "file": "003-kirmizi-top.png",
+      "tier": 1,
+      "titles": {
+        "tr": "Kırmızı Top",
+        "en": "Red Ball",
+        "az": "Qırmızı top",
+        "es": "Pelota roja",
+        "ru": "Красный мяч"
+      },
+      "subject": "one shiny red rubber ball",
+      "tags": [
+        "oyuncak"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-oyuncak-004",
+      "file": "004-ucurtma.png",
+      "tier": 1,
+      "titles": {
+        "tr": "Uçurtma",
+        "en": "Kite",
+        "az": "Çərpələng",
+        "es": "Cometa",
+        "ru": "Воздушный змей"
+      },
+      "subject": "one diamond-shaped kite with a ribbon tail in the sky",
+      "tags": [
+        "geleneksel"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-oyuncak-005",
+      "file": "005-bilye.png",
+      "tier": 1,
+      "titles": {
+        "tr": "Bilye",
+        "en": "Marbles",
+        "az": "Mərmilər",
+        "es": "Canicas",
+        "ru": "Стеклянные шарики"
+      },
+      "subject": "three glass marbles with colorful swirls",
+      "tags": [
+        "geleneksel"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-oyuncak-006",
+      "file": "006-oyuncak-ayi.png",
+      "tier": 1,
+      "titles": {
+        "tr": "Oyuncak Ayı",
+        "en": "Teddy Bear",
+        "az": "Oyuncaq ayı",
+        "es": "Osito de peluche",
+        "ru": "Плюшевый мишка"
+      },
+      "subject": "one brown plush teddy bear sitting",
+      "tags": [
+        "oyuncak"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-oyuncak-007",
+      "file": "007-kup-bloklar.png",
+      "tier": 1,
+      "titles": {
+        "tr": "Küp Bloklar",
+        "en": "Toy Blocks",
+        "az": "Oyuncaq kublar",
+        "es": "Bloques de juguete",
+        "ru": "Кубики"
+      },
+      "subject": "three stacked wooden toy blocks with plain shapes, no letters",
+      "tags": [
+        "oyuncak"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-oyuncak-008",
+      "file": "008-cingirak.png",
+      "tier": 1,
+      "titles": {
+        "tr": "Çıngırak",
+        "en": "Rattle",
+        "az": "Cingiltili oyuncaq",
+        "es": "Sonajero",
+        "ru": "Погремушка"
+      },
+      "subject": "one baby rattle with round head",
+      "tags": [
+        "oyuncak"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-oyuncak-009",
+      "file": "009-kagit-gemi.png",
+      "tier": 1,
+      "titles": {
+        "tr": "Kâğıt Gemi",
+        "en": "Paper Boat",
+        "az": "Kağız gəmi",
+        "es": "Barco de papel",
+        "ru": "Бумажный кораблик"
+      },
+      "subject": "one folded paper boat on water",
+      "tags": [
+        "geleneksel"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-oyuncak-010",
+      "file": "010-yo-yo.png",
+      "tier": 1,
+      "titles": {
+        "tr": "Yo-Yo",
+        "en": "Yo-Yo",
+        "az": "Yo-yo",
+        "es": "Yoyó",
+        "ru": "Йо-йо"
+      },
+      "subject": "one wooden yo-yo with string",
+      "tags": [
+        "oyuncak"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-oyuncak-011",
+      "file": "011-firildak.png",
+      "tier": 1,
+      "titles": {
+        "tr": "Fırıldak",
+        "en": "Pinwheel",
+        "az": "Fırfıra külək",
+        "es": "Molinillo de viento",
+        "ru": "Вертушка"
+      },
+      "subject": "one colorful paper pinwheel on a stick",
+      "tags": [
+        "geleneksel"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-oyuncak-012",
+      "file": "012-oyuncak-tren.png",
+      "tier": 1,
+      "titles": {
+        "tr": "Oyuncak Tren",
+        "en": "Toy Train",
+        "az": "Oyuncaq qatar",
+        "es": "Tren de juguete",
+        "ru": "Игрушечный поезд"
+      },
+      "subject": "one small wooden toy locomotive",
+      "tags": [
+        "oyuncak"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-oyuncak-013",
+      "file": "013-matruska.png",
+      "tier": 1,
+      "titles": {
+        "tr": "Matruşka",
+        "en": "Nesting Doll",
+        "az": "Matryoşka",
+        "es": "Muñeca matrioska",
+        "ru": "Матрёшка"
+      },
+      "subject": "one painted wooden nesting doll",
+      "tags": [
+        "geleneksel"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-oyuncak-014",
+      "file": "014-satranc-ati.png",
+      "tier": 2,
+      "titles": {
+        "tr": "Satranç Atı",
+        "en": "Chess Knight",
+        "az": "Şahmat atı",
+        "es": "Caballo de ajedrez",
+        "ru": "Шахматный конь"
+      },
+      "subject": "a single wooden chess knight on a board square",
+      "tags": [
+        "masa oyunu"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-oyuncak-015",
+      "file": "015-tavla.png",
+      "tier": 2,
+      "titles": {
+        "tr": "Tavla",
+        "en": "Backgammon Board",
+        "az": "Nərd taxtası",
+        "es": "Tablero de backgammon",
+        "ru": "Нарды"
+      },
+      "subject": "an open wooden backgammon board with checkers and two dice",
+      "tags": [
+        "masa oyunu",
+        "geleneksel"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-oyuncak-016",
+      "file": "016-domino-taslari.png",
+      "tier": 2,
+      "titles": {
+        "tr": "Domino Taşları",
+        "en": "Dominoes",
+        "az": "Domino daşları",
+        "es": "Fichas de dominó",
+        "ru": "Домино"
+      },
+      "subject": "a curved line of standing dominoes",
+      "tags": [
+        "masa oyunu"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-oyuncak-017",
+      "file": "017-haciyatmaz.png",
+      "tier": 2,
+      "titles": {
+        "tr": "Hacıyatmaz",
+        "en": "Roly-Poly Toy",
+        "az": "Vanka-vstanka",
+        "es": "Tentetieso",
+        "ru": "Неваляшка"
+      },
+      "subject": "a round roly-poly toy tilting",
+      "tags": [
+        "geleneksel"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-oyuncak-018",
+      "file": "018-sabun-kopugu.png",
+      "tier": 2,
+      "titles": {
+        "tr": "Sabun Köpüğü",
+        "en": "Soap Bubbles",
+        "az": "Sabun köpükləri",
+        "es": "Pompas de jabón",
+        "ru": "Мыльные пузыри"
+      },
+      "subject": "a bubble wand making big soap bubbles",
+      "tags": [
+        "oyun"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-oyuncak-019",
+      "file": "019-ucan-balon.png",
+      "tier": 2,
+      "titles": {
+        "tr": "Uçan Balon",
+        "en": "Balloons",
+        "az": "Şarlar",
+        "es": "Globos",
+        "ru": "Воздушные шарики"
+      },
+      "subject": "three helium balloons tied together",
+      "tags": [
+        "oyun"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-oyuncak-020",
+      "file": "020-oyuncak-robot.png",
+      "tier": 2,
+      "titles": {
+        "tr": "Oyuncak Robot",
+        "en": "Wind-Up Robot",
+        "az": "Kurmalı robot",
+        "es": "Robot de cuerda",
+        "ru": "Заводной робот"
+      },
+      "subject": "a tin wind-up robot with a key on its back",
+      "tags": [
+        "oyuncak"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-oyuncak-021",
+      "file": "021-bez-bebek.png",
+      "tier": 2,
+      "titles": {
+        "tr": "Bez Bebek",
+        "en": "Rag Doll",
+        "az": "Parça kukla",
+        "es": "Muñeca de trapo",
+        "ru": "Тряпичная кукла"
+      },
+      "subject": "a simple cloth rag doll with yarn hair",
+      "tags": [
+        "geleneksel"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-oyuncak-022",
+      "file": "022-ksilofon.png",
+      "tier": 2,
+      "titles": {
+        "tr": "Ksilofon",
+        "en": "Toy Xylophone",
+        "az": "Oyuncaq ksilofon",
+        "es": "Xilófono de juguete",
+        "ru": "Игрушечный ксилофон"
+      },
+      "subject": "a rainbow toy xylophone with two mallets",
+      "tags": [
+        "oyuncak"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-oyuncak-023",
+      "file": "023-kum-kovasi.png",
+      "tier": 2,
+      "titles": {
+        "tr": "Kum Kovası",
+        "en": "Sand Bucket",
+        "az": "Qum vedrəsi",
+        "es": "Cubo de arena",
+        "ru": "Ведёрко для песка"
+      },
+      "subject": "a sand bucket and spade on the beach",
+      "tags": [
+        "oyun"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-oyuncak-024",
+      "file": "024-ucak-maketi.png",
+      "tier": 2,
+      "titles": {
+        "tr": "Uçak Maketi",
+        "en": "Toy Airplane",
+        "az": "Oyuncaq təyyarə",
+        "es": "Avión de juguete",
+        "ru": "Игрушечный самолёт"
+      },
+      "subject": "a small wooden propeller toy airplane",
+      "tags": [
+        "oyuncak"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-oyuncak-025",
+      "file": "025-zip-zip-top.png",
+      "tier": 2,
+      "titles": {
+        "tr": "Zıp Zıp Top",
+        "en": "Hopper Ball",
+        "az": "Tullanan top",
+        "es": "Pelota saltarina",
+        "ru": "Мяч-попрыгун"
+      },
+      "subject": "a big hopper ball with handles",
+      "tags": [
+        "oyuncak"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-oyuncak-026",
+      "file": "026-kukla.png",
+      "tier": 2,
+      "titles": {
+        "tr": "Kukla",
+        "en": "Hand Puppet",
+        "az": "Əl kuklası",
+        "es": "Títere de mano",
+        "ru": "Перчаточная кукла"
+      },
+      "subject": "a cloth hand puppet of a generic smiling animal",
+      "tags": [
+        "oyuncak"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-oyuncak-027",
+      "file": "027-seksek.png",
+      "tier": 3,
+      "titles": {
+        "tr": "Seksek",
+        "en": "Hopscotch",
+        "az": "Klassiklər",
+        "es": "Rayuela",
+        "ru": "Классики"
+      },
+      "subject": "hopscotch squares drawn on a sidewalk with a small stone, no numbers",
+      "tags": [
+        "geleneksel",
+        "Türk oyunu"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-oyuncak-028",
+      "file": "028-cember-cevirme.png",
+      "tier": 3,
+      "titles": {
+        "tr": "Çember Çevirme",
+        "en": "Hoop Rolling",
+        "az": "Çənbər fırlatma",
+        "es": "Rodar el aro",
+        "ru": "Катание обруча"
+      },
+      "subject": "a child seen from behind rolling a hoop with a stick",
+      "tags": [
+        "geleneksel",
+        "Türk oyunu"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-oyuncak-029",
+      "file": "029-mendil-kapmaca.png",
+      "tier": 3,
+      "titles": {
+        "tr": "Mendil Kapmaca",
+        "en": "Handkerchief Snatch",
+        "az": "Dəsmal qapmaca",
+        "es": "Pañuelito",
+        "ru": "Платочек"
+      },
+      "subject": "two groups of small generic children around a handkerchief on the grass",
+      "tags": [
+        "geleneksel",
+        "Türk oyunu"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-oyuncak-030",
+      "file": "030-ip-atlama.png",
+      "tier": 3,
+      "titles": {
+        "tr": "İp Atlama",
+        "en": "Jump Rope",
+        "az": "İp tullanma",
+        "es": "Saltar a la comba",
+        "ru": "Скакалка"
+      },
+      "subject": "two children turning a long rope, one jumping, seen from afar",
+      "tags": [
+        "geleneksel",
+        "Türk oyunu"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-oyuncak-031",
+      "file": "031-asik-kemigi.png",
+      "tier": 3,
+      "titles": {
+        "tr": "Aşık Kemiği",
+        "en": "Knucklebones",
+        "az": "Aşıq oyunu",
+        "es": "Tabas",
+        "ru": "Игра в бабки"
+      },
+      "subject": "knucklebone pieces scattered on a rug",
+      "tags": [
+        "geleneksel",
+        "Türk oyunu"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-oyuncak-032",
+      "file": "032-satranc-tahtasi.png",
+      "tier": 3,
+      "titles": {
+        "tr": "Satranç Tahtası",
+        "en": "Chessboard",
+        "az": "Şahmat taxtası",
+        "es": "Tablero de ajedrez",
+        "ru": "Шахматная доска"
+      },
+      "subject": "a chessboard mid-game with wooden pieces",
+      "tags": [
+        "masa oyunu"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-oyuncak-033",
+      "file": "033-mangala.png",
+      "tier": 3,
+      "titles": {
+        "tr": "Mangala",
+        "en": "Mangala",
+        "az": "Manqala",
+        "es": "Mancala",
+        "ru": "Манкала"
+      },
+      "subject": "a wooden mangala board with colorful stones",
+      "tags": [
+        "masa oyunu",
+        "geleneksel"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-oyuncak-034",
+      "file": "034-oyuncak-kalesi.png",
+      "tier": 3,
+      "titles": {
+        "tr": "Oyuncak Kalesi",
+        "en": "Toy Castle",
+        "az": "Oyuncaq qala",
+        "es": "Castillo de juguete",
+        "ru": "Игрушечный замок"
+      },
+      "subject": "a wooden toy castle with small knights",
+      "tags": [
+        "oyuncak"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-oyuncak-035",
+      "file": "035-donme-dolap-oyuncagi.png",
+      "tier": 3,
+      "titles": {
+        "tr": "Dönme Dolap Oyuncağı",
+        "en": "Toy Ferris Wheel",
+        "az": "Oyuncaq çərxi-fələk",
+        "es": "Noria de juguete",
+        "ru": "Игрушечное колесо обозрения"
+      },
+      "subject": "a tin toy Ferris wheel",
+      "tags": [
+        "oyuncak"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-oyuncak-036",
+      "file": "036-kumdan-kale.png",
+      "tier": 3,
+      "titles": {
+        "tr": "Kumdan Kale",
+        "en": "Sandcastle",
+        "az": "Qumdan qala",
+        "es": "Castillo de arena",
+        "ru": "Песочный замок"
+      },
+      "subject": "a sandcastle with a flag and shells",
+      "tags": [
+        "oyun"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-oyuncak-037",
+      "file": "037-kardan-adam.png",
+      "tier": 3,
+      "titles": {
+        "tr": "Kardan Adam",
+        "en": "Snowman",
+        "az": "Qar adam",
+        "es": "Muñeco de nieve",
+        "ru": "Снеговик"
+      },
+      "subject": "a snowman with a scarf in a snowy yard",
+      "tags": [
+        "oyun"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-oyuncak-038",
+      "file": "038-bilye-yolu.png",
+      "tier": 3,
+      "titles": {
+        "tr": "Bilye Yolu",
+        "en": "Marble Run",
+        "az": "Mərmi yolu",
+        "es": "Circuito de canicas",
+        "ru": "Горка для шариков"
+      },
+      "subject": "a wooden marble run with marbles rolling",
+      "tags": [
+        "oyuncak"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-oyuncak-039",
+      "file": "039-yapboz.png",
+      "tier": 3,
+      "titles": {
+        "tr": "Yapboz",
+        "en": "Jigsaw Puzzle",
+        "az": "Tapmaca",
+        "es": "Rompecabezas",
+        "ru": "Пазл"
+      },
+      "subject": "an unfinished jigsaw puzzle of a landscape on a table",
+      "tags": [
+        "masa oyunu"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-oyuncak-040",
+      "file": "040-oyuncak-bebek-evi.png",
+      "tier": 4,
+      "titles": {
+        "tr": "Oyuncak Bebek Evi",
+        "en": "Dollhouse",
+        "az": "Kukla evi",
+        "es": "Casa de muñecas",
+        "ru": "Кукольный домик"
+      },
+      "subject": "an open wooden dollhouse with tiny furniture",
+      "tags": [
+        "oyuncak"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-oyuncak-041",
+      "file": "041-salincak.png",
+      "tier": 4,
+      "titles": {
+        "tr": "Salıncak",
+        "en": "Swing",
+        "az": "Yelləncək",
+        "es": "Columpio",
+        "ru": "Качели"
+      },
+      "subject": "a wooden swing hanging from a tree",
+      "tags": [
+        "oyun"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-oyuncak-042",
+      "file": "042-tahterevalli.png",
+      "tier": 4,
+      "titles": {
+        "tr": "Tahterevalli",
+        "en": "Seesaw",
+        "az": "Yelləncək taxtası",
+        "es": "Balancín",
+        "ru": "Качалка-балансир"
+      },
+      "subject": "a colorful seesaw in a park",
+      "tags": [
+        "oyun"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-oyuncak-043",
+      "file": "043-saklambac.png",
+      "tier": 4,
+      "titles": {
+        "tr": "Saklambaç",
+        "en": "Hide and Seek",
+        "az": "Gizlənpaç",
+        "es": "Escondite",
+        "ru": "Прятки"
+      },
+      "subject": "a child counting against a tree seen from behind, others hiding",
+      "tags": [
+        "geleneksel",
+        "Türk oyunu"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-oyuncak-044",
+      "file": "044-korebe.png",
+      "tier": 4,
+      "titles": {
+        "tr": "Körebe",
+        "en": "Blind Man's Buff",
+        "az": "Gözbağlıca",
+        "es": "Gallinita ciega",
+        "ru": "Жмурки"
+      },
+      "subject": "children playing blind man's buff in a yard, faces small and generic",
+      "tags": [
+        "geleneksel",
+        "Türk oyunu"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-oyuncak-045",
+      "file": "045-uzun-esek.png",
+      "tier": 4,
+      "titles": {
+        "tr": "Uzun Eşek",
+        "en": "Leapfrog Line",
+        "az": "Uzun eşşək",
+        "es": "Pídola",
+        "ru": "Чехарда"
+      },
+      "subject": "children playing leapfrog in a row, small figures",
+      "tags": [
+        "geleneksel",
+        "Türk oyunu"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-oyuncak-046",
+      "file": "046-oyuncak-tren-yolu.png",
+      "tier": 4,
+      "titles": {
+        "tr": "Oyuncak Tren Yolu",
+        "en": "Toy Train Track",
+        "az": "Oyuncaq dəmir yolu",
+        "es": "Vías de tren de juguete",
+        "ru": "Игрушечная железная дорога"
+      },
+      "subject": "a toy train set on a looping track around blocks",
+      "tags": [
+        "oyuncak"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-oyuncak-047",
+      "file": "047-tavla-partisi.png",
+      "tier": 4,
+      "titles": {
+        "tr": "Tavla Partisi",
+        "en": "Backgammon Game",
+        "az": "Nərd oyunu",
+        "es": "Partida de backgammon",
+        "ru": "Партия в нарды"
+      },
+      "subject": "two players' hands over a backgammon board at a café table",
+      "tags": [
+        "masa oyunu",
+        "geleneksel"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-oyuncak-048",
+      "file": "048-oyun-halisi.png",
+      "tier": 4,
+      "titles": {
+        "tr": "Oyun Halısı",
+        "en": "Play Mat",
+        "az": "Oyun xalçası",
+        "es": "Alfombra de juegos",
+        "ru": "Игровой коврик"
+      },
+      "subject": "a play mat with toy cars, blocks and animals seen from above",
+      "tags": [
+        "oyuncak"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-oyuncak-049",
+      "file": "049-kukla-tiyatrosu.png",
+      "tier": 4,
+      "titles": {
+        "tr": "Kukla Tiyatrosu",
+        "en": "Puppet Theater",
+        "az": "Kukla teatrı",
+        "es": "Teatro de títeres",
+        "ru": "Кукольный театр"
+      },
+      "subject": "a small puppet theater with curtains and two puppets",
+      "tags": [
+        "oyuncak"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-oyuncak-050",
+      "file": "050-oyun-parki.png",
+      "tier": 4,
+      "titles": {
+        "tr": "Oyun Parkı",
+        "en": "Playground",
+        "az": "Uşaq meydançası",
+        "es": "Parque infantil",
+        "ru": "Детская площадка"
+      },
+      "subject": "a playground with slide, swings and climbing frame",
+      "tags": [
+        "oyun"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-oyuncak-051",
+      "file": "051-ucurtma-yarisi.png",
+      "tier": 4,
+      "titles": {
+        "tr": "Uçurtma Yarışı",
+        "en": "Kite Contest",
+        "az": "Çərpələng yarışı",
+        "es": "Concurso de cometas",
+        "ru": "Состязание воздушных змеев"
+      },
+      "subject": "many kites flying over a hill",
+      "tags": [
+        "geleneksel"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-oyuncak-052",
+      "file": "052-tak-cikar-bloklar.png",
+      "tier": 4,
+      "titles": {
+        "tr": "Tak-Çıkar Bloklar",
+        "en": "Building Bricks",
+        "az": "Tikinti blokları",
+        "es": "Ladrillos de construcción",
+        "ru": "Строительные кирпичики"
+      },
+      "subject": "a small house built from generic interlocking bricks",
+      "tags": [
+        "oyuncak"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-oyuncak-053",
+      "file": "053-masa-futbolu.png",
+      "tier": 5,
+      "titles": {
+        "tr": "Masa Futbolu",
+        "en": "Table Football",
+        "az": "Stolüstü futbol",
+        "es": "Futbolín",
+        "ru": "Настольный футбол"
+      },
+      "subject": "a table football game with wooden players",
+      "tags": [
+        "masa oyunu"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-oyuncak-054",
+      "file": "054-oyuncakci-dukkani.png",
+      "tier": 5,
+      "titles": {
+        "tr": "Oyuncakçı Dükkânı",
+        "en": "Toy Shop",
+        "az": "Oyuncaq mağazası",
+        "es": "Juguetería",
+        "ru": "Магазин игрушек"
+      },
+      "subject": "shelves of generic toys in an old toy shop, no signs",
+      "tags": [
+        "oyuncak"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-oyuncak-055",
+      "file": "055-mahalle-oyunlari.png",
+      "tier": 5,
+      "titles": {
+        "tr": "Mahalle Oyunları",
+        "en": "Street Games",
+        "az": "Məhəllə oyunları",
+        "es": "Juegos de barrio",
+        "ru": "Дворовые игры"
+      },
+      "subject": "children playing several street games in a neighborhood",
+      "tags": [
+        "geleneksel",
+        "Türk oyunu"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-oyuncak-056",
+      "file": "056-cati-katinda-oyuncaklar.png",
+      "tier": 5,
+      "titles": {
+        "tr": "Çatı Katında Oyuncaklar",
+        "en": "Attic Toys",
+        "az": "Çardaqdakı oyuncaqlar",
+        "es": "Juguetes en el desván",
+        "ru": "Игрушки на чердаке"
+      },
+      "subject": "old toys in a sunny attic: rocking horse, trunk, dolls",
+      "tags": [
+        "oyuncak"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-oyuncak-057",
+      "file": "057-satranc-turnuvasi.png",
+      "tier": 5,
+      "titles": {
+        "tr": "Satranç Turnuvası",
+        "en": "Chess Tournament",
+        "az": "Şahmat turniri",
+        "es": "Torneo de ajedrez",
+        "ru": "Шахматный турнир"
+      },
+      "subject": "rows of chess tables in a hall, players seen from behind",
+      "tags": [
+        "masa oyunu"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-oyuncak-058",
+      "file": "058-bahcede-piknik-oyunlari.png",
+      "tier": 5,
+      "titles": {
+        "tr": "Bahçede Piknik Oyunları",
+        "en": "Picnic Games",
+        "az": "Piknik oyunları",
+        "es": "Juegos de pícnic",
+        "ru": "Игры на пикнике"
+      },
+      "subject": "families playing ball and frisbee at a picnic, small figures",
+      "tags": [
+        "oyun"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-oyuncak-059",
+      "file": "059-lunapark.png",
+      "tier": 5,
+      "titles": {
+        "tr": "Lunapark",
+        "en": "Funfair",
+        "az": "Lunapark",
+        "es": "Feria",
+        "ru": "Луна-парк"
+      },
+      "subject": "a funfair with carousel and lights, no signs",
+      "tags": [
+        "oyun"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-oyuncak-060",
+      "file": "060-karli-bayir-kizagi.png",
+      "tier": 5,
+      "titles": {
+        "tr": "Karlı Bayır Kızağı",
+        "en": "Sledding Hill",
+        "az": "Xizək təpəsi",
+        "es": "Colina de trineos",
+        "ru": "Горка для санок"
+      },
+      "subject": "children sledding down a snowy hill",
+      "tags": [
+        "oyun"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-oyuncak-061",
+      "file": "061-mozaik-taslari.png",
+      "tier": 5,
+      "titles": {
+        "tr": "Mozaik Taşları",
+        "en": "Mosaic Tiles Game",
+        "az": "Mozaika oyunu",
+        "es": "Juego de mosaicos",
+        "ru": "Мозаика"
+      },
+      "subject": "a pegboard mosaic toy forming a flower",
+      "tags": [
+        "oyuncak"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-oyuncak-062",
+      "file": "062-atlikarinca.png",
+      "tier": 5,
+      "titles": {
+        "tr": "Atlıkarınca",
+        "en": "Carousel",
+        "az": "Karusel",
+        "es": "Tiovivo",
+        "ru": "Карусель"
+      },
+      "subject": "a classic carousel with painted horses",
+      "tags": [
+        "oyun"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-oyuncak-063",
+      "file": "063-oyuncak-rafi.png",
+      "tier": 5,
+      "titles": {
+        "tr": "Oyuncak Rafı",
+        "en": "Toy Shelf",
+        "az": "Oyuncaq rəfi",
+        "es": "Estante de juguetes",
+        "ru": "Полка с игрушками"
+      },
+      "subject": "a wall shelf full of generic toys",
+      "tags": [
+        "oyuncak"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-oyuncak-064",
+      "file": "064-bayram-yeri.png",
+      "tier": 5,
+      "titles": {
+        "tr": "Bayram Yeri",
+        "en": "Festival Fair",
+        "az": "Bayram meydanı",
+        "es": "Feria de fiestas",
+        "ru": "Праздничная ярмарка"
+      },
+      "subject": "a holiday fairground with swings, cotton candy and balloons",
+      "tags": [
+        "geleneksel"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-oyuncak-065",
+      "file": "065-tahta-oyuncak-atolyesi.png",
+      "tier": 5,
+      "titles": {
+        "tr": "Tahta Oyuncak Atölyesi",
+        "en": "Wooden Toy Workshop",
+        "az": "Taxta oyuncaq emalatxanası",
+        "es": "Taller de juguetes de madera",
+        "ru": "Мастерская деревянных игрушек"
+      },
+      "subject": "a craftsman's bench with half-made wooden toys",
+      "tags": [
+        "geleneksel"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-oyuncak-066",
+      "file": "066-masa-oyunu-gecesi.png",
+      "tier": 6,
+      "titles": {
+        "tr": "Masa Oyunu Gecesi",
+        "en": "Board Game Night",
+        "az": "Stolüstü oyun gecəsi",
+        "es": "Noche de juegos de mesa",
+        "ru": "Вечер настольных игр"
+      },
+      "subject": "a table with several generic board games and snacks",
+      "tags": [
+        "masa oyunu"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-oyuncak-067",
+      "file": "067-su-oyunlari.png",
+      "tier": 6,
+      "titles": {
+        "tr": "Su Oyunları",
+        "en": "Water Play",
+        "az": "Su oyunları",
+        "es": "Juegos de agua",
+        "ru": "Игры с водой"
+      },
+      "subject": "children with water pistols and a paddling pool in a garden",
+      "tags": [
+        "oyun"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-oyuncak-068",
+      "file": "068-kagit-ucak-yarisi.png",
+      "tier": 6,
+      "titles": {
+        "tr": "Kâğıt Uçak Yarışı",
+        "en": "Paper Plane Race",
+        "az": "Kağız təyyarə yarışı",
+        "es": "Carrera de aviones de papel",
+        "ru": "Гонка бумажных самолётиков"
+      },
+      "subject": "many paper planes flying across a schoolyard",
+      "tags": [
+        "oyun"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-oyuncak-069",
+      "file": "069-oyuncak-sehri.png",
+      "tier": 6,
+      "titles": {
+        "tr": "Oyuncak Şehri",
+        "en": "Toy Town",
+        "az": "Oyuncaq şəhər",
+        "es": "Pueblo de juguete",
+        "ru": "Игрушечный город"
+      },
+      "subject": "a whole town built from blocks with toy cars and trains",
+      "tags": [
+        "oyuncak"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-oyuncak-070",
+      "file": "070-okul-bahcesi-teneffusu.png",
+      "tier": 6,
+      "titles": {
+        "tr": "Okul Bahçesi Teneffüsü",
+        "en": "Schoolyard Break",
+        "az": "Məktəb həyətində tənəffüs",
+        "es": "Recreo en el patio",
+        "ru": "Перемена во дворе"
+      },
+      "subject": "a schoolyard at break time with many games",
+      "tags": [
+        "oyun",
+        "Türk oyunu"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-oyuncak-071",
+      "file": "071-kis-masali-oyun-odasi.png",
+      "tier": 6,
+      "titles": {
+        "tr": "Kış Masalı Oyun Odası",
+        "en": "Winter Playroom",
+        "az": "Qış oyun otağı",
+        "es": "Cuarto de juegos invernal",
+        "ru": "Зимняя игровая"
+      },
+      "subject": "a cozy playroom by a snowy window full of toys",
+      "tags": [
+        "oyuncak"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-oyuncak-072",
+      "file": "072-tren-seti-panoramasi.png",
+      "tier": 6,
+      "titles": {
+        "tr": "Tren Seti Panoraması",
+        "en": "Model Railway",
+        "az": "Maket dəmir yolu",
+        "es": "Maqueta ferroviaria",
+        "ru": "Макет железной дороги"
+      },
+      "subject": "a large model railway with mountains, tunnels and a village",
+      "tags": [
+        "oyuncak"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-oyuncak-073",
+      "file": "073-bayram-senligi.png",
+      "tier": 6,
+      "titles": {
+        "tr": "Bayram Şenliği",
+        "en": "Holiday Festival",
+        "az": "Bayram şənliyi",
+        "es": "Fiesta popular",
+        "ru": "Праздничные гулянья"
+      },
+      "subject": "a lively festival square with games, swings and stalls",
+      "tags": [
+        "geleneksel"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-oyuncak-074",
+      "file": "074-oyuncak-muzesi.png",
+      "tier": 6,
+      "titles": {
+        "tr": "Oyuncak Müzesi",
+        "en": "Toy Museum",
+        "az": "Oyuncaq muzeyi",
+        "es": "Museo del juguete",
+        "ru": "Музей игрушек"
+      },
+      "subject": "a museum hall with glass cases of historic toys",
+      "tags": [
+        "geleneksel"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-oyuncak-075",
+      "file": "075-buyuk-satranc-bahcesi.png",
+      "tier": 6,
+      "titles": {
+        "tr": "Büyük Satranç Bahçesi",
+        "en": "Giant Garden Chess",
+        "az": "Böyük bağ şahmatı",
+        "es": "Ajedrez gigante",
+        "ru": "Большие садовые шахматы"
+      },
+      "subject": "giant chess pieces on a garden board with spectators",
+      "tags": [
+        "masa oyunu"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-oyuncak-076",
+      "file": "076-kum-havuzu.png",
+      "tier": 6,
+      "titles": {
+        "tr": "Kum Havuzu",
+        "en": "Sandpit",
+        "az": "Qum hovuzu",
+        "es": "Arenero",
+        "ru": "Песочница"
+      },
+      "subject": "a sandpit with many toys, buckets and small figures",
+      "tags": [
+        "oyun"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-oyuncak-077",
+      "file": "077-cocuk-senligi.png",
+      "tier": 6,
+      "titles": {
+        "tr": "Çocuk Şenliği",
+        "en": "Children's Festival",
+        "az": "Uşaq bayramı",
+        "es": "Fiesta infantil",
+        "ru": "Детский праздник"
+      },
+      "subject": "a children's festival with kites, balloons and a puppet show",
+      "tags": [
+        "geleneksel"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-oyuncak-078",
+      "file": "078-lunapark-gecesi.png",
+      "tier": 6,
+      "titles": {
+        "tr": "Lunapark Gecesi",
+        "en": "Funfair at Night",
+        "az": "Gecə lunaparkı",
+        "es": "Feria de noche",
+        "ru": "Луна-парк ночью"
+      },
+      "subject": "a funfair at night with lights and a Ferris wheel",
+      "tags": [
+        "oyun"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-oyuncak-079",
+      "file": "079-hayal-oyun-odasi.png",
+      "tier": 7,
+      "titles": {
+        "tr": "Hayal Oyun Odası",
+        "en": "Dream Playroom",
+        "az": "Xəyal oyun otağı",
+        "es": "Cuarto de juegos soñado",
+        "ru": "Комната мечты"
+      },
+      "subject": "a big playroom with slide, ball pit and toy shelves",
+      "tags": [
+        "oyuncak"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-oyuncak-080",
+      "file": "080-kizak-senligi.png",
+      "tier": 7,
+      "titles": {
+        "tr": "Kızak Şenliği",
+        "en": "Sled Festival",
+        "az": "Xizək şənliyi",
+        "es": "Fiesta de trineos",
+        "ru": "Праздник санок"
+      },
+      "subject": "a snowy valley with sleds, snowmen and skaters",
+      "tags": [
+        "oyun"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-oyuncak-081",
+      "file": "081-mahalle-panoramasi.png",
+      "tier": 7,
+      "titles": {
+        "tr": "Mahalle Panoraması",
+        "en": "Neighborhood Play",
+        "az": "Məhəllə oyunları panoraması",
+        "es": "Panorama del barrio",
+        "ru": "Дворовая панорама"
+      },
+      "subject": "a whole street of children playing traditional games",
+      "tags": [
+        "geleneksel",
+        "Türk oyunu"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-oyuncak-082",
+      "file": "082-oyuncak-fabrikasi.png",
+      "tier": 7,
+      "titles": {
+        "tr": "Oyuncak Fabrikası",
+        "en": "Toy Factory",
+        "az": "Oyuncaq fabriki",
+        "es": "Fábrica de juguetes",
+        "ru": "Фабрика игрушек"
+      },
+      "subject": "a whimsical toy factory with conveyor belts of generic toys",
+      "tags": [
+        "oyuncak"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-oyuncak-083",
+      "file": "083-oyun-salonu.png",
+      "tier": 7,
+      "titles": {
+        "tr": "Oyun Salonu",
+        "en": "Game Hall",
+        "az": "Oyun salonu",
+        "es": "Sala de juegos",
+        "ru": "Игровой зал"
+      },
+      "subject": "a hall with table football, billiards and board games",
+      "tags": [
+        "masa oyunu"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-oyuncak-084",
+      "file": "084-plaj-oyunlari.png",
+      "tier": 7,
+      "titles": {
+        "tr": "Plaj Oyunları",
+        "en": "Beach Games",
+        "az": "Çimərlik oyunları",
+        "es": "Juegos de playa",
+        "ru": "Пляжные игры"
+      },
+      "subject": "a beach with sandcastles, volleyball and kites",
+      "tags": [
+        "oyun"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-oyuncak-085",
+      "file": "085-bahar-senligi.png",
+      "tier": 7,
+      "titles": {
+        "tr": "Bahar Şenliği",
+        "en": "Spring Kite Festival",
+        "az": "Bahar çərpələng şənliyi",
+        "es": "Festival de cometas de primavera",
+        "ru": "Весенний праздник змеев"
+      },
+      "subject": "a spring meadow filled with kites and families",
+      "tags": [
+        "geleneksel"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-oyuncak-086",
+      "file": "086-oyuncak-kasabasi.png",
+      "tier": 7,
+      "titles": {
+        "tr": "Oyuncak Kasabası",
+        "en": "Toy Village",
+        "az": "Oyuncaq qəsəbəsi",
+        "es": "Aldea de juguetes",
+        "ru": "Игрушечная деревня"
+      },
+      "subject": "a miniature village of toys with trains, boats and dolls",
+      "tags": [
+        "oyuncak"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-oyuncak-087",
+      "file": "087-buyuk-oyun-parki.png",
+      "tier": 7,
+      "titles": {
+        "tr": "Büyük Oyun Parkı",
+        "en": "Grand Playground",
+        "az": "Böyük uşaq parkı",
+        "es": "Gran parque infantil",
+        "ru": "Большая игровая площадка"
+      },
+      "subject": "a large adventure playground with towers, rope bridges and slides",
+      "tags": [
+        "oyun"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-oyuncak-088",
+      "file": "088-satranc-ulkesi.png",
+      "tier": 7,
+      "titles": {
+        "tr": "Satranç Ülkesi",
+        "en": "Chess Kingdom",
+        "az": "Şahmat ölkəsi",
+        "es": "Reino del ajedrez",
+        "ru": "Шахматное королевство"
+      },
+      "subject": "a landscape where giant chess pieces stand on checkered fields",
+      "tags": [
+        "masa oyunu"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-oyuncak-089",
+      "file": "089-geleneksel-oyunlar-meydani.png",
+      "tier": 7,
+      "titles": {
+        "tr": "Geleneksel Oyunlar Meydanı",
+        "en": "Traditional Games Square",
+        "az": "Ənənəvi oyunlar meydanı",
+        "es": "Plaza de juegos tradicionales",
+        "ru": "Площадь народных игр"
+      },
+      "subject": "a square full of traditional Turkish children's games at once",
+      "tags": [
+        "geleneksel",
+        "Türk oyunu"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-oyuncak-090",
+      "file": "090-oyuncak-dunyasi.png",
+      "tier": 7,
+      "titles": {
+        "tr": "Oyuncak Dünyası",
+        "en": "World of Toys",
+        "az": "Oyuncaqlar dünyası",
+        "es": "Mundo de juguetes",
+        "ru": "Мир игрушек"
+      },
+      "subject": "a grand scene of toys of every kind coming together",
+      "tags": [
+        "oyuncak"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-oyuncak-091",
+      "file": "091-oyun-bitti-uyku-vakti.png",
+      "tier": 7,
+      "titles": {
+        "tr": "Oyun Bitti, Uyku Vakti",
+        "en": "Bedtime After Play",
+        "az": "Oyundan sonra yuxu",
+        "es": "Hora de dormir",
+        "ru": "Время спать"
+      },
+      "subject": "a moonlit bedroom with toys put away and a sleeping teddy bear",
+      "tags": [
+        "oyuncak"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    }
+  ]
+}
