@@ -1,0 +1,141 @@
+{
+  "schema": 1,
+  "category": "Su Altı",
+  "id_prefix": "sample-sualti-",
+  "interpretation": "Su altı dünyasının sanatsal piksel yorumu (SVG denemesi).",
+  "prompt_block": "Underwater scene in clear water. Light from above as two or three flat blue bands; no caustic patterns, god-ray gradients or bubbles noise. Friendly, calm animals; sharks never threatening. Divers are always seen from behind or with mask and regulator covering the face. Real species drawn with their true colors and shapes, simplified. Seabed as flat sand and rock shapes.",
+  "items": [
+    {
+      "id": "sample-sualti-001",
+      "file": "001-palyaco-baligi.png",
+      "tier": 1,
+      "titles": {
+        "tr": "Palyaço Balığı",
+        "en": "Clownfish",
+        "az": "Kloun balığı",
+        "es": "Pez payaso",
+        "ru": "Рыба-клоун"
+      },
+      "subject": "one orange-and-white striped clownfish, side view",
+      "tags": [
+        "balık"
+      ],
+      "note": {
+        "tool": "elle çizilmiş SVG (Claude), cairosvg ile 1448x1086 PNG",
+        "date": "2026-12-05",
+        "prompt_sha256": "",
+        "edited": false
+      },
+      "grid": [
+        73,
+        55
+      ]
+    },
+    {
+      "id": "sample-sualti-016",
+      "file": "016-yunus.png",
+      "tier": 2,
+      "titles": {
+        "tr": "Yunus",
+        "en": "Dolphin",
+        "az": "Delfin",
+        "es": "Delfín",
+        "ru": "Дельфин"
+      },
+      "subject": "a bottlenose dolphin swimming with light rays above",
+      "tags": [
+        "yunus"
+      ],
+      "note": {
+        "tool": "elle çizilmiş SVG (Claude), cairosvg ile 1448x1086 PNG",
+        "date": "2026-12-05",
+        "prompt_sha256": "",
+        "edited": false
+      },
+      "grid": [
+        119,
+        89
+      ]
+    },
+    {
+      "id": "sample-sualti-041",
+      "file": "041-kambur-balina.png",
+      "tier": 4,
+      "titles": {
+        "tr": "Kambur Balina",
+        "en": "Humpback Whale",
+        "az": "Donqar balina",
+        "es": "Ballena jorobada",
+        "ru": "Горбатый кит"
+      },
+      "subject": "a humpback whale with long fins under sunlit water",
+      "tags": [
+        "balina"
+      ],
+      "note": {
+        "tool": "elle çizilmiş SVG (Claude), cairosvg ile 1448x1086 PNG",
+        "date": "2026-12-05",
+        "prompt_sha256": "",
+        "edited": false
+      },
+      "grid": [
+        221,
+        166
+      ]
+    },
+    {
+      "id": "sample-sualti-055",
+      "file": "055-batik-gemi.png",
+      "tier": 5,
+      "titles": {
+        "tr": "Batık Gemi",
+        "en": "Shipwreck",
+        "az": "Batmış gəmi",
+        "es": "Naufragio",
+        "ru": "Затонувшее судно"
+      },
+      "subject": "a broken wooden ship on the sea floor covered with coral",
+      "tags": [
+        "batık"
+      ],
+      "note": {
+        "tool": "elle çizilmiş SVG (Claude), cairosvg ile 1448x1086 PNG",
+        "date": "2026-12-05",
+        "prompt_sha256": "",
+        "edited": false
+      },
+      "grid": [
+        276,
+        207
+      ]
+    },
+    {
+      "id": "sample-sualti-066",
+      "file": "066-hareketli-resif.png",
+      "tier": 6,
+      "titles": {
+        "tr": "Hareketli Resif",
+        "en": "Busy Reef",
+        "az": "Canlı rif",
+        "es": "Arrecife animado",
+        "ru": "Оживлённый риф"
+      },
+      "subject": "a busy reef with turtles, fish, eels and shrimp",
+      "tags": [
+        "mercan",
+        "balık"
+      ],
+      "note": {
+        "tool": "elle çizilmiş SVG (Claude), cairosvg ile 1448x1086 PNG",
+        "date": "2026-12-05",
+        "prompt_sha256": "",
+        "edited": false
+      },
+      "grid": [
+        356,
+        267
+      ]
+    }
+  ],
+  "pack_id": "cat-sualti"
+}

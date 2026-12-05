@@ -59,3 +59,7 @@ packaging/sources/tarih/*.png
 packaging/sources/masallar/*.png
 packaging/sources/mitoloji/*.png
 packaging/sources/kasifler/*.png
+
+# SVG denemesi: render.py çıktıları
+experiments/svg-sualti/*.png
+experiments/svg-sualti/kaynak/
