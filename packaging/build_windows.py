@@ -32,7 +32,8 @@ def main():
     shutil.copytree(ROOT / "LICENSES", bundle / "LICENSES", dirs_exist_ok=True)
     (bundle / "BASLAT.txt").write_text(
         "ZIP dosyasini tamamen cikarin ve Piksel-Atolyesi.exe dosyasini acin.\n"
-        "Python kurulumu gerekmez. 900 resim pakete dahildir.\n"
+        "Python kurulumu gerekmez. Cekirdek 455 resim pakete dahildir;\n"
+        "diger kategoriler oyun icindeki Magaza'dan indirilir.\n"
         "Kayitlar Windows kullanici profilinde saklanir.\n"
         "Kaynak kod / Source: https://github.com/Teknoloji-Filozoflari/Pixel_Color_Game\n",
         encoding="utf-8",

@@ -9,7 +9,7 @@ Windows 10/11 x64 hedeflenir. Python ve Qt, paketle birlikte gelir; oyuncunun Py
 - `Piksel-Atolyesi-<sürüm>-Setup-x64.exe`: kullanıcı hesabına kurulum, Başlat menüsü kısayolu ve isteğe bağlı masaüstü kısayolu. Yönetici izni istemez.
 - `piksel-atolyesi-<sürüm>-windows-x64.zip`: tamamını çıkarıp `Piksel-Atolyesi.exe` dosyasını çalıştır.
 
-Her ikisi de 900 resmi içerir. Kayıtlar `%LOCALAPPDATA%\PixelColoring\PikselAtolyesi` altında tutulur; ZIP'in içine yazılmaz. Kurulum, güncelleme veya kaldırma bu dizini silmez. Klasörü oyun kapalıyken yedekleyebilirsin.
+Her ikisi de çekirdek koleksiyonu (5 kategori, 455 resim) içerir; diğer kategoriler oyun içi Mağaza'dan indirilir. Kayıtlar `%LOCALAPPDATA%\PixelColoring\PikselAtolyesi` altında tutulur; ZIP'in içine yazılmaz. Kurulum, güncelleme veya kaldırma bu dizini silmez. Klasörü oyun kapalıyken yedekleyebilirsin.
 
 Dosya bütünlüğünü PowerShell'de kontrol etmek için:
 
@@ -41,8 +41,8 @@ Inno Setup kullanıcı hesabına kurulur (`PrivilegesRequired=lowest`). Sabit `A
 `Windows EXE` iş akışı Windows Server 2022 runner'ında:
 
 1. Ruff ve bütün pytest testlerini çalıştırır.
-2. Pakette 900 benzersiz resim ve ikon bulunduğunu doğrular.
-3. Paketlenmiş EXE'yi geçici kayıt klasörüyle offscreen açar ve veritabanındaki 900 resmi kontrol eder.
+2. Pakette 455 çekirdek resim ve ikon bulunduğunu doğrular.
+3. Paketlenmiş EXE'yi geçici kayıt klasörüyle offscreen açar ve veritabanındaki 455 çekirdek resmi kontrol eder.
 4. EXE yükleyiciyi boş, adında boşluk bulunan bir dizine sessizce kurar.
 5. Kurulu oyunu yerel Windows Qt penceresiyle açıp kapatır; koleksiyon sayısını kontrol eder.
 6. Kaldırıcıyı çalıştırır ve ayrı kayıt dosyasının kaldığını kontrol eder.

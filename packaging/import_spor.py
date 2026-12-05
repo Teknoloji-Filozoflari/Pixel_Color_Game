@@ -11,6 +11,7 @@ from collections import Counter
 from pathlib import Path
 
 import numpy as np
+from content_titles import merge_titles
 from PIL import Image, ImageDraw, ImageOps
 
 from pixel_coloring.importer.level_writer import read_level, write_level
@@ -146,7 +147,7 @@ def main() -> None:
 
     titles_path = ROOT / "src/pixel_coloring/resources/painting_titles.json"
     title_data = json.loads(titles_path.read_text(encoding="utf-8"))
-    title_data.update(titles)
+    merge_titles(title_data, titles)
     titles_path.write_text(json.dumps(title_data, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
 
     envanter = ROOT / "packaging/sources/spor/envanter.csv"

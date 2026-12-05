@@ -1,4 +1,3 @@
-import json
 import logging
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
@@ -107,8 +106,9 @@ class MainWindow(QMainWindow):
                 "ORDER BY width * height DESC,id"
             ).fetchall()
         self.metadata = {r[0]: r[1:6] for r in rows}
-        catalog = Path(__file__).resolve().parents[1] / "resources/paintings/catalog.json"
-        self.level_details = {item["id"]: item for item in json.loads(catalog.read_text(encoding="utf-8"))}
+        from ..services.packs import load_catalog
+
+        self.level_details = {item["id"]: item for item in load_catalog()}
 
         # Keep each revised category together and ordered from beginner to expert.
         progression = sorted(
@@ -680,6 +680,10 @@ class MainWindow(QMainWindow):
         self.close_batch_dialog()
         self.saver.close()
         self.worker.shutdown(wait=True)
+        # Stop a running pack download so the process can exit (B-18).
+        pack_cancel = getattr(self, "pack_cancel", None)
+        if pack_cancel is not None:
+            pack_cancel.set()
         pack_worker = getattr(self, "pack_worker", None)
         if pack_worker is not None:
             pack_worker.shutdown(wait=False)

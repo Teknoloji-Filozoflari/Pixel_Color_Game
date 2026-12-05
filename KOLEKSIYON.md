@@ -64,3 +64,5 @@ Uzay koleksiyonu 91 görsel içerir; Harikalar / Teknoloji / Araçlar ile aynı 
 Spor koleksiyonu 91 görsel içerir; Harikalar basamaklı dağılımını kullanır. İsteğe bağlı indirme paketidir.
 
 Tarih ve Uygarlıklar koleksiyonu 91 görsel içerir; Mezopotamya’dan İpek Yolu’na uzanan uygarlık sahnelerini kapsar. İsteğe bağlı indirme paketidir.
+
+Yeni kategoriler bu kuralları genelleştiren tek hatla hazırlanır: [stil rehberi](docs/STIL-REHBERI.md) (`tools/content/pipeline.py`).

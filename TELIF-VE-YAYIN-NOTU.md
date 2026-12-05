@@ -1,8 +1,19 @@
 # Görseller ve mağaza yayını
 
-Kontrol tarihi: 18 Ekim 2026.
+Kontrol tarihi: 18 Ekim 2026; köken tablosu ve yapay zekâ beyanı 5 Aralık 2026.
 
-Paketin 900 koleksiyon görseli bu proje için OpenAI görsel üretimiyle oluşturuldu; stok fotoğraf sitelerinden indirilmedi. Kullanıcının örnek oyun ekran görüntüleri koleksiyon içeriği olarak dağıtılmamıştır.
+Koleksiyonda 16 kategoride 1446 görsel var. Hiçbiri stok fotoğraf sitelerinden indirilmedi. Kullanıcının örnek oyun ekran görüntüleri koleksiyon içeriği olarak dağıtılmamıştır. Köken şöyledir:
+
+| Kategoriler | Görsel | Üretim yolu | Dayanak |
+|---|---:|---|---|
+| Doğa, Hayvanlar, Fantastik, Manzaralar, Şehirler, TÜRKİYE, Türk Motifleri, Harikalar, Teknoloji, Araçlar | 900 | OpenAI görsel üretimi (Harikalar 018 eksik olduğu için yeniden üretildi; istemi `packaging/sources/harikalar/` içinde) | 18 Ekim 2026 notu |
+| Spor, Tarih ve Uygarlıklar, Mitoloji, Keşifler | 364 | Yapay zekâ görsel üretimi; aracın adı depoda kayıtlı değil | Proje sahibinin beyanı, 5 Aralık 2026 |
+| Uzay, Masallar ve Efsaneler | 182 | Her birinde 21 yapay zekâ önizlemesi + 70 programatik (Python/Pillow) çizim | `packaging/sources/{uzay,masallar}/generate_sources.py` |
+| **Toplam** | **1446** | 1306 yapay zekâ, 140 programatik | |
+
+Görsellerin hiçbiri piksel piksel elle çizilmedi. Hepsi `.pcolor` oyun verisine algoritmayla dönüştürüldü. Yeni görseller [stil rehberi](docs/STIL-REHBERI.md) hattıyla üretilir ve [telif kontrol listesi](docs/TELIF-KONTROL-LISTESI.md) ile denetlenir.
+
+**Yapay zekâ beyanı (mağazalar için).** Kaynak kodun ve belgelerin büyük bölümü de yapay zekâ kodlama ajanlarıyla yazıldı. Git geçmişinde 5 Aralık 2026 itibarıyla 69 commit'in 53'ünün yazarı Cursor Agent, cursor[bot], Codex veya Claude'dur; geri kalanı proje sahibine aittir. Flathub'ın güncel kuralı YZ ile üretilmiş kod, belge ve diğer materyalin kapsamıyla beyan edilmesini ister; Flathub manifestinin ise YZ ile yazılmamış olmasını şart koşar (bkz. kontrol listesi §E).
 
 Bu kaynak bilgisi, bütün görseller için kesin bir “telifsizdir” veya üçüncü kişi haklarını ihlal etmez güvencesi değildir. Her görsele yönelik bağımsız bir hak sahipliği incelemesi yapılmamıştır.
 

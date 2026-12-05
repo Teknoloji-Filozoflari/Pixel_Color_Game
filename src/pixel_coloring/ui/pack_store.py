@@ -2,6 +2,8 @@
 
 from __future__ import annotations
 
+import logging
+import threading
 from collections import Counter
 from concurrent.futures import ThreadPoolExecutor
 
@@ -20,9 +22,9 @@ from PySide6.QtWidgets import (
     QWidget,
 )
 
-from ..services.pack_manager import PackError, PackManager
+from ..services.pack_manager import PackCancelled, PackError, PackManager
 from ..services.packs import format_bytes, load_catalog, preview_paths
-from .i18n import number, tr
+from .i18n import number, tr, translate_error
 from .widgets import button, label
 
 STORE_COLUMNS = 2
@@ -74,6 +76,9 @@ class PackCard(QFrame):
     """One downloadable pack tile used in the store grid."""
 
     download_requested = Signal(str)
+    open_requested = Signal(str)
+    cancel_requested = Signal(str)
+    remove_requested = Signal(str)
 
     def __init__(self, pack: dict, parent=None):
         super().__init__(parent)
@@ -171,28 +176,43 @@ class PackCard(QFrame):
         self.action.setMinimumWidth(140)
         self.action.setFixedHeight(40)
         actions.addWidget(self.action)
+        self.open_button = button(tr("Boyamaya git"), lambda: self.open_requested.emit(pack["id"]))
+        self.open_button.setFixedHeight(40)
+        actions.addWidget(self.open_button)
+        self.cancel_button = button(tr("İptal"), lambda: self.cancel_requested.emit(pack["id"]))
+        self.cancel_button.setFixedHeight(40)
+        actions.addWidget(self.cancel_button)
         actions.addStretch()
+        self.remove_button = button(tr("Kaldır"), lambda: self.remove_requested.emit(pack["id"]))
+        self.remove_button.setFixedHeight(40)
+        self.remove_button.setAccessibleName(tr("Paketi kaldır"))
+        actions.addWidget(self.remove_button)
         layout.addLayout(actions)
         self.apply_status(pack.get("status", "available"))
 
     def apply_status(self, status: str):
         self.pack["status"] = status
+        size = format_bytes(int(self.pack.get("bytes") or 0))
+        downloading = status == "downloading"
+        self.progress.setVisible(downloading)
+        self.cancel_button.setVisible(downloading)
+        self.cancel_button.setEnabled(downloading)
+        self.remove_button.setVisible(status in ("installed", "update"))
+        self.open_button.setVisible(status == "update")
+        self.action.setEnabled(not downloading)
         if status == "installed":
             self.badge.setText(tr("Yüklü"))
             self.action.setText(tr("Boyamaya git"))
-            self.action.setEnabled(True)
-            self.progress.hide()
-        elif status == "downloading":
+        elif status == "update":
+            self.badge.setText(tr("Güncelleme var"))
+            self.action.setText(tr("Güncelle (~{size})", size=size))
+        elif downloading:
             self.badge.setText(tr("İndiriliyor…"))
             self.action.setText(tr("İndiriliyor…"))
-            self.action.setEnabled(False)
-            self.progress.show()
         else:
             self.badge.setText(tr("İndirilebilir"))
-            size = format_bytes(int(self.pack.get("bytes") or 0))
             self.action.setText(tr("İndir (~{size})", size=size))
-            self.action.setEnabled(True)
-            self.progress.hide()
+        self.action.setAccessibleName(self.action.text())
 
     def set_progress(self, done: int, total: int, phase: str):
         if not total:
@@ -257,16 +277,20 @@ def build_pack_store(window, root):
             open_category(card.pack["category"])
             return
         if getattr(window, "pack_job", None):
+            window.statusBar().showMessage(tr("Önce süren indirmenin bitmesini bekle."), 5000)
             return
+        previous = card.pack.get("status", "available")
         card.apply_status("downloading")
         card.set_progress(0, 100, "download")
         updates = []
+        cancel = threading.Event()
+        window.pack_cancel = cancel
 
         def report(done, total, phase):
             updates.append((done, total, phase))
 
         def work():
-            return manager.download_and_install(pack_id, progress=report)
+            return manager.download_and_install(pack_id, progress=report, cancel=cancel)
 
         window.pack_job = worker.submit(work)
         window.pack_job_pack_id = pack_id
@@ -281,17 +305,23 @@ def build_pack_store(window, root):
                 return
             timer.stop()
             window.pack_job = None
+            window.pack_cancel = None
             try:
                 job.result()
+            except PackCancelled:
+                card.apply_status(previous)
+                window.statusBar().showMessage(tr("İndirme iptal edildi"), 6000)
+                return
             except PackError as exc:
-                card.apply_status("available")
-                QMessageBox.warning(window, tr("İndirme başarısız"), tr(str(exc)))
+                card.apply_status(previous)
+                QMessageBox.warning(window, tr("İndirme başarısız"), translate_error(exc))
                 return
             except Exception as exc:
-                card.apply_status("available")
+                card.apply_status(previous)
                 window.error(tr("İndirme başarısız"), exc)
                 return
-            card.apply_status("installed")
+            card.apply_status(manager.status(pack_id))
+            window.thumbnail_cache.clear()
             window.refresh_library()
             window.statusBar().showMessage(
                 tr("‘{category}’ paketi hazır", category=tr(card.pack["category"])),
@@ -303,10 +333,60 @@ def build_pack_store(window, root):
         timer.start(100)
         window.pack_poll_timer = timer
 
+    def on_cancel(pack_id: str):
+        cancel = getattr(window, "pack_cancel", None)
+        if cancel is not None and getattr(window, "pack_job_pack_id", None) == pack_id:
+            cancel.set()
+            cards[pack_id].cancel_button.setEnabled(False)
+
+    def on_remove(pack_id: str):
+        card = cards[pack_id]
+        if getattr(window, "pack_job", None):
+            window.statusBar().showMessage(tr("Önce süren indirmenin bitmesini bekle."), 5000)
+            return
+        category = tr(card.pack["category"])
+        saved = manager.saved_progress_count(pack_id)
+        box = QMessageBox(window)
+        box.setIcon(QMessageBox.Icon.Question)
+        box.setWindowTitle(tr("Paketi kaldır"))
+        text = tr("‘{category}’ paketinin resimleri bu cihazdan silinsin mi?", category=category)
+        if saved:
+            text += "\n\n" + tr("{count} resimde boyama ilerlemen var.", count=number(saved))
+        box.setText(text)
+        keep = box.addButton(tr("Kaldır, ilerlemeyi sakla"), QMessageBox.ButtonRole.AcceptRole)
+        wipe = None
+        if saved:
+            wipe = box.addButton(tr("Kaldır ve ilerlemeyi sil"), QMessageBox.ButtonRole.DestructiveRole)
+        dismiss = box.addButton(QMessageBox.StandardButton.Cancel)
+        box.setDefaultButton(dismiss)
+        box.exec()
+        clicked = box.clickedButton()
+        if clicked is None or clicked not in (keep, wipe):
+            return
+        try:
+            window.saver.flush()
+            manager.uninstall(pack_id, keep_progress=clicked is keep)
+        except Exception as exc:
+            window.error(tr("Paket kaldırılamadı"), exc)
+            return
+        for painting_id in card.pack.get("painting_ids") or []:
+            window.thumbnail_cache.pop(painting_id, None)
+        window.refresh_library()
+        card.apply_status(manager.status(pack_id))
+        window.statusBar().showMessage(tr("‘{category}’ paketi kaldırıldı", category=category), 6000)
+
+    def on_open(pack_id: str):
+        open_category(cards[pack_id].pack["category"])
+
     for pack in packs:
         card = PackCard(pack)
         card.download_requested.connect(on_action)
+        card.cancel_requested.connect(on_cancel)
+        card.remove_requested.connect(on_remove)
+        card.open_requested.connect(on_open)
         cards[pack["id"]] = card
+
+    refresh_catalog(window, worker)
 
     def arrange():
         # Desktop store is always a composed 2-up grid — never a 1-column list.
@@ -326,3 +406,37 @@ def build_pack_store(window, root):
     window.pack_cards = cards
     window.pack_store_grid = container
     window.pack_store_columns = STORE_COLUMNS
+
+
+def refresh_catalog(window, worker):
+    """Once per session, fetch the signed catalog in the background; rebuild the store if it changed."""
+    if getattr(window, "catalog_refresh_started", False):
+        return
+    window.catalog_refresh_started = True
+    from ..services import catalog_index
+
+    job = worker.submit(catalog_index.refresh, window.data_dir)
+    timer = QTimer(window)
+
+    def poll():
+        if not job.done():
+            return
+        timer.stop()
+        try:
+            result = job.result()
+        except Exception as exc:
+            logging.getLogger(__name__).info("Catalog refresh skipped: %s", exc)
+            return
+        grid = getattr(window, "pack_store_grid", None)
+        if result != "updated" or getattr(window, "pack_job", None) or grid is None:
+            return
+        try:
+            visible = grid.isVisible()
+        except RuntimeError:  # store page already closed
+            return
+        if visible:
+            window.show_pack_store()
+
+    timer.timeout.connect(poll)
+    timer.start(200)
+    window.catalog_poll_timer = timer

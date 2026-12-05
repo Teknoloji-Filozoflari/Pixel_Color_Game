@@ -1888,5 +1888,185 @@
     "az": "Kəşf səhnələri.",
     "es": "Escenas de exploración y descubrimiento.",
     "ru": "Сцены открытий и исследований."
+  },
+  "Keşif ve kaşiflik sahneleri.": {
+    "en": "Scenes of discovery and exploration.",
+    "az": "Kəşf və səyahət səhnələri.",
+    "es": "Escenas de descubrimiento y exploración.",
+    "ru": "Сцены открытий и исследований."
+  },
+  "‘{category}’ paketinin resimleri bu cihazdan silinsin mi?": {
+    "en": "Remove the ‘{category}’ pack’s pictures from this device?",
+    "az": "‘{category}’ paketinin şəkilləri bu cihazdan silinsin?",
+    "es": "¿Quitar de este dispositivo las imágenes del paquete ‘{category}’?",
+    "ru": "Удалить с этого устройства картинки набора «{category}»?"
+  },
+  "Kaldır": {
+    "en": "Remove",
+    "az": "Sil",
+    "es": "Quitar",
+    "ru": "Удалить"
+  },
+  "Paketi kaldır": {
+    "en": "Remove pack",
+    "az": "Paketi sil",
+    "es": "Quitar paquete",
+    "ru": "Удалить набор"
+  },
+  "Kaldır, ilerlemeyi sakla": {
+    "en": "Remove, keep progress",
+    "az": "Sil, irəliləyişi saxla",
+    "es": "Quitar y conservar el progreso",
+    "ru": "Удалить, сохранить прогресс"
+  },
+  "‘{category}’ paketi kaldırıldı": {
+    "en": "‘{category}’ pack removed",
+    "az": "‘{category}’ paketi silindi",
+    "es": "Paquete ‘{category}’ quitado",
+    "ru": "Набор «{category}» удалён"
+  },
+  "Önce süren indirmenin bitmesini bekle.": {
+    "en": "Wait for the current download to finish first.",
+    "az": "Əvvəlcə gedən yükləmənin bitməsini gözlə.",
+    "es": "Espera a que termine la descarga en curso.",
+    "ru": "Сначала дождитесь окончания текущей загрузки."
+  },
+  "{count} resimde boyama ilerlemen var.": {
+    "en": "You have painting progress in {count} pictures.",
+    "az": "{count} şəkildə boyama irəliləyişin var.",
+    "es": "Tienes progreso de pintura en {count} imágenes.",
+    "ru": "У вас есть прогресс раскраски в {count} картинках."
+  },
+  "Kaldır ve ilerlemeyi sil": {
+    "en": "Remove and delete progress",
+    "az": "Sil və irəliləyişi də sil",
+    "es": "Quitar y borrar el progreso",
+    "ru": "Удалить вместе с прогрессом"
+  },
+  "Güncelleme var": {
+    "en": "Update available",
+    "az": "Yeniləmə var",
+    "es": "Actualización disponible",
+    "ru": "Доступно обновление"
+  },
+  "Güncelle (~{size})": {
+    "en": "Update (~{size})",
+    "az": "Yenilə (~{size})",
+    "es": "Actualizar (~{size})",
+    "ru": "Обновить (~{size})"
+  },
+  "Paket kaldırılamadı": {
+    "en": "Pack could not be removed",
+    "az": "Paket silinmədi",
+    "es": "No se pudo quitar el paquete",
+    "ru": "Не удалось удалить набор"
+  },
+  "İndirme iptal edildi": {
+    "en": "Download cancelled",
+    "az": "Yükləmə ləğv edildi",
+    "es": "Descarga cancelada",
+    "ru": "Загрузка отменена"
+  },
+  "İndirme sırasında bağlantı kesildi. İnternet bağlantını kontrol edip tekrar dene.": {
+    "en": "The connection dropped during the download. Check your internet connection and try again.",
+    "az": "Yükləmə zamanı bağlantı kəsildi. İnternet bağlantını yoxla və yenidən cəhd et.",
+    "es": "La conexión se cortó durante la descarga. Comprueba tu conexión a internet e inténtalo de nuevo.",
+    "ru": "Соединение прервалось во время загрузки. Проверьте подключение к интернету и попробуйте снова."
+  },
+  "Seviye dosyası okunamadı": {
+    "en": "Level file could not be read",
+    "az": "Səviyyə faylı oxunmadı",
+    "es": "No se pudo leer el archivo del nivel",
+    "ru": "Не удалось прочитать файл уровня"
+  },
+  "Bilinmeyen paket": {
+    "en": "Unknown pack",
+    "az": "Naməlum paket",
+    "es": "Paquete desconocido",
+    "ru": "Неизвестный набор"
+  },
+  "Bu paket uygulamaya dahildir": {
+    "en": "This pack is included with the app",
+    "az": "Bu paket tətbiqə daxildir",
+    "es": "Este paquete viene incluido en la aplicación",
+    "ru": "Этот набор входит в приложение"
+  },
+  "Yeterli boş disk alanı yok": {
+    "en": "Not enough free disk space",
+    "az": "Kifayət qədər boş disk sahəsi yoxdur",
+    "es": "No hay suficiente espacio libre en el disco",
+    "ru": "Недостаточно свободного места на диске"
+  },
+  "Çekirdek koleksiyon kaldırılamaz": {
+    "en": "The core collection cannot be removed",
+    "az": "Əsas kolleksiya silinə bilməz",
+    "es": "La colección principal no se puede quitar",
+    "ru": "Основную коллекцию нельзя удалить"
+  },
+  "Paket beklenenden büyük": {
+    "en": "The pack is larger than expected",
+    "az": "Paket gözləniləndən böyükdür",
+    "es": "El paquete es más grande de lo esperado",
+    "ru": "Набор больше, чем ожидалось"
+  },
+  "Pakette eksik seviye var": {
+    "en": "The pack is missing a level",
+    "az": "Paketdə çatışmayan səviyyə var",
+    "es": "Falta un nivel en el paquete",
+    "ru": "В наборе не хватает уровня"
+  },
+  "Paket katalogda olmayan seviyeler içeriyor": {
+    "en": "The pack contains levels that are not in the catalog",
+    "az": "Paketdə kataloqda olmayan səviyyələr var",
+    "es": "El paquete contiene niveles que no están en el catálogo",
+    "ru": "В наборе есть уровни, которых нет в каталоге"
+  },
+  "Paket dosyası bozuk": {
+    "en": "The pack file is damaged",
+    "az": "Paket faylı zədələnib",
+    "es": "El archivo del paquete está dañado",
+    "ru": "Файл набора повреждён"
+  },
+  "Kurulum başarısız": {
+    "en": "Installation failed",
+    "az": "Quraşdırma alınmadı",
+    "es": "La instalación falló",
+    "ru": "Установка не удалась"
+  },
+  "İndirilen dosya beklenenden büyük": {
+    "en": "The downloaded file is larger than expected",
+    "az": "Yüklənən fayl gözləniləndən böyükdür",
+    "es": "El archivo descargado es más grande de lo esperado",
+    "ru": "Загруженный файл больше, чем ожидалось"
+  },
+  "Seviye kimliği dosya adıyla eşleşmiyor": {
+    "en": "Level ID does not match its file name",
+    "az": "Səviyyə kimliyi fayl adı ilə uyğun gəlmir",
+    "es": "El identificador del nivel no coincide con el nombre del archivo",
+    "ru": "Идентификатор уровня не совпадает с именем файла"
+  },
+  "Paket yolu güvenli değil": {
+    "en": "The pack contains an unsafe path",
+    "az": "Paketdə təhlükəli yol var",
+    "es": "El paquete contiene una ruta no segura",
+    "ru": "Набор содержит небезопасный путь"
+  },
+  "Paket beklenmeyen dosyalar içeriyor": {
+    "en": "The pack contains unexpected files",
+    "az": "Paketdə gözlənilməyən fayllar var",
+    "es": "El paquete contiene archivos inesperados",
+    "ru": "Набор содержит неожиданные файлы"
+  },
+  "Pakette aynı seviye iki kez var": {
+    "en": "The pack contains the same level twice",
+    "az": "Paketdə eyni səviyyə iki dəfə var",
+    "es": "El paquete contiene el mismo nivel dos veces",
+    "ru": "В наборе один уровень встречается дважды"
+  },
+  "Seviye dosyası beklenen boyutu aşıyor": {
+    "en": "Level file exceeds the expected size",
+    "az": "Səviyyə faylı gözlənilən ölçünü aşır",
+    "es": "El archivo del nivel supera el tamaño esperado",
+    "ru": "Файл уровня превышает ожидаемый размер"
   }
 }

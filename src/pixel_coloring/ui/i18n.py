@@ -14,14 +14,36 @@ _language = 'tr'
 _qt_translator = None
 
 
+def _overlay_table(name):
+    from ..services.packs import overlay
+
+    table = overlay().get(name)
+    return table if isinstance(table, dict) else {}
+
+
 def tr(source, **values):
-    text = TRANSLATIONS.get(source, {}).get(_language, source)
+    entry = TRANSLATIONS.get(source)
+    if entry is None:
+        entry = _overlay_table('translations').get(source)
+    text = entry.get(_language, source) if isinstance(entry, dict) else source
     return text.format(**values) if values else text
+
+
+def _localized(table, key, original):
+    """Look up a per-language entry; malformed or missing data falls back to the original text."""
+    if _language == 'tr':
+        return original
+    entry = table.get(key)
+    if not isinstance(entry, dict):
+        return original
+    text = entry.get(_language)
+    return text if isinstance(text, str) and text else original
 
 
 def painting_title(painting_id, original):
     """Translate bundled titles for display; never rename a user's artwork or save."""
-    return TITLE_TRANSLATIONS.get(painting_id, {}).get(_language, original) if _language != 'tr' else original
+    table = TITLE_TRANSLATIONS if painting_id in TITLE_TRANSLATIONS else _overlay_table('titles')
+    return _localized(table, painting_id, original)
 
 
 def number(value, decimals=0):
@@ -30,7 +52,7 @@ def number(value, decimals=0):
 
 def painting_meaning(painting_id, original):
     """Display translated bundled meanings while preserving their original metadata."""
-    return MEANING_TRANSLATIONS.get(painting_id, {}).get(_language, original) if _language != 'tr' else original
+    return _localized(MEANING_TRANSLATIONS, painting_id, original)
 
 
 def percentage(value):
@@ -44,6 +66,11 @@ def translate_error(error):
     if match:
         return tr('Resim en fazla 1920 × 1080 piksel olabilir. Seçilen resim: {width} × {height}.',
                   width=match[1], height=match[2])
+    if source not in TRANSLATIONS and ': ' in source:
+        # "Known message: detail" (pack errors) — translate the known part, keep the detail.
+        head, detail = source.split(': ', 1)
+        if head in TRANSLATIONS:
+            return tr(head) + ': ' + detail
     return tr(source)
 
 
