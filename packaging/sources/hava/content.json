@@ -1,0 +1,2027 @@
+{
+  "schema": 1,
+  "category": "Gökyüzü ve Hava Olayları",
+  "id_prefix": "sample-hava-",
+  "interpretation": "Gökyüzünün ve hava olaylarının sanatsal piksel yorumu.",
+  "prompt_block": "Sky and weather drawn as they really look, simplified into flat bands and shapes: clouds, light, rain, snow, fog, wind and the colors of the sky. Dramatic weather stays calm and safe in the picture; no damage, danger or people in trouble. No text, symbols or weather-map numbers.",
+  "items": [
+    {
+      "id": "sample-hava-001",
+      "file": "001-pamuk-bulutu.png",
+      "tier": 1,
+      "titles": {
+        "tr": "Pamuk Bulutu",
+        "en": "Cumulus Cloud",
+        "az": "Topa bulud",
+        "es": "Cúmulo",
+        "ru": "Кучевое облако"
+      },
+      "subject": "one big white cumulus cloud on blue sky",
+      "tags": [
+        "bulut"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-hava-002",
+      "file": "002-gokkusagi-yayi.png",
+      "tier": 1,
+      "titles": {
+        "tr": "Gökkuşağı Yayı",
+        "en": "Rainbow Arc",
+        "az": "Göy qurşağı qövsü",
+        "es": "Arco iris",
+        "ru": "Радуга"
+      },
+      "subject": "one bright rainbow over a green hill",
+      "tags": [
+        "ışık"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-hava-003",
+      "file": "003-yagmur-bulutu.png",
+      "tier": 1,
+      "titles": {
+        "tr": "Yağmur Bulutu",
+        "en": "Rain Cloud",
+        "az": "Yağış buludu",
+        "es": "Nube de lluvia",
+        "ru": "Дождевая туча"
+      },
+      "subject": "one grey cloud with straight rain lines",
+      "tags": [
+        "yağmur"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-hava-004",
+      "file": "004-kar-yagisi.png",
+      "tier": 1,
+      "titles": {
+        "tr": "Kar Yağışı",
+        "en": "Snowfall",
+        "az": "Qar yağışı",
+        "es": "Nevada",
+        "ru": "Снегопад"
+      },
+      "subject": "big snowflakes falling on a dark blue sky",
+      "tags": [
+        "kar"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-hava-005",
+      "file": "005-hilal-ve-yildiz.png",
+      "tier": 1,
+      "titles": {
+        "tr": "Hilal ve Yıldız",
+        "en": "Crescent and Evening Star",
+        "az": "Aypara və axşam ulduzu",
+        "es": "Luna creciente y lucero",
+        "ru": "Месяц и вечерняя звезда"
+      },
+      "subject": "a thin crescent moon and one bright planet above a dark hill",
+      "tags": [
+        "gece"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-hava-006",
+      "file": "006-ruzgar-tulumu.png",
+      "tier": 1,
+      "titles": {
+        "tr": "Rüzgâr Tulumu",
+        "en": "Windsock",
+        "az": "Külək tuluğu",
+        "es": "Manga de viento",
+        "ru": "Ветроуказатель"
+      },
+      "subject": "one striped windsock blowing on a pole",
+      "tags": [
+        "rüzgâr"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-hava-007",
+      "file": "007-dogan-gunes.png",
+      "tier": 1,
+      "titles": {
+        "tr": "Doğan Güneş",
+        "en": "Sunrise",
+        "az": "Gün çıxışı",
+        "es": "Amanecer",
+        "ru": "Восход"
+      },
+      "subject": "the sun rising half above a flat horizon",
+      "tags": [
+        "güneş"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-hava-008",
+      "file": "008-batan-gunes.png",
+      "tier": 1,
+      "titles": {
+        "tr": "Batan Güneş",
+        "en": "Sunset",
+        "az": "Gün batımı",
+        "es": "Puesta de sol",
+        "ru": "Закат"
+      },
+      "subject": "an orange sun setting into a calm sea",
+      "tags": [
+        "güneş"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-hava-009",
+      "file": "009-buz-sarkitlari.png",
+      "tier": 1,
+      "titles": {
+        "tr": "Buz Sarkıtları",
+        "en": "Icicles",
+        "az": "Buz sırğaları",
+        "es": "Carámbanos",
+        "ru": "Сосульки"
+      },
+      "subject": "icicles hanging from a roof edge",
+      "tags": [
+        "kar"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-hava-010",
+      "file": "010-ciy-damlasi.png",
+      "tier": 1,
+      "titles": {
+        "tr": "Çiy Damlası",
+        "en": "Dewdrop",
+        "az": "Şeh damcısı",
+        "es": "Gota de rocío",
+        "ru": "Капля росы"
+      },
+      "subject": "one dewdrop on a blade of grass in morning light",
+      "tags": [
+        "su"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-hava-011",
+      "file": "011-dolunay-gecesi.png",
+      "tier": 1,
+      "titles": {
+        "tr": "Dolunay Gecesi",
+        "en": "Full Moon Night",
+        "az": "Bədirli gecə",
+        "es": "Noche de luna llena",
+        "ru": "Ночь полнолуния"
+      },
+      "subject": "a full moon over pine trees",
+      "tags": [
+        "gece"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-hava-012",
+      "file": "012-ruzgargulu-kulesi.png",
+      "tier": 1,
+      "titles": {
+        "tr": "Rüzgârgülü Kulesi",
+        "en": "Weather Vane",
+        "az": "Fırlanğıc",
+        "es": "Veleta",
+        "ru": "Флюгер"
+      },
+      "subject": "a rooster weather vane on a roof",
+      "tags": [
+        "rüzgâr"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-hava-013",
+      "file": "013-sis-bandi.png",
+      "tier": 1,
+      "titles": {
+        "tr": "Sis Bandı",
+        "en": "Fog Bank",
+        "az": "Duman zolağı",
+        "es": "Banco de niebla",
+        "ru": "Полоса тумана"
+      },
+      "subject": "a band of fog lying in a valley under clear sky",
+      "tags": [
+        "sis"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-hava-014",
+      "file": "014-yaz-saganagi.png",
+      "tier": 2,
+      "titles": {
+        "tr": "Yaz Sağanağı",
+        "en": "Summer Shower",
+        "az": "Yay leysanı",
+        "es": "Chaparrón de verano",
+        "ru": "Летний ливень"
+      },
+      "subject": "a dark cloud dropping a rain curtain far over fields",
+      "tags": [
+        "yağmur"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-hava-015",
+      "file": "015-kumulonimbus.png",
+      "tier": 2,
+      "titles": {
+        "tr": "Kümülonimbus",
+        "en": "Thunderhead",
+        "az": "Topa-yağış buludu",
+        "es": "Cumulonimbo",
+        "ru": "Кучево-дождевое облако"
+      },
+      "subject": "a tall anvil-shaped storm cloud far away at sunset",
+      "tags": [
+        "bulut",
+        "fırtına"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-hava-016",
+      "file": "016-sirrus-bulutlari.png",
+      "tier": 2,
+      "titles": {
+        "tr": "Sirrus Bulutları",
+        "en": "Cirrus Clouds",
+        "az": "Lələkvari buludlar",
+        "es": "Cirros",
+        "ru": "Перистые облака"
+      },
+      "subject": "thin feathery clouds high in a blue sky",
+      "tags": [
+        "bulut"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-hava-017",
+      "file": "017-cift-gokkusagi.png",
+      "tier": 2,
+      "titles": {
+        "tr": "Çift Gökkuşağı",
+        "en": "Double Rainbow",
+        "az": "Qoşa göy qurşağı",
+        "es": "Arco iris doble",
+        "ru": "Двойная радуга"
+      },
+      "subject": "a double rainbow after rain over a lake",
+      "tags": [
+        "ışık"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-hava-018",
+      "file": "018-kiragi.png",
+      "tier": 2,
+      "titles": {
+        "tr": "Kırağı",
+        "en": "Hoar Frost",
+        "az": "Qırov",
+        "es": "Escarcha",
+        "ru": "Иней"
+      },
+      "subject": "frost crystals on branches and a fence in the morning sun",
+      "tags": [
+        "kar"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-hava-019",
+      "file": "019-uzaktaki-simsek.png",
+      "tier": 2,
+      "titles": {
+        "tr": "Uzaktaki Şimşek",
+        "en": "Distant Lightning",
+        "az": "Uzaqda ildırım",
+        "es": "Relámpago lejano",
+        "ru": "Далёкая молния"
+      },
+      "subject": "a thin lightning bolt far over the sea at night, calm shore in front",
+      "tags": [
+        "fırtına"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-hava-020",
+      "file": "020-kar-taneli-pencere.png",
+      "tier": 2,
+      "titles": {
+        "tr": "Kar Taneli Pencere",
+        "en": "Snow at the Window",
+        "az": "Pəncərədə qar",
+        "es": "Nieve en la ventana",
+        "ru": "Снег за окном"
+      },
+      "subject": "snow falling past a lit window with a plant",
+      "tags": [
+        "kar"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-hava-021",
+      "file": "021-ruzgarda-yapraklar.png",
+      "tier": 2,
+      "titles": {
+        "tr": "Rüzgârda Yapraklar",
+        "en": "Leaves in the Wind",
+        "az": "Küləkdə yarpaqlar",
+        "es": "Hojas al viento",
+        "ru": "Листья на ветру"
+      },
+      "subject": "autumn leaves swirling across a park",
+      "tags": [
+        "rüzgâr"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-hava-022",
+      "file": "022-mavi-saat.png",
+      "tier": 2,
+      "titles": {
+        "tr": "Mavi Saat",
+        "en": "Blue Hour",
+        "az": "Mavi saat",
+        "es": "Hora azul",
+        "ru": "Синий час"
+      },
+      "subject": "a village under a deep blue sky just after sunset",
+      "tags": [
+        "ışık"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-hava-023",
+      "file": "023-safakta-puslu-gol.png",
+      "tier": 2,
+      "titles": {
+        "tr": "Şafakta Puslu Göl",
+        "en": "Misty Lake at Dawn",
+        "az": "Səhər dumanlı göl",
+        "es": "Lago brumoso al amanecer",
+        "ru": "Туманное озеро на рассвете"
+      },
+      "subject": "mist rising from a calm lake at dawn",
+      "tags": [
+        "sis"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-hava-024",
+      "file": "024-bulutlar-arasinda-gunes.png",
+      "tier": 2,
+      "titles": {
+        "tr": "Bulutlar Arasında Güneş",
+        "en": "Sun Through Clouds",
+        "az": "Buludlar arasından günəş",
+        "es": "Sol entre nubes",
+        "ru": "Солнце сквозь облака"
+      },
+      "subject": "sunbeams breaking through clouds over hills",
+      "tags": [
+        "ışık"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-hava-025",
+      "file": "025-dolu.png",
+      "tier": 2,
+      "titles": {
+        "tr": "Dolu",
+        "en": "Hail",
+        "az": "Dolu",
+        "es": "Granizo",
+        "ru": "Град"
+      },
+      "subject": "small round hailstones bouncing on a garden table",
+      "tags": [
+        "yağmur"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-hava-026",
+      "file": "026-bozkirda-ruzgar.png",
+      "tier": 2,
+      "titles": {
+        "tr": "Bozkırda Rüzgâr",
+        "en": "Wind over the Steppe",
+        "az": "Çöldə külək",
+        "es": "Viento sobre la estepa",
+        "ru": "Ветер над степью"
+      },
+      "subject": "long grass bending in the wind on a wide steppe",
+      "tags": [
+        "rüzgâr"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-hava-027",
+      "file": "027-yagmur-sonrasi-gokkusagi-koyu.png",
+      "tier": 3,
+      "titles": {
+        "tr": "Yağmur Sonrası Gökkuşağı Köyü",
+        "en": "Rainbow over the Village",
+        "az": "Kənd üzərində göy qurşağı",
+        "es": "Arcoíris sobre el pueblo",
+        "ru": "Радуга над деревней"
+      },
+      "subject": "a rainbow over red roofs after rain",
+      "tags": [
+        "ışık"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-hava-028",
+      "file": "028-kar-kapli-orman.png",
+      "tier": 3,
+      "titles": {
+        "tr": "Kar Kaplı Orman",
+        "en": "Snow-Covered Forest",
+        "az": "Qarla örtülmüş meşə",
+        "es": "Bosque nevado",
+        "ru": "Заснеженный лес"
+      },
+      "subject": "fir trees heavy with fresh snow under a pale sky",
+      "tags": [
+        "kar"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-hava-029",
+      "file": "029-kiyida-firtina-bulutlari.png",
+      "tier": 3,
+      "titles": {
+        "tr": "Kıyıda Fırtına Bulutları",
+        "en": "Storm Clouds over the Coast",
+        "az": "Sahildə fırtına buludları",
+        "es": "Nubes de tormenta en la costa",
+        "ru": "Грозовые тучи над побережьем"
+      },
+      "subject": "dark clouds over a lighthouse with a calm harbor",
+      "tags": [
+        "fırtına"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-hava-030",
+      "file": "030-lentikular-bulut.png",
+      "tier": 3,
+      "titles": {
+        "tr": "Lentikular Bulut",
+        "en": "Lenticular Cloud",
+        "az": "Linzavari bulud",
+        "es": "Nube lenticular",
+        "ru": "Линзовидное облако"
+      },
+      "subject": "a smooth lens-shaped cloud over a snowy volcano",
+      "tags": [
+        "bulut"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-hava-031",
+      "file": "031-halka-hale.png",
+      "tier": 3,
+      "titles": {
+        "tr": "Halka Hale",
+        "en": "Sun Halo",
+        "az": "Günəş halosu",
+        "es": "Halo solar",
+        "ru": "Гало вокруг солнца"
+      },
+      "subject": "a round ice halo around the winter sun",
+      "tags": [
+        "ışık"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-hava-032",
+      "file": "032-yagmurda-semsiyeler.png",
+      "tier": 3,
+      "titles": {
+        "tr": "Yağmurda Şemsiyeler",
+        "en": "Umbrellas in the Rain",
+        "az": "Yağışda çətirlər",
+        "es": "Paraguas bajo la lluvia",
+        "ru": "Зонты под дождём"
+      },
+      "subject": "a street with reflections in puddles and umbrellas",
+      "tags": [
+        "yağmur"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-hava-033",
+      "file": "033-pembe-gun-batimi.png",
+      "tier": 3,
+      "titles": {
+        "tr": "Pembe Gün Batımı",
+        "en": "Pink Sky",
+        "az": "Çəhrayı səma",
+        "es": "Cielo rosado",
+        "ru": "Розовое небо"
+      },
+      "subject": "pink and purple clouds over a quiet bay",
+      "tags": [
+        "güneş"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-hava-034",
+      "file": "034-tipi.png",
+      "tier": 3,
+      "titles": {
+        "tr": "Tipi",
+        "en": "Blowing Snow",
+        "az": "Çovğun",
+        "es": "Ventisca",
+        "ru": "Метель"
+      },
+      "subject": "snow blowing across a road lined with poles, a cabin glowing safe",
+      "tags": [
+        "kar",
+        "rüzgâr"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-hava-035",
+      "file": "035-sise-gomulen-agaclar.png",
+      "tier": 3,
+      "titles": {
+        "tr": "Sise Gömülen Ağaçlar",
+        "en": "Trees Fading into Fog",
+        "az": "Dumana qərq olan ağaclar",
+        "es": "Árboles entre la niebla",
+        "ru": "Деревья в тумане"
+      },
+      "subject": "tree trunks fading into fog",
+      "tags": [
+        "sis"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-hava-036",
+      "file": "036-gece-gokyuzu.png",
+      "tier": 3,
+      "titles": {
+        "tr": "Gece Gökyüzü",
+        "en": "Night Sky",
+        "az": "Gecə səması",
+        "es": "Cielo nocturno",
+        "ru": "Ночное небо"
+      },
+      "subject": "a sky full of stars over a tent in a meadow",
+      "tags": [
+        "gece"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-hava-037",
+      "file": "037-bulut-denizi.png",
+      "tier": 3,
+      "titles": {
+        "tr": "Bulut Denizi",
+        "en": "Sea of Clouds",
+        "az": "Bulud dənizi",
+        "es": "Mar de nubes",
+        "ru": "Море облаков"
+      },
+      "subject": "mountain peaks rising above a sea of clouds at sunrise",
+      "tags": [
+        "bulut"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-hava-038",
+      "file": "038-ruzgar-turbinleri-ve-gokyuzu.png",
+      "tier": 3,
+      "titles": {
+        "tr": "Rüzgâr Türbinleri ve Gökyüzü",
+        "en": "Wind and Turbines",
+        "az": "Külək və turbinlər",
+        "es": "Viento y aerogeneradores",
+        "ru": "Ветер и турбины"
+      },
+      "subject": "white wind turbines under fast-moving clouds",
+      "tags": [
+        "rüzgâr"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-hava-039",
+      "file": "039-kuzey-isiklari.png",
+      "tier": 3,
+      "titles": {
+        "tr": "Kuzey Işıkları",
+        "en": "Northern Lights",
+        "az": "Qütb parıltısı",
+        "es": "Auroras boreales",
+        "ru": "Северное сияние"
+      },
+      "subject": "green and purple auroras over a snowy lake",
+      "tags": [
+        "gece",
+        "ışık"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-hava-040",
+      "file": "040-yagmur-perdesi.png",
+      "tier": 4,
+      "titles": {
+        "tr": "Yağmur Perdesi",
+        "en": "Rain Curtain",
+        "az": "Yağış pərdəsi",
+        "es": "Cortina de lluvia",
+        "ru": "Завеса дождя"
+      },
+      "subject": "a rain shaft falling from a cloud over a desert",
+      "tags": [
+        "yağmur"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-hava-041",
+      "file": "041-kum-firtinasi-uzakta.png",
+      "tier": 4,
+      "titles": {
+        "tr": "Kum Fırtınası Uzakta",
+        "en": "Distant Dust Storm",
+        "az": "Uzaqda toz fırtınası",
+        "es": "Tormenta de arena lejana",
+        "ru": "Далёкая пыльная буря"
+      },
+      "subject": "a wall of dust far across a desert plain, camels resting safely",
+      "tags": [
+        "rüzgâr"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-hava-042",
+      "file": "042-donmus-gol.png",
+      "tier": 4,
+      "titles": {
+        "tr": "Donmuş Göl",
+        "en": "Frozen Lake",
+        "az": "Donmuş göl",
+        "es": "Lago helado",
+        "ru": "Замёрзшее озеро"
+      },
+      "subject": "a frozen lake with patterns in the ice under a pale sun",
+      "tags": [
+        "kar"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-hava-043",
+      "file": "043-sabah-sisi-vadisi.png",
+      "tier": 4,
+      "titles": {
+        "tr": "Sabah Sisi Vadisi",
+        "en": "Valley Morning Fog",
+        "az": "Vadidə səhər dumanı",
+        "es": "Niebla matinal en el valle",
+        "ru": "Утренний туман в долине"
+      },
+      "subject": "fog filling a valley with village rooftops poking out",
+      "tags": [
+        "sis"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-hava-044",
+      "file": "044-gece-yagmuru.png",
+      "tier": 4,
+      "titles": {
+        "tr": "Gece Yağmuru",
+        "en": "Night Rain",
+        "az": "Gecə yağışı",
+        "es": "Lluvia nocturna",
+        "ru": "Ночной дождь"
+      },
+      "subject": "rain falling under street lamps on a quiet square",
+      "tags": [
+        "yağmur",
+        "gece"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-hava-045",
+      "file": "045-mammatus-bulutlari.png",
+      "tier": 4,
+      "titles": {
+        "tr": "Mammatus Bulutları",
+        "en": "Mammatus Clouds",
+        "az": "Mammatus buludları",
+        "es": "Nubes mammatus",
+        "ru": "Вымеобразные облака"
+      },
+      "subject": "pouch-shaped clouds glowing orange after a storm",
+      "tags": [
+        "bulut"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-hava-046",
+      "file": "046-kar-firtinasi-sonrasi.png",
+      "tier": 4,
+      "titles": {
+        "tr": "Kar Fırtınası Sonrası",
+        "en": "After the Blizzard",
+        "az": "Çovğundan sonra",
+        "es": "Después de la ventisca",
+        "ru": "После метели"
+      },
+      "subject": "deep snow drifts sparkling in sunshine",
+      "tags": [
+        "kar"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-hava-047",
+      "file": "047-sicak-hava-dalgasi.png",
+      "tier": 4,
+      "titles": {
+        "tr": "Sıcak Hava Dalgası",
+        "en": "Heat Shimmer",
+        "az": "İsti hava titrəyişi",
+        "es": "Reverberación del calor",
+        "ru": "Знойное марево"
+      },
+      "subject": "a road shimmering with heat in a golden landscape",
+      "tags": [
+        "güneş"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-hava-048",
+      "file": "048-gokkusagi-selalesi.png",
+      "tier": 4,
+      "titles": {
+        "tr": "Gökkuşağı Şelalesi",
+        "en": "Rainbow at the Waterfall",
+        "az": "Şəlalədə göy qurşağı",
+        "es": "Arcoíris en la cascada",
+        "ru": "Радуга у водопада"
+      },
+      "subject": "a rainbow in the spray of a waterfall",
+      "tags": [
+        "ışık",
+        "su"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-hava-049",
+      "file": "049-kis-gun-batimi.png",
+      "tier": 4,
+      "titles": {
+        "tr": "Kış Gün Batımı",
+        "en": "Winter Sunset",
+        "az": "Qış gün batımı",
+        "es": "Atardecer de invierno",
+        "ru": "Зимний закат"
+      },
+      "subject": "a low red sun over a snowy field with long shadows",
+      "tags": [
+        "güneş",
+        "kar"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-hava-050",
+      "file": "050-bulut-cesitleri-gokyuzu.png",
+      "tier": 4,
+      "titles": {
+        "tr": "Bulut Çeşitleri Gökyüzü",
+        "en": "Sky of Many Clouds",
+        "az": "Çoxlu buludlu səma",
+        "es": "Cielo de muchas nubes",
+        "ru": "Небо разных облаков"
+      },
+      "subject": "cumulus, stratus and cirrus at different heights in one sky",
+      "tags": [
+        "bulut"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-hava-051",
+      "file": "051-sonbahar-ruzgari.png",
+      "tier": 4,
+      "titles": {
+        "tr": "Sonbahar Rüzgârı",
+        "en": "Autumn Gale",
+        "az": "Payız küləyi",
+        "es": "Vendaval de otoño",
+        "ru": "Осенний ветер"
+      },
+      "subject": "trees bending and leaves flying over a farm, everyone indoors",
+      "tags": [
+        "rüzgâr"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-hava-052",
+      "file": "052-yagmur-ormani-bulutlari.png",
+      "tier": 4,
+      "titles": {
+        "tr": "Yağmur Ormanı Bulutları",
+        "en": "Rainforest Clouds",
+        "az": "Yağış meşəsi buludları",
+        "es": "Nubes de la selva",
+        "ru": "Облака над джунглями"
+      },
+      "subject": "low clouds drifting through a green rainforest valley",
+      "tags": [
+        "bulut"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-hava-053",
+      "file": "053-kutup-gecesi.png",
+      "tier": 5,
+      "titles": {
+        "tr": "Kutup Gecesi",
+        "en": "Polar Night",
+        "az": "Qütb gecəsi",
+        "es": "Noche polar",
+        "ru": "Полярная ночь"
+      },
+      "subject": "a dark blue polar landscape with a faint aurora and a lit cabin",
+      "tags": [
+        "gece"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-hava-054",
+      "file": "054-gece-yarisi-gunesi.png",
+      "tier": 5,
+      "titles": {
+        "tr": "Gece Yarısı Güneşi",
+        "en": "Midnight Sun",
+        "az": "Gecəyarısı günəşi",
+        "es": "Sol de medianoche",
+        "ru": "Полуночное солнце"
+      },
+      "subject": "a low sun over a northern fjord at midnight",
+      "tags": [
+        "güneş"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-hava-055",
+      "file": "055-kar-kristalleri-gokyuzu.png",
+      "tier": 5,
+      "titles": {
+        "tr": "Kar Kristalleri Gökyüzü",
+        "en": "Diamond Dust",
+        "az": "Almaz tozu",
+        "es": "Polvo de diamante",
+        "ru": "Алмазная пыль"
+      },
+      "subject": "tiny ice crystals sparkling in cold sunlit air",
+      "tags": [
+        "kar",
+        "ışık"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-hava-056",
+      "file": "056-muson-yagmurlari.png",
+      "tier": 5,
+      "titles": {
+        "tr": "Muson Yağmurları",
+        "en": "Monsoon Rain",
+        "az": "Musson yağışları",
+        "es": "Lluvias monzónicas",
+        "ru": "Муссонные дожди"
+      },
+      "subject": "heavy rain over green terraces with people under shelter",
+      "tags": [
+        "yağmur"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-hava-057",
+      "file": "057-firtinadan-sonra-deniz.png",
+      "tier": 5,
+      "titles": {
+        "tr": "Fırtınadan Sonra Deniz",
+        "en": "Sea After the Storm",
+        "az": "Fırtınadan sonra dəniz",
+        "es": "Mar después de la tormenta",
+        "ru": "Море после шторма"
+      },
+      "subject": "clearing clouds and big calm waves with sunlight",
+      "tags": [
+        "fırtına"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-hava-058",
+      "file": "058-gok-gurultulu-aksam.png",
+      "tier": 5,
+      "titles": {
+        "tr": "Gök Gürültülü Akşam",
+        "en": "Thundery Evening",
+        "az": "Göy gurultulu axşam",
+        "es": "Tarde de truenos",
+        "ru": "Грозовой вечер"
+      },
+      "subject": "a purple sky with distant lightning over a city seen from a balcony",
+      "tags": [
+        "fırtına"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-hava-059",
+      "file": "059-sis-icinde-kopru.png",
+      "tier": 5,
+      "titles": {
+        "tr": "Sis İçinde Köprü",
+        "en": "Bridge in the Fog",
+        "az": "Duman içində körpü",
+        "es": "Puente en la niebla",
+        "ru": "Мост в тумане"
+      },
+      "subject": "the towers of a bridge rising out of thick fog",
+      "tags": [
+        "sis"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-hava-060",
+      "file": "060-dagda-hava-degisimi.png",
+      "tier": 5,
+      "titles": {
+        "tr": "Dağda Hava Değişimi",
+        "en": "Weather on the Mountain",
+        "az": "Dağda hava dəyişikliyi",
+        "es": "Cambio de tiempo en la montaña",
+        "ru": "Погода в горах"
+      },
+      "subject": "sun on one side of a peak and clouds on the other",
+      "tags": [
+        "bulut"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-hava-061",
+      "file": "061-gokyuzunde-kus-surusu.png",
+      "tier": 5,
+      "titles": {
+        "tr": "Gökyüzünde Kuş Sürüsü",
+        "en": "Starling Murmuration",
+        "az": "Sığırçın sürüsü",
+        "es": "Bandada de estorninos",
+        "ru": "Мурмурация скворцов"
+      },
+      "subject": "a huge swirling flock of starlings at sunset",
+      "tags": [
+        "gökyüzü"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-hava-062",
+      "file": "062-kar-yagarken-sehir.png",
+      "tier": 5,
+      "titles": {
+        "tr": "Kar Yağarken Şehir",
+        "en": "City in Falling Snow",
+        "az": "Qar yağanda şəhər",
+        "es": "Ciudad bajo la nieve",
+        "ru": "Город в снегопад"
+      },
+      "subject": "snow falling on a city square with lit windows",
+      "tags": [
+        "kar"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-hava-063",
+      "file": "063-gunes-tutulmasi-isigi.png",
+      "tier": 5,
+      "titles": {
+        "tr": "Güneş Tutulması Işığı",
+        "en": "Eclipse Light",
+        "az": "Tutulma işığı",
+        "es": "Luz del eclipse",
+        "ru": "Свет затмения"
+      },
+      "subject": "a dim landscape with a thin bright ring of an eclipsed sun",
+      "tags": [
+        "güneş"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-hava-064",
+      "file": "064-su-hortumu-uzakta.png",
+      "tier": 5,
+      "titles": {
+        "tr": "Su Hortumu Uzakta",
+        "en": "Waterspout Far at Sea",
+        "az": "Uzaqda su burulğanı",
+        "es": "Tromba marina lejana",
+        "ru": "Далёкий водяной смерч"
+      },
+      "subject": "a thin waterspout far at sea, a calm harbor in front",
+      "tags": [
+        "fırtına"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-hava-065",
+      "file": "065-sicak-yaz-ogleni.png",
+      "tier": 5,
+      "titles": {
+        "tr": "Sıcak Yaz Öğleni",
+        "en": "Hot Summer Noon",
+        "az": "İsti yay günortası",
+        "es": "Mediodía de verano",
+        "ru": "Знойный полдень"
+      },
+      "subject": "a white sun over a sleepy village with deep shadows",
+      "tags": [
+        "güneş"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-hava-066",
+      "file": "066-ay-halesi.png",
+      "tier": 6,
+      "titles": {
+        "tr": "Ay Halesi",
+        "en": "Moon Halo",
+        "az": "Ay halosu",
+        "es": "Halo lunar",
+        "ru": "Лунное гало"
+      },
+      "subject": "a ring around the moon over snowy roofs",
+      "tags": [
+        "gece",
+        "ışık"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-hava-067",
+      "file": "067-gokyuzu-katmanlari.png",
+      "tier": 6,
+      "titles": {
+        "tr": "Gökyüzü Katmanları",
+        "en": "Layers of the Sky",
+        "az": "Səmanın qatları",
+        "es": "Capas del cielo",
+        "ru": "Слои неба"
+      },
+      "subject": "a tall view from fog at the ground to clouds, a plane and deep blue above",
+      "tags": [
+        "bulut"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-hava-068",
+      "file": "068-kiyida-gun-dogumu.png",
+      "tier": 6,
+      "titles": {
+        "tr": "Kıyıda Gün Doğumu",
+        "en": "Coastal Sunrise",
+        "az": "Sahildə gün çıxışı",
+        "es": "Amanecer en la costa",
+        "ru": "Рассвет на побережье"
+      },
+      "subject": "the sun rising over the sea with fishing boats",
+      "tags": [
+        "güneş"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-hava-069",
+      "file": "069-yagmurdan-once.png",
+      "tier": 6,
+      "titles": {
+        "tr": "Yağmurdan Önce",
+        "en": "Before the Rain",
+        "az": "Yağışdan əvvəl",
+        "es": "Antes de la lluvia",
+        "ru": "Перед дождём"
+      },
+      "subject": "dark clouds rolling over a golden wheat field",
+      "tags": [
+        "yağmur"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-hava-070",
+      "file": "070-bulutlu-dag-golu.png",
+      "tier": 6,
+      "titles": {
+        "tr": "Bulutlu Dağ Gölü",
+        "en": "Cloudy Mountain Lake",
+        "az": "Buludlu dağ gölü",
+        "es": "Lago de montaña nublado",
+        "ru": "Облачное горное озеро"
+      },
+      "subject": "clouds reflected in a still mountain lake",
+      "tags": [
+        "bulut"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-hava-071",
+      "file": "071-kis-sabahi.png",
+      "tier": 6,
+      "titles": {
+        "tr": "Kış Sabahı",
+        "en": "Winter Morning",
+        "az": "Qış səhəri",
+        "es": "Mañana de invierno",
+        "ru": "Зимнее утро"
+      },
+      "subject": "frosty fields and smoke rising straight from chimneys",
+      "tags": [
+        "kar"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-hava-072",
+      "file": "072-mevsimlerin-gokyuzu.png",
+      "tier": 6,
+      "titles": {
+        "tr": "Mevsimlerin Gökyüzü",
+        "en": "Skies of the Seasons",
+        "az": "Fəsillərin səması",
+        "es": "Cielos de las estaciones",
+        "ru": "Небо времён года"
+      },
+      "subject": "one landscape with four skies for spring, summer, autumn and winter",
+      "tags": [
+        "gökyüzü"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-hava-073",
+      "file": "073-gun-batimi-bulutlari.png",
+      "tier": 6,
+      "titles": {
+        "tr": "Gün Batımı Bulutları",
+        "en": "Sunset Clouds",
+        "az": "Gün batımı buludları",
+        "es": "Nubes al atardecer",
+        "ru": "Закатные облака"
+      },
+      "subject": "layers of orange, red and violet clouds over a city skyline",
+      "tags": [
+        "güneş",
+        "bulut"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-hava-074",
+      "file": "074-kuzey-isiklari-koyu.png",
+      "tier": 6,
+      "titles": {
+        "tr": "Kuzey Işıkları Köyü",
+        "en": "Aurora over the Village",
+        "az": "Kənd üzərində qütb parıltısı",
+        "es": "Aurora sobre la aldea",
+        "ru": "Сияние над деревней"
+      },
+      "subject": "green auroras over wooden houses and snow",
+      "tags": [
+        "gece",
+        "ışık"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-hava-075",
+      "file": "075-gece-firtinasi-uzakta.png",
+      "tier": 6,
+      "titles": {
+        "tr": "Gece Fırtınası Uzakta",
+        "en": "Night Storm Far Away",
+        "az": "Uzaqda gecə fırtınası",
+        "es": "Tormenta nocturna lejana",
+        "ru": "Ночная гроза вдали"
+      },
+      "subject": "lightning inside distant clouds over a dark plain, a lit farmhouse safe",
+      "tags": [
+        "fırtına",
+        "gece"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-hava-076",
+      "file": "076-ruzgarli-kumsal.png",
+      "tier": 6,
+      "titles": {
+        "tr": "Rüzgârlı Kumsal",
+        "en": "Windy Beach",
+        "az": "Küləkli çimərlik",
+        "es": "Playa ventosa",
+        "ru": "Ветреный пляж"
+      },
+      "subject": "kites, waves and blowing sand on a bright beach",
+      "tags": [
+        "rüzgâr"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-hava-077",
+      "file": "077-sis-ve-isik.png",
+      "tier": 6,
+      "titles": {
+        "tr": "Sis ve Işık",
+        "en": "Fog and Light",
+        "az": "Duman və işıq",
+        "es": "Niebla y luz",
+        "ru": "Туман и свет"
+      },
+      "subject": "sunbeams cutting through morning fog in a forest",
+      "tags": [
+        "sis",
+        "ışık"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-hava-078",
+      "file": "078-hava-balonlari-ve-bulutlar.png",
+      "tier": 6,
+      "titles": {
+        "tr": "Hava Balonları ve Bulutlar",
+        "en": "Balloons among Clouds",
+        "az": "Buludlar arasında şarlar",
+        "es": "Globos entre nubes",
+        "ru": "Аэростаты среди облаков"
+      },
+      "subject": "hot air balloons floating among fair-weather clouds",
+      "tags": [
+        "bulut"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-hava-079",
+      "file": "079-gokyuzu-panoramasi.png",
+      "tier": 7,
+      "titles": {
+        "tr": "Gökyüzü Panoraması",
+        "en": "Sky Panorama",
+        "az": "Səma panoraması",
+        "es": "Panorama del cielo",
+        "ru": "Панорама неба"
+      },
+      "subject": "a huge sky from sunrise on the left to night on the right",
+      "tags": [
+        "gökyüzü"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-hava-080",
+      "file": "080-firtina-ve-gokkusagi.png",
+      "tier": 7,
+      "titles": {
+        "tr": "Fırtına ve Gökkuşağı",
+        "en": "Storm and Rainbow",
+        "az": "Fırtına və göy qurşağı",
+        "es": "Tormenta y arcoíris",
+        "ru": "Гроза и радуга"
+      },
+      "subject": "a departing storm with a rainbow and sunlit fields",
+      "tags": [
+        "fırtına",
+        "ışık"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-hava-081",
+      "file": "081-kis-masali-gokyuzu.png",
+      "tier": 7,
+      "titles": {
+        "tr": "Kış Masalı Gökyüzü",
+        "en": "Winter Sky Over Mountains",
+        "az": "Dağlar üzərində qış səması",
+        "es": "Cielo invernal sobre montañas",
+        "ru": "Зимнее небо над горами"
+      },
+      "subject": "snowy peaks under a pastel winter sky",
+      "tags": [
+        "kar"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-hava-082",
+      "file": "082-gece-ve-gunduz.png",
+      "tier": 7,
+      "titles": {
+        "tr": "Gece ve Gündüz",
+        "en": "Day and Night",
+        "az": "Gecə və gündüz",
+        "es": "Día y noche",
+        "ru": "День и ночь"
+      },
+      "subject": "one landscape split between a sunny day and a starry night",
+      "tags": [
+        "gökyüzü"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-hava-083",
+      "file": "083-bulutlarin-sekilleri.png",
+      "tier": 7,
+      "titles": {
+        "tr": "Bulutların Şekilleri",
+        "en": "Shapes in the Clouds",
+        "az": "Buludların şəkilləri",
+        "es": "Formas en las nubes",
+        "ru": "Фигуры в облаках"
+      },
+      "subject": "children seen from behind on grass looking at many cloud shapes",
+      "tags": [
+        "bulut"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-hava-084",
+      "file": "084-hava-olaylari-dunyasi.png",
+      "tier": 7,
+      "titles": {
+        "tr": "Hava Olayları Dünyası",
+        "en": "World of Weather",
+        "az": "Hava hadisələri dünyası",
+        "es": "Mundo del tiempo",
+        "ru": "Мир погоды"
+      },
+      "subject": "rain, sun, snow and fog in four parts of one valley",
+      "tags": [
+        "gökyüzü"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-hava-085",
+      "file": "085-okyanus-ustunde-firtina.png",
+      "tier": 7,
+      "titles": {
+        "tr": "Okyanus Üstünde Fırtına",
+        "en": "Storm over the Ocean",
+        "az": "Okean üzərində fırtına",
+        "es": "Tormenta sobre el océano",
+        "ru": "Шторм над океаном"
+      },
+      "subject": "towering clouds and rain shafts over open ocean, no ships in danger",
+      "tags": [
+        "fırtına"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-hava-086",
+      "file": "086-kutup-isiklarinin-dansi.png",
+      "tier": 7,
+      "titles": {
+        "tr": "Kutup Işıklarının Dansı",
+        "en": "Dance of the Auroras",
+        "az": "Qütb parıltılarının rəqsi",
+        "es": "La danza de las auroras",
+        "ru": "Танец сияний"
+      },
+      "subject": "swirling multicolor auroras over mountains and a frozen lake",
+      "tags": [
+        "gece",
+        "ışık"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-hava-087",
+      "file": "087-gokyuzunun-renkleri.png",
+      "tier": 7,
+      "titles": {
+        "tr": "Gökyüzünün Renkleri",
+        "en": "Colors of the Sky",
+        "az": "Səmanın rəngləri",
+        "es": "Colores del cielo",
+        "ru": "Цвета неба"
+      },
+      "subject": "a band of skies from dawn pink to noon blue to dusk orange to night",
+      "tags": [
+        "gökyüzü"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-hava-088",
+      "file": "088-yukselen-bulut-kuleleri.png",
+      "tier": 7,
+      "titles": {
+        "tr": "Yükselen Bulut Kuleleri",
+        "en": "Towering Clouds",
+        "az": "Yüksələn bulud qüllələri",
+        "es": "Torres de nubes",
+        "ru": "Облачные башни"
+      },
+      "subject": "huge summer cloud towers over a plain with tiny farms",
+      "tags": [
+        "bulut"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-hava-089",
+      "file": "089-karli-gece.png",
+      "tier": 7,
+      "titles": {
+        "tr": "Karlı Gece",
+        "en": "Snowy Night",
+        "az": "Qarlı gecə",
+        "es": "Noche nevada",
+        "ru": "Снежная ночь"
+      },
+      "subject": "snow falling softly over a village under a full moon",
+      "tags": [
+        "kar",
+        "gece"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-hava-090",
+      "file": "090-gokyuzu-gozlem-tepesi.png",
+      "tier": 7,
+      "titles": {
+        "tr": "Gökyüzü Gözlem Tepesi",
+        "en": "Sky-Watching Hill",
+        "az": "Səma seyri təpəsi",
+        "es": "Colina para mirar el cielo",
+        "ru": "Холм для наблюдения за небом"
+      },
+      "subject": "children lying on a grassy hill watching drifting clouds change shape on a breezy day",
+      "tags": [
+        "gökyüzü",
+        "bulut"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-hava-091",
+      "file": "091-gokyuzu-ve-hava-olaylari.png",
+      "tier": 7,
+      "titles": {
+        "tr": "Gökyüzü ve Hava Olayları",
+        "en": "Sky and Weather",
+        "az": "Səma və hava hadisələri",
+        "es": "Cielo y fenómenos meteorológicos",
+        "ru": "Небо и погода"
+      },
+      "subject": "a grand finale scene with clouds, rainbow, snow, sun and aurora in one sky",
+      "tags": [
+        "gökyüzü"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    }
+  ]
+}

@@ -1,0 +1,2016 @@
+{
+  "schema": 1,
+  "category": "Orta Çağ Dünyası",
+  "id_prefix": "sample-ortacag-",
+  "interpretation": "Orta Çağ'da (yaklaşık 500–1500) dünyanın dört bir yanında günlük yaşam, bilim, zanaat ve ticaretin sanatsal piksel yorumu.",
+  "prompt_block": "Medieval history (about 500 to 1500) across many regions, shown as everyday life, craft, science and trade. Buildings, clothing and objects follow historical sources, simplified. No battles, weapons in use, blood or executions. No portraits or recognizable historical people; people are small and generic. Religious buildings appear only as architecture, with no worship scenes or holy figures. No coats of arms, symbols on flags, text or readable letters.",
+  "items": [
+    {
+      "id": "sample-ortacag-001",
+      "file": "001-usturlap.png",
+      "tier": 1,
+      "titles": {
+        "tr": "Usturlap",
+        "en": "Astrolabe",
+        "az": "Usturlab",
+        "es": "Astrolabio",
+        "ru": "Астролябия"
+      },
+      "subject": "one brass astrolabe with engraved rings and a pointer",
+      "tags": [
+        "islam bilim"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-ortacag-002",
+      "file": "002-sovalye-migferi.png",
+      "tier": 1,
+      "titles": {
+        "tr": "Şövalye Miğferi",
+        "en": "Knight's Helmet",
+        "az": "Cəngavər dəbilqəsi",
+        "es": "Yelmo de caballero",
+        "ru": "Рыцарский шлем"
+      },
+      "subject": "one polished steel helmet with a visor on a wooden stand",
+      "tags": [
+        "avrupa"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-ortacag-003",
+      "file": "003-selcuklu-yildizi.png",
+      "tier": 1,
+      "titles": {
+        "tr": "Selçuklu Yıldızı",
+        "en": "Seljuk Star",
+        "az": "Səlcuq ulduzu",
+        "es": "Estrella selyúcida",
+        "ru": "Сельджукская звезда"
+      },
+      "subject": "one eight-pointed star tile in turquoise and cobalt glaze",
+      "tags": [
+        "selçuklu"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-ortacag-004",
+      "file": "004-muhurlu-mektup.png",
+      "tier": 1,
+      "titles": {
+        "tr": "Mühürlü Mektup",
+        "en": "Sealed Letter",
+        "az": "Möhürlü məktub",
+        "es": "Carta sellada",
+        "ru": "Письмо с печатью"
+      },
+      "subject": "one rolled parchment with a red wax seal and a ribbon",
+      "tags": [
+        "avrupa"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-ortacag-005",
+      "file": "005-su-pusulasi.png",
+      "tier": 1,
+      "titles": {
+        "tr": "Su Pusulası",
+        "en": "Floating Compass",
+        "az": "Su kompası",
+        "es": "Brújula flotante",
+        "ru": "Плавающий компас"
+      },
+      "subject": "a magnetized needle on a leaf floating in a ceramic bowl of water",
+      "tags": [
+        "çin"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-ortacag-006",
+      "file": "006-tuy-kalem-ve-hokka.png",
+      "tier": 1,
+      "titles": {
+        "tr": "Tüy Kalem ve Hokka",
+        "en": "Quill and Inkwell",
+        "az": "Lələk qələm və mürəkkəbqabı",
+        "es": "Pluma y tintero",
+        "ru": "Перо и чернильница"
+      },
+      "subject": "one goose quill resting in a small clay inkwell",
+      "tags": [
+        "avrupa"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-ortacag-007",
+      "file": "007-gemi-pruvasi-oymasi.png",
+      "tier": 1,
+      "titles": {
+        "tr": "Gemi Pruvası Oyması",
+        "en": "Carved Ship Prow",
+        "az": "Oyma gəmi burnu",
+        "es": "Proa tallada",
+        "ru": "Резной нос корабля"
+      },
+      "subject": "one carved wooden ship prow shaped like a curling serpent head",
+      "tags": [
+        "viking"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-ortacag-008",
+      "file": "008-bronz-kandil.png",
+      "tier": 1,
+      "titles": {
+        "tr": "Bronz Kandil",
+        "en": "Bronze Oil Lamp",
+        "az": "Tunc çıraq",
+        "es": "Lámpara de aceite de bronce",
+        "ru": "Бронзовый светильник"
+      },
+      "subject": "one ornate bronze oil lamp with a small flame",
+      "tags": [
+        "islam bilim"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-ortacag-009",
+      "file": "009-cay-kasesi.png",
+      "tier": 1,
+      "titles": {
+        "tr": "Çay Kâsesi",
+        "en": "Tea Bowl",
+        "az": "Çay kasası",
+        "es": "Cuenco de té",
+        "ru": "Чайная чаша"
+      },
+      "subject": "one rough hand-made ceramic tea bowl beside a bamboo whisk",
+      "tags": [
+        "japonya"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-ortacag-010",
+      "file": "010-porselen-vazo.png",
+      "tier": 1,
+      "titles": {
+        "tr": "Porselen Vazo",
+        "en": "Porcelain Vase",
+        "az": "Çini vaza",
+        "es": "Jarrón de porcelana",
+        "ru": "Фарфоровая ваза"
+      },
+      "subject": "one blue and white porcelain vase with cloud patterns",
+      "tags": [
+        "çin"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-ortacag-011",
+      "file": "011-kale-anahtari.png",
+      "tier": 1,
+      "titles": {
+        "tr": "Kale Anahtarı",
+        "en": "Castle Key",
+        "az": "Qala açarı",
+        "es": "Llave del castillo",
+        "ru": "Ключ от замка"
+      },
+      "subject": "one big iron key hanging on a ring",
+      "tags": [
+        "avrupa"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-ortacag-012",
+      "file": "012-cicekli-vitray.png",
+      "tier": 1,
+      "titles": {
+        "tr": "Çiçekli Vitray",
+        "en": "Flower Stained Glass",
+        "az": "Çiçəkli vitraj",
+        "es": "Vidriera de flores",
+        "ru": "Цветочный витраж"
+      },
+      "subject": "one round stained glass window with flowers and leaves, no figures",
+      "tags": [
+        "avrupa"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-ortacag-013",
+      "file": "013-kervan-cani.png",
+      "tier": 1,
+      "titles": {
+        "tr": "Kervan Çanı",
+        "en": "Caravan Bell",
+        "az": "Karvan zəngi",
+        "es": "Campana de caravana",
+        "ru": "Караванный колокольчик"
+      },
+      "subject": "one bronze camel bell hanging from a woven strap",
+      "tags": [
+        "ipek yolu"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-ortacag-014",
+      "file": "014-fil-saati.png",
+      "tier": 2,
+      "titles": {
+        "tr": "Fil Saati",
+        "en": "Elephant Clock",
+        "az": "Fil saatı",
+        "es": "Reloj elefante",
+        "ru": "Часы-слон"
+      },
+      "subject": "an ornate water clock built on an elephant with a little tower on its back, after a 13th-century design",
+      "tags": [
+        "islam bilim"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-ortacag-015",
+      "file": "015-viking-uzun-gemisi.png",
+      "tier": 2,
+      "titles": {
+        "tr": "Viking Uzun Gemisi",
+        "en": "Viking Longship",
+        "az": "Vikinq uzun gəmisi",
+        "es": "Barco vikingo",
+        "ru": "Ладья викингов"
+      },
+      "subject": "one longship with a striped sail on calm water",
+      "tags": [
+        "viking"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-ortacag-016",
+      "file": "016-cin-yelkenlisi.png",
+      "tier": 2,
+      "titles": {
+        "tr": "Çin Yelkenlisi",
+        "en": "Chinese Junk",
+        "az": "Çin yelkənlisi",
+        "es": "Junco chino",
+        "ru": "Китайская джонка"
+      },
+      "subject": "one junk ship with ribbed red sails",
+      "tags": [
+        "çin"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-ortacag-017",
+      "file": "017-su-degirmeni.png",
+      "tier": 2,
+      "titles": {
+        "tr": "Su Değirmeni",
+        "en": "Watermill",
+        "az": "Su dəyirmanı",
+        "es": "Molino de agua",
+        "ru": "Водяная мельница"
+      },
+      "subject": "a stone watermill with a turning wheel beside a stream",
+      "tags": [
+        "avrupa"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-ortacag-018",
+      "file": "018-cay-evi.png",
+      "tier": 2,
+      "titles": {
+        "tr": "Çay Evi",
+        "en": "Tea House",
+        "az": "Çay evi",
+        "es": "Casa de té",
+        "ru": "Чайный домик"
+      },
+      "subject": "a small wooden tea house in a moss garden",
+      "tags": [
+        "japonya"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-ortacag-019",
+      "file": "019-hattat-masasi.png",
+      "tier": 2,
+      "titles": {
+        "tr": "Hattat Masası",
+        "en": "Calligrapher's Desk",
+        "az": "Xəttatın masası",
+        "es": "Mesa del calígrafo",
+        "ru": "Стол каллиграфа"
+      },
+      "subject": "a low desk with reed pens, an inkwell and blank paper, no letters",
+      "tags": [
+        "islam bilim"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-ortacag-020",
+      "file": "020-sifali-bitkiler-bahcesi.png",
+      "tier": 2,
+      "titles": {
+        "tr": "Şifalı Bitkiler Bahçesi",
+        "en": "Herb Garden",
+        "az": "Dərman bitkiləri bağı",
+        "es": "Jardín de hierbas",
+        "ru": "Сад лекарственных трав"
+      },
+      "subject": "a walled garden with neat herb beds and a small fountain",
+      "tags": [
+        "avrupa",
+        "islam bilim"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-ortacag-021",
+      "file": "021-selcuklu-tac-kapisi.png",
+      "tier": 2,
+      "titles": {
+        "tr": "Selçuklu Taç Kapısı",
+        "en": "Seljuk Portal",
+        "az": "Səlcuq baştağı",
+        "es": "Portada selyúcida",
+        "ru": "Сельджукский портал"
+      },
+      "subject": "a tall carved stone portal with honeycomb muqarnas niches",
+      "tags": [
+        "selçuklu"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-ortacag-022",
+      "file": "022-kumbet.png",
+      "tier": 2,
+      "titles": {
+        "tr": "Kümbet",
+        "en": "Kumbet Tomb Tower",
+        "az": "Künbəz",
+        "es": "Torre funeraria selyúcida",
+        "ru": "Кюмбет"
+      },
+      "subject": "a cylindrical stone tower with a cone roof on a grassy plain",
+      "tags": [
+        "selçuklu"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-ortacag-023",
+      "file": "023-tas-kale.png",
+      "tier": 2,
+      "titles": {
+        "tr": "Taş Kale",
+        "en": "Stone Castle",
+        "az": "Daş qala",
+        "es": "Castillo de piedra",
+        "ru": "Каменный замок"
+      },
+      "subject": "a stone castle with round towers on a hill, plain banners",
+      "tags": [
+        "avrupa"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-ortacag-024",
+      "file": "024-timbuktu-elyazmalari.png",
+      "tier": 2,
+      "titles": {
+        "tr": "Timbuktu Elyazmaları",
+        "en": "Timbuktu Manuscripts",
+        "az": "Timbuktu əlyazmaları",
+        "es": "Manuscritos de Tombuctú",
+        "ru": "Рукописи Тимбукту"
+      },
+      "subject": "stacks of leather-bound manuscripts in a mud-brick room, no readable text",
+      "tags": [
+        "mali"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-ortacag-025",
+      "file": "025-samuray-zirhi.png",
+      "tier": 2,
+      "titles": {
+        "tr": "Samuray Zırhı",
+        "en": "Samurai Armor",
+        "az": "Samuray zirehi",
+        "es": "Armadura samurái",
+        "ru": "Доспехи самурая"
+      },
+      "subject": "one lacquered armor set displayed on a stand",
+      "tags": [
+        "japonya"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-ortacag-026",
+      "file": "026-bizans-mozaik-kuslari.png",
+      "tier": 2,
+      "titles": {
+        "tr": "Bizans Mozaik Kuşları",
+        "en": "Byzantine Mosaic Birds",
+        "az": "Bizans mozaik quşları",
+        "es": "Aves de mosaico bizantino",
+        "ru": "Византийская мозаика с птицами"
+      },
+      "subject": "a gold-background mosaic of peacocks and vines",
+      "tags": [
+        "bizans"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-ortacag-027",
+      "file": "027-bilgelik-evi.png",
+      "tier": 3,
+      "titles": {
+        "tr": "Bilgelik Evi",
+        "en": "House of Wisdom",
+        "az": "Hikmət evi",
+        "es": "La Casa de la Sabiduría",
+        "ru": "Дом мудрости"
+      },
+      "subject": "scholars at long tables with books and globes under arches in Baghdad",
+      "tags": [
+        "islam bilim"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-ortacag-028",
+      "file": "028-dev-sekstant.png",
+      "tier": 3,
+      "titles": {
+        "tr": "Dev Sekstant",
+        "en": "Giant Sextant",
+        "az": "Nəhəng sekstant",
+        "es": "Sextante gigante",
+        "ru": "Гигантский секстант"
+      },
+      "subject": "a huge curved stone sextant inside a 15th-century observatory",
+      "tags": [
+        "islam bilim",
+        "semerkant"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-ortacag-029",
+      "file": "029-lonca-atolyesi.png",
+      "tier": 3,
+      "titles": {
+        "tr": "Lonca Atölyesi",
+        "en": "Guild Workshop",
+        "az": "Sex emalatxanası",
+        "es": "Taller gremial",
+        "ru": "Цеховая мастерская"
+      },
+      "subject": "a medieval workshop with a carpenter, an apprentice and tools",
+      "tags": [
+        "avrupa"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-ortacag-030",
+      "file": "030-orta-cag-pazari.png",
+      "tier": 3,
+      "titles": {
+        "tr": "Orta Çağ Pazarı",
+        "en": "Medieval Market",
+        "az": "Orta əsr bazarı",
+        "es": "Mercado medieval",
+        "ru": "Средневековый рынок"
+      },
+      "subject": "stalls with bread, cloth and pottery in a half-timbered square",
+      "tags": [
+        "avrupa"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-ortacag-031",
+      "file": "031-viking-uzun-evi.png",
+      "tier": 3,
+      "titles": {
+        "tr": "Viking Uzun Evi",
+        "en": "Viking Longhouse",
+        "az": "Vikinq uzun evi",
+        "es": "Casa comunal vikinga",
+        "ru": "Длинный дом викингов"
+      },
+      "subject": "a turf-roofed longhouse with smoke rising and sheep nearby",
+      "tags": [
+        "viking"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-ortacag-032",
+      "file": "032-kagit-atolyesi.png",
+      "tier": 3,
+      "titles": {
+        "tr": "Kâğıt Atölyesi",
+        "en": "Paper Workshop",
+        "az": "Kağız emalatxanası",
+        "es": "Taller de papel",
+        "ru": "Бумажная мастерская"
+      },
+      "subject": "workers lifting sheets of paper from a vat and hanging them to dry",
+      "tags": [
+        "çin",
+        "islam bilim"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-ortacag-033",
+      "file": "033-kumas-boyacilari.png",
+      "tier": 3,
+      "titles": {
+        "tr": "Kumaş Boyacıları",
+        "en": "Cloth Dyers",
+        "az": "Parça boyaçıları",
+        "es": "Tintoreros de telas",
+        "ru": "Красильщики тканей"
+      },
+      "subject": "colorful dye vats with cloth drying on lines in a medieval town",
+      "tags": [
+        "kuzey afrika"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-ortacag-034",
+      "file": "034-darussifa-avlusu.png",
+      "tier": 3,
+      "titles": {
+        "tr": "Darüşşifa Avlusu",
+        "en": "Hospital Courtyard",
+        "az": "Darüşşəfa həyəti",
+        "es": "Patio del hospital",
+        "ru": "Двор лечебницы"
+      },
+      "subject": "a calm Seljuk hospital courtyard with a pool, healers and patients resting",
+      "tags": [
+        "selçuklu"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-ortacag-035",
+      "file": "035-mali-altin-kervani.png",
+      "tier": 3,
+      "titles": {
+        "tr": "Mali Altın Kervanı",
+        "en": "Mali Gold Caravan",
+        "az": "Mali qızıl karvanı",
+        "es": "Caravana de oro de Malí",
+        "ru": "Золотой караван Мали"
+      },
+      "subject": "a long camel caravan carrying salt and gold across dunes",
+      "tags": [
+        "mali"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-ortacag-036",
+      "file": "036-suslu-elyazmasi.png",
+      "tier": 3,
+      "titles": {
+        "tr": "Süslü Elyazması",
+        "en": "Illuminated Manuscript",
+        "az": "Miniatürlü əlyazma",
+        "es": "Manuscrito iluminado",
+        "ru": "Иллюминированная рукопись"
+      },
+      "subject": "an open book with painted borders of flowers and birds, no readable text",
+      "tags": [
+        "avrupa"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-ortacag-037",
+      "file": "037-heian-bahcesi.png",
+      "tier": 3,
+      "titles": {
+        "tr": "Heian Bahçesi",
+        "en": "Heian Garden",
+        "az": "Heyan bağı",
+        "es": "Jardín Heian",
+        "ru": "Сад эпохи Хэйан"
+      },
+      "subject": "a court garden with a pond, a red bridge and people in layered robes",
+      "tags": [
+        "japonya"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-ortacag-038",
+      "file": "038-tahta-kalip-baski.png",
+      "tier": 3,
+      "titles": {
+        "tr": "Tahta Kalıp Baskı",
+        "en": "Woodblock Printing",
+        "az": "Taxta qəlib çapı",
+        "es": "Impresión xilográfica",
+        "ru": "Ксилография"
+      },
+      "subject": "a printer pressing paper onto an inked carved wooden block",
+      "tags": [
+        "çin"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-ortacag-039",
+      "file": "039-dev-su-carki.png",
+      "tier": 3,
+      "titles": {
+        "tr": "Dev Su Çarkı",
+        "en": "Giant Waterwheel",
+        "az": "Nəhəng su çarxı",
+        "es": "Noria gigante",
+        "ru": "Гигантская нория"
+      },
+      "subject": "a huge wooden waterwheel lifting water into an aqueduct beside a river",
+      "tags": [
+        "islam bilim"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-ortacag-040",
+      "file": "040-turnuva-alani.png",
+      "tier": 4,
+      "titles": {
+        "tr": "Turnuva Alanı",
+        "en": "Tournament Field",
+        "az": "Turnir meydanı",
+        "es": "Campo de torneo",
+        "ru": "Турнирное поле"
+      },
+      "subject": "colorful tents and plain banners at a tournament field, horses walking, no fighting",
+      "tags": [
+        "avrupa"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-ortacag-041",
+      "file": "041-selcuklu-saray-cinileri.png",
+      "tier": 4,
+      "titles": {
+        "tr": "Selçuklu Saray Çinileri",
+        "en": "Seljuk Palace Tiles",
+        "az": "Səlcuq sarayı kaşıları",
+        "es": "Azulejos del palacio selyúcida",
+        "ru": "Изразцы сельджукского дворца"
+      },
+      "subject": "star-shaped tiles with birds, lions and riders in turquoise and white",
+      "tags": [
+        "selçuklu"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-ortacag-042",
+      "file": "042-aktar-dukkani.png",
+      "tier": 4,
+      "titles": {
+        "tr": "Aktar Dükkânı",
+        "en": "Apothecary Shop",
+        "az": "Əttar dükanı",
+        "es": "Botica",
+        "ru": "Аптека"
+      },
+      "subject": "shelves of jars, scales and dried herbs in a medieval apothecary",
+      "tags": [
+        "islam bilim"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-ortacag-043",
+      "file": "043-cenne-kerpic-yapilari.png",
+      "tier": 4,
+      "titles": {
+        "tr": "Cenne Kerpiç Yapıları",
+        "en": "Djenné Mud Buildings",
+        "az": "Cenne palçıq tikililəri",
+        "es": "Edificios de barro de Djenné",
+        "ru": "Глиняные постройки Дженне"
+      },
+      "subject": "a market in front of a huge mud-brick building with wooden beams sticking out",
+      "tags": [
+        "mali"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-ortacag-044",
+      "file": "044-japon-kalesi.png",
+      "tier": 4,
+      "titles": {
+        "tr": "Japon Kalesi",
+        "en": "Japanese Castle",
+        "az": "Yapon qalası",
+        "es": "Castillo japonés",
+        "ru": "Японский замок"
+      },
+      "subject": "a white multi-tiered castle on stone walls with cherry blossoms",
+      "tags": [
+        "japonya"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-ortacag-045",
+      "file": "045-viking-limani.png",
+      "tier": 4,
+      "titles": {
+        "tr": "Viking Limanı",
+        "en": "Viking Harbor",
+        "az": "Vikinq limanı",
+        "es": "Puerto vikingo",
+        "ru": "Гавань викингов"
+      },
+      "subject": "longships at a wooden pier with fishermen in a fjord",
+      "tags": [
+        "viking"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-ortacag-046",
+      "file": "046-bizans-limani.png",
+      "tier": 4,
+      "titles": {
+        "tr": "Bizans Limanı",
+        "en": "Byzantine Harbor",
+        "az": "Bizans limanı",
+        "es": "Puerto bizantino",
+        "ru": "Византийская гавань"
+      },
+      "subject": "galleys and merchants in a walled harbor below green hills",
+      "tags": [
+        "bizans"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-ortacag-047",
+      "file": "047-buyuk-zimbabve.png",
+      "tier": 4,
+      "titles": {
+        "tr": "Büyük Zimbabve",
+        "en": "Great Zimbabwe",
+        "az": "Böyük Zimbabve",
+        "es": "Gran Zimbabue",
+        "ru": "Великий Зимбабве"
+      },
+      "subject": "curving dry-stone walls and a conical tower on a hill",
+      "tags": [
+        "afrika"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-ortacag-048",
+      "file": "048-selcuklu-kervan-yolu.png",
+      "tier": 4,
+      "titles": {
+        "tr": "Selçuklu Kervan Yolu",
+        "en": "Seljuk Caravan Road",
+        "az": "Səlcuq karvan yolu",
+        "es": "Ruta de caravanas selyúcida",
+        "ru": "Сельджукский караванный путь"
+      },
+      "subject": "camels on a road past a stone bridge toward a walled han",
+      "tags": [
+        "selçuklu"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-ortacag-049",
+      "file": "049-song-kentinde-kopru.png",
+      "tier": 4,
+      "titles": {
+        "tr": "Song Kentinde Köprü",
+        "en": "Song City Bridge",
+        "az": "Sun şəhərində körpü",
+        "es": "Puente de una ciudad Song",
+        "ru": "Мост сунского города"
+      },
+      "subject": "a busy arched wooden bridge over a river with boats and shops",
+      "tags": [
+        "çin"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-ortacag-050",
+      "file": "050-kule-insaati.png",
+      "tier": 4,
+      "titles": {
+        "tr": "Kule İnşaatı",
+        "en": "Building a Tower",
+        "az": "Qüllə tikintisi",
+        "es": "Construcción de una torre",
+        "ru": "Строительство башни"
+      },
+      "subject": "masons with a wooden treadwheel crane building a stone tower",
+      "tags": [
+        "avrupa"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-ortacag-051",
+      "file": "051-cay-toreni.png",
+      "tier": 4,
+      "titles": {
+        "tr": "Çay Töreni",
+        "en": "Tea Ceremony",
+        "az": "Çay mərasimi",
+        "es": "Ceremonia del té",
+        "ru": "Чайная церемония"
+      },
+      "subject": "guests kneeling in a simple straw-mat room as tea is whisked",
+      "tags": [
+        "japonya"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-ortacag-052",
+      "file": "052-endulus-avlusu.png",
+      "tier": 4,
+      "titles": {
+        "tr": "Endülüs Avlusu",
+        "en": "Andalusian Courtyard",
+        "az": "Əndəlüs həyəti",
+        "es": "Patio andalusí",
+        "ru": "Андалусский дворик"
+      },
+      "subject": "a courtyard with orange trees, a long pool and horseshoe arches",
+      "tags": [
+        "endülüs"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-ortacag-053",
+      "file": "053-semerkant-gozlemevi.png",
+      "tier": 5,
+      "titles": {
+        "tr": "Semerkant Gözlemevi",
+        "en": "Samarkand Observatory",
+        "az": "Səmərqənd rəsədxanası",
+        "es": "Observatorio de Samarcanda",
+        "ru": "Самаркандская обсерватория"
+      },
+      "subject": "a round three-story observatory with astronomers at night under stars",
+      "tags": [
+        "semerkant"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-ortacag-054",
+      "file": "054-selcuklu-hani-avlusu.png",
+      "tier": 5,
+      "titles": {
+        "tr": "Selçuklu Hanı Avlusu",
+        "en": "Seljuk Han Courtyard",
+        "az": "Səlcuq xanı həyəti",
+        "es": "Patio de un han selyúcida",
+        "ru": "Двор сельджукского хана"
+      },
+      "subject": "a stone courtyard with a small raised kiosk, camels and merchants resting",
+      "tags": [
+        "selçuklu"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-ortacag-055",
+      "file": "055-kale-mutfagi.png",
+      "tier": 5,
+      "titles": {
+        "tr": "Kale Mutfağı",
+        "en": "Castle Kitchen",
+        "az": "Qala mətbəxi",
+        "es": "Cocina del castillo",
+        "ru": "Замковая кухня"
+      },
+      "subject": "cooks at a huge fireplace roasting and baking in a stone kitchen",
+      "tags": [
+        "avrupa"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-ortacag-056",
+      "file": "056-kuzey-denizinde-yelken.png",
+      "tier": 5,
+      "titles": {
+        "tr": "Kuzey Denizinde Yelken",
+        "en": "Sailing the North Sea",
+        "az": "Şimal dənizində yelkən",
+        "es": "Navegando el mar del Norte",
+        "ru": "Под парусом в Северном море"
+      },
+      "subject": "a longship sailing past icebergs and whales",
+      "tags": [
+        "viking"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-ortacag-057",
+      "file": "057-sankore-ders-halkasi.png",
+      "tier": 5,
+      "titles": {
+        "tr": "Sankore Ders Halkası",
+        "en": "Sankore Study Circle",
+        "az": "Sankore dərs dairəsi",
+        "es": "Círculo de estudio de Sankore",
+        "ru": "Учебный круг Санкоре"
+      },
+      "subject": "students sitting in a circle with books in a mud-brick courtyard in Timbuktu",
+      "tags": [
+        "mali"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-ortacag-058",
+      "file": "058-song-gece-pazari.png",
+      "tier": 5,
+      "titles": {
+        "tr": "Song Gece Pazarı",
+        "en": "Song Night Market",
+        "az": "Sun gecə bazarı",
+        "es": "Mercado nocturno Song",
+        "ru": "Сунский ночной рынок"
+      },
+      "subject": "a night market with paper lanterns and food stalls along a canal",
+      "tags": [
+        "çin"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-ortacag-059",
+      "file": "059-ay-seyri.png",
+      "tier": 5,
+      "titles": {
+        "tr": "Ay Seyri",
+        "en": "Moon Viewing",
+        "az": "Aya tamaşa",
+        "es": "Contemplación de la luna",
+        "ru": "Любование луной"
+      },
+      "subject": "courtiers on a veranda viewing the full moon over a pond",
+      "tags": [
+        "japonya"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-ortacag-060",
+      "file": "060-endulus-bilginleri.png",
+      "tier": 5,
+      "titles": {
+        "tr": "Endülüs Bilginleri",
+        "en": "Scholars of Al-Andalus",
+        "az": "Əndəlüs alimləri",
+        "es": "Sabios de al-Ándalus",
+        "ru": "Учёные Аль-Андалуса"
+      },
+      "subject": "scholars of different backgrounds sharing books and instruments in a library",
+      "tags": [
+        "endülüs"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-ortacag-061",
+      "file": "061-hansa-limani.png",
+      "tier": 5,
+      "titles": {
+        "tr": "Hansa Limanı",
+        "en": "Hanseatic Port",
+        "az": "Hanza limanı",
+        "es": "Puerto hanseático",
+        "ru": "Ганзейский порт"
+      },
+      "subject": "cog ships unloading at brick warehouses with stepped gables",
+      "tags": [
+        "avrupa"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-ortacag-062",
+      "file": "062-tip-medresesi.png",
+      "tier": 5,
+      "titles": {
+        "tr": "Tıp Medresesi",
+        "en": "Medical School",
+        "az": "Tibb mədrəsəsi",
+        "es": "Escuela de medicina",
+        "ru": "Медицинская школа"
+      },
+      "subject": "a teacher showing herbs to students in an arched hall",
+      "tags": [
+        "islam bilim",
+        "selçuklu"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-ortacag-063",
+      "file": "063-svahili-kiyisi.png",
+      "tier": 5,
+      "titles": {
+        "tr": "Svahili Kıyısı",
+        "en": "Swahili Coast",
+        "az": "Suahili sahili",
+        "es": "Costa suajili",
+        "ru": "Суахилийское побережье"
+      },
+      "subject": "dhow boats with triangular sails at a coral-stone town",
+      "tags": [
+        "afrika"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-ortacag-064",
+      "file": "064-bozkir-obasi.png",
+      "tier": 5,
+      "titles": {
+        "tr": "Bozkır Obası",
+        "en": "Steppe Camp",
+        "az": "Bozqır düşərgəsi",
+        "es": "Campamento de la estepa",
+        "ru": "Кочевое стойбище"
+      },
+      "subject": "round felt yurts, horses and eagles on a wide steppe",
+      "tags": [
+        "orta asya"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-ortacag-065",
+      "file": "065-kitap-kopyacilari.png",
+      "tier": 5,
+      "titles": {
+        "tr": "Kitap Kopyacıları",
+        "en": "Book Copyists",
+        "az": "Kitab köçürənlər",
+        "es": "Copistas de libros",
+        "ru": "Переписчики книг"
+      },
+      "subject": "copyists at desks in a sunny room with colorful inks",
+      "tags": [
+        "avrupa"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-ortacag-066",
+      "file": "066-selcuklu-sehri.png",
+      "tier": 6,
+      "titles": {
+        "tr": "Selçuklu Şehri",
+        "en": "Seljuk City",
+        "az": "Səlcuq şəhəri",
+        "es": "Ciudad selyúcida",
+        "ru": "Сельджукский город"
+      },
+      "subject": "a walled city with tiled domes, markets and gardens",
+      "tags": [
+        "selçuklu"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-ortacag-067",
+      "file": "067-bagdat-kanallari.png",
+      "tier": 6,
+      "titles": {
+        "tr": "Bağdat Kanalları",
+        "en": "Baghdad Canals",
+        "az": "Bağdad kanalları",
+        "es": "Canales de Bagdad",
+        "ru": "Каналы Багдада"
+      },
+      "subject": "a round city with canals, boats, palm gardens and bridges",
+      "tags": [
+        "islam bilim"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-ortacag-068",
+      "file": "068-kale-panayiri.png",
+      "tier": 6,
+      "titles": {
+        "tr": "Kale Panayırı",
+        "en": "Castle Fair",
+        "az": "Qala yarmarkası",
+        "es": "Feria del castillo",
+        "ru": "Ярмарка у замка"
+      },
+      "subject": "jugglers, musicians and stalls below a castle on market day",
+      "tags": [
+        "avrupa"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-ortacag-069",
+      "file": "069-sisli-japon-koyu.png",
+      "tier": 6,
+      "titles": {
+        "tr": "Sisli Japon Köyü",
+        "en": "Misty Japanese Village",
+        "az": "Dumanlı Yapon kəndi",
+        "es": "Aldea japonesa entre la niebla",
+        "ru": "Японская деревня в тумане"
+      },
+      "subject": "thatched houses, rice paddies and a pagoda in morning mist",
+      "tags": [
+        "japonya"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-ortacag-070",
+      "file": "070-timbuktu.png",
+      "tier": 6,
+      "titles": {
+        "tr": "Timbuktu",
+        "en": "Timbuktu",
+        "az": "Timbuktu",
+        "es": "Tombuctú",
+        "ru": "Тимбукту"
+      },
+      "subject": "a mud-brick city at the desert edge with caravans arriving",
+      "tags": [
+        "mali"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-ortacag-071",
+      "file": "071-akdeniz-ticaret-limani.png",
+      "tier": 6,
+      "titles": {
+        "tr": "Akdeniz Ticaret Limanı",
+        "en": "Mediterranean Trade Port",
+        "az": "Aralıq dənizi ticarət limanı",
+        "es": "Puerto comercial mediterráneo",
+        "ru": "Средиземноморский торговый порт"
+      },
+      "subject": "galleys and merchants from many lands trading spices and cloth",
+      "tags": [
+        "akdeniz"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-ortacag-072",
+      "file": "072-viking-kisi.png",
+      "tier": 6,
+      "titles": {
+        "tr": "Viking Kışı",
+        "en": "Viking Winter",
+        "az": "Vikinq qışı",
+        "es": "Invierno vikingo",
+        "ru": "Зима викингов"
+      },
+      "subject": "snow-covered longhouses under northern lights, children sledding",
+      "tags": [
+        "viking"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-ortacag-073",
+      "file": "073-song-ipek-dokumasi.png",
+      "tier": 6,
+      "titles": {
+        "tr": "Song İpek Dokuması",
+        "en": "Song Silk Weaving",
+        "az": "Sun ipək toxuculuğu",
+        "es": "Tejido de seda Song",
+        "ru": "Сунское шёлкоткачество"
+      },
+      "subject": "people tending silkworms and weaving silk on looms",
+      "tags": [
+        "çin"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-ortacag-074",
+      "file": "074-kale-ve-koy.png",
+      "tier": 6,
+      "titles": {
+        "tr": "Kale ve Köy",
+        "en": "Castle and Village",
+        "az": "Qala və kənd",
+        "es": "Castillo y aldea",
+        "ru": "Замок и деревня"
+      },
+      "subject": "a castle above a village with fields, a mill and a river",
+      "tags": [
+        "avrupa"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-ortacag-075",
+      "file": "075-usturlap-atolyesi.png",
+      "tier": 6,
+      "titles": {
+        "tr": "Usturlap Atölyesi",
+        "en": "Astrolabe Workshop",
+        "az": "Usturlab emalatxanası",
+        "es": "Taller de astrolabios",
+        "ru": "Мастерская астролябий"
+      },
+      "subject": "a craftsman engraving brass astrolabes among instruments",
+      "tags": [
+        "islam bilim"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-ortacag-076",
+      "file": "076-cin-hazine-filosu.png",
+      "tier": 6,
+      "titles": {
+        "tr": "Çin Hazine Filosu",
+        "en": "Chinese Treasure Fleet",
+        "az": "Çin xəzinə donanması",
+        "es": "Flota del tesoro china",
+        "ru": "Китайский флот сокровищ"
+      },
+      "subject": "huge nine-masted ships with red sails on the open sea",
+      "tags": [
+        "çin"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-ortacag-077",
+      "file": "077-bizans-saray-bahcesi.png",
+      "tier": 6,
+      "titles": {
+        "tr": "Bizans Saray Bahçesi",
+        "en": "Byzantine Palace Garden",
+        "az": "Bizans sarayı bağı",
+        "es": "Jardín del palacio bizantino",
+        "ru": "Сад византийского дворца"
+      },
+      "subject": "a palace garden with marble columns, fountains and a golden mechanical tree with birds",
+      "tags": [
+        "bizans"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-ortacag-078",
+      "file": "078-muson-ruzgarlari.png",
+      "tier": 6,
+      "titles": {
+        "tr": "Muson Rüzgârları",
+        "en": "Monsoon Trade Winds",
+        "az": "Musson ticarət küləkləri",
+        "es": "Vientos del monzón",
+        "ru": "Муссонные торговые ветры"
+      },
+      "subject": "dhows and junks sailing together on a wide ocean under monsoon clouds",
+      "tags": [
+        "hint okyanusu"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-ortacag-079",
+      "file": "079-orta-cag-da-ipek-yolu.png",
+      "tier": 7,
+      "titles": {
+        "tr": "Orta Çağ'da İpek Yolu",
+        "en": "Medieval Silk Road",
+        "az": "Orta əsrlərdə İpək Yolu",
+        "es": "La Ruta de la Seda medieval",
+        "ru": "Шёлковый путь в Средние века"
+      },
+      "subject": "a long panorama of caravans from Chinese towns through deserts to Seljuk hans",
+      "tags": [
+        "ipek yolu"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-ortacag-080",
+      "file": "080-altin-cag-bagdat.png",
+      "tier": 7,
+      "titles": {
+        "tr": "Altın Çağ Bağdat",
+        "en": "Golden Age Baghdad",
+        "az": "Qızıl dövr Bağdadı",
+        "es": "Bagdad en la edad de oro",
+        "ru": "Багдад золотого века"
+      },
+      "subject": "panorama of a round city with libraries, markets, gardens and the Tigris",
+      "tags": [
+        "islam bilim"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-ortacag-081",
+      "file": "081-orta-cag-kasabasi.png",
+      "tier": 7,
+      "titles": {
+        "tr": "Orta Çağ Kasabası",
+        "en": "Medieval Town Panorama",
+        "az": "Orta əsr şəhərciyi",
+        "es": "Panorama de una ciudad medieval",
+        "ru": "Панорама средневекового города"
+      },
+      "subject": "a walled town with half-timbered houses, towers, a market and a river",
+      "tags": [
+        "avrupa"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-ortacag-082",
+      "file": "082-mali-imparatorlugu.png",
+      "tier": 7,
+      "titles": {
+        "tr": "Mali İmparatorluğu",
+        "en": "Mali Empire",
+        "az": "Mali imperiyası",
+        "es": "Imperio de Malí",
+        "ru": "Империя Мали"
+      },
+      "subject": "a royal procession with drums and plain banners crossing the savanna toward a mud-brick city",
+      "tags": [
+        "mali"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-ortacag-083",
+      "file": "083-japon-kale-kenti.png",
+      "tier": 7,
+      "titles": {
+        "tr": "Japon Kale Kenti",
+        "en": "Castle Town in Japan",
+        "az": "Yaponiyada qala şəhəri",
+        "es": "Ciudad castillo en Japón",
+        "ru": "Японский призамковый город"
+      },
+      "subject": "a castle town with streets, merchants, a river and mountains",
+      "tags": [
+        "japonya"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-ortacag-084",
+      "file": "084-selcuklu-baskenti.png",
+      "tier": 7,
+      "titles": {
+        "tr": "Selçuklu Başkenti",
+        "en": "Seljuk Capital",
+        "az": "Səlcuq paytaxtı",
+        "es": "Capital selyúcida",
+        "ru": "Сельджукская столица"
+      },
+      "subject": "a grand city of turquoise domes, schools and gardens at sunset",
+      "tags": [
+        "selçuklu"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-ortacag-085",
+      "file": "085-vikinglerin-bati-yolculugu.png",
+      "tier": 7,
+      "titles": {
+        "tr": "Vikinglerin Batı Yolculuğu",
+        "en": "Viking Voyage West",
+        "az": "Vikinqlərin qərbə səyahəti",
+        "es": "Viaje vikingo al oeste",
+        "ru": "Путешествие викингов на запад"
+      },
+      "subject": "a fleet of longships approaching a green coast past icebergs",
+      "tags": [
+        "viking"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-ortacag-086",
+      "file": "086-song-nehri-tomari.png",
+      "tier": 7,
+      "titles": {
+        "tr": "Song Nehri Tomarı",
+        "en": "Song River Scroll",
+        "az": "Sun çayı tumarı",
+        "es": "El rollo del río Song",
+        "ru": "Свиток реки эпохи Сун"
+      },
+      "subject": "a long river scene with boats, bridges, shops and crowds",
+      "tags": [
+        "çin"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-ortacag-087",
+      "file": "087-buyuk-zimbabve-kralligi.png",
+      "tier": 7,
+      "titles": {
+        "tr": "Büyük Zimbabve Krallığı",
+        "en": "Kingdom of Great Zimbabwe",
+        "az": "Böyük Zimbabve krallığı",
+        "es": "Reino de Gran Zimbabue",
+        "ru": "Королевство Великого Зимбабве"
+      },
+      "subject": "stone enclosures on a hill with cattle herds and traders below",
+      "tags": [
+        "afrika"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-ortacag-088",
+      "file": "088-endulus-sehri.png",
+      "tier": 7,
+      "titles": {
+        "tr": "Endülüs Şehri",
+        "en": "City of Al-Andalus",
+        "az": "Əndəlüs şəhəri",
+        "es": "Ciudad de al-Ándalus",
+        "ru": "Город Аль-Андалуса"
+      },
+      "subject": "a river city with a long arched bridge, gardens, waterwheels and towers",
+      "tags": [
+        "endülüs"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-ortacag-089",
+      "file": "089-bizans-baskenti.png",
+      "tier": 7,
+      "titles": {
+        "tr": "Bizans Başkenti",
+        "en": "Byzantine Capital",
+        "az": "Bizans paytaxtı",
+        "es": "Capital bizantina",
+        "ru": "Византийская столица"
+      },
+      "subject": "a great walled city between two seas with domes and busy harbors",
+      "tags": [
+        "bizans"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-ortacag-090",
+      "file": "090-orta-cag-gokbilim-gecesi.png",
+      "tier": 7,
+      "titles": {
+        "tr": "Orta Çağ Gökbilim Gecesi",
+        "en": "Night of Medieval Astronomy",
+        "az": "Orta əsr astronomiyası gecəsi",
+        "es": "Noche de astronomía medieval",
+        "ru": "Ночь средневековой астрономии"
+      },
+      "subject": "astronomers from many lands on an observatory roof measuring stars",
+      "tags": [
+        "islam bilim",
+        "karma"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-ortacag-091",
+      "file": "091-orta-cag-dunyasi.png",
+      "tier": 7,
+      "titles": {
+        "tr": "Orta Çağ Dünyası",
+        "en": "Medieval World",
+        "az": "Orta əsrlər dünyası",
+        "es": "Mundo medieval",
+        "ru": "Средневековый мир"
+      },
+      "subject": "a grand finale with castles, caravans, junks, longships and domes joined by roads and seas",
+      "tags": [
+        "karma"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    }
+  ]
+}

@@ -1,0 +1,2040 @@
+{
+  "schema": 1,
+  "category": "Kuşlar ve Böcekler",
+  "id_prefix": "sample-kus-",
+  "interpretation": "Kuşların ve böceklerin sanatsal piksel yorumu.",
+  "prompt_block": "Real bird and insect species drawn true to their colors, markings and proportions, simplified into flat shapes. Calm, natural behavior; no hunting, no insects being eaten, nothing creepy. Insects shown at a friendly scale with clear legs and wings. No text or labels.",
+  "items": [
+    {
+      "id": "sample-kus-001",
+      "file": "001-serce.png",
+      "tier": 1,
+      "titles": {
+        "tr": "Serçe",
+        "en": "Sparrow",
+        "az": "Sərçə",
+        "es": "Gorrión",
+        "ru": "Воробей"
+      },
+      "subject": "one house sparrow on a twig",
+      "tags": [
+        "kuş",
+        "Türkiye"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-kus-002",
+      "file": "002-kirlangic-kusu.png",
+      "tier": 1,
+      "titles": {
+        "tr": "Kırlangıç Kuşu",
+        "en": "Barn Swallow",
+        "az": "Kənd qaranquşu",
+        "es": "Golondrina común",
+        "ru": "Деревенская ласточка"
+      },
+      "subject": "one barn swallow with a forked tail perched on a wire",
+      "tags": [
+        "kuş",
+        "göçmen"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-kus-003",
+      "file": "003-kizilgerdan.png",
+      "tier": 1,
+      "titles": {
+        "tr": "Kızılgerdan",
+        "en": "Robin",
+        "az": "Bülbül-cırcıra",
+        "es": "Petirrojo",
+        "ru": "Зарянка"
+      },
+      "subject": "one European robin on a fence post",
+      "tags": [
+        "kuş"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-kus-004",
+      "file": "004-saksagan.png",
+      "tier": 1,
+      "titles": {
+        "tr": "Saksağan",
+        "en": "Magpie",
+        "az": "Sağsağan",
+        "es": "Urraca",
+        "ru": "Сорока"
+      },
+      "subject": "one black and white magpie on a branch",
+      "tags": [
+        "kuş"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-kus-005",
+      "file": "005-bal-arisi.png",
+      "tier": 1,
+      "titles": {
+        "tr": "Bal Arısı",
+        "en": "Honeybee",
+        "az": "Bal arısı",
+        "es": "Abeja melífera",
+        "ru": "Медоносная пчела"
+      },
+      "subject": "one honeybee on a daisy",
+      "tags": [
+        "böcek"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-kus-006",
+      "file": "006-gelincik-kelebegi.png",
+      "tier": 1,
+      "titles": {
+        "tr": "Gelincik Kelebeği",
+        "en": "Red Admiral",
+        "az": "Admiral kəpənəyi",
+        "es": "Vanesa atalanta",
+        "ru": "Адмирал"
+      },
+      "subject": "one red admiral butterfly with open wings",
+      "tags": [
+        "kelebek"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-kus-007",
+      "file": "007-ugurbocegi-yakindan.png",
+      "tier": 1,
+      "titles": {
+        "tr": "Uğurböceği Yakından",
+        "en": "Seven-Spot Ladybird",
+        "az": "Yeddixallı parabüzən",
+        "es": "Mariquita de siete puntos",
+        "ru": "Семиточечная божья коровка"
+      },
+      "subject": "one seven-spot ladybird on a leaf",
+      "tags": [
+        "böcek"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-kus-008",
+      "file": "008-yusufcuk.png",
+      "tier": 1,
+      "titles": {
+        "tr": "Yusufçuk",
+        "en": "Dragonfly",
+        "az": "İynəcə",
+        "es": "Libélula",
+        "ru": "Стрекоза"
+      },
+      "subject": "one blue dragonfly on a reed",
+      "tags": [
+        "böcek"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-kus-009",
+      "file": "009-saka.png",
+      "tier": 1,
+      "titles": {
+        "tr": "Saka",
+        "en": "Goldfinch",
+        "az": "Saka quşu",
+        "es": "Jilguero",
+        "ru": "Щегол"
+      },
+      "subject": "one European goldfinch on a thistle",
+      "tags": [
+        "kuş",
+        "Türkiye"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-kus-010",
+      "file": "010-karga.png",
+      "tier": 1,
+      "titles": {
+        "tr": "Karga",
+        "en": "Hooded Crow",
+        "az": "Boz qarğa",
+        "es": "Corneja cenicienta",
+        "ru": "Серая ворона"
+      },
+      "subject": "one hooded crow on a stone wall",
+      "tags": [
+        "kuş"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-kus-011",
+      "file": "011-atesbocegi.png",
+      "tier": 1,
+      "titles": {
+        "tr": "Ateşböceği",
+        "en": "Firefly",
+        "az": "İşıldaquş",
+        "es": "Luciérnaga",
+        "ru": "Светлячок"
+      },
+      "subject": "one glowing firefly at dusk",
+      "tags": [
+        "böcek"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-kus-012",
+      "file": "012-tirtil.png",
+      "tier": 1,
+      "titles": {
+        "tr": "Tırtıl",
+        "en": "Caterpillar",
+        "az": "Tırtıl",
+        "es": "Oruga",
+        "ru": "Гусеница"
+      },
+      "subject": "one green caterpillar on a leaf",
+      "tags": [
+        "böcek"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-kus-013",
+      "file": "013-baykus-yavrusu.png",
+      "tier": 1,
+      "titles": {
+        "tr": "Baykuş Yavrusu",
+        "en": "Owlet",
+        "az": "Bayquş balası",
+        "es": "Mochuelo",
+        "ru": "Совёнок"
+      },
+      "subject": "one little owl on a post",
+      "tags": [
+        "kuş"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-kus-014",
+      "file": "014-leylek.png",
+      "tier": 2,
+      "titles": {
+        "tr": "Leylek",
+        "en": "White Stork",
+        "az": "Ağ leylək",
+        "es": "Cigüeña blanca",
+        "ru": "Белый аист"
+      },
+      "subject": "a white stork standing on a roof nest",
+      "tags": [
+        "kuş",
+        "göçmen"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-kus-015",
+      "file": "015-flamingo.png",
+      "tier": 2,
+      "titles": {
+        "tr": "Flamingo",
+        "en": "Flamingo",
+        "az": "Flaminqo",
+        "es": "Flamenco",
+        "ru": "Фламинго"
+      },
+      "subject": "a greater flamingo standing in shallow water",
+      "tags": [
+        "kuş"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-kus-016",
+      "file": "016-yalicapkini.png",
+      "tier": 2,
+      "titles": {
+        "tr": "Yalıçapkını",
+        "en": "Kingfisher",
+        "az": "Adi balıqçı quşu",
+        "es": "Martín pescador",
+        "ru": "Зимородок"
+      },
+      "subject": "a common kingfisher on a branch over a stream",
+      "tags": [
+        "kuş"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-kus-017",
+      "file": "017-kirkayak.png",
+      "tier": 2,
+      "titles": {
+        "tr": "Kırkayak",
+        "en": "Millipede",
+        "az": "Kırxayaq",
+        "es": "Milpiés",
+        "ru": "Многоножка"
+      },
+      "subject": "a brown millipede on moss",
+      "tags": [
+        "böcek"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-kus-018",
+      "file": "018-cekirge.png",
+      "tier": 2,
+      "titles": {
+        "tr": "Çekirge",
+        "en": "Grasshopper",
+        "az": "Çəyirtkə",
+        "es": "Saltamontes",
+        "ru": "Кузнечик"
+      },
+      "subject": "a green grasshopper on a blade of grass",
+      "tags": [
+        "böcek"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-kus-019",
+      "file": "019-kirmizi-mektupcu.png",
+      "tier": 2,
+      "titles": {
+        "tr": "Kırmızı Mektupçu",
+        "en": "Fire Bug",
+        "az": "Qırmızı taxtabiti",
+        "es": "Chinche roja",
+        "ru": "Клоп-солдатик"
+      },
+      "subject": "two red and black fire bugs on bark",
+      "tags": [
+        "böcek"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-kus-020",
+      "file": "020-peygamberdevesi.png",
+      "tier": 2,
+      "titles": {
+        "tr": "Peygamberdevesi",
+        "en": "Praying Mantis",
+        "az": "Dua edən mantis",
+        "es": "Mantis religiosa",
+        "ru": "Богомол"
+      },
+      "subject": "a green praying mantis on a flower stem",
+      "tags": [
+        "böcek"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-kus-021",
+      "file": "021-tavuskusu-kelebegi.png",
+      "tier": 2,
+      "titles": {
+        "tr": "Tavuskuşu Kelebeği",
+        "en": "Peacock Butterfly",
+        "az": "Tovuzquşu kəpənəyi",
+        "es": "Pavo real diurno",
+        "ru": "Дневной павлиний глаз"
+      },
+      "subject": "a peacock butterfly with eye spots on a buddleia",
+      "tags": [
+        "kelebek"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-kus-022",
+      "file": "022-kirlangic-kuyruklu-kelebek.png",
+      "tier": 2,
+      "titles": {
+        "tr": "Kırlangıç Kuyruklu Kelebek",
+        "en": "Swallowtail",
+        "az": "Qaranquşquyruq kəpənək",
+        "es": "Macaón",
+        "ru": "Махаон"
+      },
+      "subject": "a swallowtail butterfly on a carrot flower",
+      "tags": [
+        "kelebek"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-kus-023",
+      "file": "023-agackakan.png",
+      "tier": 2,
+      "titles": {
+        "tr": "Ağaçkakan",
+        "en": "Woodpecker",
+        "az": "Ağacdələn",
+        "es": "Pájaro carpintero",
+        "ru": "Дятел"
+      },
+      "subject": "a great spotted woodpecker on a tree trunk",
+      "tags": [
+        "kuş"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-kus-024",
+      "file": "024-marti.png",
+      "tier": 2,
+      "titles": {
+        "tr": "Martı",
+        "en": "Seagull",
+        "az": "Qağayı",
+        "es": "Gaviota",
+        "ru": "Чайка"
+      },
+      "subject": "a yellow-legged gull on a harbor post",
+      "tags": [
+        "kuş",
+        "deniz"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-kus-025",
+      "file": "025-mavi-kanatli-kus.png",
+      "tier": 2,
+      "titles": {
+        "tr": "Mavi Kanatlı Kuş",
+        "en": "Bee-eater",
+        "az": "Arıquşu",
+        "es": "Abejaruco",
+        "ru": "Щурка"
+      },
+      "subject": "a colorful European bee-eater on a twig",
+      "tags": [
+        "kuş",
+        "göçmen"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-kus-026",
+      "file": "026-gergedan-bocegi.png",
+      "tier": 2,
+      "titles": {
+        "tr": "Gergedan Böceği",
+        "en": "Rhinoceros Beetle",
+        "az": "Kərgədan böcəyi",
+        "es": "Escarabajo rinoceronte",
+        "ru": "Жук-носорог"
+      },
+      "subject": "a shiny brown rhinoceros beetle on a log",
+      "tags": [
+        "böcek"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-kus-027",
+      "file": "027-kus-yemligi.png",
+      "tier": 3,
+      "titles": {
+        "tr": "Kuş Yemliği",
+        "en": "Bird Feeder",
+        "az": "Quş yemliyi",
+        "es": "Comedero de pájaros",
+        "ru": "Кормушка"
+      },
+      "subject": "tits and sparrows at a wooden feeder in winter",
+      "tags": [
+        "kuş"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-kus-028",
+      "file": "028-ordek-ailesi-golde.png",
+      "tier": 3,
+      "titles": {
+        "tr": "Ördek Ailesi Gölde",
+        "en": "Ducks on the Pond",
+        "az": "Göldə ördəklər",
+        "es": "Patos en el estanque",
+        "ru": "Утки на пруду"
+      },
+      "subject": "a mallard family swimming among reeds",
+      "tags": [
+        "kuş"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-kus-029",
+      "file": "029-ari-kovani-onu.png",
+      "tier": 3,
+      "titles": {
+        "tr": "Arı Kovanı Önü",
+        "en": "Beehive Entrance",
+        "az": "Pətək girişi",
+        "es": "Entrada de la colmena",
+        "ru": "Леток улья"
+      },
+      "subject": "bees coming and going at a painted hive",
+      "tags": [
+        "böcek"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-kus-030",
+      "file": "030-kelebek-bahcesi-cicekleri.png",
+      "tier": 3,
+      "titles": {
+        "tr": "Kelebek Bahçesi Çiçekleri",
+        "en": "Butterflies on Lavender",
+        "az": "Lavanda üzərində kəpənəklər",
+        "es": "Mariposas en la lavanda",
+        "ru": "Бабочки на лаванде"
+      },
+      "subject": "several butterflies on a lavender bush",
+      "tags": [
+        "kelebek"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-kus-031",
+      "file": "031-karinca-yolu.png",
+      "tier": 3,
+      "titles": {
+        "tr": "Karınca Yolu",
+        "en": "Ant Trail",
+        "az": "Qarışqa yolu",
+        "es": "Sendero de hormigas",
+        "ru": "Муравьиная тропа"
+      },
+      "subject": "a line of ants carrying leaf pieces across a path",
+      "tags": [
+        "böcek"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-kus-032",
+      "file": "032-turnalar.png",
+      "tier": 3,
+      "titles": {
+        "tr": "Turnalar",
+        "en": "Common Cranes",
+        "az": "Boz durnalar",
+        "es": "Grullas comunes",
+        "ru": "Серые журавли"
+      },
+      "subject": "two cranes dancing in a misty field",
+      "tags": [
+        "kuş",
+        "göçmen"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-kus-033",
+      "file": "033-pelikan.png",
+      "tier": 3,
+      "titles": {
+        "tr": "Pelikan",
+        "en": "Dalmatian Pelican",
+        "az": "Qıvrımlələk qutan",
+        "es": "Pelícano ceñudo",
+        "ru": "Кудрявый пеликан"
+      },
+      "subject": "a Dalmatian pelican on a lake",
+      "tags": [
+        "kuş",
+        "Türkiye"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-kus-034",
+      "file": "034-ibibik.png",
+      "tier": 3,
+      "titles": {
+        "tr": "İbibik",
+        "en": "Hoopoe",
+        "az": "Şanapipik",
+        "es": "Abubilla",
+        "ru": "Удод"
+      },
+      "subject": "a hoopoe with its crest raised on a wall",
+      "tags": [
+        "kuş",
+        "Türkiye"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-kus-035",
+      "file": "035-gece-kelebegi.png",
+      "tier": 3,
+      "titles": {
+        "tr": "Gece Kelebeği",
+        "en": "Atlas Moth",
+        "az": "Atlas gecə kəpənəyi",
+        "es": "Polilla atlas",
+        "ru": "Павлиноглазка атлас"
+      },
+      "subject": "a large patterned moth on a tree trunk",
+      "tags": [
+        "kelebek"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-kus-036",
+      "file": "036-su-kizi.png",
+      "tier": 3,
+      "titles": {
+        "tr": "Su Kızı",
+        "en": "Damselfly",
+        "az": "Su qızı",
+        "es": "Caballito del diablo",
+        "ru": "Стрелка"
+      },
+      "subject": "two slender blue damselflies on a reed",
+      "tags": [
+        "böcek"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-kus-037",
+      "file": "037-orumcek-agi-ve-ciy.png",
+      "tier": 3,
+      "titles": {
+        "tr": "Örümcek Ağı ve Çiy",
+        "en": "Spider Web with Dew",
+        "az": "Bağ hörümçəyinin toru",
+        "es": "Telaraña del jardín con rocío",
+        "ru": "Паутина с росой"
+      },
+      "subject": "a round web with dew drops and a small garden spider, not scary",
+      "tags": [
+        "böcek"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-kus-038",
+      "file": "038-kumru.png",
+      "tier": 3,
+      "titles": {
+        "tr": "Kumru",
+        "en": "Collared Dove",
+        "az": "Halqalı qumru",
+        "es": "Tórtola turca",
+        "ru": "Кольчатая горлица"
+      },
+      "subject": "two collared doves on a balcony rail",
+      "tags": [
+        "kuş",
+        "Türkiye"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-kus-039",
+      "file": "039-dag-kartali.png",
+      "tier": 3,
+      "titles": {
+        "tr": "Dağ Kartalı",
+        "en": "Golden Eagle",
+        "az": "Qızıl qartal",
+        "es": "Águila real",
+        "ru": "Беркут"
+      },
+      "subject": "a golden eagle perched on a mountain rock",
+      "tags": [
+        "kuş"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-kus-040",
+      "file": "040-kizil-sahin.png",
+      "tier": 4,
+      "titles": {
+        "tr": "Kızıl Şahin",
+        "en": "Kestrel",
+        "az": "Adi tərlan",
+        "es": "Cernícalo",
+        "ru": "Пустельга"
+      },
+      "subject": "a kestrel hovering over a meadow",
+      "tags": [
+        "kuş"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-kus-041",
+      "file": "041-bulbul.png",
+      "tier": 4,
+      "titles": {
+        "tr": "Bülbül",
+        "en": "Nightingale",
+        "az": "Bülbül",
+        "es": "Ruiseñor",
+        "ru": "Соловей"
+      },
+      "subject": "a nightingale singing in a rose bush",
+      "tags": [
+        "kuş",
+        "Türkiye"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-kus-042",
+      "file": "042-sinekkapan.png",
+      "tier": 4,
+      "titles": {
+        "tr": "Sinekkapan",
+        "en": "Flycatcher",
+        "az": "Milçəkqapan",
+        "es": "Papamoscas",
+        "ru": "Мухоловка"
+      },
+      "subject": "a pied flycatcher at a nest box",
+      "tags": [
+        "kuş"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-kus-043",
+      "file": "043-kelebegin-dogusu.png",
+      "tier": 4,
+      "titles": {
+        "tr": "Kelebeğin Doğuşu",
+        "en": "A Butterfly Emerges",
+        "az": "Kəpənəyin doğuşu",
+        "es": "Nace una mariposa",
+        "ru": "Рождение бабочки"
+      },
+      "subject": "a butterfly emerging from its chrysalis on a stem",
+      "tags": [
+        "kelebek"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-kus-044",
+      "file": "044-golde-balikcil.png",
+      "tier": 4,
+      "titles": {
+        "tr": "Gölde Balıkçıl",
+        "en": "Grey Heron",
+        "az": "Boz vağ",
+        "es": "Garza real",
+        "ru": "Серая цапля"
+      },
+      "subject": "a grey heron standing still in a pond",
+      "tags": [
+        "kuş"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-kus-045",
+      "file": "045-kugular.png",
+      "tier": 4,
+      "titles": {
+        "tr": "Kuğular",
+        "en": "Mute Swans",
+        "az": "Lal qu quşları",
+        "es": "Cisnes vulgares",
+        "ru": "Лебеди-шипуны"
+      },
+      "subject": "two swans on a calm lake",
+      "tags": [
+        "kuş"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-kus-046",
+      "file": "046-cayirda-bocekler.png",
+      "tier": 4,
+      "titles": {
+        "tr": "Çayırda Böcekler",
+        "en": "Meadow Insects",
+        "az": "Çəmənlik həşəratları",
+        "es": "Insectos del prado",
+        "ru": "Насекомые луга"
+      },
+      "subject": "bees, beetles, a grasshopper and butterflies among meadow flowers",
+      "tags": [
+        "böcek"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-kus-047",
+      "file": "047-kus-gocu.png",
+      "tier": 4,
+      "titles": {
+        "tr": "Kuş Göçü",
+        "en": "Bird Migration",
+        "az": "Quş köçü",
+        "es": "Migración de aves",
+        "ru": "Перелёт птиц"
+      },
+      "subject": "a V-shaped flock of storks over a mountain pass",
+      "tags": [
+        "kuş",
+        "göçmen"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-kus-048",
+      "file": "048-agac-kovugunda-baykus.png",
+      "tier": 4,
+      "titles": {
+        "tr": "Ağaç Kovuğunda Baykuş",
+        "en": "Owl in a Tree Hollow",
+        "az": "Ağac oyuğunda bayquş",
+        "es": "Búho en el hueco",
+        "ru": "Сова в дупле"
+      },
+      "subject": "a tawny owl peeking from a tree hollow at night",
+      "tags": [
+        "kuş"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-kus-049",
+      "file": "049-bataklik-kuslari.png",
+      "tier": 4,
+      "titles": {
+        "tr": "Bataklık Kuşları",
+        "en": "Wetland Birds",
+        "az": "Bataqlıq quşları",
+        "es": "Aves del humedal",
+        "ru": "Птицы болот"
+      },
+      "subject": "herons, coots and a spoonbill in a reed marsh",
+      "tags": [
+        "kuş"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-kus-050",
+      "file": "050-kelebek-gocu.png",
+      "tier": 4,
+      "titles": {
+        "tr": "Kelebek Göçü",
+        "en": "Butterfly Migration",
+        "az": "Kəpənək köçü",
+        "es": "Migración de mariposas",
+        "ru": "Миграция бабочек"
+      },
+      "subject": "many painted lady butterflies crossing a flowery hillside",
+      "tags": [
+        "kelebek",
+        "göçmen"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-kus-051",
+      "file": "051-gece-bocekleri.png",
+      "tier": 4,
+      "titles": {
+        "tr": "Gece Böcekleri",
+        "en": "Night Insects",
+        "az": "Gecə həşəratları",
+        "es": "Insectos nocturnos",
+        "ru": "Ночные насекомые"
+      },
+      "subject": "moths around a lantern and fireflies in a garden",
+      "tags": [
+        "böcek"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-kus-052",
+      "file": "052-kus-yuvasi.png",
+      "tier": 4,
+      "titles": {
+        "tr": "Kuş Yuvası",
+        "en": "Bird's Nest",
+        "az": "Quş yuvası",
+        "es": "Nido de pájaro",
+        "ru": "Птичье гнездо"
+      },
+      "subject": "a nest with three blue eggs and a parent bird",
+      "tags": [
+        "kuş"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-kus-053",
+      "file": "053-su-bocekleri.png",
+      "tier": 5,
+      "titles": {
+        "tr": "Su Böcekleri",
+        "en": "Pond Insects",
+        "az": "Gölməçə həşəratları",
+        "es": "Insectos del estanque",
+        "ru": "Прудовые насекомые"
+      },
+      "subject": "water striders, a diving beetle and a dragonfly nymph in a pond",
+      "tags": [
+        "böcek"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-kus-054",
+      "file": "054-kuscennetinde-sabah.png",
+      "tier": 5,
+      "titles": {
+        "tr": "Kuşcennetinde Sabah",
+        "en": "Morning at the Bird Sanctuary",
+        "az": "Quş cənnətində səhər",
+        "es": "Mañana en el santuario de aves",
+        "ru": "Утро в птичьем заповеднике"
+      },
+      "subject": "a lake with pelicans, cormorants and herons at dawn",
+      "tags": [
+        "kuş",
+        "Türkiye"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-kus-055",
+      "file": "055-flamingo-golu.png",
+      "tier": 5,
+      "titles": {
+        "tr": "Flamingo Gölü",
+        "en": "Flamingo Lake",
+        "az": "Flaminqo gölü",
+        "es": "Lago de flamencos",
+        "ru": "Озеро фламинго"
+      },
+      "subject": "hundreds of flamingos on a pink salt lake",
+      "tags": [
+        "kuş"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-kus-056",
+      "file": "056-kayalikta-deniz-kuslari.png",
+      "tier": 5,
+      "titles": {
+        "tr": "Kayalıkta Deniz Kuşları",
+        "en": "Seabird Cliff",
+        "az": "Qayalıqda dəniz quşları",
+        "es": "Acantilado de aves marinas",
+        "ru": "Птичий базар"
+      },
+      "subject": "gulls and shags nesting on sea cliffs",
+      "tags": [
+        "kuş",
+        "deniz"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-kus-057",
+      "file": "057-arilarin-cicek-tarlasi.png",
+      "tier": 5,
+      "titles": {
+        "tr": "Arıların Çiçek Tarlası",
+        "en": "Bees in a Flower Field",
+        "az": "Arılar çiçək tarlasında",
+        "es": "Abejas en el campo de flores",
+        "ru": "Пчёлы на цветочном поле"
+      },
+      "subject": "bees working over a field of sunflowers and clover",
+      "tags": [
+        "böcek"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-kus-058",
+      "file": "058-kis-kuslari.png",
+      "tier": 5,
+      "titles": {
+        "tr": "Kış Kuşları",
+        "en": "Winter Birds",
+        "az": "Qış quşları",
+        "es": "Aves de invierno",
+        "ru": "Зимние птицы"
+      },
+      "subject": "a bullfinch, tits and a robin on snowy branches",
+      "tags": [
+        "kuş",
+        "kış"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-kus-059",
+      "file": "059-ormanin-sesleri.png",
+      "tier": 5,
+      "titles": {
+        "tr": "Ormanın Sesleri",
+        "en": "Forest Songbirds",
+        "az": "Meşənin səsləri",
+        "es": "Aves cantoras del bosque",
+        "ru": "Лесные певчие птицы"
+      },
+      "subject": "several songbirds singing on branches in a spring forest",
+      "tags": [
+        "kuş"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-kus-060",
+      "file": "060-bocek-oteli.png",
+      "tier": 5,
+      "titles": {
+        "tr": "Böcek Oteli",
+        "en": "Insect Hotel",
+        "az": "Həşərat oteli",
+        "es": "Hotel de insectos",
+        "ru": "Отель для насекомых"
+      },
+      "subject": "a wooden bug hotel with bees, ladybirds and beetles",
+      "tags": [
+        "böcek"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-kus-061",
+      "file": "061-kanyonda-akbabalar.png",
+      "tier": 5,
+      "titles": {
+        "tr": "Kanyonda Akbabalar",
+        "en": "Vultures in the Canyon",
+        "az": "Kanyonda kərkəslər",
+        "es": "Buitres en el cañón",
+        "ru": "Грифы в каньоне"
+      },
+      "subject": "griffon vultures soaring over a rocky canyon",
+      "tags": [
+        "kuş"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-kus-062",
+      "file": "062-bahar-kelebekleri.png",
+      "tier": 5,
+      "titles": {
+        "tr": "Bahar Kelebekleri",
+        "en": "Spring Butterflies",
+        "az": "Bahar kəpənəkləri",
+        "es": "Mariposas de primavera",
+        "ru": "Весенние бабочки"
+      },
+      "subject": "brimstones, orange-tips and blues among blossoms",
+      "tags": [
+        "kelebek"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-kus-063",
+      "file": "063-sazlikta-kamisbulbulu.png",
+      "tier": 5,
+      "titles": {
+        "tr": "Sazlıkta Kamışbülbülü",
+        "en": "Reed Warbler",
+        "az": "Qamışlıq bülbülü",
+        "es": "Carricero",
+        "ru": "Камышовка"
+      },
+      "subject": "a reed warbler singing on a swaying reed",
+      "tags": [
+        "kuş"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-kus-064",
+      "file": "064-kuscenneti-golu.png",
+      "tier": 5,
+      "titles": {
+        "tr": "Kuşcenneti Gölü",
+        "en": "Bird Paradise Lake",
+        "az": "Quş cənnəti gölü",
+        "es": "Lago paraíso de aves",
+        "ru": "Птичий рай на озере"
+      },
+      "subject": "a lake with many kinds of water birds and reed islands",
+      "tags": [
+        "kuş",
+        "Türkiye"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-kus-065",
+      "file": "065-boceklerin-gizli-dunyasi.png",
+      "tier": 5,
+      "titles": {
+        "tr": "Böceklerin Gizli Dünyası",
+        "en": "Secret World of Insects",
+        "az": "Həşəratların gizli dünyası",
+        "es": "El mundo secreto de los insectos",
+        "ru": "Тайный мир насекомых"
+      },
+      "subject": "a close-up of a log with beetles, ants, a snail and mushrooms",
+      "tags": [
+        "böcek"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-kus-066",
+      "file": "066-kelebekler-vadisi.png",
+      "tier": 6,
+      "titles": {
+        "tr": "Kelebekler Vadisi",
+        "en": "Valley of Butterflies",
+        "az": "Kəpənəklər vadisi",
+        "es": "Valle de las mariposas",
+        "ru": "Долина бабочек"
+      },
+      "subject": "a green coastal valley with many tiger moths on tree trunks",
+      "tags": [
+        "kelebek",
+        "Türkiye"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-kus-067",
+      "file": "067-leylek-koyu.png",
+      "tier": 6,
+      "titles": {
+        "tr": "Leylek Köyü",
+        "en": "Stork Village",
+        "az": "Leylək kəndi",
+        "es": "Pueblo de cigüeñas",
+        "ru": "Деревня аистов"
+      },
+      "subject": "storks nesting on every roof and chimney of a village",
+      "tags": [
+        "kuş",
+        "göçmen"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-kus-068",
+      "file": "068-gece-ormaninda-baykuslar.png",
+      "tier": 6,
+      "titles": {
+        "tr": "Gece Ormanında Baykuşlar",
+        "en": "Owls in the Night Forest",
+        "az": "Gecə meşəsində bayquşlar",
+        "es": "Búhos en el bosque nocturno",
+        "ru": "Совы в ночном лесу"
+      },
+      "subject": "several owl species on branches under the moon",
+      "tags": [
+        "kuş"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-kus-069",
+      "file": "069-bataklikta-yusufcuklar.png",
+      "tier": 6,
+      "titles": {
+        "tr": "Bataklıkta Yusufçuklar",
+        "en": "Dragonflies over the Marsh",
+        "az": "Bataqlıqda iynəcələr",
+        "es": "Libélulas en el pantano",
+        "ru": "Стрекозы над болотом"
+      },
+      "subject": "many colorful dragonflies over water lilies",
+      "tags": [
+        "böcek"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-kus-070",
+      "file": "070-kus-gozlem-kulesi.png",
+      "tier": 6,
+      "titles": {
+        "tr": "Kuş Gözlem Kulesi",
+        "en": "Birdwatching Tower",
+        "az": "Quş müşahidə qülləsi",
+        "es": "Torre de observación de aves",
+        "ru": "Вышка для наблюдения за птицами"
+      },
+      "subject": "a wooden tower over a wetland with flocks of birds",
+      "tags": [
+        "kuş"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-kus-071",
+      "file": "071-agac-tepesinde-yuvalar.png",
+      "tier": 6,
+      "titles": {
+        "tr": "Ağaç Tepesinde Yuvalar",
+        "en": "Nests in the Treetops",
+        "az": "Ağac başında yuvalar",
+        "es": "Nidos en las copas",
+        "ru": "Гнёзда на верхушках"
+      },
+      "subject": "herons and cormorants nesting in tall trees",
+      "tags": [
+        "kuş"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-kus-072",
+      "file": "072-yaz-cayiri-bocekleri.png",
+      "tier": 6,
+      "titles": {
+        "tr": "Yaz Çayırı Böcekleri",
+        "en": "Summer Meadow Life",
+        "az": "Yay çəmənliyi həyatı",
+        "es": "Vida en el prado de verano",
+        "ru": "Жизнь летнего луга"
+      },
+      "subject": "crickets, beetles, bees and butterflies among tall grass",
+      "tags": [
+        "böcek"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-kus-073",
+      "file": "073-kis-gocmenleri.png",
+      "tier": 6,
+      "titles": {
+        "tr": "Kış Göçmenleri",
+        "en": "Winter Visitors",
+        "az": "Qış qonaqları",
+        "es": "Visitantes de invierno",
+        "ru": "Зимние гости"
+      },
+      "subject": "flocks of ducks and geese on a misty lake in winter",
+      "tags": [
+        "kuş",
+        "göçmen"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-kus-074",
+      "file": "074-arilar-ve-petekler.png",
+      "tier": 6,
+      "titles": {
+        "tr": "Arılar ve Petekler",
+        "en": "Bees and Combs",
+        "az": "Arılar və pətəklər",
+        "es": "Abejas y panales",
+        "ru": "Пчёлы и соты"
+      },
+      "subject": "a wild honeycomb on a tree with many bees",
+      "tags": [
+        "böcek"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-kus-075",
+      "file": "075-kuslar-ve-bocekler-bahcesi.png",
+      "tier": 6,
+      "titles": {
+        "tr": "Kuşlar ve Böcekler Bahçesi",
+        "en": "Garden of Birds and Insects",
+        "az": "Quşlar və həşəratlar bağı",
+        "es": "Jardín de aves e insectos",
+        "ru": "Сад птиц и насекомых"
+      },
+      "subject": "a garden with birds, butterflies and bees at every flower and branch",
+      "tags": [
+        "kuş",
+        "böcek"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-kus-076",
+      "file": "076-buyuk-goc-yolu.png",
+      "tier": 6,
+      "titles": {
+        "tr": "Büyük Göç Yolu",
+        "en": "The Great Flyway",
+        "az": "Böyük köç yolu",
+        "es": "La gran ruta migratoria",
+        "ru": "Великий пролётный путь"
+      },
+      "subject": "storks, raptors and cranes streaming over a strait between two coasts",
+      "tags": [
+        "kuş",
+        "göçmen"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-kus-077",
+      "file": "077-yagmur-ormani-kuslari.png",
+      "tier": 6,
+      "titles": {
+        "tr": "Yağmur Ormanı Kuşları",
+        "en": "Rainforest Birds",
+        "az": "Yağış meşəsi quşları",
+        "es": "Aves de la selva",
+        "ru": "Птицы тропического леса"
+      },
+      "subject": "toucans, parrots and hummingbirds among tropical flowers",
+      "tags": [
+        "kuş"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-kus-078",
+      "file": "078-kelebek-koleksiyonu.png",
+      "tier": 6,
+      "titles": {
+        "tr": "Kelebek Koleksiyonu",
+        "en": "Butterfly Gallery",
+        "az": "Kəpənək qalereyası",
+        "es": "Galería de mariposas",
+        "ru": "Галерея бабочек"
+      },
+      "subject": "a grid of twelve living butterflies of different species on flowers",
+      "tags": [
+        "kelebek"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-kus-079",
+      "file": "079-gol-kiyisinda-bir-gun.png",
+      "tier": 7,
+      "titles": {
+        "tr": "Göl Kıyısında Bir Gün",
+        "en": "A Day by the Lake",
+        "az": "Göl kənarında bir gün",
+        "es": "Un día junto al lago",
+        "ru": "День у озера"
+      },
+      "subject": "birds, dragonflies, frogs and butterflies around a lake",
+      "tags": [
+        "kuş",
+        "böcek"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-kus-080",
+      "file": "080-kuslarin-sarkisi.png",
+      "tier": 7,
+      "titles": {
+        "tr": "Kuşların Şarkısı",
+        "en": "Dawn Chorus",
+        "az": "Səhər nəğməsi",
+        "es": "Coro del amanecer",
+        "ru": "Утренний хор"
+      },
+      "subject": "many songbirds singing in a blossoming orchard at sunrise",
+      "tags": [
+        "kuş"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-kus-081",
+      "file": "081-toprak-alti-ve-ustu.png",
+      "tier": 7,
+      "titles": {
+        "tr": "Toprak Altı ve Üstü",
+        "en": "Above and Below the Ground",
+        "az": "Torpaq altı və üstü",
+        "es": "Arriba y abajo del suelo",
+        "ru": "Над и под землёй"
+      },
+      "subject": "birds and bees above, ants, beetles and worms below ground in a cut-away",
+      "tags": [
+        "böcek"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-kus-082",
+      "file": "082-kuscennetinin-panoramasi.png",
+      "tier": 7,
+      "titles": {
+        "tr": "Kuşcennetinin Panoraması",
+        "en": "Bird Sanctuary Panorama",
+        "az": "Quş cənnəti panoraması",
+        "es": "Panorama del santuario de aves",
+        "ru": "Панорама птичьего заповедника"
+      },
+      "subject": "a wide wetland with thousands of birds, reeds and islands",
+      "tags": [
+        "kuş",
+        "Türkiye"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-kus-083",
+      "file": "083-bocek-kralligi.png",
+      "tier": 7,
+      "titles": {
+        "tr": "Böcek Krallığı",
+        "en": "Kingdom of Insects",
+        "az": "Həşəratlar səltənəti",
+        "es": "Reino de los insectos",
+        "ru": "Царство насекомых"
+      },
+      "subject": "a detailed meadow at insect height with dozens of species",
+      "tags": [
+        "böcek"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-kus-084",
+      "file": "084-kelebekler-bahcesi.png",
+      "tier": 7,
+      "titles": {
+        "tr": "Kelebekler Bahçesi",
+        "en": "Garden of Butterflies",
+        "az": "Kəpənəklər bağı",
+        "es": "Jardín de mariposas",
+        "ru": "Сад бабочек"
+      },
+      "subject": "a summer garden full of butterflies of every color",
+      "tags": [
+        "kelebek"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-kus-085",
+      "file": "085-kiyida-kus-suruleri.png",
+      "tier": 7,
+      "titles": {
+        "tr": "Kıyıda Kuş Sürüleri",
+        "en": "Flocks on the Shore",
+        "az": "Sahildə quş sürüləri",
+        "es": "Bandadas en la orilla",
+        "ru": "Стаи на берегу"
+      },
+      "subject": "waders and gulls on a long sandy shore at low tide",
+      "tags": [
+        "kuş",
+        "deniz"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-kus-086",
+      "file": "086-gece-ve-gunduz-kanatlari.png",
+      "tier": 7,
+      "titles": {
+        "tr": "Gece ve Gündüz Kanatları",
+        "en": "Wings of Day and Night",
+        "az": "Gündüz və gecə qanadları",
+        "es": "Alas del día y la noche",
+        "ru": "Крылья дня и ночи"
+      },
+      "subject": "day birds and butterflies on one side, owls and moths on the other",
+      "tags": [
+        "kuş",
+        "böcek"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-kus-087",
+      "file": "087-daglarin-yirtici-kuslari.png",
+      "tier": 7,
+      "titles": {
+        "tr": "Dağların Yırtıcı Kuşları",
+        "en": "Raptors of the Mountains",
+        "az": "Dağların yırtıcı quşları",
+        "es": "Rapaces de las montañas",
+        "ru": "Хищные птицы гор"
+      },
+      "subject": "eagles, vultures and falcons soaring over peaks",
+      "tags": [
+        "kuş"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-kus-088",
+      "file": "088-dort-mevsim-kuslari.png",
+      "tier": 7,
+      "titles": {
+        "tr": "Dört Mevsim Kuşları",
+        "en": "Birds Through the Seasons",
+        "az": "Fəsillər boyu quşlar",
+        "es": "Aves en cada estación",
+        "ru": "Птицы во все сезоны"
+      },
+      "subject": "one tree in four seasons with the birds that visit it",
+      "tags": [
+        "kuş"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-kus-089",
+      "file": "089-gocmenlerin-yolculugu.png",
+      "tier": 7,
+      "titles": {
+        "tr": "Göçmenlerin Yolculuğu",
+        "en": "Journey of the Migrants",
+        "az": "Köçərilərin səyahəti",
+        "es": "El viaje de los migrantes",
+        "ru": "Путешествие перелётных"
+      },
+      "subject": "storks, swallows and butterflies flying over Anatolia toward Africa",
+      "tags": [
+        "kuş",
+        "göçmen"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-kus-090",
+      "file": "090-ormanin-katlari-ve-kanatlilar.png",
+      "tier": 7,
+      "titles": {
+        "tr": "Ormanın Katları ve Kanatlılar",
+        "en": "Wings Through the Forest Layers",
+        "az": "Meşə qatlarında qanadlılar",
+        "es": "Alas en los estratos del bosque",
+        "ru": "Крылья в ярусах леса"
+      },
+      "subject": "a forest cut-away from canopy to floor with birds and insects at each level",
+      "tags": [
+        "kuş",
+        "böcek"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-kus-091",
+      "file": "091-kuslar-ve-bocekler.png",
+      "tier": 7,
+      "titles": {
+        "tr": "Kuşlar ve Böcekler",
+        "en": "Birds and Insects",
+        "az": "Quşlar və həşəratlar",
+        "es": "Aves e insectos",
+        "ru": "Птицы и насекомые"
+      },
+      "subject": "a grand finale scene of birds and insects in a meadow, forest and lake",
+      "tags": [
+        "kuş",
+        "böcek"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    }
+  ]
+}

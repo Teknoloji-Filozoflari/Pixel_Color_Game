@@ -2164,5 +2164,125 @@
     "az": "Mandalalar və naxışlar: mandalalar, kaleydoskop, mozaika və həndəsi naxışlar.",
     "es": "Mandalas y patrones: mandalas, caleidoscopios, mosaicos y patrones geométricos.",
     "ru": "Мандалы и узоры: мандалы, калейдоскопы, мозаики и геометрические узоры."
+  },
+  "Müzik ve Enstrümanlar": {
+    "en": "Music and Instruments",
+    "az": "Musiqi və alətlər",
+    "es": "Música e instrumentos",
+    "ru": "Музыка и инструменты"
+  },
+  "Müzik ve enstrümanlar: Türk ve dünya çalgıları, orkestra ve müzik toplulukları.": {
+    "en": "Music and instruments: Turkish and world instruments, orchestras and ensembles.",
+    "az": "Musiqi və alətlər: türk və dünya alətləri, orkestrlər və ansambllar.",
+    "es": "Música e instrumentos: instrumentos turcos y del mundo, orquestas y conjuntos.",
+    "ru": "Музыка и инструменты: турецкие и мировые инструменты, оркестры и ансамбли."
+  },
+  "Mevsimler ve Özel Günler": {
+    "en": "Seasons and Special Days",
+    "az": "Fəsillər və xüsusi günlər",
+    "es": "Estaciones y días especiales",
+    "ru": "Времена года и праздники"
+  },
+  "Mevsimler ve özel günler: dört mevsim, bayramlar, gelenekler ve kutlamalar.": {
+    "en": "Seasons and special days: the four seasons, holidays, traditions and celebrations.",
+    "az": "Fəsillər və xüsusi günlər: dörd fəsil, bayramlar, adətlər və şənliklər.",
+    "es": "Estaciones y días especiales: las cuatro estaciones, fiestas, tradiciones y celebraciones.",
+    "ru": "Времена года и праздники: четыре сезона, праздники, традиции и торжества."
+  },
+  "Mimari ve Köprüler": {
+    "en": "Architecture and Bridges",
+    "az": "Memarlıq və körpülər",
+    "es": "Arquitectura y puentes",
+    "ru": "Архитектура и мосты"
+  },
+  "Mimari ve köprüler: kemerler, kubbeler, köprü türleri ve geleneksel evler.": {
+    "en": "Architecture and bridges: arches, domes, bridge types and traditional houses.",
+    "az": "Memarlıq və körpülər: tağlar, günbəzlər, körpü növləri və ənənəvi evlər.",
+    "es": "Arquitectura y puentes: arcos, cúpulas, tipos de puentes y casas tradicionales.",
+    "ru": "Архитектура и мосты: арки, купола, виды мостов и традиционные дома."
+  },
+  "Sevimli Dostlar": {
+    "en": "Cute Friends",
+    "az": "Şirin dostlar",
+    "es": "Amigos adorables",
+    "ru": "Милые друзья"
+  },
+  "Sevimli dostlar: bu oyun için çizilmiş özgün, sevimli karakterler.": {
+    "en": "Cute friends: original, lovable characters made for this game.",
+    "az": "Şirin dostlar: bu oyun üçün çəkilmiş orijinal, sevimli personajlar.",
+    "es": "Amigos adorables: personajes originales y tiernos creados para este juego.",
+    "ru": "Милые друзья: оригинальные милые персонажи, созданные для этой игры."
+  },
+  "Bayraklar ve Haritalar": {
+    "en": "Flags and Maps",
+    "az": "Bayraqlar və xəritələr",
+    "es": "Banderas y mapas",
+    "ru": "Флаги и карты"
+  },
+  "Bayraklar ve haritalar: ülke bayrakları, eski haritalar, küre ve pusula.": {
+    "en": "Flags and maps: national flags, old maps, globes and compasses.",
+    "az": "Bayraqlar və xəritələr: ölkə bayraqları, köhnə xəritələr, qlobus və kompas.",
+    "es": "Banderas y mapas: banderas nacionales, mapas antiguos, globos terráqueos y brújulas.",
+    "ru": "Флаги и карты: государственные флаги, старинные карты, глобусы и компасы."
+  },
+  "Kuşlar ve Böcekler": {
+    "en": "Birds and Insects",
+    "az": "Quşlar və həşəratlar",
+    "es": "Aves e insectos",
+    "ru": "Птицы и насекомые"
+  },
+  "Kuşlar ve böcekler: Türkiye kuşları, göçmen kuşlar, kelebekler ve böcek dünyası.": {
+    "en": "Birds and insects: birds of Türkiye, migrating birds, butterflies and the insect world.",
+    "az": "Quşlar və həşəratlar: Türkiyə quşları, köçəri quşlar, kəpənəklər və həşərat aləmi.",
+    "es": "Aves e insectos: aves de Turquía, aves migratorias, mariposas y el mundo de los insectos.",
+    "ru": "Птицы и насекомые: птицы Турции, перелётные птицы, бабочки и мир насекомых."
+  },
+  "Gökyüzü ve Hava Olayları": {
+    "en": "Sky and Weather",
+    "az": "Səma və hava hadisələri",
+    "es": "Cielo y fenómenos meteorológicos",
+    "ru": "Небо и погода"
+  },
+  "Gökyüzü ve hava olayları: bulutlar, gökkuşağı, kar, sis, fırtına ve gün batımları.": {
+    "en": "Sky and weather: clouds, rainbows, snow, fog, storms and sunsets.",
+    "az": "Səma və hava hadisələri: buludlar, göy qurşağı, qar, duman, fırtına və gün batımları.",
+    "es": "Cielo y fenómenos meteorológicos: nubes, arcoíris, nieve, niebla, tormentas y atardeceres.",
+    "ru": "Небо и погода: облака, радуги, снег, туман, грозы и закаты."
+  },
+  "Dünya Masalları": {
+    "en": "World Tales",
+    "az": "Dünya nağılları",
+    "es": "Cuentos del mundo",
+    "ru": "Сказки мира"
+  },
+  "Dünya masalları: Azerbaycan, Rus, İspanyol, Latin Amerika, Afrika ve Asya halk masalları.": {
+    "en": "World tales: folk tales from Azerbaijan, Russia, Spain, Latin America, Africa and Asia.",
+    "az": "Dünya nağılları: Azərbaycan, rus, ispan, Latın Amerikası, Afrika və Asiya xalq nağılları.",
+    "es": "Cuentos del mundo: cuentos populares de Azerbaiyán, Rusia, España, América Latina, África y Asia.",
+    "ru": "Сказки мира: народные сказки Азербайджана, России, Испании, Латинской Америки, Африки и Азии."
+  },
+  "Orta Çağ Dünyası": {
+    "en": "Medieval World",
+    "az": "Orta əsrlər dünyası",
+    "es": "Mundo medieval",
+    "ru": "Средневековый мир"
+  },
+  "Orta Çağ dünyası: Selçuklular, İslam bilim çağı, Orta Çağ Avrupası, Mali, Çin ve Japonya.": {
+    "en": "Medieval world: the Seljuks, the Islamic golden age of science, medieval Europe, Mali, China and Japan.",
+    "az": "Orta əsrlər dünyası: Səlcuqlar, İslam elminin qızıl dövrü, orta əsrlər Avropası, Mali, Çin və Yaponiya.",
+    "es": "Mundo medieval: los selyúcidas, la edad de oro de la ciencia islámica, la Europa medieval, Malí, China y Japón.",
+    "ru": "Средневековый мир: сельджуки, золотой век исламской науки, средневековая Европа, Мали, Китай и Япония."
+  },
+  "Astronomi": {
+    "en": "Astronomy",
+    "az": "Astronomiya",
+    "es": "Astronomía",
+    "ru": "Астрономия"
+  },
+  "Astronomi: gezegenler, tutulmalar, takımyıldızları, bulutsular ve gözlemevleri.": {
+    "en": "Astronomy: planets, eclipses, constellations, nebulae and observatories.",
+    "az": "Astronomiya: planetlər, tutulmalar, bürclər, dumanlıqlar və rəsədxanalar.",
+    "es": "Astronomía: planetas, eclipses, constelaciones, nebulosas y observatorios.",
+    "ru": "Астрономия: планеты, затмения, созвездия, туманности и обсерватории."
   }
 }

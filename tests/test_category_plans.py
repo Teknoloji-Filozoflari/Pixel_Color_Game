@@ -30,6 +30,16 @@ PLANS = {
     "dinozor": "Dinozorlar ve Tarih Öncesi",
     "mutfak": "Türk Mutfağı",
     "mandala": "Mandala ve Desenler",
+    "muzik": "Müzik ve Enstrümanlar",
+    "mevsim": "Mevsimler ve Özel Günler",
+    "mimari": "Mimari ve Köprüler",
+    "dostlar": "Sevimli Dostlar",
+    "harita": "Bayraklar ve Haritalar",
+    "kus": "Kuşlar ve Böcekler",
+    "hava": "Gökyüzü ve Hava Olayları",
+    "dunyamasal": "Dünya Masalları",
+    "ortacag": "Orta Çağ Dünyası",
+    "astronomi": "Astronomi",
 }
 PLANNED = (*PLANS, "sualti")
 
@@ -102,3 +112,11 @@ def test_ancient_world_does_not_repeat_tarih_monuments():
     words = ("egypt", "pharaoh", "pyramid of giza", "roman", "greek", "parthenon", "colosseum", "acropolis")
     for item in package("antik").items:
         assert not any(word in item.subject.lower() for word in words), item.id
+
+
+def test_risky_plans_carry_their_safety_rules():
+    """Sevimli Dostlar and Bayraklar ve Haritalar need extra checks before any picture is made."""
+    assert "must not resemble any existing mascot" in package("dostlar").prompt_block
+    assert "no political borders" in package("harita").prompt_block
+    assert "Not based on any film" in package("dunyamasal").prompt_block
+    assert "No portraits or recognizable historical people" in package("ortacag").prompt_block

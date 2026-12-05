@@ -1,0 +1,2059 @@
+{
+  "schema": 1,
+  "category": "Müzik ve Enstrümanlar",
+  "id_prefix": "sample-muzik-",
+  "interpretation": "Çalgıların ve müzik topluluklarının sanatsal piksel yorumu.",
+  "prompt_block": "Musical instruments drawn true to their real shape, strings and keys, simplified. No brand names, logos or maker labels on any instrument, no readable sheet music (notes shown as simple dots or none), no famous or real musicians. People are generic, small or seen from behind; mixed genders and ages.",
+  "items": [
+    {
+      "id": "sample-muzik-001",
+      "file": "001-baglama.png",
+      "tier": 1,
+      "titles": {
+        "tr": "Bağlama",
+        "en": "Bağlama",
+        "az": "Bağlama",
+        "es": "Bağlama",
+        "ru": "Баглама"
+      },
+      "subject": "one long-necked bağlama lying on a cloth",
+      "tags": [
+        "Türk çalgısı",
+        "telli"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-muzik-002",
+      "file": "002-davul.png",
+      "tier": 1,
+      "titles": {
+        "tr": "Davul",
+        "en": "Drum",
+        "az": "Nağara",
+        "es": "Tambor",
+        "ru": "Барабан"
+      },
+      "subject": "one big davul drum with two sticks",
+      "tags": [
+        "Türk çalgısı",
+        "vurmalı"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-muzik-003",
+      "file": "003-ney.png",
+      "tier": 1,
+      "titles": {
+        "tr": "Ney",
+        "en": "Ney",
+        "az": "Ney",
+        "es": "Ney",
+        "ru": "Ней"
+      },
+      "subject": "one reed ney flute on a plain background",
+      "tags": [
+        "Türk çalgısı",
+        "üflemeli"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-muzik-004",
+      "file": "004-darbuka.png",
+      "tier": 1,
+      "titles": {
+        "tr": "Darbuka",
+        "en": "Darbuka",
+        "az": "Dümbək",
+        "es": "Darbuka",
+        "ru": "Дарбука"
+      },
+      "subject": "one goblet-shaped darbuka with a simple pattern",
+      "tags": [
+        "Türk çalgısı",
+        "vurmalı"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-muzik-005",
+      "file": "005-keman.png",
+      "tier": 1,
+      "titles": {
+        "tr": "Keman",
+        "en": "Violin",
+        "az": "Skripka",
+        "es": "Violín",
+        "ru": "Скрипка"
+      },
+      "subject": "one violin with its bow",
+      "tags": [
+        "telli",
+        "klasik"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-muzik-006",
+      "file": "006-akordeon.png",
+      "tier": 1,
+      "titles": {
+        "tr": "Akordeon",
+        "en": "Accordion",
+        "az": "Akkordeon",
+        "es": "Acordeón",
+        "ru": "Аккордеон"
+      },
+      "subject": "one red accordion half open",
+      "tags": [
+        "tuşlu"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-muzik-007",
+      "file": "007-trompet.png",
+      "tier": 1,
+      "titles": {
+        "tr": "Trompet",
+        "en": "Trumpet",
+        "az": "Truba",
+        "es": "Trompeta",
+        "ru": "Труба"
+      },
+      "subject": "one shiny brass trumpet",
+      "tags": [
+        "üflemeli"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-muzik-008",
+      "file": "008-zil-takimi.png",
+      "tier": 1,
+      "titles": {
+        "tr": "Zil Takımı",
+        "en": "Tambourine",
+        "az": "Qaval",
+        "es": "Pandereta",
+        "ru": "Бубен"
+      },
+      "subject": "one round tambourine with small metal jingles",
+      "tags": [
+        "vurmalı"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-muzik-009",
+      "file": "009-metronom.png",
+      "tier": 1,
+      "titles": {
+        "tr": "Metronom",
+        "en": "Metronome",
+        "az": "Metronom",
+        "es": "Metrónomo",
+        "ru": "Метроном"
+      },
+      "subject": "one wooden pyramid metronome",
+      "tags": [
+        "müzik"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-muzik-010",
+      "file": "010-ksilofon-tokmaklari.png",
+      "tier": 1,
+      "titles": {
+        "tr": "Ksilofon Tokmakları",
+        "en": "Glockenspiel",
+        "az": "Metallofon",
+        "es": "Glockenspiel",
+        "ru": "Металлофон"
+      },
+      "subject": "a small metallophone with rainbow bars and two mallets",
+      "tags": [
+        "vurmalı",
+        "çocuk"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-muzik-011",
+      "file": "011-flut.png",
+      "tier": 1,
+      "titles": {
+        "tr": "Flüt",
+        "en": "Flute",
+        "az": "Fleyta",
+        "es": "Flauta",
+        "ru": "Флейта"
+      },
+      "subject": "one silver flute",
+      "tags": [
+        "üflemeli",
+        "klasik"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-muzik-012",
+      "file": "012-kastanyet.png",
+      "tier": 1,
+      "titles": {
+        "tr": "Kastanyet",
+        "en": "Castanets",
+        "az": "Kastanyetlər",
+        "es": "Castañuelas",
+        "ru": "Кастаньеты"
+      },
+      "subject": "a pair of wooden castanets",
+      "tags": [
+        "vurmalı"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-muzik-013",
+      "file": "013-mizika.png",
+      "tier": 1,
+      "titles": {
+        "tr": "Mızıka",
+        "en": "Harmonica",
+        "az": "Qarmon",
+        "es": "Armónica",
+        "ru": "Губная гармошка"
+      },
+      "subject": "one silver harmonica",
+      "tags": [
+        "üflemeli"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-muzik-014",
+      "file": "014-ud.png",
+      "tier": 2,
+      "titles": {
+        "tr": "Ud",
+        "en": "Oud",
+        "az": "Ud",
+        "es": "Laúd árabe",
+        "ru": "Уд"
+      },
+      "subject": "an oud with a round back and short neck beside its pick",
+      "tags": [
+        "Türk çalgısı",
+        "telli"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-muzik-015",
+      "file": "015-kanun.png",
+      "tier": 2,
+      "titles": {
+        "tr": "Kanun",
+        "en": "Kanun",
+        "az": "Qanun",
+        "es": "Qanún",
+        "ru": "Канун"
+      },
+      "subject": "a trapezoid kanun zither lying on a table",
+      "tags": [
+        "Türk çalgısı",
+        "telli"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-muzik-016",
+      "file": "016-kemence.png",
+      "tier": 2,
+      "titles": {
+        "tr": "Kemençe",
+        "en": "Kemençe",
+        "az": "Kamança",
+        "es": "Kemençe",
+        "ru": "Кеманча"
+      },
+      "subject": "a small Black Sea kemençe with its bow",
+      "tags": [
+        "Türk çalgısı",
+        "telli"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-muzik-017",
+      "file": "017-zurna.png",
+      "tier": 2,
+      "titles": {
+        "tr": "Zurna",
+        "en": "Zurna",
+        "az": "Zurna",
+        "es": "Zurna",
+        "ru": "Зурна"
+      },
+      "subject": "a wooden zurna with a flared bell",
+      "tags": [
+        "Türk çalgısı",
+        "üflemeli"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-muzik-018",
+      "file": "018-tar.png",
+      "tier": 2,
+      "titles": {
+        "tr": "Tar",
+        "en": "Tar",
+        "az": "Tar",
+        "es": "Tar",
+        "ru": "Тар"
+      },
+      "subject": "an Azerbaijani tar with a double-bowl body",
+      "tags": [
+        "telli",
+        "Azerbaycan"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-muzik-019",
+      "file": "019-gitar.png",
+      "tier": 2,
+      "titles": {
+        "tr": "Gitar",
+        "en": "Guitar",
+        "az": "Gitara",
+        "es": "Guitarra",
+        "ru": "Гитара"
+      },
+      "subject": "a classical acoustic guitar leaning on a chair",
+      "tags": [
+        "telli"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-muzik-020",
+      "file": "020-piyano-tuslari.png",
+      "tier": 2,
+      "titles": {
+        "tr": "Piyano Tuşları",
+        "en": "Piano Keys",
+        "az": "Piano dilləri",
+        "es": "Teclas de piano",
+        "ru": "Клавиши пианино"
+      },
+      "subject": "a close view of black and white piano keys",
+      "tags": [
+        "tuşlu"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-muzik-021",
+      "file": "021-cello.png",
+      "tier": 2,
+      "titles": {
+        "tr": "Çello",
+        "en": "Cello",
+        "az": "Violonçel",
+        "es": "Violonchelo",
+        "ru": "Виолончель"
+      },
+      "subject": "a cello standing with its bow",
+      "tags": [
+        "telli",
+        "klasik"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-muzik-022",
+      "file": "022-klarnet.png",
+      "tier": 2,
+      "titles": {
+        "tr": "Klarnet",
+        "en": "Clarinet",
+        "az": "Klarnet",
+        "es": "Clarinete",
+        "ru": "Кларнет"
+      },
+      "subject": "a black clarinet on an open case",
+      "tags": [
+        "üflemeli"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-muzik-023",
+      "file": "023-saksafon.png",
+      "tier": 2,
+      "titles": {
+        "tr": "Saksafon",
+        "en": "Saxophone",
+        "az": "Saksofon",
+        "es": "Saxofón",
+        "ru": "Саксофон"
+      },
+      "subject": "a golden saxophone on a stand",
+      "tags": [
+        "üflemeli"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-muzik-024",
+      "file": "024-gong.png",
+      "tier": 2,
+      "titles": {
+        "tr": "Gong",
+        "en": "Gong",
+        "az": "Qonq",
+        "es": "Gong",
+        "ru": "Гонг"
+      },
+      "subject": "a large bronze gong hanging in a wooden frame",
+      "tags": [
+        "vurmalı"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-muzik-025",
+      "file": "025-kalimba.png",
+      "tier": 2,
+      "titles": {
+        "tr": "Kalimba",
+        "en": "Kalimba",
+        "az": "Kalimba",
+        "es": "Kalimba",
+        "ru": "Калимба"
+      },
+      "subject": "a wooden thumb piano with metal tines",
+      "tags": [
+        "dünya çalgısı"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-muzik-026",
+      "file": "026-balalayka.png",
+      "tier": 2,
+      "titles": {
+        "tr": "Balalayka",
+        "en": "Balalaika",
+        "az": "Balalayka",
+        "es": "Balalaica",
+        "ru": "Балалайка"
+      },
+      "subject": "a triangular balalaika",
+      "tags": [
+        "telli",
+        "dünya çalgısı"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-muzik-027",
+      "file": "027-sokak-muzisyeni-kemani.png",
+      "tier": 3,
+      "titles": {
+        "tr": "Sokak Müzisyeni Kemanı",
+        "en": "Street Violinist",
+        "az": "Küçə skripkaçısı",
+        "es": "Violinista callejero",
+        "ru": "Уличный скрипач"
+      },
+      "subject": "a violinist seen from behind playing on a cobbled street",
+      "tags": [
+        "telli",
+        "sokak"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-muzik-028",
+      "file": "028-davul-zurna.png",
+      "tier": 3,
+      "titles": {
+        "tr": "Davul Zurna",
+        "en": "Davul and Zurna",
+        "az": "Nağara və zurna",
+        "es": "Davul y zurna",
+        "ru": "Давул и зурна"
+      },
+      "subject": "two musicians playing davul and zurna at a village square",
+      "tags": [
+        "Türk çalgısı"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-muzik-029",
+      "file": "029-mehter-davulu.png",
+      "tier": 3,
+      "titles": {
+        "tr": "Mehter Davulu",
+        "en": "Mehter Drummer",
+        "az": "Mehter nağaraçısı",
+        "es": "Tamborilero mehter",
+        "ru": "Барабанщик мехтера"
+      },
+      "subject": "a mehter musician in traditional costume with a kettle drum",
+      "tags": [
+        "Türk çalgısı",
+        "tarih"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-muzik-030",
+      "file": "030-ney-ufleyen.png",
+      "tier": 3,
+      "titles": {
+        "tr": "Ney Üfleyen",
+        "en": "Ney Player",
+        "az": "Ney çalan",
+        "es": "Intérprete de ney",
+        "ru": "Исполнитель на нее"
+      },
+      "subject": "a ney player sitting cross-legged in a quiet room",
+      "tags": [
+        "Türk çalgısı"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-muzik-031",
+      "file": "031-piyano-basinda.png",
+      "tier": 3,
+      "titles": {
+        "tr": "Piyano Başında",
+        "en": "At the Piano",
+        "az": "Piano arxasında",
+        "es": "Al piano",
+        "ru": "За пианино"
+      },
+      "subject": "a child seen from behind playing an upright piano",
+      "tags": [
+        "tuşlu",
+        "çocuk"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-muzik-032",
+      "file": "032-bateri.png",
+      "tier": 3,
+      "titles": {
+        "tr": "Bateri",
+        "en": "Drum Kit",
+        "az": "Barabanlar dəsti",
+        "es": "Batería",
+        "ru": "Ударная установка"
+      },
+      "subject": "a drum kit with cymbals on a small stage",
+      "tags": [
+        "vurmalı"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-muzik-033",
+      "file": "033-arp.png",
+      "tier": 3,
+      "titles": {
+        "tr": "Arp",
+        "en": "Harp",
+        "az": "Arfa",
+        "es": "Arpa",
+        "ru": "Арфа"
+      },
+      "subject": "a tall concert harp beside a window",
+      "tags": [
+        "telli",
+        "klasik"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-muzik-034",
+      "file": "034-akordeoncu.png",
+      "tier": 3,
+      "titles": {
+        "tr": "Akordeoncu",
+        "en": "Accordion Player",
+        "az": "Akkordeonçu",
+        "es": "Acordeonista",
+        "ru": "Аккордеонист"
+      },
+      "subject": "an accordion player on a riverside bench",
+      "tags": [
+        "tuşlu",
+        "sokak"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-muzik-035",
+      "file": "035-kaval-calan-coban.png",
+      "tier": 3,
+      "titles": {
+        "tr": "Kaval Çalan Çoban",
+        "en": "Shepherd's Kaval",
+        "az": "Kavallı çoban",
+        "es": "Pastor con kaval",
+        "ru": "Пастух с кавалом"
+      },
+      "subject": "a shepherd playing a long kaval on a hillside with sheep",
+      "tags": [
+        "Türk çalgısı",
+        "üflemeli"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-muzik-036",
+      "file": "036-gramofon.png",
+      "tier": 3,
+      "titles": {
+        "tr": "Gramofon",
+        "en": "Gramophone",
+        "az": "Qrammofon",
+        "es": "Gramófono",
+        "ru": "Граммофон"
+      },
+      "subject": "an old gramophone with a big flower horn",
+      "tags": [
+        "müzik"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-muzik-037",
+      "file": "037-plak-ve-pikap.png",
+      "tier": 3,
+      "titles": {
+        "tr": "Plak ve Pikap",
+        "en": "Record Player",
+        "az": "Plastinka və patefon",
+        "es": "Tocadiscos",
+        "ru": "Проигрыватель"
+      },
+      "subject": "a record turning on a wooden turntable, no labels",
+      "tags": [
+        "müzik"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-muzik-038",
+      "file": "038-muzik-kutusu.png",
+      "tier": 3,
+      "titles": {
+        "tr": "Müzik Kutusu",
+        "en": "Music Box",
+        "az": "Musiqi qutusu",
+        "es": "Caja de música",
+        "ru": "Музыкальная шкатулка"
+      },
+      "subject": "an open music box with a small turning comb cylinder",
+      "tags": [
+        "müzik"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-muzik-039",
+      "file": "039-can-kulesi.png",
+      "tier": 3,
+      "titles": {
+        "tr": "Çan Kulesi",
+        "en": "Bell Tower Chimes",
+        "az": "Zəng qülləsi",
+        "es": "Campanario",
+        "ru": "Звонница"
+      },
+      "subject": "a row of bronze bells in an open tower",
+      "tags": [
+        "vurmalı"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-muzik-040",
+      "file": "040-ruzgar-cani.png",
+      "tier": 4,
+      "titles": {
+        "tr": "Rüzgâr Çanı",
+        "en": "Wind Chime",
+        "az": "Külək zəngi",
+        "es": "Carillón de viento",
+        "ru": "Музыка ветра"
+      },
+      "subject": "metal tubes of a wind chime under a porch roof",
+      "tags": [
+        "vurmalı"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-muzik-041",
+      "file": "041-telli-calgilar-atolyesi.png",
+      "tier": 4,
+      "titles": {
+        "tr": "Telli Çalgılar Atölyesi",
+        "en": "Instrument Maker's Workshop",
+        "az": "Alət ustası emalatxanası",
+        "es": "Taller de luthier",
+        "ru": "Мастерская музыкальных инструментов"
+      },
+      "subject": "half-built bağlamas and violins hanging in a workshop",
+      "tags": [
+        "zanaat",
+        "telli"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-muzik-042",
+      "file": "042-fasil-heyeti.png",
+      "tier": 4,
+      "titles": {
+        "tr": "Fasıl Heyeti",
+        "en": "Fasıl Ensemble",
+        "az": "Fasil heyəti",
+        "es": "Conjunto de fasıl",
+        "ru": "Ансамбль фасыль"
+      },
+      "subject": "oud, kanun, ney and darbuka players seated together",
+      "tags": [
+        "Türk çalgısı",
+        "topluluk"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-muzik-043",
+      "file": "043-caz-uclusu.png",
+      "tier": 4,
+      "titles": {
+        "tr": "Caz Üçlüsü",
+        "en": "Jazz Trio",
+        "az": "Caz triosu",
+        "es": "Trío de jazz",
+        "ru": "Джазовое трио"
+      },
+      "subject": "piano, double bass and drums in a small club, players seen from the side",
+      "tags": [
+        "topluluk"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-muzik-044",
+      "file": "044-yayli-dortlusu.png",
+      "tier": 4,
+      "titles": {
+        "tr": "Yaylı Dörtlüsü",
+        "en": "String Quartet",
+        "az": "Simli kvartet",
+        "es": "Cuarteto de cuerda",
+        "ru": "Струнный квартет"
+      },
+      "subject": "two violins, a viola and a cello on a small stage",
+      "tags": [
+        "klasik",
+        "topluluk"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-muzik-045",
+      "file": "045-bando-yuruyusu.png",
+      "tier": 4,
+      "titles": {
+        "tr": "Bando Yürüyüşü",
+        "en": "Marching Band",
+        "az": "Marş orkestri",
+        "es": "Banda de música",
+        "ru": "Духовой оркестр"
+      },
+      "subject": "a school marching band with brass and drums in a park",
+      "tags": [
+        "üflemeli",
+        "topluluk"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-muzik-046",
+      "file": "046-halk-dansi-ve-muzik.png",
+      "tier": 4,
+      "titles": {
+        "tr": "Halk Dansı ve Müzik",
+        "en": "Folk Dance and Music",
+        "az": "Xalq rəqsi və musiqi",
+        "es": "Danza y música folclórica",
+        "ru": "Народный танец и музыка"
+      },
+      "subject": "dancers in a circle with davul and zurna players",
+      "tags": [
+        "Türk çalgısı",
+        "dans"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-muzik-047",
+      "file": "047-sokak-bandosu.png",
+      "tier": 4,
+      "titles": {
+        "tr": "Sokak Bandosu",
+        "en": "Street Band",
+        "az": "Küçə orkestri",
+        "es": "Banda callejera",
+        "ru": "Уличный оркестр"
+      },
+      "subject": "a cheerful street band with trumpet, tuba and snare drum",
+      "tags": [
+        "sokak",
+        "topluluk"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-muzik-048",
+      "file": "048-flamenko-gitari.png",
+      "tier": 4,
+      "titles": {
+        "tr": "Flamenko Gitarı",
+        "en": "Flamenco Guitar",
+        "az": "Flamenko gitarası",
+        "es": "Guitarra flamenca",
+        "ru": "Гитара фламенко"
+      },
+      "subject": "a guitarist and a dancer in a whitewashed courtyard",
+      "tags": [
+        "dünya çalgısı",
+        "dans"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-muzik-049",
+      "file": "049-mugam-gecesi.png",
+      "tier": 4,
+      "titles": {
+        "tr": "Mugam Gecesi",
+        "en": "Mugham Evening",
+        "az": "Muğam gecəsi",
+        "es": "Noche de mugam",
+        "ru": "Вечер мугама"
+      },
+      "subject": "tar, kamancha and daf players on a carpeted stage",
+      "tags": [
+        "Azerbaycan",
+        "topluluk"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-muzik-050",
+      "file": "050-davul-atolyesi.png",
+      "tier": 4,
+      "titles": {
+        "tr": "Davul Atölyesi",
+        "en": "Drum Circle",
+        "az": "Nağara dairəsi",
+        "es": "Círculo de tambores",
+        "ru": "Барабанный круг"
+      },
+      "subject": "people of all ages drumming in a circle in a park",
+      "tags": [
+        "vurmalı",
+        "topluluk"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-muzik-051",
+      "file": "051-cocuk-korosu.png",
+      "tier": 4,
+      "titles": {
+        "tr": "Çocuk Korosu",
+        "en": "Children's Choir",
+        "az": "Uşaq xoru",
+        "es": "Coro infantil",
+        "ru": "Детский хор"
+      },
+      "subject": "a children's choir seen from behind with a conductor",
+      "tags": [
+        "ses",
+        "çocuk"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-muzik-052",
+      "file": "052-muzik-dersi.png",
+      "tier": 4,
+      "titles": {
+        "tr": "Müzik Dersi",
+        "en": "Music Lesson",
+        "az": "Musiqi dərsi",
+        "es": "Clase de música",
+        "ru": "Урок музыки"
+      },
+      "subject": "a teacher and children with recorders and small drums in a classroom",
+      "tags": [
+        "çocuk"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-muzik-053",
+      "file": "053-calgi-dukkani.png",
+      "tier": 5,
+      "titles": {
+        "tr": "Çalgı Dükkânı",
+        "en": "Music Shop",
+        "az": "Musiqi mağazası",
+        "es": "Tienda de música",
+        "ru": "Музыкальный магазин"
+      },
+      "subject": "walls of guitars, saz, violins and drums, no labels",
+      "tags": [
+        "telli"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-muzik-054",
+      "file": "054-konser-salonu.png",
+      "tier": 5,
+      "titles": {
+        "tr": "Konser Salonu",
+        "en": "Concert Hall",
+        "az": "Konsert zalı",
+        "es": "Sala de conciertos",
+        "ru": "Концертный зал"
+      },
+      "subject": "an orchestra on stage seen from the back of the hall",
+      "tags": [
+        "klasik",
+        "topluluk"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-muzik-055",
+      "file": "055-acik-hava-konseri.png",
+      "tier": 5,
+      "titles": {
+        "tr": "Açık Hava Konseri",
+        "en": "Open-Air Concert",
+        "az": "Açıq hava konserti",
+        "es": "Concierto al aire libre",
+        "ru": "Концерт под открытым небом"
+      },
+      "subject": "a stage in a park at sunset with a band and audience from behind",
+      "tags": [
+        "topluluk"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-muzik-056",
+      "file": "056-mehter-takimi.png",
+      "tier": 5,
+      "titles": {
+        "tr": "Mehter Takımı",
+        "en": "Mehter Band",
+        "az": "Mehter dəstəsi",
+        "es": "Banda mehter",
+        "ru": "Оркестр мехтер"
+      },
+      "subject": "a mehter band marching with kettle drums, cymbals and zurnas",
+      "tags": [
+        "Türk çalgısı",
+        "tarih"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-muzik-057",
+      "file": "057-opera-sahnesi.png",
+      "tier": 5,
+      "titles": {
+        "tr": "Opera Sahnesi",
+        "en": "Opera Stage",
+        "az": "Opera səhnəsi",
+        "es": "Escenario de ópera",
+        "ru": "Оперная сцена"
+      },
+      "subject": "singers in costume on a lit opera stage with painted scenery",
+      "tags": [
+        "ses",
+        "klasik"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-muzik-058",
+      "file": "058-tango-aksami.png",
+      "tier": 5,
+      "titles": {
+        "tr": "Tango Akşamı",
+        "en": "Tango Evening",
+        "az": "Tanqo axşamı",
+        "es": "Tarde de tango",
+        "ru": "Вечер танго"
+      },
+      "subject": "a bandoneon player and dancers on a cobbled square",
+      "tags": [
+        "dünya çalgısı",
+        "dans"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-muzik-059",
+      "file": "059-gamelan.png",
+      "tier": 5,
+      "titles": {
+        "tr": "Gamelan",
+        "en": "Gamelan",
+        "az": "Qamelan",
+        "es": "Gamelán",
+        "ru": "Гамелан"
+      },
+      "subject": "a gamelan ensemble of bronze gongs and metallophones",
+      "tags": [
+        "dünya çalgısı",
+        "topluluk"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-muzik-060",
+      "file": "060-kirsalda-dugun-muzigi.png",
+      "tier": 5,
+      "titles": {
+        "tr": "Kırsalda Düğün Müziği",
+        "en": "Village Wedding Music",
+        "az": "Kənd toy musiqisi",
+        "es": "Música de boda en el pueblo",
+        "ru": "Музыка на сельской свадьбе"
+      },
+      "subject": "musicians and dancers at a village wedding under lights",
+      "tags": [
+        "Türk çalgısı",
+        "dans"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-muzik-061",
+      "file": "061-kayit-studyosu.png",
+      "tier": 5,
+      "titles": {
+        "tr": "Kayıt Stüdyosu",
+        "en": "Recording Studio",
+        "az": "Səsyazma studiyası",
+        "es": "Estudio de grabación",
+        "ru": "Студия звукозаписи"
+      },
+      "subject": "a studio with microphones, a mixing desk and a musician behind glass",
+      "tags": [
+        "müzik"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-muzik-062",
+      "file": "062-org-salonu.png",
+      "tier": 5,
+      "titles": {
+        "tr": "Org Salonu",
+        "en": "Pipe Organ",
+        "az": "Orqan",
+        "es": "Órgano de tubos",
+        "ru": "Орган"
+      },
+      "subject": "a great pipe organ with tall silver pipes in a hall",
+      "tags": [
+        "tuşlu",
+        "klasik"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-muzik-063",
+      "file": "063-steel-pan-grubu.png",
+      "tier": 5,
+      "titles": {
+        "tr": "Steel Pan Grubu",
+        "en": "Steel Pan Band",
+        "az": "Stil pan qrupu",
+        "es": "Banda de steelpan",
+        "ru": "Оркестр стил-пэн"
+      },
+      "subject": "steel pan players in bright clothes by the sea",
+      "tags": [
+        "dünya çalgısı",
+        "topluluk"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-muzik-064",
+      "file": "064-buyuk-orkestra.png",
+      "tier": 5,
+      "titles": {
+        "tr": "Büyük Orkestra",
+        "en": "Symphony Orchestra",
+        "az": "Simfonik orkestr",
+        "es": "Orquesta sinfónica",
+        "ru": "Симфонический оркестр"
+      },
+      "subject": "a full orchestra from the conductor's view",
+      "tags": [
+        "klasik",
+        "topluluk"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-muzik-065",
+      "file": "065-muzik-festivali.png",
+      "tier": 5,
+      "titles": {
+        "tr": "Müzik Festivali",
+        "en": "Music Festival",
+        "az": "Musiqi festivalı",
+        "es": "Festival de música",
+        "ru": "Музыкальный фестиваль"
+      },
+      "subject": "several stages, tents and plain flags in a field",
+      "tags": [
+        "topluluk"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-muzik-066",
+      "file": "066-calgilar-dunyasi-muzesi.png",
+      "tier": 6,
+      "titles": {
+        "tr": "Çalgılar Dünyası Müzesi",
+        "en": "Museum of Instruments",
+        "az": "Alətlər muzeyi",
+        "es": "Museo de instrumentos",
+        "ru": "Музей инструментов"
+      },
+      "subject": "glass cases of instruments from many countries",
+      "tags": [
+        "dünya çalgısı"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-muzik-067",
+      "file": "067-saz-evi.png",
+      "tier": 6,
+      "titles": {
+        "tr": "Saz Evi",
+        "en": "House of Saz",
+        "az": "Saz evi",
+        "es": "Casa del saz",
+        "ru": "Дом саза"
+      },
+      "subject": "musicians playing saz on cushions around a low table",
+      "tags": [
+        "Türk çalgısı",
+        "topluluk"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-muzik-068",
+      "file": "068-gece-yarisi-cazi.png",
+      "tier": 6,
+      "titles": {
+        "tr": "Gece Yarısı Cazı",
+        "en": "Midnight Jazz",
+        "az": "Gecəyarısı caz",
+        "es": "Jazz de medianoche",
+        "ru": "Полуночный джаз"
+      },
+      "subject": "a rainy street with warm light from a jazz club window",
+      "tags": [
+        "topluluk"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-muzik-069",
+      "file": "069-ruzgar-orkestrasi.png",
+      "tier": 6,
+      "titles": {
+        "tr": "Rüzgâr Orkestrası",
+        "en": "Wind Orchestra",
+        "az": "Nəfəs orkestri",
+        "es": "Orquesta de vientos",
+        "ru": "Духовой ансамбль"
+      },
+      "subject": "flutes, clarinets, horns and tubas on a park bandstand",
+      "tags": [
+        "üflemeli",
+        "topluluk"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-muzik-070",
+      "file": "070-davullar-senligi.png",
+      "tier": 6,
+      "titles": {
+        "tr": "Davullar Şenliği",
+        "en": "Festival of Drums",
+        "az": "Nağaralar şənliyi",
+        "es": "Fiesta de tambores",
+        "ru": "Праздник барабанов"
+      },
+      "subject": "drummers from many cultures playing together on a square",
+      "tags": [
+        "vurmalı",
+        "dünya çalgısı"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-muzik-071",
+      "file": "071-muzikli-tren-istasyonu.png",
+      "tier": 6,
+      "titles": {
+        "tr": "Müzikli Tren İstasyonu",
+        "en": "Musicians at the Station",
+        "az": "Stansiyada musiqiçilər",
+        "es": "Músicos en la estación",
+        "ru": "Музыканты на вокзале"
+      },
+      "subject": "a piano in a station hall with travellers listening",
+      "tags": [
+        "tuşlu",
+        "sokak"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-muzik-072",
+      "file": "072-sahnenin-arkasi.png",
+      "tier": 6,
+      "titles": {
+        "tr": "Sahnenin Arkası",
+        "en": "Backstage Before the Show",
+        "az": "Səhnə arxasında",
+        "es": "Antes del concierto",
+        "ru": "За сценой перед концертом"
+      },
+      "subject": "musicians tuning instruments backstage",
+      "tags": [
+        "topluluk"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-muzik-073",
+      "file": "073-aksam-ezgisi.png",
+      "tier": 6,
+      "titles": {
+        "tr": "Akşam Ezgisi",
+        "en": "Evening Melody",
+        "az": "Axşam nəğməsi",
+        "es": "Melodía del atardecer",
+        "ru": "Вечерняя мелодия"
+      },
+      "subject": "a lone saz player on a balcony over a sunset city",
+      "tags": [
+        "Türk çalgısı"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-muzik-074",
+      "file": "074-calgi-yapim-ustasi.png",
+      "tier": 6,
+      "titles": {
+        "tr": "Çalgı Yapım Ustası",
+        "en": "Master Instrument Maker",
+        "az": "Alət ustası",
+        "es": "Maestro luthier",
+        "ru": "Мастер инструментов"
+      },
+      "subject": "a luthier carving the bowl of an oud among wood and tools",
+      "tags": [
+        "zanaat"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-muzik-075",
+      "file": "075-konservatuvar-koridoru.png",
+      "tier": 6,
+      "titles": {
+        "tr": "Konservatuvar Koridoru",
+        "en": "Conservatory Hallway",
+        "az": "Konservatoriya dəhlizi",
+        "es": "Pasillo del conservatorio",
+        "ru": "Коридор консерватории"
+      },
+      "subject": "practice rooms with students playing different instruments",
+      "tags": [
+        "çocuk",
+        "klasik"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-muzik-076",
+      "file": "076-kiyida-gun-batimi-konseri.png",
+      "tier": 6,
+      "titles": {
+        "tr": "Kıyıda Gün Batımı Konseri",
+        "en": "Seaside Sunset Concert",
+        "az": "Sahildə gün batımı konserti",
+        "es": "Concierto al atardecer junto al mar",
+        "ru": "Концерт на закате у моря"
+      },
+      "subject": "an orchestra on a floating stage at sunset",
+      "tags": [
+        "topluluk"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-muzik-077",
+      "file": "077-muzik-agaci.png",
+      "tier": 6,
+      "titles": {
+        "tr": "Müzik Ağacı",
+        "en": "Music Tree",
+        "az": "Musiqi ağacı",
+        "es": "Árbol de la música",
+        "ru": "Музыкальное дерево"
+      },
+      "subject": "a tree whose branches hold instruments of every kind, playful but realistic instruments",
+      "tags": [
+        "çocuk"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-muzik-078",
+      "file": "078-dunya-orkestrasi.png",
+      "tier": 6,
+      "titles": {
+        "tr": "Dünya Orkestrası",
+        "en": "World Orchestra",
+        "az": "Dünya orkestri",
+        "es": "Orquesta del mundo",
+        "ru": "Оркестр мира"
+      },
+      "subject": "musicians with instruments from many countries on one stage",
+      "tags": [
+        "dünya çalgısı",
+        "topluluk"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-muzik-079",
+      "file": "079-buyuk-konser-gecesi.png",
+      "tier": 7,
+      "titles": {
+        "tr": "Büyük Konser Gecesi",
+        "en": "Grand Concert Night",
+        "az": "Böyük konsert gecəsi",
+        "es": "Gran noche de concierto",
+        "ru": "Вечер большого концерта"
+      },
+      "subject": "a packed concert hall with orchestra, choir and organ",
+      "tags": [
+        "klasik",
+        "topluluk"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-muzik-080",
+      "file": "080-turk-muzigi-panoramasi.png",
+      "tier": 7,
+      "titles": {
+        "tr": "Türk Müziği Panoraması",
+        "en": "Panorama of Turkish Music",
+        "az": "Türk musiqisi panoraması",
+        "es": "Panorama de la música turca",
+        "ru": "Панорама турецкой музыки"
+      },
+      "subject": "mehter, fasıl, folk and Black Sea musicians in one scene",
+      "tags": [
+        "Türk çalgısı"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-muzik-081",
+      "file": "081-sokak-muzigi-senligi.png",
+      "tier": 7,
+      "titles": {
+        "tr": "Sokak Müziği Şenliği",
+        "en": "Street Music Festival",
+        "az": "Küçə musiqisi festivalı",
+        "es": "Fiesta de música callejera",
+        "ru": "Праздник уличной музыки"
+      },
+      "subject": "musicians on every corner of an old town square",
+      "tags": [
+        "sokak"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-muzik-082",
+      "file": "082-calgilar-atlasi.png",
+      "tier": 7,
+      "titles": {
+        "tr": "Çalgılar Atlası",
+        "en": "Atlas of Instruments",
+        "az": "Alətlər atlası",
+        "es": "Atlas de instrumentos",
+        "ru": "Атлас инструментов"
+      },
+      "subject": "dozens of instruments arranged by family on a big table, no text",
+      "tags": [
+        "dünya çalgısı"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-muzik-083",
+      "file": "083-opera-binasi-gecesi.png",
+      "tier": 7,
+      "titles": {
+        "tr": "Opera Binası Gecesi",
+        "en": "Night at the Opera House",
+        "az": "Opera binasında gecə",
+        "es": "Noche en la ópera",
+        "ru": "Ночь в оперном театре"
+      },
+      "subject": "a cut-away opera house with stage, orchestra pit and audience",
+      "tags": [
+        "klasik"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-muzik-084",
+      "file": "084-muzik-sehri.png",
+      "tier": 7,
+      "titles": {
+        "tr": "Müzik Şehri",
+        "en": "City of Music",
+        "az": "Musiqi şəhəri",
+        "es": "Ciudad de la música",
+        "ru": "Город музыки"
+      },
+      "subject": "a town where every window shows someone playing music",
+      "tags": [
+        "topluluk"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-muzik-085",
+      "file": "085-bayram-bandosu.png",
+      "tier": 7,
+      "titles": {
+        "tr": "Bayram Bandosu",
+        "en": "Holiday Parade Band",
+        "az": "Bayram orkestri",
+        "es": "Banda del desfile",
+        "ru": "Праздничный оркестр"
+      },
+      "subject": "a parade band with flags without symbols, confetti and crowds",
+      "tags": [
+        "üflemeli",
+        "topluluk"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-muzik-086",
+      "file": "086-koy-dugunu.png",
+      "tier": 7,
+      "titles": {
+        "tr": "Köy Düğünü",
+        "en": "Village Wedding",
+        "az": "Kənd toyu",
+        "es": "Boda en el pueblo",
+        "ru": "Сельская свадьба"
+      },
+      "subject": "a village wedding with davul, zurna, dancers and tables",
+      "tags": [
+        "Türk çalgısı",
+        "dans"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-muzik-087",
+      "file": "087-ses-dalgalari-konseri.png",
+      "tier": 7,
+      "titles": {
+        "tr": "Ses Dalgaları Konseri",
+        "en": "Concert of Light and Sound",
+        "az": "İşıq və səs konserti",
+        "es": "Concierto de luz y sonido",
+        "ru": "Концерт света и звука"
+      },
+      "subject": "a stage with colored light beams and a band, crowd from behind",
+      "tags": [
+        "topluluk"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-muzik-088",
+      "file": "088-gece-bahcesinde-muzik.png",
+      "tier": 7,
+      "titles": {
+        "tr": "Gece Bahçesinde Müzik",
+        "en": "Music in the Night Garden",
+        "az": "Gecə bağında musiqi",
+        "es": "Música en el jardín nocturno",
+        "ru": "Музыка в ночном саду"
+      },
+      "subject": "a string ensemble in a lantern-lit garden",
+      "tags": [
+        "klasik"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-muzik-089",
+      "file": "089-muzigin-yolculugu.png",
+      "tier": 7,
+      "titles": {
+        "tr": "Müziğin Yolculuğu",
+        "en": "Journey of Music",
+        "az": "Musiqinin səyahəti",
+        "es": "El viaje de la música",
+        "ru": "Путешествие музыки"
+      },
+      "subject": "instruments from ancient flutes to pianos along a winding path",
+      "tags": [
+        "dünya çalgısı"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-muzik-090",
+      "file": "090-bayram-konseri-meydani.png",
+      "tier": 7,
+      "titles": {
+        "tr": "Bayram Konseri Meydanı",
+        "en": "Holiday Concert Square",
+        "az": "Bayram konserti meydanı",
+        "es": "Plaza del concierto festivo",
+        "ru": "Площадь праздничного концерта"
+      },
+      "subject": "a crowded square with a stage, a folk ensemble and string lights",
+      "tags": [
+        "topluluk"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-muzik-091",
+      "file": "091-muzik-ve-enstrumanlar.png",
+      "tier": 7,
+      "titles": {
+        "tr": "Müzik ve Enstrümanlar",
+        "en": "Music and Instruments",
+        "az": "Musiqi və alətlər",
+        "es": "Música e instrumentos",
+        "ru": "Музыка и инструменты"
+      },
+      "subject": "a grand finale scene of musicians and instruments from everywhere",
+      "tags": [
+        "topluluk"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    }
+  ]
+}

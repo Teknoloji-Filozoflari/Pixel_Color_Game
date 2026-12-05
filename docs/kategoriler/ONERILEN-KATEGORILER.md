@@ -1,6 +1,6 @@
 # Önerilen 10 kategori: plan tablosu (Faz 4C, Aralık 2026)
 
-Bu tablo karar içindir. 1, 2 ve 7'nin planı hazır; diğerlerine kaynak klasörü açılmadı. Onaylanan kategori, Su
+Bu tablo karar içindi. Artık 10 kategorinin de planı ve istemleri hazır (aşağıdaki karar bölümü). Onaylanan kategori, Su
 Altı ve Faz 4 kategorileriyle aynı yoldan geçer: `tools/new_category.py` → `content.json` (91 öğe, 5
 dilde başlık) → istemler → görseller en sonda.
 
@@ -32,5 +32,12 @@ Ortak varsayımlar:
 mevcut kategorilerle az çakışıyor. Kullanıcı bunları onayladı (5 Aralık 2026); üçünün planı hazır:
 [DINOZORLAR.md](DINOZORLAR.md), [TURK-MUTFAGI.md](TURK-MUTFAGI.md), [MANDALA.md](MANDALA.md).
 
-6 (Sevimli Dostlar) ve 8 (Bayraklar ve Haritalar) en riskli olanlar; bunlar ayrı bir kontrol adımı
-olmadan başlamamalı. Kalan 3, 4, 5, 9 ve 10 karar bekliyor.
+Kullanıcı ardından "tüm kategoriler için yap, hazırda promtları bulunsun" dedi (5 Aralık 2026). Kalan
+yedisinin planı ve 91'er istemi hazır: [MUZIK.md](MUZIK.md), [MEVSIMLER.md](MEVSIMLER.md),
+[MIMARI.md](MIMARI.md), [SEVIMLI-DOSTLAR.md](SEVIMLI-DOSTLAR.md),
+[BAYRAKLAR-HARITALAR.md](BAYRAKLAR-HARITALAR.md), [KUSLAR-BOCEKLER.md](KUSLAR-BOCEKLER.md),
+[GOKYUZU-HAVA.md](GOKYUZU-HAVA.md).
+
+6 (Sevimli Dostlar) ve 8 (Bayraklar ve Haritalar) en riskli olanlar. İstemleri hazır, ama görsel üretiminden
+önce ek bir kontrol adımı şart: Sevimli Dostlar için önce karakter sayfası ve benzerlik kontrolü, Bayraklar
+için her bayrağın resmî kaynaktan doğrulanması.

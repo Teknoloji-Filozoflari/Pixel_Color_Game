@@ -49,7 +49,10 @@ olarak), Çin hazine filosu, derin deniz keşfi. Pasifik'te yıldızlarla yön b
 
 ## Genişletme paketi önerileri (karar senin)
 
-Gereksiz tekrar üretmemek için şimdilik hiçbir genişletme paketi kurulmadı. Sıra önerim:
+Kullanıcı kararıyla (5 Aralık 2026, "tüm kategoriler için yap") üçü de planlandı. Mağaza bir kategoriye
+bir paket varsaydığı için her biri ayrı kategori oldu: **Dünya Masalları** (`cat-dunyamasal`,
+[DUNYA-MASALLARI.md](DUNYA-MASALLARI.md)), **Orta Çağ Dünyası** (`cat-ortacag`, [ORTA-CAG.md](ORTA-CAG.md)) ve
+**Astronomi** (`cat-astronomi`, [ASTRONOMI.md](ASTRONOMI.md)). İlk öneri tablosu:
 
 | Öneri | Paket | Neden | Hedef |
 |---|---|---|---|

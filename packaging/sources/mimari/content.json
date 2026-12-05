@@ -1,0 +1,2034 @@
+{
+  "schema": 1,
+  "category": "Mimari ve Köprüler",
+  "id_prefix": "sample-mimari-",
+  "interpretation": "Yapı türlerinin, köprülerin ve geleneksel mimarinin sanatsal piksel yorumu.",
+  "prompt_block": "Building types and construction ideas shown clearly: arches, domes, bridges, towers and traditional houses. Historic or generic buildings only; no recognizable designs by living architects and no corporate buildings, signs, logos or readable text. World-famous landmarks belong to other categories, so prefer typical examples over specific monuments.",
+  "items": [
+    {
+      "id": "sample-mimari-001",
+      "file": "001-tas-kemer.png",
+      "tier": 1,
+      "titles": {
+        "tr": "Taş Kemer",
+        "en": "Stone Arch",
+        "az": "Daş tağ",
+        "es": "Arco de piedra",
+        "ru": "Каменная арка"
+      },
+      "subject": "one round stone arch with a keystone",
+      "tags": [
+        "kemer"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-mimari-002",
+      "file": "002-kubbe.png",
+      "tier": 1,
+      "titles": {
+        "tr": "Kubbe",
+        "en": "Dome",
+        "az": "Günbəz",
+        "es": "Cúpula",
+        "ru": "Купол"
+      },
+      "subject": "one simple dome on a drum",
+      "tags": [
+        "kubbe"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-mimari-003",
+      "file": "003-sutun.png",
+      "tier": 1,
+      "titles": {
+        "tr": "Sütun",
+        "en": "Column",
+        "az": "Sütun",
+        "es": "Columna",
+        "ru": "Колонна"
+      },
+      "subject": "one plain column with a simple capital",
+      "tags": [
+        "yapı öğesi"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-mimari-004",
+      "file": "004-kiremit-cati.png",
+      "tier": 1,
+      "titles": {
+        "tr": "Kiremit Çatı",
+        "en": "Tiled Roof",
+        "az": "Kirəmit dam",
+        "es": "Tejado de tejas",
+        "ru": "Черепичная крыша"
+      },
+      "subject": "one red tiled roof with a chimney",
+      "tags": [
+        "ev"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-mimari-005",
+      "file": "005-ahsap-pencere.png",
+      "tier": 1,
+      "titles": {
+        "tr": "Ahşap Pencere",
+        "en": "Wooden Window",
+        "az": "Taxta pəncərə",
+        "es": "Ventana de madera",
+        "ru": "Деревянное окно"
+      },
+      "subject": "one wooden window with shutters and flower pots",
+      "tags": [
+        "ev"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-mimari-006",
+      "file": "006-kapi-tokmagi.png",
+      "tier": 1,
+      "titles": {
+        "tr": "Kapı Tokmağı",
+        "en": "Door Knocker",
+        "az": "Qapı döyəcəyi",
+        "es": "Aldaba",
+        "ru": "Дверной молоток"
+      },
+      "subject": "a brass door knocker on a blue door",
+      "tags": [
+        "ev"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-mimari-007",
+      "file": "007-yel-degirmeni.png",
+      "tier": 1,
+      "titles": {
+        "tr": "Yel Değirmeni",
+        "en": "White Windmill",
+        "az": "Ağ külək dəyirmanı",
+        "es": "Molino de viento blanco",
+        "ru": "Белая ветряная мельница"
+      },
+      "subject": "one white windmill with four sails",
+      "tags": [
+        "kule"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-mimari-008",
+      "file": "008-deniz-feneri-kulesi.png",
+      "tier": 1,
+      "titles": {
+        "tr": "Deniz Feneri Kulesi",
+        "en": "Lighthouse Tower",
+        "az": "Mayak qülləsi",
+        "es": "Torre del faro",
+        "ru": "Башня маяка"
+      },
+      "subject": "one striped lighthouse on a rock",
+      "tags": [
+        "kule"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-mimari-009",
+      "file": "009-tugla-duvar.png",
+      "tier": 1,
+      "titles": {
+        "tr": "Tuğla Duvar",
+        "en": "Brick Wall",
+        "az": "Kərpic divar",
+        "es": "Muro de ladrillo",
+        "ru": "Кирпичная стена"
+      },
+      "subject": "a section of brick wall with a small window",
+      "tags": [
+        "malzeme"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-mimari-010",
+      "file": "010-kutuk-ev.png",
+      "tier": 1,
+      "titles": {
+        "tr": "Kütük Ev",
+        "en": "Log Cabin",
+        "az": "Taxta daxma",
+        "es": "Cabaña de troncos",
+        "ru": "Бревенчатая избушка"
+      },
+      "subject": "one small log cabin",
+      "tags": [
+        "ev"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-mimari-011",
+      "file": "011-kumtasi-kule.png",
+      "tier": 1,
+      "titles": {
+        "tr": "Kumtaşı Kule",
+        "en": "Sandstone Tower",
+        "az": "Qumdaşı qüllə",
+        "es": "Torre de arenisca",
+        "ru": "Башня из песчаника"
+      },
+      "subject": "one square watch tower",
+      "tags": [
+        "kule"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-mimari-012",
+      "file": "012-tas-koprucuk.png",
+      "tier": 1,
+      "titles": {
+        "tr": "Taş Köprücük",
+        "en": "Single-Arch Footbridge",
+        "az": "Kiçik daş körpü",
+        "es": "Puentecito de piedra",
+        "ru": "Каменный мостик"
+      },
+      "subject": "one single-arch stone footbridge over a stream",
+      "tags": [
+        "köprü"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-mimari-013",
+      "file": "013-igloo.png",
+      "tier": 1,
+      "titles": {
+        "tr": "İgloo",
+        "en": "Igloo",
+        "az": "İqlu",
+        "es": "Iglú",
+        "ru": "Иглу"
+      },
+      "subject": "one snow-block igloo",
+      "tags": [
+        "ev"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-mimari-014",
+      "file": "014-kemer-kopru.png",
+      "tier": 2,
+      "titles": {
+        "tr": "Kemer Köprü",
+        "en": "Arch Bridge",
+        "az": "Tağlı körpü",
+        "es": "Puente de arco",
+        "ru": "Арочный мост"
+      },
+      "subject": "a multi-arch stone bridge over a river",
+      "tags": [
+        "köprü"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-mimari-015",
+      "file": "015-asma-kopru.png",
+      "tier": 2,
+      "titles": {
+        "tr": "Asma Köprü",
+        "en": "Suspension Bridge",
+        "az": "Asma körpü",
+        "es": "Puente colgante",
+        "ru": "Висячий мост"
+      },
+      "subject": "a generic suspension bridge with two towers",
+      "tags": [
+        "köprü"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-mimari-016",
+      "file": "016-kirisli-kopru.png",
+      "tier": 2,
+      "titles": {
+        "tr": "Kirişli Köprü",
+        "en": "Beam Bridge",
+        "az": "Tirli körpü",
+        "es": "Puente de vigas",
+        "ru": "Балочный мост"
+      },
+      "subject": "a simple beam bridge over a canal",
+      "tags": [
+        "köprü"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-mimari-017",
+      "file": "017-kafes-kopru.png",
+      "tier": 2,
+      "titles": {
+        "tr": "Kafes Köprü",
+        "en": "Truss Bridge",
+        "az": "Fermalı körpü",
+        "es": "Puente de celosía",
+        "ru": "Ферменный мост"
+      },
+      "subject": "a steel truss railway bridge over a river",
+      "tags": [
+        "köprü"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-mimari-018",
+      "file": "018-acilir-kopru.png",
+      "tier": 2,
+      "titles": {
+        "tr": "Açılır Köprü",
+        "en": "Drawbridge",
+        "az": "Qaldırılan körpü",
+        "es": "Puente levadizo",
+        "ru": "Разводной мост"
+      },
+      "subject": "a small bascule bridge opening for a sailboat",
+      "tags": [
+        "köprü"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-mimari-019",
+      "file": "019-vadiyi-asan-su-kemeri.png",
+      "tier": 2,
+      "titles": {
+        "tr": "Vadiyi Aşan Su Kemeri",
+        "en": "Aqueduct Arches",
+        "az": "Vadini aşan su kəməri",
+        "es": "Acueducto sobre el valle",
+        "ru": "Акведук над долиной"
+      },
+      "subject": "a row of tall stone arches carrying water across a valley",
+      "tags": [
+        "kemer",
+        "su"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-mimari-020",
+      "file": "020-safranbolu-evi.png",
+      "tier": 2,
+      "titles": {
+        "tr": "Safranbolu Evi",
+        "en": "Safranbolu House",
+        "az": "Safranbolu evi",
+        "es": "Casa de Safranbolu",
+        "ru": "Дом в Сафранболу"
+      },
+      "subject": "a white half-timbered Ottoman house with bay windows",
+      "tags": [
+        "geleneksel ev",
+        "Türkiye"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-mimari-021",
+      "file": "021-yali.png",
+      "tier": 2,
+      "titles": {
+        "tr": "Yalı",
+        "en": "Waterside Mansion",
+        "az": "Sahil malikanəsi",
+        "es": "Mansión junto al agua",
+        "ru": "Особняк у воды"
+      },
+      "subject": "a wooden waterside mansion with a boat dock",
+      "tags": [
+        "geleneksel ev",
+        "Türkiye"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-mimari-022",
+      "file": "022-kerpic-ev.png",
+      "tier": 2,
+      "titles": {
+        "tr": "Kerpiç Ev",
+        "en": "Mud-Brick House",
+        "az": "Kərpic ev",
+        "es": "Casa de adobe",
+        "ru": "Саманный дом"
+      },
+      "subject": "a mud-brick village house with a flat roof",
+      "tags": [
+        "geleneksel ev"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-mimari-023",
+      "file": "023-tas-ev.png",
+      "tier": 2,
+      "titles": {
+        "tr": "Taş Ev",
+        "en": "Stone House",
+        "az": "Daş ev",
+        "es": "Casa de piedra",
+        "ru": "Каменный дом"
+      },
+      "subject": "a two-storey stone house with arched windows",
+      "tags": [
+        "geleneksel ev"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-mimari-024",
+      "file": "024-karadeniz-ahsap-ambari.png",
+      "tier": 2,
+      "titles": {
+        "tr": "Karadeniz Ahşap Ambarı",
+        "en": "Black Sea Granary",
+        "az": "Qara dəniz anbarı",
+        "es": "Granero del mar Negro",
+        "ru": "Черноморский амбар"
+      },
+      "subject": "a wooden granary on stilts among tea gardens",
+      "tags": [
+        "geleneksel ev",
+        "Türkiye"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-mimari-025",
+      "file": "025-kuleli-kale-kapisi.png",
+      "tier": 2,
+      "titles": {
+        "tr": "Kuleli Kale Kapısı",
+        "en": "Castle Gate",
+        "az": "Qala darvazası",
+        "es": "Puerta del castillo",
+        "ru": "Ворота замка"
+      },
+      "subject": "a stone gate between two round towers",
+      "tags": [
+        "kale"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-mimari-026",
+      "file": "026-cesme.png",
+      "tier": 2,
+      "titles": {
+        "tr": "Çeşme",
+        "en": "Fountain",
+        "az": "Bulaq",
+        "es": "Fuente",
+        "ru": "Фонтан-чешме"
+      },
+      "subject": "a marble street fountain with a basin and a tap",
+      "tags": [
+        "su",
+        "Türkiye"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-mimari-027",
+      "file": "027-kemerli-avlu.png",
+      "tier": 3,
+      "titles": {
+        "tr": "Kemerli Avlu",
+        "en": "Arched Courtyard",
+        "az": "Tağlı həyət",
+        "es": "Patio con arcos",
+        "ru": "Двор с арками"
+      },
+      "subject": "a courtyard surrounded by arches and a pool",
+      "tags": [
+        "kemer"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-mimari-028",
+      "file": "028-kubbeli-hamam.png",
+      "tier": 3,
+      "titles": {
+        "tr": "Kubbeli Hamam",
+        "en": "Domed Bathhouse",
+        "az": "Günbəzli hamam",
+        "es": "Baño con cúpulas",
+        "ru": "Баня с куполами"
+      },
+      "subject": "small domes with star-shaped skylights over a bathhouse",
+      "tags": [
+        "kubbe"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-mimari-029",
+      "file": "029-tas-kervansaray-kapisi.png",
+      "tier": 3,
+      "titles": {
+        "tr": "Taş Kervansaray Kapısı",
+        "en": "Caravanserai Portal",
+        "az": "Karvansara portalı",
+        "es": "Portal de caravasar",
+        "ru": "Портал караван-сарая"
+      },
+      "subject": "a tall carved stone portal with geometric bands",
+      "tags": [
+        "kemer",
+        "tarih"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-mimari-030",
+      "file": "030-ahsap-cami-minberi.png",
+      "tier": 3,
+      "titles": {
+        "tr": "Ahşap Cami Minberi",
+        "en": "Wooden Village Mosque",
+        "az": "Taxta kənd məscidi",
+        "es": "Mezquita de madera",
+        "ru": "Деревянная мечеть"
+      },
+      "subject": "a small wooden village mosque with a short minaret",
+      "tags": [
+        "geleneksel",
+        "Türkiye"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-mimari-031",
+      "file": "031-saat-kulesi-meydani.png",
+      "tier": 3,
+      "titles": {
+        "tr": "Saat Kulesi Meydanı",
+        "en": "Clock Tower Square",
+        "az": "Saat qülləsi meydanı",
+        "es": "Plaza de la torre del reloj",
+        "ru": "Площадь с часовой башней"
+      },
+      "subject": "a stone clock tower in a small town square, no numerals",
+      "tags": [
+        "kule"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-mimari-032",
+      "file": "032-yuzen-koy.png",
+      "tier": 3,
+      "titles": {
+        "tr": "Yüzen Köy",
+        "en": "Stilt Village",
+        "az": "Dirəkli kənd",
+        "es": "Aldea palafítica",
+        "ru": "Деревня на сваях"
+      },
+      "subject": "wooden houses on stilts over a lake",
+      "tags": [
+        "geleneksel ev"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-mimari-033",
+      "file": "033-kayalara-oyulmus-evler.png",
+      "tier": 3,
+      "titles": {
+        "tr": "Kayalara Oyulmuş Evler",
+        "en": "Cave Houses",
+        "az": "Qaya evləri",
+        "es": "Casas cueva",
+        "ru": "Пещерные дома"
+      },
+      "subject": "houses carved into soft rock with doors and windows",
+      "tags": [
+        "geleneksel ev"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-mimari-034",
+      "file": "034-cati-katlari.png",
+      "tier": 3,
+      "titles": {
+        "tr": "Çatı Katları",
+        "en": "Rooftops",
+        "az": "Damlar",
+        "es": "Tejados",
+        "ru": "Крыши"
+      },
+      "subject": "a sea of tiled roofs and chimneys from above",
+      "tags": [
+        "ev"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-mimari-035",
+      "file": "035-kanal-evleri.png",
+      "tier": 3,
+      "titles": {
+        "tr": "Kanal Evleri",
+        "en": "Canal Houses",
+        "az": "Kanal evləri",
+        "es": "Casas del canal",
+        "ru": "Дома у канала"
+      },
+      "subject": "narrow gabled houses along a canal",
+      "tags": [
+        "ev"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-mimari-036",
+      "file": "036-ahsap-kopru.png",
+      "tier": 3,
+      "titles": {
+        "tr": "Ahşap Köprü",
+        "en": "Covered Wooden Bridge",
+        "az": "Örtülü taxta körpü",
+        "es": "Puente cubierto de madera",
+        "ru": "Крытый деревянный мост"
+      },
+      "subject": "a roofed wooden bridge over a mountain river",
+      "tags": [
+        "köprü"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-mimari-037",
+      "file": "037-tas-merdivenli-sokak.png",
+      "tier": 3,
+      "titles": {
+        "tr": "Taş Merdivenli Sokak",
+        "en": "Stepped Street",
+        "az": "Pilləkənli küçə",
+        "es": "Calle escalonada",
+        "ru": "Улица-лестница"
+      },
+      "subject": "a narrow stone stair street between white houses",
+      "tags": [
+        "sokak"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-mimari-038",
+      "file": "038-kemerli-carsi.png",
+      "tier": 3,
+      "titles": {
+        "tr": "Kemerli Çarşı",
+        "en": "Arcade Bazaar",
+        "az": "Tağlı bazar",
+        "es": "Bazar con arcos",
+        "ru": "Крытый рынок с арками"
+      },
+      "subject": "a long vaulted arcade with shops, no signs",
+      "tags": [
+        "kemer"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-mimari-039",
+      "file": "039-cumbali-sokak.png",
+      "tier": 3,
+      "titles": {
+        "tr": "Cumbalı Sokak",
+        "en": "Street of Bay Windows",
+        "az": "Eyvanlı küçə",
+        "es": "Calle de miradores",
+        "ru": "Улица эркеров"
+      },
+      "subject": "Ottoman houses with overhanging bay windows on a slope",
+      "tags": [
+        "geleneksel ev",
+        "Türkiye"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-mimari-040",
+      "file": "040-kale-surlari.png",
+      "tier": 4,
+      "titles": {
+        "tr": "Kale Surları",
+        "en": "City Walls",
+        "az": "Şəhər qala divarları",
+        "es": "Murallas",
+        "ru": "Городские стены"
+      },
+      "subject": "crenellated stone walls with towers on a hill",
+      "tags": [
+        "kale"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-mimari-041",
+      "file": "041-viyaduk.png",
+      "tier": 4,
+      "titles": {
+        "tr": "Viyadük",
+        "en": "Viaduct",
+        "az": "Viyaduk",
+        "es": "Viaducto",
+        "ru": "Виадук"
+      },
+      "subject": "a tall stone railway viaduct across a green valley",
+      "tags": [
+        "köprü",
+        "kemer"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-mimari-042",
+      "file": "042-bambu-kopru.png",
+      "tier": 4,
+      "titles": {
+        "tr": "Bambu Köprü",
+        "en": "Bamboo Bridge",
+        "az": "Bambuk körpü",
+        "es": "Puente de bambú",
+        "ru": "Бамбуковый мост"
+      },
+      "subject": "a bamboo footbridge over a jungle stream",
+      "tags": [
+        "köprü"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-mimari-043",
+      "file": "043-degirmen-carki.png",
+      "tier": 4,
+      "titles": {
+        "tr": "Değirmen Çarkı",
+        "en": "Mill Water Wheel",
+        "az": "Dəyirman çarxı",
+        "es": "Rueda de molino",
+        "ru": "Мельничное колесо"
+      },
+      "subject": "a stone mill with a turning wooden water wheel",
+      "tags": [
+        "su"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-mimari-044",
+      "file": "044-kuleli-kosk.png",
+      "tier": 4,
+      "titles": {
+        "tr": "Kuleli Köşk",
+        "en": "Towered Pavilion",
+        "az": "Qülləli köşk",
+        "es": "Pabellón con torre",
+        "ru": "Павильон с башней"
+      },
+      "subject": "a garden pavilion with a small tower and wide eaves",
+      "tags": [
+        "köşk"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-mimari-045",
+      "file": "045-kubbeler-ve-minareler.png",
+      "tier": 4,
+      "titles": {
+        "tr": "Kubbeler ve Minareler",
+        "en": "Domes and Towers Skyline",
+        "az": "Günbəzlər silueti",
+        "es": "Cúpulas y torres",
+        "ru": "Купола и башни"
+      },
+      "subject": "a generic skyline of domes and slender towers at sunset",
+      "tags": [
+        "kubbe"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-mimari-046",
+      "file": "046-gotik-pencere.png",
+      "tier": 4,
+      "titles": {
+        "tr": "Gotik Pencere",
+        "en": "Gothic Window",
+        "az": "Qotik pəncərə",
+        "es": "Ventana gótica",
+        "ru": "Готическое окно"
+      },
+      "subject": "a pointed arch window with stone tracery and colored glass",
+      "tags": [
+        "kemer"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-mimari-047",
+      "file": "047-bahce-koprusu.png",
+      "tier": 4,
+      "titles": {
+        "tr": "Bahçe Köprüsü",
+        "en": "Garden Footbridge",
+        "az": "Bağ körpüsü",
+        "es": "Puente de jardín",
+        "ru": "Садовый мостик"
+      },
+      "subject": "a red curved footbridge over a koi pond",
+      "tags": [
+        "köprü"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-mimari-048",
+      "file": "048-koy-okulu.png",
+      "tier": 4,
+      "titles": {
+        "tr": "Köy Okulu",
+        "en": "Village School",
+        "az": "Kənd məktəbi",
+        "es": "Escuela de pueblo",
+        "ru": "Сельская школа"
+      },
+      "subject": "a small stone school with a bell and a courtyard",
+      "tags": [
+        "yapı"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-mimari-049",
+      "file": "049-tren-gari.png",
+      "tier": 4,
+      "titles": {
+        "tr": "Tren Garı",
+        "en": "Railway Station",
+        "az": "Dəmiryol vağzalı",
+        "es": "Estación de tren",
+        "ru": "Вокзал"
+      },
+      "subject": "an old station building with a glass roof over platforms",
+      "tags": [
+        "yapı"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-mimari-050",
+      "file": "050-pazar-hali.png",
+      "tier": 4,
+      "titles": {
+        "tr": "Pazar Halı",
+        "en": "Market Hall",
+        "az": "Bazar zalı",
+        "es": "Mercado cubierto",
+        "ru": "Крытый рынок"
+      },
+      "subject": "an iron-and-glass market hall with stalls",
+      "tags": [
+        "yapı"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-mimari-051",
+      "file": "051-kemerli-liman.png",
+      "tier": 4,
+      "titles": {
+        "tr": "Kemerli Liman",
+        "en": "Harbor Arches",
+        "az": "Liman tağları",
+        "es": "Arcos del puerto",
+        "ru": "Портовые арки"
+      },
+      "subject": "arched boat sheds along a harbor",
+      "tags": [
+        "kemer",
+        "su"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-mimari-052",
+      "file": "052-kubbe-insaati.png",
+      "tier": 4,
+      "titles": {
+        "tr": "Kubbe İnşaatı",
+        "en": "Building a Dome",
+        "az": "Günbəz tikintisi",
+        "es": "Construyendo una cúpula",
+        "ru": "Строительство купола"
+      },
+      "subject": "builders on wooden scaffolding raising a brick dome",
+      "tags": [
+        "kubbe",
+        "inşaat"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-mimari-053",
+      "file": "053-kopru-yapimi.png",
+      "tier": 5,
+      "titles": {
+        "tr": "Köprü Yapımı",
+        "en": "Building a Bridge",
+        "az": "Körpü tikintisi",
+        "es": "Construyendo un puente",
+        "ru": "Строительство моста"
+      },
+      "subject": "a stone bridge under construction with wooden centering",
+      "tags": [
+        "köprü",
+        "inşaat"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-mimari-054",
+      "file": "054-dag-koyu.png",
+      "tier": 5,
+      "titles": {
+        "tr": "Dağ Köyü",
+        "en": "Mountain Village",
+        "az": "Dağ kəndi",
+        "es": "Pueblo de montaña",
+        "ru": "Горная деревня"
+      },
+      "subject": "stacked stone houses on a steep slope with terraces",
+      "tags": [
+        "geleneksel ev"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-mimari-055",
+      "file": "055-saray-bahcesi-kosku.png",
+      "tier": 5,
+      "titles": {
+        "tr": "Saray Bahçesi Köşkü",
+        "en": "Palace Garden Pavilion",
+        "az": "Saray bağı köşkü",
+        "es": "Pabellón del jardín",
+        "ru": "Садовый павильон дворца"
+      },
+      "subject": "a tiled pavilion with a fountain in a formal garden",
+      "tags": [
+        "köşk"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-mimari-056",
+      "file": "056-kuleler-kenti.png",
+      "tier": 5,
+      "titles": {
+        "tr": "Kuleler Kenti",
+        "en": "City of Towers",
+        "az": "Qüllələr şəhəri",
+        "es": "Ciudad de torres",
+        "ru": "Город башен"
+      },
+      "subject": "a hill town with many tall medieval stone towers",
+      "tags": [
+        "kule"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-mimari-057",
+      "file": "057-gol-kiyisinda-kale.png",
+      "tier": 5,
+      "titles": {
+        "tr": "Göl Kıyısında Kale",
+        "en": "Lakeside Castle",
+        "az": "Göl kənarında qala",
+        "es": "Castillo junto al lago",
+        "ru": "Замок у озера"
+      },
+      "subject": "a generic castle reflected in a calm lake",
+      "tags": [
+        "kale"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-mimari-058",
+      "file": "058-ahsap-kilise-catilari.png",
+      "tier": 5,
+      "titles": {
+        "tr": "Ahşap Kilise Çatıları",
+        "en": "Wooden Stave Roofs",
+        "az": "Taxta dam qatları",
+        "es": "Tejados de madera escalonados",
+        "ru": "Деревянные ярусные крыши"
+      },
+      "subject": "a tall wooden building with layered shingle roofs in a pine forest",
+      "tags": [
+        "geleneksel"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-mimari-059",
+      "file": "059-avlulu-konak.png",
+      "tier": 5,
+      "titles": {
+        "tr": "Avlulu Konak",
+        "en": "Courtyard Mansion",
+        "az": "Həyətli malikanə",
+        "es": "Mansión con patio",
+        "ru": "Особняк с двором"
+      },
+      "subject": "a stone mansion around a courtyard with a pool and trees",
+      "tags": [
+        "geleneksel ev"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-mimari-060",
+      "file": "060-feribot-iskelesi.png",
+      "tier": 5,
+      "titles": {
+        "tr": "Feribot İskelesi",
+        "en": "Ferry Pier",
+        "az": "Bərə körpüsü",
+        "es": "Embarcadero del ferry",
+        "ru": "Паромный причал"
+      },
+      "subject": "a wooden pier building with a small tower and boats",
+      "tags": [
+        "su"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-mimari-061",
+      "file": "061-kemerli-kopruler-vadisi.png",
+      "tier": 5,
+      "titles": {
+        "tr": "Kemerli Köprüler Vadisi",
+        "en": "Valley of Arches",
+        "az": "Tağlar vadisi",
+        "es": "Valle de los arcos",
+        "ru": "Долина арок"
+      },
+      "subject": "several arched bridges crossing a winding river",
+      "tags": [
+        "köprü",
+        "kemer"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-mimari-062",
+      "file": "062-yel-degirmenleri-tepesi.png",
+      "tier": 5,
+      "titles": {
+        "tr": "Yel Değirmenleri Tepesi",
+        "en": "Hill of Windmills",
+        "az": "Dəyirmanlar təpəsi",
+        "es": "Colina de molinos",
+        "ru": "Холм ветряных мельниц"
+      },
+      "subject": "a row of white windmills on a ridge above the sea",
+      "tags": [
+        "kule"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-mimari-063",
+      "file": "063-rihtim-evleri.png",
+      "tier": 5,
+      "titles": {
+        "tr": "Rıhtım Evleri",
+        "en": "Quayside Houses",
+        "az": "Sahil evləri",
+        "es": "Casas del muelle",
+        "ru": "Дома на набережной"
+      },
+      "subject": "colorful houses along a harbor quay",
+      "tags": [
+        "ev",
+        "su"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-mimari-064",
+      "file": "064-kubbeli-kutuphane.png",
+      "tier": 5,
+      "titles": {
+        "tr": "Kubbeli Kütüphane",
+        "en": "Domed Reading Room",
+        "az": "Günbəzli oxu zalı",
+        "es": "Sala de lectura con cúpula",
+        "ru": "Читальный зал с куполом"
+      },
+      "subject": "a round reading room under a coffered dome",
+      "tags": [
+        "kubbe"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-mimari-065",
+      "file": "065-sutunlu-salon.png",
+      "tier": 5,
+      "titles": {
+        "tr": "Sütunlu Salon",
+        "en": "Hall of Columns",
+        "az": "Sütunlu zal",
+        "es": "Sala de columnas",
+        "ru": "Зал колонн"
+      },
+      "subject": "rows of stone columns with light from above",
+      "tags": [
+        "yapı öğesi"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-mimari-066",
+      "file": "066-dag-gecidi-koprusu.png",
+      "tier": 6,
+      "titles": {
+        "tr": "Dağ Geçidi Köprüsü",
+        "en": "Mountain Pass Bridge",
+        "az": "Dağ keçidi körpüsü",
+        "es": "Puente del paso de montaña",
+        "ru": "Мост на перевале"
+      },
+      "subject": "a stone bridge over a gorge on a winding mountain road",
+      "tags": [
+        "köprü"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-mimari-067",
+      "file": "067-eski-kent-kapilari.png",
+      "tier": 6,
+      "titles": {
+        "tr": "Eski Kent Kapıları",
+        "en": "Old Town Gates",
+        "az": "Köhnə şəhər darvazaları",
+        "es": "Puertas de la ciudad vieja",
+        "ru": "Ворота старого города"
+      },
+      "subject": "a gate in old walls opening onto a busy street",
+      "tags": [
+        "kale"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-mimari-068",
+      "file": "068-kuleli-liman-kenti.png",
+      "tier": 6,
+      "titles": {
+        "tr": "Kuleli Liman Kenti",
+        "en": "Harbor Town with Towers",
+        "az": "Qülləli liman şəhəri",
+        "es": "Ciudad portuaria con torres",
+        "ru": "Портовый город с башнями"
+      },
+      "subject": "a walled harbor town with towers and boats",
+      "tags": [
+        "kale",
+        "su"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-mimari-069",
+      "file": "069-iskele-koprusu.png",
+      "tier": 6,
+      "titles": {
+        "tr": "İskele Köprüsü",
+        "en": "Pontoon Bridge",
+        "az": "Pontoon körpü",
+        "es": "Puente de pontones",
+        "ru": "Понтонный мост"
+      },
+      "subject": "a floating bridge on boats across a wide river",
+      "tags": [
+        "köprü",
+        "su"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-mimari-070",
+      "file": "070-kemerli-su-yolu.png",
+      "tier": 6,
+      "titles": {
+        "tr": "Kemerli Su Yolu",
+        "en": "Canal Through Arches",
+        "az": "Tağlar altından kanal",
+        "es": "Canal entre arcos",
+        "ru": "Канал под арками"
+      },
+      "subject": "a canal flowing under a row of arched houses",
+      "tags": [
+        "kemer",
+        "su"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-mimari-071",
+      "file": "071-kubbeler-sehri.png",
+      "tier": 6,
+      "titles": {
+        "tr": "Kubbeler Şehri",
+        "en": "City of Domes",
+        "az": "Günbəzlər şəhəri",
+        "es": "Ciudad de cúpulas",
+        "ru": "Город куполов"
+      },
+      "subject": "a generic old city with many domes of different colors",
+      "tags": [
+        "kubbe"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-mimari-072",
+      "file": "072-mimarin-masasi.png",
+      "tier": 6,
+      "titles": {
+        "tr": "Mimarın Masası",
+        "en": "Architect's Desk",
+        "az": "Memarın masası",
+        "es": "Mesa del arquitecto",
+        "ru": "Стол архитектора"
+      },
+      "subject": "a desk with drawings without text, a model house, rulers and compasses",
+      "tags": [
+        "inşaat"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-mimari-073",
+      "file": "073-insaat-iskelesi.png",
+      "tier": 6,
+      "titles": {
+        "tr": "İnşaat İskelesi",
+        "en": "Scaffolding",
+        "az": "İnşaat iskələsi",
+        "es": "Andamio",
+        "ru": "Строительные леса"
+      },
+      "subject": "a building wrapped in wooden scaffolding with builders",
+      "tags": [
+        "inşaat"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-mimari-074",
+      "file": "074-kopruler-sehri.png",
+      "tier": 6,
+      "titles": {
+        "tr": "Köprüler Şehri",
+        "en": "City of Many Bridges",
+        "az": "Çoxkörpülü şəhər",
+        "es": "Ciudad de muchos puentes",
+        "ru": "Город многих мостов"
+      },
+      "subject": "a river city with many bridges of different types",
+      "tags": [
+        "köprü"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-mimari-075",
+      "file": "075-ahsap-evler-vadisi.png",
+      "tier": 6,
+      "titles": {
+        "tr": "Ahşap Evler Vadisi",
+        "en": "Valley of Wooden Houses",
+        "az": "Taxta evlər vadisi",
+        "es": "Valle de casas de madera",
+        "ru": "Долина деревянных домов"
+      },
+      "subject": "a green valley with wooden houses and granaries",
+      "tags": [
+        "geleneksel ev"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-mimari-076",
+      "file": "076-kayadan-oyma-manastir.png",
+      "tier": 6,
+      "titles": {
+        "tr": "Kayadan Oyma Manastır",
+        "en": "Cliffside Monastery",
+        "az": "Qaya monastırı",
+        "es": "Monasterio en el acantilado",
+        "ru": "Монастырь на скале"
+      },
+      "subject": "buildings clinging to a cliff face with stairs",
+      "tags": [
+        "yapı"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-mimari-077",
+      "file": "077-kemerler-ve-kubbeler.png",
+      "tier": 6,
+      "titles": {
+        "tr": "Kemerler ve Kubbeler",
+        "en": "Arches and Domes",
+        "az": "Tağlar və günbəzlər",
+        "es": "Arcos y cúpulas",
+        "ru": "Арки и купола"
+      },
+      "subject": "an interior full of arches and small domes with light shafts",
+      "tags": [
+        "kemer",
+        "kubbe"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-mimari-078",
+      "file": "078-mimari-zaman-yolu.png",
+      "tier": 6,
+      "titles": {
+        "tr": "Mimari Zaman Yolu",
+        "en": "Path Through Architecture",
+        "az": "Memarlıq yolu",
+        "es": "Camino de la arquitectura",
+        "ru": "Путь через архитектуру"
+      },
+      "subject": "a road passing a hut, a stone house, a castle, a mansion and a modern house",
+      "tags": [
+        "yapı"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-mimari-079",
+      "file": "079-buyuk-kopru-gecesi.png",
+      "tier": 7,
+      "titles": {
+        "tr": "Büyük Köprü Gecesi",
+        "en": "Great Bridge at Night",
+        "az": "Gecə böyük körpü",
+        "es": "Gran puente de noche",
+        "ru": "Большой мост ночью"
+      },
+      "subject": "a long generic cable bridge lit at night over a strait",
+      "tags": [
+        "köprü"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-mimari-080",
+      "file": "080-dunya-evleri.png",
+      "tier": 7,
+      "titles": {
+        "tr": "Dünya Evleri",
+        "en": "Houses of the World",
+        "az": "Dünya evləri",
+        "es": "Casas del mundo",
+        "ru": "Дома мира"
+      },
+      "subject": "an igloo, a yurt, a stilt house, a cave house and a log cabin in one landscape",
+      "tags": [
+        "geleneksel ev"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-mimari-081",
+      "file": "081-eski-sehir-panoramasi.png",
+      "tier": 7,
+      "titles": {
+        "tr": "Eski Şehir Panoraması",
+        "en": "Old Town Panorama",
+        "az": "Köhnə şəhər panoraması",
+        "es": "Panorama del casco antiguo",
+        "ru": "Панорама старого города"
+      },
+      "subject": "roofs, towers, bridges and walls of a generic old town",
+      "tags": [
+        "yapı"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-mimari-082",
+      "file": "082-ahsap-konaklar-sokagi.png",
+      "tier": 7,
+      "titles": {
+        "tr": "Ahşap Konaklar Sokağı",
+        "en": "Street of Wooden Mansions",
+        "az": "Taxta malikanələr küçəsi",
+        "es": "Calle de mansiones de madera",
+        "ru": "Улица деревянных особняков"
+      },
+      "subject": "a slope of Ottoman wooden mansions with bay windows",
+      "tags": [
+        "geleneksel ev",
+        "Türkiye"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-mimari-083",
+      "file": "083-kale-ve-kopru.png",
+      "tier": 7,
+      "titles": {
+        "tr": "Kale ve Köprü",
+        "en": "Castle and Bridge",
+        "az": "Qala və körpü",
+        "es": "Castillo y puente",
+        "ru": "Замок и мост"
+      },
+      "subject": "a castle above a town linked by a long stone bridge",
+      "tags": [
+        "kale",
+        "köprü"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-mimari-084",
+      "file": "084-su-kemerleri-vadisi.png",
+      "tier": 7,
+      "titles": {
+        "tr": "Su Kemerleri Vadisi",
+        "en": "Valley of Aqueducts",
+        "az": "Su kəmərləri vadisi",
+        "es": "Valle de acueductos",
+        "ru": "Долина акведуков"
+      },
+      "subject": "a long two-tier aqueduct across a wide valley at sunset",
+      "tags": [
+        "kemer",
+        "su"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-mimari-085",
+      "file": "085-yuzen-bahceler-kenti.png",
+      "tier": 7,
+      "titles": {
+        "tr": "Yüzen Bahçeler Kenti",
+        "en": "Canal City Gardens",
+        "az": "Kanal şəhəri bağları",
+        "es": "Jardines de la ciudad canal",
+        "ru": "Сады города каналов"
+      },
+      "subject": "a canal city with rooftop gardens and arched bridges",
+      "tags": [
+        "köprü",
+        "su"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-mimari-086",
+      "file": "086-kubbeli-carsi.png",
+      "tier": 7,
+      "titles": {
+        "tr": "Kubbeli Çarşı",
+        "en": "Domed Bazaar",
+        "az": "Günbəzli bazar",
+        "es": "Bazar con cúpulas",
+        "ru": "Базар с куполами"
+      },
+      "subject": "a bazaar under many small domes with light beams",
+      "tags": [
+        "kubbe"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-mimari-087",
+      "file": "087-dagdaki-kopruler.png",
+      "tier": 7,
+      "titles": {
+        "tr": "Dağdaki Köprüler",
+        "en": "Bridges in the Mountains",
+        "az": "Dağlarda körpülər",
+        "es": "Puentes en las montañas",
+        "ru": "Мосты в горах"
+      },
+      "subject": "a railway crossing gorges on viaducts and tunnels",
+      "tags": [
+        "köprü"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-mimari-088",
+      "file": "088-liman-kenti-panoramasi.png",
+      "tier": 7,
+      "titles": {
+        "tr": "Liman Kenti Panoraması",
+        "en": "Harbor City Panorama",
+        "az": "Liman şəhəri panoraması",
+        "es": "Panorama de la ciudad portuaria",
+        "ru": "Панорама портового города"
+      },
+      "subject": "a harbor with lighthouse, warehouses, houses and bridges",
+      "tags": [
+        "su"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-mimari-089",
+      "file": "089-yapilarin-dunyasi.png",
+      "tier": 7,
+      "titles": {
+        "tr": "Yapıların Dünyası",
+        "en": "World of Buildings",
+        "az": "Tikililər dünyası",
+        "es": "Mundo de construcciones",
+        "ru": "Мир построек"
+      },
+      "subject": "many building types from around the world in one imagined city",
+      "tags": [
+        "yapı"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-mimari-090",
+      "file": "090-tas-kopruler-diyari.png",
+      "tier": 7,
+      "titles": {
+        "tr": "Taş Köprüler Diyarı",
+        "en": "Land of Stone Bridges",
+        "az": "Daş körpülər diyarı",
+        "es": "Tierra de puentes de piedra",
+        "ru": "Страна каменных мостов"
+      },
+      "subject": "an Anatolian valley with old single-arch stone bridges over a stream",
+      "tags": [
+        "köprü",
+        "Türkiye"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-mimari-091",
+      "file": "091-mimari-ve-kopruler.png",
+      "tier": 7,
+      "titles": {
+        "tr": "Mimari ve Köprüler",
+        "en": "Architecture and Bridges",
+        "az": "Memarlıq və körpülər",
+        "es": "Arquitectura y puentes",
+        "ru": "Архитектура и мосты"
+      },
+      "subject": "a grand finale scene of arches, domes, towers and bridges at sunset",
+      "tags": [
+        "yapı"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    }
+  ]
+}
