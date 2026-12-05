@@ -231,7 +231,7 @@ def test_log_rotates(tmp_path):
 
 
 def test_integrity_check_handles_unusual_folder_names(tmp_path):
-    folder = tmp_path / "Kayıt #1 ? 100%"
+    folder = tmp_path / "Kayıt #1 100% &x"  # characters valid on every OS but special in URIs
     folder.mkdir()
     Database(folder / "progress.sqlite3").set_settings({"a": 1})
     assert safety.integrity_problem(folder / "progress.sqlite3") is None
