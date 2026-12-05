@@ -180,6 +180,9 @@ class GameScreen(QWidget):
             ("Right", lambda: self.canvas.pan_cells(1, 0)),
             ("Up", lambda: self.canvas.pan_cells(0, -1)),
             ("Down", lambda: self.canvas.pan_cells(0, 1)),
+            ("Space", self.canvas.paint_center),
+            ("]", lambda: self.step_color(1)),
+            ("[", lambda: self.step_color(-1)),
         ]:
             shortcut = QShortcut(QKeySequence(keys), self)
             shortcut.setContext(Qt.ShortcutContext.WidgetWithChildrenShortcut)
@@ -214,6 +217,12 @@ class GameScreen(QWidget):
         self.canvas.panning = False
         ControlsDialog(self).exec()
         self.canvas.setFocus()
+
+    def step_color(self, step):
+        """Keyboard color choice: ] next, [ previous, in palette order."""
+        order = list(self.session.palette_order)
+        here = order.index(self.session.selected) if self.session.selected in order else 0
+        self.select(order[(here + step) % len(order)])
 
     def select(self, i):
         self.canvas.select(i)
@@ -257,6 +266,11 @@ class GameScreen(QWidget):
         self.pixel_count_label.setText(f'{number(painted)} / {number(total)}')
         self.pixel_count_label.setToolTip(caption)
         self.palette.update()
+        selected = self.session.selected
+        # Screen readers announce the chosen color; the swatches themselves are painted.
+        self.palette.setAccessibleName(tr('Renk {number} · {remaining} hücre kaldı',
+                                          number=self.session.color_numbers[selected],
+                                          remaining=number(int(p.totals[selected] - p.counts[selected]))))
 
     def set_pixel_count_mode(self, mode):
         if mode not in self.pixel_count_actions:

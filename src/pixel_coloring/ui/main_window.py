@@ -7,6 +7,7 @@ from threading import Event
 from PySide6.QtCore import QIODevice, QSaveFile, Qt, QTimer
 from PySide6.QtGui import QPixmap
 from PySide6.QtWidgets import (
+    QApplication,
     QButtonGroup,
     QCheckBox,
     QDialog,
@@ -49,6 +50,8 @@ class MainWindow(QMainWindow):
             "grid_opacity": 0.22,
             "sound": False,
             "language": "tr",
+            "high_contrast": False,
+            "ui_scale": 1.0,
         }
         self.settings.update(database.get_settings())
         # Keep persisted intervals in seconds; migrate older second-based choices.
@@ -56,6 +59,10 @@ class MainWindow(QMainWindow):
             (300, 600, 900, 1800), key=lambda seconds: abs(seconds - int(self.settings['autosave']))
         )
         self.settings['language'] = set_language(self.settings.get('language', 'tr'))
+        if self.settings.get('high_contrast'):
+            from .theme import apply_theme
+
+            apply_theme(QApplication.instance(), high_contrast=True)
         self.saver = SaveManager(database)
         self.worker = ThreadPoolExecutor(max_workers=1, thread_name_prefix="levels")
         self.batch_cancel = Event()
@@ -616,16 +623,44 @@ class MainWindow(QMainWindow):
             slider.valueChanged.connect(lambda amount, output=value: output.setText(f'{amount}%'))
             sliders[key] = slider
             form.addWidget(slider)
+        form.addSpacing(10)
+        form.addWidget(label(tr('Erişilebilirlik'), 'subheading'))
+        contrast = QCheckBox(tr('Yüksek kontrast'))
+        contrast.setMinimumHeight(36)
+        contrast.setChecked(bool(self.settings.get('high_contrast')))
+        controls['high_contrast'] = contrast
+        form.addWidget(contrast)
+        form.addWidget(label(tr('Arayüz boyutu (yeniden başlatınca uygulanır)')))
+        scales = QButtonGroup(card)
+        scales.setExclusive(True)
+        scale_row = QHBoxLayout()
+        scale_row.setSpacing(8)
+        from .theme import UI_SCALES, apply_theme
+
+        for scale in UI_SCALES:
+            choice = button(f'{round(scale * 100)}%', lambda: None)
+            choice.setObjectName('intervalChoice')
+            choice.setCheckable(True)
+            choice.setAccessibleName(tr('Arayüz boyutu') + f' {round(scale * 100)}%')
+            choice.setMinimumWidth(72)
+            choice.setFixedHeight(44)
+            scales.addButton(choice, round(scale * 100))
+            choice.setChecked(abs(float(self.settings.get('ui_scale') or 1.0) - scale) < 1e-6)
+            scale_row.addWidget(choice)
+        scale_row.addStretch()
+        form.addLayout(scale_row)
         root.addWidget(card)
 
         def apply():
             updated = {key: cb.isChecked() for key, cb in controls.items()}
             updated.update({key: slider.value() / 100 for key, slider in sliders.items()})
             updated["autosave"] = intervals.checkedId()
+            updated['ui_scale'] = (scales.checkedId() / 100) if scales.checkedId() > 0 else 1.0
             try:
                 self.database.set_settings(updated)
                 self.settings.update(updated)
                 self.autosave_timer.start(updated["autosave"] * 1000)
+                apply_theme(QApplication.instance(), high_contrast=updated['high_contrast'])
                 self.statusBar().showMessage(tr("✓ Ayarlar kaydedildi"), 5000)
             except Exception as exc:
                 self.error(tr("Ayarlar kaydedilemedi"), exc)

@@ -47,7 +47,31 @@ QSlider#settingSlider::handle:horizontal:hover, QSlider#settingSlider::handle:ho
 """
 
 
-def apply_theme(app):
+# Appended in high-contrast mode: pure black and white, yellow focus, every control outlined.
+HIGH_CONTRAST = """
+QWidget { background: #000000; color: #FFFFFF; }
+QMainWindow, QStackedWidget, QScrollArea { background: #000000; }
+QLabel#muted, QStatusBar { color: #FFFFFF; }
+QFrame#panel, QFrame#settingsCard { background: #000000; border: 2px solid #FFFFFF; }
+QPushButton, QLineEdit, QComboBox, QSpinBox { background: #000000; color: #FFFFFF; border: 2px solid #FFFFFF; }
+QPushButton:hover { background: #333333; }
+QPushButton:checked { background: #FFFF00; color: #000000; border: 2px solid #FFFFFF; }
+QPushButton#primary { background: #FFFF00; color: #000000; border: 2px solid #FFFFFF; }
+QPushButton:focus, QLineEdit:focus, QComboBox:focus, QSpinBox:focus, QCheckBox:focus, QSlider:focus {
+    border: 3px solid #FFFF00; }
+QPushButton:disabled { color: #9A9A9A; border-color: #9A9A9A; }
+QProgressBar::chunk { background: #FFFF00; }
+QScrollBar::handle:vertical { background: #FFFFFF; }
+QToolTip { background: #000000; color: #FFFFFF; border: 2px solid #FFFF00; }
+"""
+UI_SCALES = (1.0, 1.15, 1.3, 1.5)
+
+
+def stylesheet(high_contrast=False):
+    return STYLE + (HIGH_CONTRAST if high_contrast else "")
+
+
+def apply_theme(app, high_contrast=False):
     from pathlib import Path
 
     from PySide6.QtGui import QFont, QFontDatabase
@@ -57,4 +81,22 @@ def apply_theme(app):
         QFontDatabase.addApplicationFont(str(font))
     app.setFont(QFont("Noto Sans", 10))
     app.setStyle("Fusion")
-    app.setStyleSheet(STYLE)
+    app.setStyleSheet(stylesheet(high_contrast))
+
+
+def saved_ui_scale(data_dir):
+    """Read the interface size before Qt starts (QT_SCALE_FACTOR must be set before QApplication)."""
+    import json
+    import sqlite3
+    from pathlib import Path
+
+    path = Path(data_dir) / "progress.sqlite3"
+    if not path.is_file():
+        return 1.0
+    try:
+        with sqlite3.connect(f"file:{path}?mode=ro", uri=True) as con:
+            row = con.execute("SELECT value FROM settings WHERE key='ui_scale'").fetchone()
+        value = float(json.loads(row[0])) if row else 1.0
+    except (sqlite3.Error, ValueError, TypeError):
+        return 1.0
+    return value if value in UI_SCALES else 1.0

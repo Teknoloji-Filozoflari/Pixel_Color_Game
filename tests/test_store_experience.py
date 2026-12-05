@@ -180,7 +180,7 @@ def test_collection_search_matches_displayed_titles_in_any_language(app, window)
     assert len(tiles) == 3
 
     def shown():
-        app.processEvents()
+        wait_until(app, lambda: not window.collection_search_timer.isActive())
         return sorted(t.property("search_text") for t in tiles if not t.isHidden())
 
     search.setText("çiçekli")  # the display-only Turkish title of a former duplicate

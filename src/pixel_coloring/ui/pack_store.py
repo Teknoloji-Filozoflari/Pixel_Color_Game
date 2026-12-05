@@ -8,7 +8,7 @@ from collections import Counter
 from concurrent.futures import ThreadPoolExecutor
 
 from PySide6.QtCore import Qt, QTimer, Signal
-from PySide6.QtGui import QPixmap
+from PySide6.QtGui import QKeySequence, QPixmap, QShortcut
 from PySide6.QtWidgets import (
     QComboBox,
     QFrame,
@@ -322,6 +322,9 @@ def build_pack_store(window, root):
     search.setClearButtonEnabled(True)
     search.setText(settings.get("store_query", "") if isinstance(settings.get("store_query"), str) else "")
     toolbar.addWidget(search, 1)
+    find = QShortcut(QKeySequence(QKeySequence.StandardKey.Find), search)
+    find.setContext(Qt.ShortcutContext.WindowShortcut)
+    find.activated.connect(lambda: (search.setFocus(), search.selectAll()))
     status_filter = QComboBox()
     status_filter.setObjectName("packStatusFilter")
     status_filter.setAccessibleName(tr("Durum"))

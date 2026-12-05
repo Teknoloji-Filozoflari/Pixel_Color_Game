@@ -2380,5 +2380,53 @@
     "az": "Yeni",
     "es": "Nuevo",
     "ru": "Новое"
+  },
+  "Boşluk": {
+    "en": "Space",
+    "az": "Boşluq",
+    "es": "Espacio",
+    "ru": "Пробел"
+  },
+  "Ortadaki işaretli kareyi seçili renkle boya.": {
+    "en": "Paint the marked center cell with the selected color.",
+    "az": "Ortadakı işarələnmiş xananı seçilmiş rənglə boya.",
+    "es": "Pinta la celda central marcada con el color elegido.",
+    "ru": "Закрасить отмеченную клетку в центре выбранным цветом."
+  },
+  "Önceki / sonraki renk.": {
+    "en": "Previous / next color.",
+    "az": "Əvvəlki / növbəti rəng.",
+    "es": "Color anterior / siguiente.",
+    "ru": "Предыдущий / следующий цвет."
+  },
+  "Koleksiyonda veya mağazada aramaya geç.": {
+    "en": "Jump to search in the collection or the store.",
+    "az": "Kolleksiyada və ya mağazada axtarışa keç.",
+    "es": "Ir a la búsqueda en la colección o la tienda.",
+    "ru": "Перейти к поиску в коллекции или магазине."
+  },
+  "Yüksek kontrast": {
+    "en": "High contrast",
+    "az": "Yüksək kontrast",
+    "es": "Alto contraste",
+    "ru": "Высокая контрастность"
+  },
+  "Erişilebilirlik": {
+    "en": "Accessibility",
+    "az": "Əlçatanlıq",
+    "es": "Accesibilidad",
+    "ru": "Доступность"
+  },
+  "Arayüz boyutu (yeniden başlatınca uygulanır)": {
+    "en": "Interface size (applies after a restart)",
+    "az": "İnterfeys ölçüsü (yenidən başladanda tətbiq olunur)",
+    "es": "Tamaño de la interfaz (se aplica al reiniciar)",
+    "ru": "Размер интерфейса (после перезапуска)"
+  },
+  "Arayüz boyutu": {
+    "en": "Interface size",
+    "az": "İnterfeys ölçüsü",
+    "es": "Tamaño de la interfaz",
+    "ru": "Размер интерфейса"
   }
 }

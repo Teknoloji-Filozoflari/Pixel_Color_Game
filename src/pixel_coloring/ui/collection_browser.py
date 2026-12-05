@@ -1,5 +1,5 @@
 from PySide6.QtCore import QRect, QSize, Qt, QTimer, Signal
-from PySide6.QtGui import QColor, QIcon, QPainter, QPixmap
+from PySide6.QtGui import QColor, QIcon, QKeySequence, QPainter, QPixmap, QShortcut
 from PySide6.QtWidgets import (
     QButtonGroup,
     QComboBox,
@@ -336,6 +336,9 @@ def build_collection(window, root):
     gallery.addWidget(scroll, 1)
     content.addLayout(gallery, 1)
     window.collection_search = search
+    find = QShortcut(QKeySequence(QKeySequence.StandardKey.Find), search)
+    find.setContext(Qt.ShortcutContext.WindowShortcut)
+    find.activated.connect(lambda: (search.setFocus(), search.selectAll()))
     tiles = []
     loaded_icons = set()
     icon_timer = QTimer(container)
@@ -508,12 +511,19 @@ def build_collection(window, root):
                 icon_timer.start(0)
             return
         last_arrangement = arrangement
-        for tile, _, _ in tiles:
+        # With thousands of tiles, relayout once instead of after every widget move.
+        container.setUpdatesEnabled(False)
+        grid.setEnabled(False)
+        shown = {key for _, key in visible}
+        for tile, key, _ in tiles:
             grid.removeWidget(tile)
-            tile.hide()
+            if key not in shown:
+                tile.hide()
         for i, (tile, _) in enumerate(visible):
             grid.addWidget(tile, i//columns, i%columns)
             tile.show()
+        grid.setEnabled(True)
+        container.setUpdatesEnabled(True)
         if not visible:
             window.collection_selected = None
             while detail_box.count():
@@ -554,11 +564,20 @@ def build_collection(window, root):
         arrange(force=True)
     for name, tab in window.category_buttons.items():
         tab.clicked.connect(lambda checked=False, selected=name: category_changed(selected))
-    def search_changed(text):
-        window.collection_query = text
+    def search_changed():
+        try:
+            window.collection_query = search.text()
+        except RuntimeError:  # page already replaced
+            return
         arrange(force=True)
 
-    search.textChanged.connect(search_changed)
+    # Wait for a short pause in typing so a big collection is not re-laid out per keystroke.
+    search_timer = QTimer(search)
+    search_timer.setSingleShot(True)
+    search_timer.setInterval(150)
+    search_timer.timeout.connect(search_changed)
+    search.textChanged.connect(lambda _: search_timer.start())
+    window.collection_search_timer = search_timer
     container.resized.connect(arrange)
     scroll.viewport_resized.connect(arrange)
     previous_selection = window.collection_selected
