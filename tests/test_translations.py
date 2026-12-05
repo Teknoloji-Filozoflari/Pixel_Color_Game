@@ -23,9 +23,11 @@ def restore_language():
 @pytest.mark.parametrize("name", ["painting_titles.json", "painting_meanings.json", "translations.json"])
 def test_translation_files_are_language_dicts(name):
     data = json.loads((RESOURCES / name).read_text(encoding="utf-8"))
+    # Titles may carry a display-only Turkish override (repeated titles, trademarks).
+    allowed = (*FOREIGN, "tr") if name == "painting_titles.json" else FOREIGN
     bad = [key for key, entry in data.items()
            if not isinstance(entry, dict)
-           or not all(lang in FOREIGN and isinstance(text, str) and text for lang, text in entry.items())]
+           or not all(lang in allowed and isinstance(text, str) and text for lang, text in entry.items())]
     assert bad == [], f"{name}: malformed entries {bad[:5]}"
 
 
@@ -98,3 +100,58 @@ def test_error_detail_keeps_known_prefix_translated():
     i18n.set_language("en")
     assert i18n.translate_error(Exception("Yeterli boş disk alanı yok: 120 MB")) == \
         "Not enough free disk space: 120 MB"
+
+
+@pytest.mark.parametrize("language", ["tr", *FOREIGN])
+def test_no_two_catalog_paintings_share_a_displayed_title(language):
+    """Faz 5: repeated titles confused search and the collection; IDs stay, only the label differs."""
+    i18n.set_language(language)
+    seen = {}
+    for item in load_catalog():
+        title = i18n.painting_title(item["id"], item["title"]).casefold()
+        assert title not in seen, (language, item["id"], seen.get(title))
+        seen[title] = item["id"]
+
+
+def test_trademark_titles_are_not_displayed():
+    for language in ("tr", *FOREIGN):
+        i18n.set_language(language)
+        shown = " ".join(i18n.painting_title(item["id"], item["title"]) for item in load_catalog()
+                         if item["category"] == "Spor").casefold()
+        for word in ("ironman", "olimpiyat", "olympic", "olimpiya", "olímpic", "олимпи"):
+            assert word not in shown, (language, word)
+
+
+def test_turkish_override_changes_display_only(monkeypatch):
+    monkeypatch.setitem(i18n.TITLE_TRANSLATIONS, "x-id", {"tr": "Yeni Ad", "en": "New Name"})
+    assert i18n.painting_title("x-id", "Eski Ad") == "Yeni Ad"
+    i18n.set_language("en")
+    assert i18n.painting_title("x-id", "Eski Ad") == "New Name"
+    assert i18n.painting_meaning("x-id", "Anlam") == "Anlam"
+
+
+def test_missing_translation_is_logged_once_in_debug(caplog):
+    import logging
+
+    i18n.set_language("en")
+    i18n._missing.clear()
+    with caplog.at_level(logging.DEBUG, logger="pixel_coloring.ui.i18n"):
+        assert i18n.tr("Hiç çevrilmemiş bir cümle") == "Hiç çevrilmemiş bir cümle"
+        i18n.tr("Hiç çevrilmemiş bir cümle")
+        assert i18n.painting_title("unknown-painting", "Başlık") == "Başlık"
+    messages = [record.getMessage() for record in caplog.records]
+    assert sum("Hiç çevrilmemiş" in m for m in messages) == 1
+    assert any("unknown-painting" in m for m in messages)
+    i18n.set_language("tr")
+    i18n._missing.clear()
+    with caplog.at_level(logging.DEBUG, logger="pixel_coloring.ui.i18n"):
+        caplog.clear()
+        i18n.tr("Hiç çevrilmemiş bir cümle")
+    assert not caplog.records
+
+
+def test_meanings_cover_every_language():
+    meanings = json.loads((RESOURCES / "painting_meanings.json").read_text(encoding="utf-8"))
+    catalog = {item["id"] for item in load_catalog()}
+    assert set(meanings) <= catalog
+    assert all(all(entry.get(lang) for lang in FOREIGN) for entry in meanings.values())

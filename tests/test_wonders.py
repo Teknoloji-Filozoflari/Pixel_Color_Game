@@ -43,7 +43,7 @@ def test_wonders_pixels_titles_tiers_and_generated_source():
         assert p.target_map.size == item['cells']
         assert p.title == item['title'] and p.category == 'Harikalar'
         assert p.meaning == ''
-        assert set(titles[p.id]) == {'en', 'az', 'es', 'ru'}
+        assert set(titles[p.id]) - {'tr'} == {'en', 'az', 'es', 'ru'}  # tr: display-only override
         assert all(titles[p.id].values())
         assert read_thumbnail(GALLERY / (p.id + '.pcolor'))
     generated = next(item for item in WONDERS if item['source_generated'])

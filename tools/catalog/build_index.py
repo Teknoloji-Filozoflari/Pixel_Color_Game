@@ -39,7 +39,9 @@ def build(serial: int) -> dict:
         "catalog": [item for item in catalog if item["id"] in ids],
         "category_order": [name for name in CATEGORY_ORDER if name in categories]
         + sorted(categories - set(CATEGORY_ORDER)),
-        "titles": {pid: entry for pid, entry in titles.items() if pid in ids and isinstance(entry, dict)},
+        # Turkish display overrides stay in the app: released clients accept only en/az/es/ru here.
+        "titles": {pid: {lang: text for lang, text in entry.items() if lang in catalog_index.LANGUAGES}
+                   for pid, entry in titles.items() if pid in ids and isinstance(entry, dict)},
         "translations": {key: translations[key] for key in sorted(keys) if key in translations},
     }
     catalog_index.parse(json.dumps(index).encode())  # same validation the app applies

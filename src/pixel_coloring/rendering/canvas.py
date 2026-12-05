@@ -39,6 +39,7 @@ class Canvas(QWidget):
         self.last_cell = None
         self.last_pos = QPointF()
         self.hover = None
+        self.keyboard_cell = None  # set by arrow keys / Space: a visible cursor at the view's center
         self.first_resize = True
         self.touch_pan = None
         self.pinch = None
@@ -84,6 +85,32 @@ class Canvas(QWidget):
 
     def pan_cells(self, dx, dy):
         self.pan_view(dx * self.camera.zoom, dy * self.camera.zoom)
+        self.keyboard_cell = self.center_cell()
+        self.update()
+
+    def center_cell(self):
+        c, p = self.camera, self.session.painting
+        x = math.floor((c.viewport_width / 2 - c.pan_x) / c.zoom)
+        y = math.floor((c.viewport_height / 2 - c.pan_y) / c.zoom)
+        return (x, y) if 0 <= x < p.width and 0 <= y < p.height else None
+
+    def paint_center(self):
+        """Keyboard painting: Space paints the cell under the center cursor with the selected color."""
+        cell = self.center_cell()
+        self.keyboard_cell = cell
+        if cell is None or self.show_target:
+            self.update()
+            return
+        self.finish_stroke()
+        self.last_cell = None
+        result = self.session.engine.paint_cell(cell[0], cell[1], self.session.selected)
+        if result == PaintResult.CORRECT:
+            self.cache.invalidate(*cell)
+            self.region_changed.emit(cell[0], cell[1], cell[0] + 1, cell[1] + 1)
+            self.session.changed()
+            self.changed.emit()
+        self.finish_stroke()
+        self.update()
 
     def remember_view(self):
         c, p = self.camera, self.session.painting
@@ -188,6 +215,13 @@ class Canvas(QWidget):
                                 Qt.AlignmentFlag.AlignCenter,
                                 str(self.session.color_numbers[int(p.target_map[y, x])]),
                             )
+        if self.keyboard_cell is not None and self.hasFocus():
+            sx, sy = c.cell_to_screen(*self.keyboard_cell)
+            size = max(c.zoom, 6)
+            q.setPen(QPen(QColor("#FFFFFF"), 3))
+            q.drawRect(QRectF(sx - 2, sy - 2, size + 4, size + 4))
+            q.setPen(QPen(QColor("#F06C3B"), 2))
+            q.drawRect(QRectF(sx - 2, sy - 2, size + 4, size + 4))
         if self.debug:
             q.setPen(QColor("#FFFFFF"))
             q.drawText(
@@ -248,6 +282,7 @@ class Canvas(QWidget):
     def mouseMoveEvent(self, event):
         pos = event.position()
         self.hover = self.camera.screen_to_cell(pos.x(), pos.y())
+        self.keyboard_cell = None
         if self.panning:
             start, pan_x, pan_y = self.pan_anchor
             delta = pos - start

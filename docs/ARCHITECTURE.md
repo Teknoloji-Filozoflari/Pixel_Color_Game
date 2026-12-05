@@ -159,6 +159,23 @@ SQLite'ta resim metadata'sı, ilerleme ve ayarlar bulunur. WAL modu kullanılır
 
 Hazır seviye güncellemelerinde `bundle_update.py` mevcut dosyayı ve kaydı değerlendirir. Gerekli boyut dönüşümlerinde maske yeni ızgaraya aktarılır; önceki resim/kayıt `paintings/backups/` altında yedeklenir. Sadece yeni seviye eklenen v0.14.0 değişikliğinde eski 180 dosya değişmedi.
 
+### Çekirdek resimlerin kopyası (B-12, bilinçli karar)
+
+`services/samples.py` ilk açılışta çekirdek 455 seviyeyi (yaklaşık 55 MB) uygulama paketinden veri
+dizinindeki `paintings/` klasörüne kopyalar ve `paintings.data_path` bu kopyayı gösterir. Böylece aynı
+resim hem uygulama paketinde hem kullanıcı klasöründe bulunur (Flatpak'te de).
+
+Kullanıcı kararıyla (5 Aralık 2026) bu davranış değiştirilmedi. Nedenleri:
+
+- AppImage ve Flatpak her açılışta farklı bir yoldan çalışır; kayıtta mutlak paket yolu tutmak bu
+  kurulumlarda kaydı kırar. Doğrudan okuma için `data_path` migrasyonu ve "uygulama içi" yol şeması gerekirdi.
+- Seviye güncellemesi (`bundle_update.py`) kopya üzerinden çalışır: eski dosya `paintings/backups/` altına
+  yedeklenir ve maske yeni ızgaraya aktarılır. Paket içi dosya salt okunur olduğu için bu akış değişirdi.
+
+Bedeli disk alanıdır (yaklaşık 55 MB). İleride değiştirilirse adımlar: göreli `bundled:` yol şeması,
+`SCHEMA_VERSION` artışıyla `data_path` migrasyonu, kopyaların güvenli silinmesi ve güncelleme akışının
+yalnız değişen seviyeleri kopyalaması.
+
 ## Genişletme noktaları
 
 - Yeni araç: `ui/game.py` ve `rendering/canvas.py`; oyun kuralları gerekiyorsa `core/paint_engine.py`.

@@ -1128,10 +1128,11 @@
     "ru": "Любопытный пингвин"
   },
   "sample-gallery-189-v1": {
-    "en": "Little Turtle",
-    "az": "Balaca tısbağa",
-    "es": "Pequeña tortuga",
-    "ru": "Маленькая черепаха"
+    "tr": "Çiçekli Kaplumbağa",
+    "en": "Turtle with a Flower",
+    "az": "Çiçəkli tısbağa",
+    "es": "Tortuga con flor",
+    "ru": "Черепашка с цветком"
   },
   "sample-gallery-190-v1": {
     "en": "Fox's Rest",
@@ -1254,10 +1255,11 @@
     "ru": "Районный портной"
   },
   "sample-gallery-210-v1": {
-    "en": "Clock Tower",
-    "az": "Saat qülləsi",
-    "es": "Torre del reloj",
-    "ru": "Часовая башня"
+    "tr": "Saatli Kasaba Binası",
+    "en": "Town Hall Clock",
+    "az": "Saatlı bələdiyyə binası",
+    "es": "Ayuntamiento con reloj",
+    "ru": "Ратуша с часами"
   },
   "sample-gallery-211-v1": {
     "en": "Heart of the Rainforest",
@@ -1794,10 +1796,11 @@
     "ru": "Осенняя роща"
   },
   "sample-gallery-219-v1": {
-    "en": "Water Lily Pond",
-    "az": "Su zanbağı gölməçəsi",
-    "es": "Estanque de nenúfares",
-    "ru": "Пруд с кувшинками"
+    "tr": "Söğütlü Nilüfer Gölü",
+    "en": "Willow Lily Lake",
+    "az": "Söyüdlü suzanbaq gölü",
+    "es": "Lago de nenúfares con sauces",
+    "ru": "Озеро с кувшинками и ивами"
   },
   "sample-gallery-220-v1": {
     "en": "Coastal Pines",
@@ -2094,10 +2097,11 @@
     "ru": "Волшебник мыльных пузырей"
   },
   "sample-middle-20260916-fantastik-4-3": {
-    "en": "Little Dragon",
-    "az": "Balaca əjdaha",
-    "es": "Pequeño dragón",
-    "ru": "Маленький дракон"
+    "tr": "Kristal Ejderha",
+    "en": "Crystal Dragon",
+    "az": "Kristal əjdaha",
+    "es": "Dragón de cristal",
+    "ru": "Кристальный дракон"
   },
   "sample-middle-20260916-fantastik-4-4": {
     "en": "Living Chess",
@@ -3870,10 +3874,11 @@
     "ru": "Статуя Свободы"
   },
   "sample-harikalar-019": {
-    "en": "Cappadocia Balloons",
-    "az": "Kapadokya hava şarları",
-    "es": "Globos de Capadocia",
-    "ru": "Воздушные шары Каппадокии"
+    "tr": "Kapadokya'da Balonlar",
+    "en": "Balloons over Cappadocia",
+    "az": "Kappadokiya üzərində şarlar",
+    "es": "Globos sobre Capadocia",
+    "ru": "Шары над Каппадокией"
   },
   "sample-harikalar-020": {
     "en": "Pamukkale",
@@ -4098,10 +4103,11 @@
     "ru": "Дворец Шёнбрунн"
   },
   "sample-harikalar-057": {
-    "en": "Prague Bridge",
-    "az": "Praqa körpüsü",
-    "es": "Puente de Praga",
-    "ru": "Пражский мост"
+    "tr": "Karlov Köprüsü",
+    "en": "Charles Bridge",
+    "az": "Karl körpüsü",
+    "es": "Puente de Carlos",
+    "ru": "Карлов мост"
   },
   "sample-harikalar-058": {
     "en": "Dubrovnik Walls",
@@ -5106,10 +5112,11 @@
     "ru": "Горный поворот"
   },
   "sample-arabalar-043": {
-    "en": "Wind Farm",
-    "az": "Külək elektrik stansiyası",
-    "es": "Parque eólico",
-    "ru": "Ветряная электростанция"
+    "tr": "Rüzgâr Çiftliğinde Yolculuk",
+    "en": "Drive by the Wind Farm",
+    "az": "Külək fermasında səyahət",
+    "es": "Viaje por el parque eólico",
+    "ru": "Поездка мимо ветряков"
   },
   "sample-arabalar-044": {
     "en": "Industrial Garage",
@@ -5232,16 +5239,18 @@
     "ru": "Аэродромный перрон"
   },
   "sample-arabalar-064": {
-    "en": "Roof Gardens",
-    "az": "Dam bağları",
-    "es": "Jardines en azoteas",
-    "ru": "Сады на крышах"
+    "tr": "Çiçekli Yolda Araba",
+    "en": "Car on a Flowery Lane",
+    "az": "Çiçəkli yolda avtomobil",
+    "es": "Coche en un camino florido",
+    "ru": "Машина на цветочной улице"
   },
   "sample-arabalar-065": {
-    "en": "Aircraft Hangar",
-    "az": "Təyyarə anqarı",
-    "es": "Hangar de aviones",
-    "ru": "Авиационный ангар"
+    "tr": "Hangarda Spor Araba",
+    "en": "Sports Car in a Hangar",
+    "az": "Anqarda idman avtomobili",
+    "es": "Deportivo en el hangar",
+    "ru": "Спорткар в ангаре"
   },
   "sample-arabalar-066": {
     "en": "Purple Track Coupe",
@@ -5402,8 +5411,8 @@
   "sample-uzay-001": {
     "en": "Crescent Moon",
     "az": "Hilal Ay",
-    "es": "Luna creciente",
-    "ru": "Полумесяц"
+    "es": "Cuarto creciente",
+    "ru": "Растущая луна"
   },
   "sample-uzay-002": {
     "en": "Red Rocket",
@@ -5760,10 +5769,11 @@
     "ru": "Планеты-близнецы"
   },
   "sample-uzay-061": {
-    "en": "Crystal Cave",
-    "az": "Kristal mağara",
-    "es": "Cueva de cristal",
-    "ru": "Кристальная пещера"
+    "tr": "Kristal Gezegen Mağarası",
+    "en": "Crystal Planet Cave",
+    "az": "Kristal planet mağarası",
+    "es": "Cueva de un planeta de cristal",
+    "ru": "Пещера кристальной планеты"
   },
   "sample-uzay-062": {
     "en": "Plasma Storm",
@@ -5874,10 +5884,11 @@
     "ru": "Спиральная галактика"
   },
   "sample-uzay-080": {
-    "en": "Orbital City",
-    "az": "Orbital şəhər",
-    "es": "Ciudad orbital",
-    "ru": "Орбитальный город"
+    "tr": "Dünyayı Saran Şehir",
+    "en": "City Circling Earth",
+    "az": "Yeri əhatə edən şəhər",
+    "es": "Ciudad que rodea la Tierra",
+    "ru": "Город вокруг Земли"
   },
   "sample-uzay-081": {
     "en": "Deep Space Nebula",
@@ -6336,10 +6347,11 @@
     "ru": "Мотокросс"
   },
   "sample-spor-066": {
-    "en": "Olympic Stadium",
-    "az": "Olimpiya stadionu",
-    "es": "Estadio olímpico",
-    "ru": "Олимпийский стадион"
+    "tr": "Büyük Stadyum",
+    "en": "Grand Stadium",
+    "az": "Böyük stadion",
+    "es": "Gran estadio",
+    "ru": "Большой стадион"
   },
   "sample-spor-067": {
     "en": "Ski Jump",
@@ -6432,10 +6444,11 @@
     "ru": "Финал чемпионата"
   },
   "sample-spor-082": {
-    "en": "Olympic Opening",
-    "az": "Olimpiya açılışı",
-    "es": "Apertura olímpica",
-    "ru": "Открытие Олимпиады"
+    "tr": "Açılış Töreni",
+    "en": "Opening Ceremony",
+    "az": "Açılış mərasimi",
+    "es": "Ceremonia de apertura",
+    "ru": "Церемония открытия"
   },
   "sample-spor-083": {
     "en": "Extreme Sports Park",
@@ -6444,15 +6457,17 @@
     "ru": "Парк экстрима"
   },
   "sample-spor-084": {
-    "en": "Ironman Finish",
-    "az": "Ironman finişi",
-    "es": "Meta Ironman",
-    "ru": "Финиш Ironman"
+    "tr": "Uzun Mesafe Triatlonu",
+    "en": "Long-Distance Triathlon",
+    "az": "Uzun məsafəli triatlon",
+    "es": "Triatlón de larga distancia",
+    "ru": "Триатлон на длинную дистанцию"
   },
   "sample-spor-085": {
-    "en": "Cycling Tour",
-    "az": "Velosiped turu",
-    "es": "Vuelta ciclista",
+    "tr": "Bisiklet Yarışı",
+    "en": "Cycling Race",
+    "az": "Velosiped yarışı",
+    "es": "Carrera ciclista",
     "ru": "Велогонка"
   },
   "sample-spor-086": {
@@ -6744,10 +6759,11 @@
     "ru": "Караван Шёлкового пути"
   },
   "sample-tarih-043": {
-    "en": "Colosseum",
-    "az": "Kolizey",
-    "es": "Coliseo",
-    "ru": "Колизей"
+    "tr": "Antik Kolezyum",
+    "en": "Ancient Colosseum",
+    "az": "Qədim Kolizey",
+    "es": "Coliseo antiguo",
+    "ru": "Древний Колизей"
   },
   "sample-tarih-044": {
     "en": "Avenue of Sphinxes",
@@ -7272,10 +7288,11 @@
     "ru": "Стеклянный павильон"
   },
   "sample-masallar-040": {
-    "en": "Dragon",
-    "az": "Əjdaha",
-    "es": "Dragón",
-    "ru": "Дракон"
+    "tr": "Masal Ejderhası",
+    "en": "Fairy-Tale Dragon",
+    "az": "Nağıl əjdahası",
+    "es": "Dragón de cuento",
+    "ru": "Сказочный дракон"
   },
   "sample-masallar-041": {
     "en": "Witch",
@@ -7398,10 +7415,11 @@
     "ru": "Подземный дворец"
   },
   "sample-masallar-061": {
-    "en": "Ice Palace",
-    "az": "Buz sarayı",
-    "es": "Palacio de hielo",
-    "ru": "Ледяной дворец"
+    "tr": "Masal Buz Sarayı",
+    "en": "Fairy-Tale Ice Palace",
+    "az": "Nağıl buz sarayı",
+    "es": "Palacio de hielo de cuento",
+    "ru": "Сказочный ледяной дворец"
   },
   "sample-masallar-062": {
     "en": "Fire Mountain",
@@ -7590,10 +7608,11 @@
     "ru": "Молния Зевса"
   },
   "sample-mitoloji-002": {
-    "en": "Ankh",
-    "az": "Anx",
-    "es": "Anj",
-    "ru": "Анх"
+    "tr": "Ankh Muskası",
+    "en": "Ankh Amulet",
+    "az": "Ankh tumarı",
+    "es": "Amuleto ankh",
+    "ru": "Амулет анх"
   },
   "sample-mitoloji-003": {
     "en": "Mjölnir",
@@ -7614,10 +7633,11 @@
     "ru": "Крылатые сандалии"
   },
   "sample-mitoloji-006": {
-    "en": "Lotus",
-    "az": "Lotos",
-    "es": "Loto",
-    "ru": "Лотос"
+    "tr": "Nil Lotusu",
+    "en": "Nile Lotus",
+    "az": "Nil lotusu",
+    "es": "Loto del Nilo",
+    "ru": "Нильский лотос"
   },
   "sample-mitoloji-007": {
     "en": "Rune Stone",
@@ -7668,10 +7688,11 @@
     "ru": "Сова Афины"
   },
   "sample-mitoloji-015": {
-    "en": "Scarab",
-    "az": "Skarab",
-    "es": "Escarabajo sagrado",
-    "ru": "Скарабей"
+    "tr": "Güneş Skarabesi",
+    "en": "Sun Scarab",
+    "az": "Günəş skarabeyi",
+    "es": "Escarabajo solar",
+    "ru": "Солнечный скарабей"
   },
   "sample-mitoloji-016": {
     "en": "Grey Wolf",
@@ -7902,10 +7923,11 @@
     "ru": "Олимп"
   },
   "sample-mitoloji-054": {
-    "en": "Sphinx",
-    "az": "Sfinks",
-    "es": "Esfinge",
-    "ru": "Сфинкс"
+    "tr": "Efsanevi Sfenks",
+    "en": "Mythic Sphinx",
+    "az": "Əfsanəvi sfinks",
+    "es": "Esfinge mítica",
+    "ru": "Мифический сфинкс"
   },
   "sample-mitoloji-055": {
     "en": "Yggdrasil",
@@ -7938,10 +7960,11 @@
     "ru": "Лабиринт Минотавра"
   },
   "sample-mitoloji-060": {
-    "en": "Abu Simbel",
-    "az": "Əbu Simbel",
-    "es": "Abu Simbel",
-    "ru": "Абу-Симбел"
+    "tr": "Abu Simbel Heykelleri",
+    "en": "Statues of Abu Simbel",
+    "az": "Əbu-Simbel heykəlləri",
+    "es": "Estatuas de Abu Simbel",
+    "ru": "Статуи Абу-Симбела"
   },
   "sample-mitoloji-061": {
     "en": "Bifröst",
@@ -7974,10 +7997,11 @@
     "ru": "Отюкен"
   },
   "sample-mitoloji-066": {
-    "en": "Tepegöz the Cyclops",
-    "az": "Təpəgöz",
-    "es": "Tepegöz, el cíclope",
-    "ru": "Тепегёз"
+    "tr": "Dev Tepegöz",
+    "en": "Giant Tepegöz",
+    "az": "Nəhəng Təpəgöz",
+    "es": "El gigante Tepegöz",
+    "ru": "Великан Тепегёз"
   },
   "sample-mitoloji-067": {
     "en": "Ergenekon",
@@ -7986,10 +8010,11 @@
     "ru": "Эргенекон"
   },
   "sample-mitoloji-068": {
-    "en": "Dede Korkut",
-    "az": "Dədə Qorqud",
-    "es": "Dede Korkut",
-    "ru": "Деде Коркут"
+    "tr": "Dede Korkut Efsanesi",
+    "en": "Legend of Dede Korkut",
+    "az": "Dədə Qorqud əfsanəsi",
+    "es": "La leyenda de Dede Korkut",
+    "ru": "Легенда о Деде Коркуте"
   },
   "sample-mitoloji-069": {
     "en": "Heracles and the Hydra",
@@ -8052,10 +8077,11 @@
     "ru": "Альп-Эрен"
   },
   "sample-mitoloji-079": {
-    "en": "Trojan Horse",
-    "az": "Troya atı",
-    "es": "Caballo de Troya",
-    "ru": "Троянский конь"
+    "tr": "Truva'nın Tahta Atı",
+    "en": "Wooden Horse of Troy",
+    "az": "Troyanın taxta atı",
+    "es": "El caballo de madera de Troya",
+    "ru": "Деревянный конь Трои"
   },
   "sample-mitoloji-080": {
     "en": "Asgard",
@@ -8226,10 +8252,11 @@
     "ru": "Фонарь"
   },
   "sample-kasifler-017": {
-    "en": "Oar",
-    "az": "Avar",
-    "es": "Remo",
-    "ru": "Весло"
+    "tr": "Kâşif Küreği",
+    "en": "Explorer's Oar",
+    "az": "Kəşfiyyatçı avarı",
+    "es": "Remo de explorador",
+    "ru": "Весло путешественника"
   },
   "sample-kasifler-018": {
     "en": "Rowboat",
@@ -8364,10 +8391,11 @@
     "ru": "Сторожевая башня"
   },
   "sample-kasifler-040": {
-    "en": "Sailing Ship",
-    "az": "Yelkənli gəmi",
-    "es": "Velero",
-    "ru": "Парусник"
+    "tr": "Kâşif Yelkenlisi",
+    "en": "Explorer's Sailing Ship",
+    "az": "Kəşfiyyatçı yelkənlisi",
+    "es": "Velero explorador",
+    "ru": "Парусник первооткрывателя"
   },
   "sample-kasifler-041": {
     "en": "Mountain Pass",
@@ -8424,16 +8452,18 @@
     "ru": "Древние руины"
   },
   "sample-kasifler-050": {
-    "en": "Lighthouse",
-    "az": "Mayak",
-    "es": "Faro",
-    "ru": "Маяк"
+    "tr": "Kıyı Feneri",
+    "en": "Coastal Lighthouse",
+    "az": "Sahil mayağı",
+    "es": "Faro costero",
+    "ru": "Береговой маяк"
   },
   "sample-kasifler-051": {
-    "en": "Caravanserai",
-    "az": "Karvansaray",
-    "es": "Caravasar",
-    "ru": "Караван-сарай"
+    "tr": "İpek Yolu Kervansarayı",
+    "en": "Silk Road Caravanserai",
+    "az": "İpək Yolu karvansarayı",
+    "es": "Caravasar de la Ruta de la Seda",
+    "ru": "Караван-сарай Шёлкового пути"
   },
   "sample-kasifler-052": {
     "en": "River Delta",
@@ -8478,10 +8508,11 @@
     "ru": "Гималайский перевал"
   },
   "sample-kasifler-059": {
-    "en": "Grand Canyon",
-    "az": "Böyük Kanyon",
-    "es": "Gran Cañón",
-    "ru": "Большой каньон"
+    "tr": "Büyük Kanyon Keşfi",
+    "en": "Exploring the Grand Canyon",
+    "az": "Böyük Kanyonun kəşfi",
+    "es": "Explorando el Gran Cañón",
+    "ru": "Исследование Большого каньона"
   },
   "sample-kasifler-060": {
     "en": "Pacific Atoll",
@@ -8586,10 +8617,11 @@
     "ru": "Антарктическая экспедиция"
   },
   "sample-kasifler-077": {
+    "tr": "Kâşif Filosu",
     "en": "Exploration Fleet",
     "az": "Kəşf donanması",
     "es": "Flota de exploración",
-    "ru": "Флот исследователей"
+    "ru": "Флотилия первооткрывателей"
   },
   "sample-kasifler-078": {
     "en": "The Lost City",

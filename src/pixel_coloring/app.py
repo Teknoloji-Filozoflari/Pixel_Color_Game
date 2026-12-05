@@ -1,13 +1,14 @@
 import argparse
 import logging
 import logging.handlers
+import os
 import sys
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 from queue import Empty, SimpleQueue
 from time import perf_counter
 
-from PySide6.QtCore import QLockFile, QStandardPaths, QTimer
+from PySide6.QtCore import QCoreApplication, QLockFile, QStandardPaths, QTimer
 from PySide6.QtGui import QIcon
 from PySide6.QtWidgets import QApplication, QMessageBox
 
@@ -65,6 +66,17 @@ def main():
         import ctypes
 
         ctypes.windll.shell32.SetCurrentProcessExplicitAppUserModelID("PixelColoring.PikselAtolyesi")
+    QCoreApplication.setApplicationName("PikselAtolyesi")
+    QCoreApplication.setOrganizationName("PixelColoring")
+    if "QT_SCALE_FACTOR" not in os.environ:
+        # Interface size (Settings > Accessibility) applies to every widget, so it is set before Qt starts.
+        from .ui.theme import saved_ui_scale
+
+        early_dir = args.data_dir or Path(
+            QStandardPaths.writableLocation(QStandardPaths.StandardLocation.AppLocalDataLocation))
+        scale = saved_ui_scale(early_dir)
+        if scale != 1.0:
+            os.environ["QT_SCALE_FACTOR"] = str(scale)
     app = QApplication(sys.argv[:1])
     app.setApplicationName("PikselAtolyesi")
     app.setOrganizationName("PixelColoring")

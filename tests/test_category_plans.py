@@ -71,8 +71,10 @@ def test_titles_do_not_repeat_other_categories_or_plans():
     for lang in ("tr", "en"):
         owner = {}
         for entry in catalog:
-            name = entry["title"] if lang == "tr" else titles.get(entry["id"], {}).get(lang)
-            if name:
+            names = {titles.get(entry["id"], {}).get(lang)}
+            if lang == "tr":
+                names.add(entry["title"])  # the level file's own title, plus any display override
+            for name in names - {None}:
                 owner.setdefault(name.casefold(), entry["category"])
         for slug in PLANNED:
             for item in package(slug).items:

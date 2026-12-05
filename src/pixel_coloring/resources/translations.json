@@ -2284,5 +2284,149 @@
     "az": "Astronomiya: planetlər, tutulmalar, bürclər, dumanlıqlar və rəsədxanalar.",
     "es": "Astronomía: planetas, eclipses, constelaciones, nebulosas y observatorios.",
     "ru": "Астрономия: планеты, затмения, созвездия, туманности и обсерватории."
+  },
+  "Resim ara": {
+    "en": "Search pictures",
+    "az": "Şəkil axtar",
+    "es": "Buscar imágenes",
+    "ru": "Поиск картинок"
+  },
+  "Kategori ara": {
+    "en": "Search categories",
+    "az": "Kateqoriya axtar",
+    "es": "Buscar categorías",
+    "ru": "Поиск категорий"
+  },
+  "Görünenleri indir": {
+    "en": "Download shown",
+    "az": "Görünənləri yüklə",
+    "es": "Descargar los mostrados",
+    "ru": "Скачать показанные"
+  },
+  "Paketleri indirmek için internet gerekir. Çekirdek koleksiyon çevrimdışı çalışır.": {
+    "en": "Downloading packs needs the internet. The core collection works offline.",
+    "az": "Paketləri yükləmək üçün internet lazımdır. Əsas kolleksiya oflayn işləyir.",
+    "es": "Descargar paquetes requiere internet. La colección básica funciona sin conexión.",
+    "ru": "Для загрузки пакетов нужен интернет. Основная коллекция работает офлайн."
+  },
+  "Bu aramayla eşleşen paket yok.": {
+    "en": "No pack matches this search.",
+    "az": "Bu axtarışa uyğun paket yoxdur.",
+    "es": "Ningún paquete coincide con esta búsqueda.",
+    "ru": "Нет пакетов по этому запросу."
+  },
+  "{count} paket indirilsin mi? Toplam yaklaşık {size}.": {
+    "en": "Download {count} packs? About {size} in total.",
+    "az": "{count} paket yüklənsin? Cəmi təxminən {size}.",
+    "es": "¿Descargar {count} paquetes? Unos {size} en total.",
+    "ru": "Скачать пакеты ({count})? Всего около {size}."
+  },
+  "{installed} / {total} paket yüklü": {
+    "en": "{installed} / {total} packs installed",
+    "az": "{installed} / {total} paket quraşdırılıb",
+    "es": "{installed} / {total} paquetes instalados",
+    "ru": "Установлено пакетов: {installed} из {total}"
+  },
+  "Örnek resim": {
+    "en": "Sample picture",
+    "az": "Nümunə şəkil",
+    "es": "Imagen de muestra",
+    "ru": "Пример картинки"
+  },
+  "İndirmeyi iptal et": {
+    "en": "Cancel download",
+    "az": "Yükləməni ləğv et",
+    "es": "Cancelar descarga",
+    "ru": "Отменить загрузку"
+  },
+  "İnternet bağlantısı yok gibi görünüyor. Çekirdek koleksiyon çevrimdışı çalışmaya devam eder; bağlantı gelince yeniden dene.": {
+    "en": "There seems to be no internet connection. The core collection keeps working offline; try again when you are connected.",
+    "az": "Deyəsən, internet bağlantısı yoxdur. Əsas kolleksiya oflayn işləməyə davam edir; bağlantı olanda yenidən cəhd et.",
+    "es": "Parece que no hay conexión a internet. La colección básica sigue funcionando sin conexión; vuelve a intentarlo cuando estés conectado.",
+    "ru": "Похоже, нет подключения к интернету. Основная коллекция работает офлайн; попробуй снова, когда появится связь."
+  },
+  "İndirilecek paket yok": {
+    "en": "No packs to download",
+    "az": "Yüklənəcək paket yoxdur",
+    "es": "No hay paquetes para descargar",
+    "ru": "Нет пакетов для загрузки"
+  },
+  "{count} güncelleme": {
+    "en": "{count} updates",
+    "az": "{count} yeniləmə",
+    "es": "{count} actualizaciones",
+    "ru": "Обновлений: {count}"
+  },
+  "{count} yeni paket": {
+    "en": "{count} new packs",
+    "az": "{count} yeni paket",
+    "es": "{count} paquetes nuevos",
+    "ru": "Новых пакетов: {count}"
+  },
+  "{count} paket gösteriliyor": {
+    "en": "{count} packs shown",
+    "az": "{count} paket göstərilir",
+    "es": "{count} paquetes mostrados",
+    "ru": "Показано пакетов: {count}"
+  },
+  "Sıraya eklendi": {
+    "en": "Added to the queue",
+    "az": "Növbəyə əlavə edildi",
+    "es": "Añadido a la cola",
+    "ru": "Добавлено в очередь"
+  },
+  "Yeni": {
+    "en": "New",
+    "az": "Yeni",
+    "es": "Nuevo",
+    "ru": "Новое"
+  },
+  "Boşluk": {
+    "en": "Space",
+    "az": "Boşluq",
+    "es": "Espacio",
+    "ru": "Пробел"
+  },
+  "Ortadaki işaretli kareyi seçili renkle boya.": {
+    "en": "Paint the marked center cell with the selected color.",
+    "az": "Ortadakı işarələnmiş xananı seçilmiş rənglə boya.",
+    "es": "Pinta la celda central marcada con el color elegido.",
+    "ru": "Закрасить отмеченную клетку в центре выбранным цветом."
+  },
+  "Önceki / sonraki renk.": {
+    "en": "Previous / next color.",
+    "az": "Əvvəlki / növbəti rəng.",
+    "es": "Color anterior / siguiente.",
+    "ru": "Предыдущий / следующий цвет."
+  },
+  "Koleksiyonda veya mağazada aramaya geç.": {
+    "en": "Jump to search in the collection or the store.",
+    "az": "Kolleksiyada və ya mağazada axtarışa keç.",
+    "es": "Ir a la búsqueda en la colección o la tienda.",
+    "ru": "Перейти к поиску в коллекции или магазине."
+  },
+  "Yüksek kontrast": {
+    "en": "High contrast",
+    "az": "Yüksək kontrast",
+    "es": "Alto contraste",
+    "ru": "Высокая контрастность"
+  },
+  "Erişilebilirlik": {
+    "en": "Accessibility",
+    "az": "Əlçatanlıq",
+    "es": "Accesibilidad",
+    "ru": "Доступность"
+  },
+  "Arayüz boyutu (yeniden başlatınca uygulanır)": {
+    "en": "Interface size (applies after a restart)",
+    "az": "İnterfeys ölçüsü (yenidən başladanda tətbiq olunur)",
+    "es": "Tamaño de la interfaz (se aplica al reiniciar)",
+    "ru": "Размер интерфейса (после перезапуска)"
+  },
+  "Arayüz boyutu": {
+    "en": "Interface size",
+    "az": "İnterfeys ölçüsü",
+    "es": "Tamaño de la interfaz",
+    "ru": "Размер интерфейса"
   }
 }

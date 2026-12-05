@@ -38,7 +38,7 @@ def test_cars_sources_grids_progression_and_translations():
         assert len(np.unique(p.target_map)) == len(p.palette)
         assert item['tier'] == reference['tier'] == (item['source_order'] - 1) // 13 + 1
         assert read_thumbnail(GALLERY / (p.id + '.pcolor'))
-        assert set(titles[p.id]) == {'en', 'az', 'es', 'ru'} and all(titles[p.id].values())
+        assert set(titles[p.id]) - {'tr'} == {'en', 'az', 'es', 'ru'} and all(titles[p.id].values())
     for tier in range(1, 8):
         group = [item for item in CARS if item['tier'] == tier]
         for key in ('cells', 'color_budget', 'complexity_score'):

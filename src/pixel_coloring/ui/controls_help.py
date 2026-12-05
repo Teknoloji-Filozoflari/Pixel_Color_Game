@@ -86,6 +86,9 @@ class ControlsDialog(QDialog):
             ("G", tr("Izgarayı aç / kapat.")),
             ("M", tr("Mini haritayı aç / kapat.")),
             ("V", tr("Hedef (bitmiş) görünümü aç / kapat.")),
+            (tr("Boşluk"), tr("Ortadaki işaretli kareyi seçili renkle boya.")),
+            ("[  ]", tr("Önceki / sonraki renk.")),
+            ("Ctrl + F", tr("Koleksiyonda veya mağazada aramaya geç.")),
             ("F11", tr("Yalnızca resim / normal görünüm.")),
             ("Esc", tr("Tam ekrandan çık; boyama veya taşımayı bitir.")),
         ]):
