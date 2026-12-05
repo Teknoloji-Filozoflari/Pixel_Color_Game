@@ -19,7 +19,7 @@ from PySide6.QtWidgets import (
 from ..importer.level_writer import read_level
 from ..rendering.tile_cache import rgb_image
 from ..services.pack_manager import PackManager
-from ..services.packs import CATEGORY_ORDER, is_bundled_category
+from ..services.packs import category_order, is_bundled_category
 from .home_actions import HomeAction
 from .i18n import LANGUAGES, number, painting_meaning, painting_title, tr
 from .progress_tile import ProgressTile
@@ -230,11 +230,11 @@ def build_collection(window, root):
     installed_remote = {
         pack["category"]
         for pack in pack_manager.list_downloadable()
-        if pack.get("status") == "installed"
+        if pack_manager.installed_meta(pack["id"]) is not None
     }
     # Only bundled + installed optional packs appear in the bar; others live in Mağaza.
     visible_categories = [
-        name for name in CATEGORY_ORDER
+        name for name in category_order()
         if is_bundled_category(name) or name in installed_remote
     ]
     categories = ['Tüm kategoriler', *visible_categories, 'İçe aktarılan']

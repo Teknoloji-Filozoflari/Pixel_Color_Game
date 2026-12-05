@@ -49,13 +49,74 @@ CATEGORY_ORDER = [
 ]
 
 
+# A verified remote catalog index (see catalog_index.py) layered over the shipped files.
+_overlay: dict = {}
+
+
 @lru_cache(maxsize=1)
-def load_manifest() -> dict:
+def embedded_manifest() -> dict:
     return json.loads(MANIFEST_PATH.read_text(encoding="utf-8"))
 
 
+@lru_cache(maxsize=1)
+def embedded_catalog() -> tuple:
+    return tuple(json.loads((GALLERY_DIR / "catalog.json").read_text(encoding="utf-8")))
+
+
+def set_overlay(overlay: dict | None) -> None:
+    """Install (or clear) remote packs/catalog entries; shipped bundled packs always win."""
+    global _overlay
+    _overlay = dict(overlay or {})
+
+
+def overlay() -> dict:
+    return _overlay
+
+
+def load_manifest() -> dict:
+    manifest = embedded_manifest()
+    remote = _overlay.get("packs")
+    if not remote:
+        return manifest
+    merged = {pack["id"]: pack for pack in manifest["packs"]}
+    for pack in remote:
+        current = merged.get(pack["id"])
+        if current is not None and current.get("bundled"):
+            continue  # the offline core can never be replaced remotely
+        if pack.get("bundled"):
+            continue
+        merged[pack["id"]] = pack
+    result = dict(manifest)
+    result["packs"] = list(merged.values())
+    if _overlay.get("base_url"):
+        result["base_url"] = _overlay["base_url"]
+    return result
+
+
 def load_catalog() -> list[dict]:
-    return json.loads((GALLERY_DIR / "catalog.json").read_text(encoding="utf-8"))
+    items = {item["id"]: dict(item) for item in embedded_catalog()}
+    bundled = bundled_painting_ids_from(embedded_manifest())
+    for item in _overlay.get("catalog") or ():
+        if item["id"] in bundled:
+            continue
+        items[item["id"]] = dict(item)
+    return list(items.values())
+
+
+def category_order() -> list[str]:
+    order = list(CATEGORY_ORDER)
+    for name in _overlay.get("category_order") or ():
+        if name not in order:
+            order.append(name)
+    return order
+
+
+def bundled_painting_ids_from(manifest: dict) -> set[str]:
+    ids: set[str] = set()
+    for pack in manifest["packs"]:
+        if pack.get("bundled"):
+            ids.update(pack.get("painting_ids") or [])
+    return ids
 
 
 def packs() -> list[dict]:

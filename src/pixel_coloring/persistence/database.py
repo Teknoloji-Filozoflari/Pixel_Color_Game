@@ -3,6 +3,7 @@ import math
 import sqlite3
 import time
 from contextlib import contextmanager
+from pathlib import Path
 
 import numpy as np
 
@@ -24,19 +25,80 @@ CREATE TABLE IF NOT EXISTS view_states (
 );
 CREATE TABLE IF NOT EXISTS statistics (key TEXT PRIMARY KEY, value TEXT);
 CREATE TABLE IF NOT EXISTS achievements (id TEXT PRIMARY KEY, unlocked INTEGER, unlocked_at REAL);
-PRAGMA user_version=1;
+-- Progress of removed packs, restored on reinstall. Additive table: older game versions ignore it,
+-- so it does not need a user_version bump (downgrades keep working).
+CREATE TABLE IF NOT EXISTS archived_progress (
+ painting_id TEXT PRIMARY KEY, completion_percentage REAL,
+ painted_count INTEGER, elapsed_seconds REAL, last_played REAL,
+ save_version INTEGER, progress_blob BLOB, selected_color INTEGER, archived_at REAL
+);
+CREATE TABLE IF NOT EXISTS bundle_cache (id TEXT PRIMARY KEY, signature TEXT);
 """
+
+# Bump SCHEMA_VERSION and add MIGRATIONS[old] = upgrade(con) to change the schema.
+# Each step runs in the same transaction as the version bump, after a pre-migration backup.
+SCHEMA_VERSION = 1
+MIGRATIONS = {}
+
+
+class DatabaseTooNewError(ValueError):
+    """The save file was written by a newer game version."""
+
+
+def migrate(con, migrations=None, target=None):
+    """Upgrade ``con`` step by step to ``target``; returns the version it started from."""
+    migrations = MIGRATIONS if migrations is None else migrations
+    target = SCHEMA_VERSION if target is None else target
+    version = con.execute("PRAGMA user_version").fetchone()[0]
+    if version > target:
+        raise DatabaseTooNewError("Veritabanı daha yeni bir oyun sürümüyle oluşturulmuş")
+    start = version
+    con.executescript(SCHEMA)
+    if version == 0:
+        # Fresh file, or a pre-versioning save: SCHEMA is the version-1 layout.
+        version = 1
+    if version >= target:
+        con.execute(f"PRAGMA user_version={int(version)}")
+        return start
+    # All steps and the version bump commit together, or not at all.
+    con.execute("BEGIN IMMEDIATE")
+    try:
+        while version < target:
+            step = migrations.get(version)
+            if step is None:
+                raise RuntimeError(f"Kayıt sürümü {version} için yükseltme adımı yok")
+            step(con)
+            version += 1
+        con.execute(f"PRAGMA user_version={int(version)}")
+        con.commit()
+    except BaseException:
+        con.rollback()
+        raise
+    return start
+
+
+def schema_version(path):
+    con = sqlite3.connect(path, timeout=15)
+    try:
+        return con.execute("PRAGMA user_version").fetchone()[0]
+    finally:
+        con.close()
 
 
 class Database:
     def __init__(self, path):
         self.path = path
+        if Path(path).exists():
+            version = schema_version(path)
+            if version > SCHEMA_VERSION:
+                raise DatabaseTooNewError("Veritabanı daha yeni bir oyun sürümüyle oluşturulmuş")
+            if 0 < version < SCHEMA_VERSION:
+                from .safety import create_backup
+
+                create_backup(path, Path(path).parent, label=f"before-v{SCHEMA_VERSION}")
         with self.connect() as con:
-            version = con.execute("PRAGMA user_version").fetchone()[0]
-            if version > 1:
-                raise ValueError("Veritabanı daha yeni bir oyun sürümüyle oluşturulmuş")
             con.execute("PRAGMA journal_mode=WAL")
-            con.executescript(SCHEMA)
+            migrate(con)
             con.execute("DELETE FROM statistics")
             con.execute("DELETE FROM achievements")
             # Duration stats stay unused; last_played still powers collection sorting.
