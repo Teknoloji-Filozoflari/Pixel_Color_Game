@@ -95,6 +95,11 @@ class MainWindow(QMainWindow):
         self.autosave_timer.timeout.connect(self.save_game)
         self.autosave_timer.start(int(self.settings["autosave"]) * 1000)
         self.refresh_library()
+        # Badges already earned before this version arrive quietly; only new ones are celebrated.
+        from . import badges
+
+        badges.award(self)
+        self.badge_dialog = None
         self.show_collection()
 
     def showEvent(self, event):
@@ -226,6 +231,31 @@ class MainWindow(QMainWindow):
         root = self.page("collection", "", "")
         if root is not None:
             build_collection(self, root)
+            self.celebrate_badges()
+
+    def celebrate_badges(self):
+        from .badges import BadgeCelebration, award
+
+        try:
+            new = award(self)
+        except Exception as exc:  # a badge must never stop the collection from opening
+            log.warning("Rozetler güncellenemedi: %s", exc)
+            return
+        if new:
+            from .collection_browser import build_collection
+
+            # Rebuild the page so the new gold mark is already on its category tab.
+            root = self.page("collection", "", "")
+            if root is not None:
+                build_collection(self, root)
+            self.badge_dialog = BadgeCelebration(self, new)
+            self.badge_dialog.open()
+
+    def show_badges(self):
+        from .badges import BadgeShelf
+
+        self.badge_dialog = BadgeShelf(self)
+        self.badge_dialog.open()
 
     def show_pack_store(self):
         from .pack_store import build_pack_store

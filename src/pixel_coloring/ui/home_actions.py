@@ -53,6 +53,12 @@ class HomeAction(QPushButton):
             for _ in range(8):
                 painter.drawLine(0, -9, 0, -13)
                 painter.rotate(45)
+        elif self.kind == 'badges':
+            # Medal: ribbon tails above a round badge with a star-like dot.
+            painter.drawPolyline(QPolygonF([QPointF(17, 8), QPointF(21, 18)]))
+            painter.drawPolyline(QPolygonF([QPointF(31, 8), QPointF(27, 18)]))
+            painter.drawEllipse(QRectF(15, 17, 18, 18))
+            painter.drawEllipse(QRectF(21, 23, 6, 6))
         elif self.kind == 'filter':
             painter.drawPolyline(QPolygonF([
                 QPointF(8, 8), QPointF(28, 8), QPointF(20, 17),
