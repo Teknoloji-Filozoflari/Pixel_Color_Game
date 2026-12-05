@@ -1,0 +1,39 @@
+name: Publish signed catalog
+
+# Builds catalog-index.json from main, signs it with CATALOG_SIGNING_KEY and uploads it
+# (plus its .sig) to the `content-index` release. Packs themselves stay on `content-v1`
+# or later content releases. Apps verify the signature and refuse lower serials.
+on:
+  workflow_dispatch:
+    inputs:
+      serial:
+        description: Catalog serial (must grow every time, e.g. YYYYMMDDNN)
+        required: true
+        type: string
+
+permissions:
+  contents: write
+
+jobs:
+  publish:
+    runs-on: ubuntu-24.04
+    environment: catalog
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+      - name: Build and sign
+        env:
+          CATALOG_SIGNING_KEY: ${{ secrets.CATALOG_SIGNING_KEY }}
+          SERIAL: ${{ inputs.serial }}
+        run: |
+          case "$SERIAL" in (*[!0-9]*|'') echo "serial must be digits" >&2; exit 1;; esac
+          python tools/catalog/build_index.py --serial "$SERIAL" --out dist/catalog --sign
+      - name: Upload to content-index release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release view content-index >/dev/null 2>&1 || \
+            gh release create content-index --title "Catalog index" --notes "Signed catalog for the in-app store." --latest=false
+          gh release upload content-index dist/catalog/catalog-index.json dist/catalog/catalog-index.json.sig --clobber

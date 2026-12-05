@@ -295,7 +295,7 @@ class PackManager:
 
         expected_bytes = int(pack.get("bytes") or 0) or None
         self._check_disk_space(expected_bytes)
-        url = pack_download_url(pack, self.manifest)
+        url = pack_download_url(pack, load_manifest())  # current catalog, may be refreshed mid-session
         staging = Path(tempfile.mkdtemp(prefix=f"dl-{pack_id}-", dir=self.data_dir))
         archive_path = staging / Path(pack["file"]).name
         try:
@@ -319,7 +319,7 @@ class PackManager:
         needed = expected_bytes * 3 + DISK_HEADROOM
         free = shutil.disk_usage(self.data_dir).free
         if free < needed:
-            raise PackError(f"Yeterli boş disk alanı yok (gereken: {needed // (1024 * 1024)} MB)")
+            raise PackError(f"Yeterli boş disk alanı yok: {needed // (1024 * 1024)} MB")
 
     # ------------------------------------------------------------------ remove
     def uninstall(self, pack_id: str, keep_progress: bool = True) -> int:
@@ -499,7 +499,7 @@ def _download(url: str, destination: Path, expected_bytes=None, progress=None, c
                         _check_cancel(cancel)
                 elif delay:
                     time.sleep(delay)
-    raise PackError("İndirme başarısız: bağlantı kesildi. İnternet bağlantını kontrol edip tekrar dene.") from last_error
+    raise PackError("İndirme sırasında bağlantı kesildi. İnternet bağlantını kontrol edip tekrar dene.") from last_error
 
 
 def _unregister_missing(database, painting_ids) -> None:

@@ -680,6 +680,10 @@ class MainWindow(QMainWindow):
         self.close_batch_dialog()
         self.saver.close()
         self.worker.shutdown(wait=True)
+        # Stop a running pack download so the process can exit (B-18).
+        pack_cancel = getattr(self, "pack_cancel", None)
+        if pack_cancel is not None:
+            pack_cancel.set()
         pack_worker = getattr(self, "pack_worker", None)
         if pack_worker is not None:
             pack_worker.shutdown(wait=False)

@@ -2,6 +2,8 @@
   "schema": 1,
   "release_tag": "content-v1",
   "base_url": "https://github.com/Teknoloji-Filozoflari/Pixel_Color_Game/releases/download/content-v1/",
+  "index_url": "https://github.com/Teknoloji-Filozoflari/Pixel_Color_Game/releases/download/content-index/catalog-index.json",
+  "serial": 0,
   "packs": [
     {
       "id": "cat-doga",

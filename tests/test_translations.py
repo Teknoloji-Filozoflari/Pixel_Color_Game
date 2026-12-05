@@ -62,3 +62,39 @@ def test_category_names_and_pack_descriptions_are_translated():
     keys |= {pack["description"] for pack in load_manifest()["packs"] if pack.get("description")}
     missing = sorted(key for key in keys if any(not translations.get(key, {}).get(lang) for lang in FOREIGN))
     assert missing == []
+
+
+def _message_literals():
+    """Every tr('...') literal in the UI and every user-facing pack error prefix."""
+    import ast
+
+    src = Path(__file__).parents[1] / "src/pixel_coloring"
+    found = {}
+    for path in src.rglob("*.py"):
+        tree = ast.parse(path.read_text(encoding="utf-8"))
+        for node in ast.walk(tree):
+            if not isinstance(node, ast.Call) or not node.args:
+                continue
+            name = getattr(node.func, "id", None)
+            first = node.args[0]
+            if name == "tr" and isinstance(first, ast.Constant) and isinstance(first.value, str):
+                found.setdefault(first.value, f"{path.name}:{node.lineno}")
+            elif name in ("PackError", "PackCancelled") and path.name == "pack_manager.py":
+                if isinstance(first, ast.Constant):
+                    found.setdefault(first.value, f"{path.name}:{node.lineno}")
+                elif isinstance(first, ast.JoinedStr) and isinstance(first.values[0], ast.Constant):
+                    found.setdefault(first.values[0].value.split(": ")[0].rstrip(": "), f"{path.name}:{node.lineno}")
+    return found
+
+
+def test_ui_messages_and_pack_errors_have_translations():
+    translations = json.loads((RESOURCES / "translations.json").read_text(encoding="utf-8"))
+    missing = {text: where for text, where in _message_literals().items()
+               if any(not translations.get(text, {}).get(lang) for lang in FOREIGN)}
+    assert missing == {}
+
+
+def test_error_detail_keeps_known_prefix_translated():
+    i18n.set_language("en")
+    assert i18n.translate_error(Exception("Yeterli boş disk alanı yok: 120 MB")) == \
+        "Not enough free disk space: 120 MB"

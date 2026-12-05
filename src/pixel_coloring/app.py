@@ -35,10 +35,12 @@ def prepare_data(data_dir, report=None):
     """Background start-up work: verify and back up saves, then install the core collection."""
     from .persistence.database import Database
     from .persistence.safety import check_and_backup
+    from .services.catalog_index import load_cached
     from .services.pack_manager import PackManager, sweep_staging
     from .services.samples import ensure_samples
 
     db_path = data_dir / "progress.sqlite3"
+    load_cached(data_dir)  # verified remote catalog from an earlier store visit, if any
     check_and_backup(db_path, data_dir)
     sweep_staging(data_dir)
     database = Database(db_path)

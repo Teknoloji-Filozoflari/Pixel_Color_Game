@@ -14,8 +14,17 @@ _language = 'tr'
 _qt_translator = None
 
 
+def _overlay_table(name):
+    from ..services.packs import overlay
+
+    table = overlay().get(name)
+    return table if isinstance(table, dict) else {}
+
+
 def tr(source, **values):
     entry = TRANSLATIONS.get(source)
+    if entry is None:
+        entry = _overlay_table('translations').get(source)
     text = entry.get(_language, source) if isinstance(entry, dict) else source
     return text.format(**values) if values else text
 
@@ -33,7 +42,8 @@ def _localized(table, key, original):
 
 def painting_title(painting_id, original):
     """Translate bundled titles for display; never rename a user's artwork or save."""
-    return _localized(TITLE_TRANSLATIONS, painting_id, original)
+    table = TITLE_TRANSLATIONS if painting_id in TITLE_TRANSLATIONS else _overlay_table('titles')
+    return _localized(table, painting_id, original)
 
 
 def number(value, decimals=0):
@@ -56,6 +66,11 @@ def translate_error(error):
     if match:
         return tr('Resim en fazla 1920 × 1080 piksel olabilir. Seçilen resim: {width} × {height}.',
                   width=match[1], height=match[2])
+    if source not in TRANSLATIONS and ': ' in source:
+        # "Known message: detail" (pack errors) — translate the known part, keep the detail.
+        head, detail = source.split(': ', 1)
+        if head in TRANSLATIONS:
+            return tr(head) + ': ' + detail
     return tr(source)
 
 
