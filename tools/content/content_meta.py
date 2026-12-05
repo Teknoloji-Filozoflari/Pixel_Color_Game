@@ -6,6 +6,7 @@ A source package is a folder with the raw PNGs and ``content.json``::
       "schema": 1,
       "category": "Su Altı",                    # Turkish name, as shown in the app
       "id_prefix": "sample-sualti-",
+      "pack_id": "cat-sualti",                  # optional; default cat-<prefix without sample->
       "interpretation": "Su altı dünyasının sanatsal piksel yorumu.",
       "prompt_block": "Kategoriye özel istem eki (İngilizce)",
       "items": [
@@ -65,6 +66,7 @@ class Package:
     prompt_block: str
     items: list
     legacy: bool = False
+    pack_id: str = ""
 
 
 def _legacy(root: Path) -> Package:
@@ -103,8 +105,10 @@ def load_package(root: Path) -> Package:
             tags=list(raw.get("tags") or []), note=dict(raw.get("note") or {}), fact=raw.get("fact"),
             grid=tuple(grid) if grid else None, colors=raw.get("colors"),
         ))
-    return Package(root, str(data.get("category", "")), str(data.get("id_prefix", "")),
-                   str(data.get("interpretation", "")), str(data.get("prompt_block", "")), items)
+    prefix = str(data.get("id_prefix", ""))
+    pack_id = str(data.get("pack_id") or "cat-" + prefix.removeprefix("sample-").strip("-"))
+    return Package(root, str(data.get("category", "")), prefix, str(data.get("interpretation", "")),
+                   str(data.get("prompt_block", "")), items, pack_id=pack_id)
 
 
 def check_titles(item: Item) -> list[str]:
@@ -131,7 +135,8 @@ def check_fact(item: Item) -> list[str]:
     return errors
 
 
-def check_package(package: Package, existing_ids: dict | None = None) -> tuple[list[str], list[str]]:
+def check_package(package: Package, existing_ids: dict | None = None,
+                  require_files: bool = True) -> tuple[list[str], list[str]]:
     """Return ``(errors, warnings)``; any error stops the whole package."""
     errors: list[str] = []
     warnings: list[str] = []
@@ -141,6 +146,8 @@ def check_package(package: Package, existing_ids: dict | None = None) -> tuple[l
     if not package.legacy:
         if not ID_PATTERN.fullmatch(package.id_prefix.rstrip("-")) or not package.id_prefix.endswith("-"):
             errors.append("id_prefix küçük harf, rakam ve '-' ile bitmeli (örn. sample-sualti-)")
+        if not re.fullmatch(r"cat-[a-z0-9]+(-[a-z0-9]+)*", package.pack_id):
+            errors.append(f"pack_id {package.pack_id!r} cat-<küçük harf> biçiminde olmalı")
         if not package.interpretation:
             warnings.append("interpretation boş: katalogdaki yorum notu boş kalacak")
     if not package.items:
@@ -160,14 +167,14 @@ def check_package(package: Package, existing_ids: dict | None = None) -> tuple[l
             errors.append(f"{item.id}: tier 1–7 olmalı")
         if not FILE_PATTERN.fullmatch(item.file):
             errors.append(f"{item.id}: dosya adı güvenli bir .png adı olmalı ({item.file!r})")
-        elif not (package.root / item.file).is_file():
+        elif require_files and not (package.root / item.file).is_file():
             errors.append(f"{item.id}: ham görsel yok ({item.file})")
         errors += check_titles(item)
         errors += check_fact(item)
         if not package.legacy:
             if not item.subject:
                 warnings.append(f"{item.id}: subject boş (istem üretilemez)")
-            if not item.note.get("tool"):
+            if require_files and not item.note.get("tool"):
                 warnings.append(f"{item.id}: üretim notu (note.tool) yok")
         if item.grid is not None and (len(item.grid) != 2 or min(item.grid) < 1):
             errors.append(f"{item.id}: grid [genişlik, yükseklik] olmalı")

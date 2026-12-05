@@ -12,6 +12,24 @@ from pixel_coloring.importer.quality import GATES
 CELL = (320, 240)
 
 
+# What to change in the prompt when a level is rejected, by problem keyword.
+HINTS = {
+    "tek hücrelik": "Daha az ince ayrıntı iste: 'fewer small details, larger flat shapes'.",
+    "≤3 hücrelik": "Arka planı sadeleştir: 'plain background, no texture, no scattered small objects'.",
+    "renk yalnızca": "Paleti daralt: 'use fewer colors, each color covering a clear area'.",
+    "ayırt edilemeyecek": "Benzer tonları ayır: 'strongly contrasting colors, no near-identical shades'.",
+    "renk": "Renk sayısı kademe dışında: zorluğu değiştir ya da 'grid'/'colors' alanıyla elle ayarla.",
+    "hücre": "Izgara kademe dışında: 'grid' alanını kaldır ya da kademeye uygun değer ver.",
+}
+
+
+def hint(problems: list[str]) -> str:
+    for key, text in HINTS.items():
+        if any(key in problem for problem in problems):
+            return text
+    return ""
+
+
 def _pct(value):
     return f"%{value * 100:.2f}"
 
@@ -30,7 +48,8 @@ def markdown_report(report: dict) -> str:
     ]
     for item in report["items"]:
         q = item["quality"]
-        verdict = "geçti" if item["passed"] else "**elendi**: " + "; ".join(item["problems"])
+        verdict = "geçti" if item["passed"] else (
+            "**elendi**: " + "; ".join(item["problems"]) + ". Öneri: " + hint(item["problems"]))
         if item.get("warning"):
             verdict += f" (uyarı: {item['warning']})"
         lines.append(
@@ -64,3 +83,29 @@ def contact_sheet(levels: Path, ids: list[str], output: Path, columns: int = 4) 
                   f"{painting_id}  {painting.width}x{painting.height}, {len(painting.palette)} renk", fill="#E8E8E8")
     sheet.save(output)
     return output
+
+
+PREVIEW_SIZE = (236, 184)  # twice the store card thumbnail (118×92)
+
+
+def store_previews(levels: Path, entries: list[dict], folder: Path, count: int = 4) -> list[Path]:
+    """Store card thumbnails: the first level of evenly spread tiers (easy → expert)."""
+    folder.mkdir(parents=True, exist_ok=True)
+    for old in folder.glob("*.webp"):
+        old.unlink()
+    firsts = {}
+    for entry in sorted(entries, key=lambda e: e["order"]):
+        firsts.setdefault(entry["tier"], entry)
+    tiers = sorted(firsts)
+    if len(tiers) > count:
+        tiers = [tiers[round(i * (len(tiers) - 1) / (count - 1))] for i in range(count)]
+    written = []
+    for number, tier in enumerate(tiers[:count], start=1):
+        painting = read_level(levels / f"{firsts[tier]['id']}.pcolor")
+        image = Image.fromarray(painting.palette[painting.target_map])
+        image = ImageOps.fit(image, PREVIEW_SIZE, Image.Resampling.NEAREST if image.width < PREVIEW_SIZE[0]
+                             else Image.Resampling.BOX)
+        path = folder / f"{number:02d}.webp"
+        image.save(path, format="WEBP", lossless=True)
+        written.append(path)
+    return written
