@@ -15,13 +15,25 @@ _qt_translator = None
 
 
 def tr(source, **values):
-    text = TRANSLATIONS.get(source, {}).get(_language, source)
+    entry = TRANSLATIONS.get(source)
+    text = entry.get(_language, source) if isinstance(entry, dict) else source
     return text.format(**values) if values else text
+
+
+def _localized(table, key, original):
+    """Look up a per-language entry; malformed or missing data falls back to the original text."""
+    if _language == 'tr':
+        return original
+    entry = table.get(key)
+    if not isinstance(entry, dict):
+        return original
+    text = entry.get(_language)
+    return text if isinstance(text, str) and text else original
 
 
 def painting_title(painting_id, original):
     """Translate bundled titles for display; never rename a user's artwork or save."""
-    return TITLE_TRANSLATIONS.get(painting_id, {}).get(_language, original) if _language != 'tr' else original
+    return _localized(TITLE_TRANSLATIONS, painting_id, original)
 
 
 def number(value, decimals=0):
@@ -30,7 +42,7 @@ def number(value, decimals=0):
 
 def painting_meaning(painting_id, original):
     """Display translated bundled meanings while preserving their original metadata."""
-    return MEANING_TRANSLATIONS.get(painting_id, {}).get(_language, original) if _language != 'tr' else original
+    return _localized(MEANING_TRANSLATIONS, painting_id, original)
 
 
 def percentage(value):
