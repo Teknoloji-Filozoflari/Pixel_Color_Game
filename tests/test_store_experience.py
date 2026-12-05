@@ -81,9 +81,10 @@ def test_store_scales_to_many_packs_with_search_and_filters(app, window, monkeyp
     assert window.pack_store_columns >= 3  # a wide window uses the room
     assert pack_store.store_columns(500) == pack_store.STORE_COLUMNS  # never a one-column list
 
-    # Previews load lazily: cards far below the fold have not decoded their images yet.
-    assert not all(card.previews_loaded for card in cards.values())
+    # Previews load lazily, from the event loop: visible cards decode theirs, cards far below do not.
+    wait_until(app, lambda: any(card.previews_loaded for card in cards.values()))
     assert any(card.previews_loaded for card in cards.values())
+    assert not all(card.previews_loaded for card in cards.values())
 
     window.pack_store_search.setText("kategorisi 12")
     app.processEvents()
