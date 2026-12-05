@@ -1,0 +1,2069 @@
+{
+  "schema": 1,
+  "category": "Bayraklar ve Haritalar",
+  "id_prefix": "sample-harita-",
+  "interpretation": "Bayrakların, haritaların ve harita araçlarının sanatsal piksel yorumu.",
+  "prompt_block": "Flags and maps drawn with care for accuracy. A national flag must match its official design exactly (proportions, colors, emblem placement); if the emblem is too detailed, simplify shapes but never change them. Maps are physical or pictorial: no political borders, disputed areas, country names or any readable text, numbers or letters. No military or political symbols beyond the flag itself.",
+  "items": [
+    {
+      "id": "sample-harita-001",
+      "file": "001-japonya-bayragi.png",
+      "tier": 1,
+      "titles": {
+        "tr": "Japonya Bayrağı",
+        "en": "Flag of Japan",
+        "az": "Yaponiya bayrağı",
+        "es": "Bandera de Japón",
+        "ru": "Флаг Японии"
+      },
+      "subject": "the flag of Japan on a flagpole against a blue sky",
+      "tags": [
+        "bayrak",
+        "Asya"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-harita-002",
+      "file": "002-italya-bayragi.png",
+      "tier": 1,
+      "titles": {
+        "tr": "İtalya Bayrağı",
+        "en": "Flag of Italy",
+        "az": "İtaliya bayrağı",
+        "es": "Bandera de Italia",
+        "ru": "Флаг Италии"
+      },
+      "subject": "the flag of Italy on a flagpole",
+      "tags": [
+        "bayrak",
+        "Avrupa"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-harita-003",
+      "file": "003-fransa-bayragi.png",
+      "tier": 1,
+      "titles": {
+        "tr": "Fransa Bayrağı",
+        "en": "Flag of France",
+        "az": "Fransa bayrağı",
+        "es": "Bandera de Francia",
+        "ru": "Флаг Франции"
+      },
+      "subject": "the flag of France on a flagpole",
+      "tags": [
+        "bayrak",
+        "Avrupa"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-harita-004",
+      "file": "004-almanya-bayragi.png",
+      "tier": 1,
+      "titles": {
+        "tr": "Almanya Bayrağı",
+        "en": "Flag of Germany",
+        "az": "Almaniya bayrağı",
+        "es": "Bandera de Alemania",
+        "ru": "Флаг Германии"
+      },
+      "subject": "the flag of Germany on a flagpole",
+      "tags": [
+        "bayrak",
+        "Avrupa"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-harita-005",
+      "file": "005-isvec-bayragi.png",
+      "tier": 1,
+      "titles": {
+        "tr": "İsveç Bayrağı",
+        "en": "Flag of Sweden",
+        "az": "İsveç bayrağı",
+        "es": "Bandera de Suecia",
+        "ru": "Флаг Швеции"
+      },
+      "subject": "the flag of Sweden on a flagpole",
+      "tags": [
+        "bayrak",
+        "Avrupa"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-harita-006",
+      "file": "006-pirinc-pusula.png",
+      "tier": 1,
+      "titles": {
+        "tr": "Pirinç Pusula",
+        "en": "Brass Compass",
+        "az": "Mis kompas",
+        "es": "Brújula de latón",
+        "ru": "Латунный компас"
+      },
+      "subject": "one round brass compass with a red needle, no letters",
+      "tags": [
+        "harita aracı"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-harita-007",
+      "file": "007-kure.png",
+      "tier": 1,
+      "titles": {
+        "tr": "Küre",
+        "en": "Globe",
+        "az": "Qlobus",
+        "es": "Globo terráqueo",
+        "ru": "Глобус"
+      },
+      "subject": "one desk globe showing oceans and green land, no text",
+      "tags": [
+        "harita aracı"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-harita-008",
+      "file": "008-kirmizi-raptiye.png",
+      "tier": 1,
+      "titles": {
+        "tr": "Kırmızı Raptiye",
+        "en": "Red Pushpin",
+        "az": "Qırmızı sancaq",
+        "es": "Chincheta roja",
+        "ru": "Красная кнопка"
+      },
+      "subject": "one red map pin on a plain map texture",
+      "tags": [
+        "harita aracı"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-harita-009",
+      "file": "009-durbun-ve-harita.png",
+      "tier": 1,
+      "titles": {
+        "tr": "Dürbün ve Harita",
+        "en": "Spyglass and Map",
+        "az": "Durbin və xəritə",
+        "es": "Catavista y mapa",
+        "ru": "Подзорная труба и карта"
+      },
+      "subject": "a brass spyglass lying on a rolled map",
+      "tags": [
+        "harita aracı"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-harita-010",
+      "file": "010-gana-bayragi.png",
+      "tier": 1,
+      "titles": {
+        "tr": "Gana Bayrağı",
+        "en": "Flag of Ghana",
+        "az": "Qana bayrağı",
+        "es": "Bandera de Ghana",
+        "ru": "Флаг Ганы"
+      },
+      "subject": "the flag of Ghana on a flagpole",
+      "tags": [
+        "bayrak",
+        "Afrika"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-harita-011",
+      "file": "011-finlandiya-bayragi.png",
+      "tier": 1,
+      "titles": {
+        "tr": "Finlandiya Bayrağı",
+        "en": "Flag of Finland",
+        "az": "Finlandiya bayrağı",
+        "es": "Bandera de Finlandia",
+        "ru": "Флаг Финляндии"
+      },
+      "subject": "the flag of Finland on a flagpole",
+      "tags": [
+        "bayrak",
+        "Avrupa"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-harita-012",
+      "file": "012-kolombiya-bayragi.png",
+      "tier": 1,
+      "titles": {
+        "tr": "Kolombiya Bayrağı",
+        "en": "Flag of Colombia",
+        "az": "Kolumbiya bayrağı",
+        "es": "Bandera de Colombia",
+        "ru": "Флаг Колумбии"
+      },
+      "subject": "the flag of Colombia on a flagpole",
+      "tags": [
+        "bayrak",
+        "Amerika"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-harita-013",
+      "file": "013-fener-ve-deniz-haritasi.png",
+      "tier": 1,
+      "titles": {
+        "tr": "Fener ve Deniz Haritası",
+        "en": "Lantern and Sea Chart",
+        "az": "Fənər və dəniz xəritəsi",
+        "es": "Farol y carta náutica",
+        "ru": "Фонарь и морская карта"
+      },
+      "subject": "an oil lantern on a sea chart without text",
+      "tags": [
+        "harita aracı"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-harita-014",
+      "file": "014-turkiye-bayragi.png",
+      "tier": 2,
+      "titles": {
+        "tr": "Türkiye Bayrağı",
+        "en": "Flag of Türkiye",
+        "az": "Türkiyə bayrağı",
+        "es": "Bandera de Turquía",
+        "ru": "Флаг Турции"
+      },
+      "subject": "the flag of Türkiye waving on a flagpole, exact crescent and star placement",
+      "tags": [
+        "bayrak",
+        "Türkiye"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-harita-015",
+      "file": "015-azerbaycan-bayragi.png",
+      "tier": 2,
+      "titles": {
+        "tr": "Azerbaycan Bayrağı",
+        "en": "Flag of Azerbaijan",
+        "az": "Azərbaycan bayrağı",
+        "es": "Bandera de Azerbaiyán",
+        "ru": "Флаг Азербайджана"
+      },
+      "subject": "the flag of Azerbaijan waving on a flagpole",
+      "tags": [
+        "bayrak",
+        "Asya"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-harita-016",
+      "file": "016-ispanya-bayragi.png",
+      "tier": 2,
+      "titles": {
+        "tr": "İspanya Bayrağı",
+        "en": "Flag of Spain",
+        "az": "İspaniya bayrağı",
+        "es": "Bandera de España",
+        "ru": "Флаг Испании"
+      },
+      "subject": "the civil flag of Spain without the coat of arms on a flagpole",
+      "tags": [
+        "bayrak",
+        "Avrupa"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-harita-017",
+      "file": "017-kanada-bayragi.png",
+      "tier": 2,
+      "titles": {
+        "tr": "Kanada Bayrağı",
+        "en": "Flag of Canada",
+        "az": "Kanada bayrağı",
+        "es": "Bandera de Canadá",
+        "ru": "Флаг Канады"
+      },
+      "subject": "the flag of Canada on a flagpole",
+      "tags": [
+        "bayrak",
+        "Amerika"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-harita-018",
+      "file": "018-guney-kore-bayragi.png",
+      "tier": 2,
+      "titles": {
+        "tr": "Güney Kore Bayrağı",
+        "en": "Flag of South Korea",
+        "az": "Cənubi Koreya bayrağı",
+        "es": "Bandera de Corea del Sur",
+        "ru": "Флаг Южной Кореи"
+      },
+      "subject": "the flag of South Korea on a flagpole",
+      "tags": [
+        "bayrak",
+        "Asya"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-harita-019",
+      "file": "019-norvec-bayragi.png",
+      "tier": 2,
+      "titles": {
+        "tr": "Norveç Bayrağı",
+        "en": "Flag of Norway",
+        "az": "Norveç bayrağı",
+        "es": "Bandera de Noruega",
+        "ru": "Флаг Норвегии"
+      },
+      "subject": "the flag of Norway on a flagpole by a fjord",
+      "tags": [
+        "bayrak",
+        "Avrupa"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-harita-020",
+      "file": "020-arjantin-bayragi.png",
+      "tier": 2,
+      "titles": {
+        "tr": "Arjantin Bayrağı",
+        "en": "Flag of Argentina",
+        "az": "Argentina bayrağı",
+        "es": "Bandera de Argentina",
+        "ru": "Флаг Аргентины"
+      },
+      "subject": "the flag of Argentina on a flagpole",
+      "tags": [
+        "bayrak",
+        "Amerika"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-harita-021",
+      "file": "021-isvicre-bayragi.png",
+      "tier": 2,
+      "titles": {
+        "tr": "İsviçre Bayrağı",
+        "en": "Flag of Switzerland",
+        "az": "İsveçrə bayrağı",
+        "es": "Bandera de Suiza",
+        "ru": "Флаг Швейцарии"
+      },
+      "subject": "the square flag of Switzerland on a flagpole in the mountains",
+      "tags": [
+        "bayrak",
+        "Avrupa"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-harita-022",
+      "file": "022-yunanistan-bayragi.png",
+      "tier": 2,
+      "titles": {
+        "tr": "Yunanistan Bayrağı",
+        "en": "Flag of Greece",
+        "az": "Yunanıstan bayrağı",
+        "es": "Bandera de Grecia",
+        "ru": "Флаг Греции"
+      },
+      "subject": "the flag of Greece on a flagpole by the sea",
+      "tags": [
+        "bayrak",
+        "Avrupa"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-harita-023",
+      "file": "023-kazakistan-bayragi.png",
+      "tier": 2,
+      "titles": {
+        "tr": "Kazakistan Bayrağı",
+        "en": "Flag of Kazakhstan",
+        "az": "Qazaxıstan bayrağı",
+        "es": "Bandera de Kazajistán",
+        "ru": "Флаг Казахстана"
+      },
+      "subject": "the flag of Kazakhstan on a flagpole over the steppe",
+      "tags": [
+        "bayrak",
+        "Asya"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-harita-024",
+      "file": "024-deniz-isaret-bayraklari.png",
+      "tier": 2,
+      "titles": {
+        "tr": "Deniz İşaret Bayrakları",
+        "en": "Signal Flags",
+        "az": "Dəniz siqnal bayraqları",
+        "es": "Banderas de señales",
+        "ru": "Сигнальные флаги"
+      },
+      "subject": "a string of colorful international maritime signal flags on a ship's line",
+      "tags": [
+        "bayrak",
+        "deniz"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-harita-025",
+      "file": "025-ruzgar-gulu.png",
+      "tier": 2,
+      "titles": {
+        "tr": "Rüzgâr Gülü",
+        "en": "Compass Rose",
+        "az": "Külək gülü",
+        "es": "Rosa de los vientos",
+        "ru": "Роза ветров"
+      },
+      "subject": "a sixteen-point compass rose without letters",
+      "tags": [
+        "harita aracı"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-harita-026",
+      "file": "026-hazine-haritasi.png",
+      "tier": 2,
+      "titles": {
+        "tr": "Hazine Haritası",
+        "en": "Treasure Map",
+        "az": "Xəzinə xəritəsi",
+        "es": "Mapa del tesoro",
+        "ru": "Карта сокровищ"
+      },
+      "subject": "a torn parchment map of an island with a dotted path and an X mark",
+      "tags": [
+        "harita"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-harita-027",
+      "file": "027-bayrakli-gemi.png",
+      "tier": 3,
+      "titles": {
+        "tr": "Bayraklı Gemi",
+        "en": "Ship with Signal Flags",
+        "az": "Bayraqlı gəmi",
+        "es": "Barco con banderas",
+        "ru": "Корабль с флагами"
+      },
+      "subject": "a sailing ship dressed with signal flags in harbor",
+      "tags": [
+        "bayrak",
+        "deniz"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-harita-028",
+      "file": "028-kitalar.png",
+      "tier": 3,
+      "titles": {
+        "tr": "Kıtalar",
+        "en": "The Continents",
+        "az": "Qitələr",
+        "es": "Los continentes",
+        "ru": "Континенты"
+      },
+      "subject": "a flat physical world map with continents in different colors, no text",
+      "tags": [
+        "harita",
+        "dünya"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-harita-029",
+      "file": "029-okyanuslar.png",
+      "tier": 3,
+      "titles": {
+        "tr": "Okyanuslar",
+        "en": "The Oceans",
+        "az": "Okeanlar",
+        "es": "Los océanos",
+        "ru": "Океаны"
+      },
+      "subject": "a world map in blue tones highlighting the five oceans, no text",
+      "tags": [
+        "harita",
+        "dünya"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-harita-030",
+      "file": "030-turkiye-fiziki-haritasi.png",
+      "tier": 3,
+      "titles": {
+        "tr": "Türkiye Fiziki Haritası",
+        "en": "Physical Map of Türkiye",
+        "az": "Türkiyənin fiziki xəritəsi",
+        "es": "Mapa físico de Turquía",
+        "ru": "Физическая карта Турции"
+      },
+      "subject": "a physical relief map of Türkiye with mountains, lakes and seas, no text or borders of provinces",
+      "tags": [
+        "harita",
+        "Türkiye"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-harita-031",
+      "file": "031-brezilya-bayragi.png",
+      "tier": 3,
+      "titles": {
+        "tr": "Brezilya Bayrağı",
+        "en": "Flag of Brazil",
+        "az": "Braziliya bayrağı",
+        "es": "Bandera de Brasil",
+        "ru": "Флаг Бразилии"
+      },
+      "subject": "the flag of Brazil on a flagpole, motto band without readable letters",
+      "tags": [
+        "bayrak",
+        "Amerika"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-harita-032",
+      "file": "032-hindistan-bayragi.png",
+      "tier": 3,
+      "titles": {
+        "tr": "Hindistan Bayrağı",
+        "en": "Flag of India",
+        "az": "Hindistan bayrağı",
+        "es": "Bandera de la India",
+        "ru": "Флаг Индии"
+      },
+      "subject": "the flag of India with the 24-spoke wheel on a flagpole",
+      "tags": [
+        "bayrak",
+        "Asya"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-harita-033",
+      "file": "033-meksika-bayragi.png",
+      "tier": 3,
+      "titles": {
+        "tr": "Meksika Bayrağı",
+        "en": "Flag of Mexico",
+        "az": "Meksika bayrağı",
+        "es": "Bandera de México",
+        "ru": "Флаг Мексики"
+      },
+      "subject": "the flag of Mexico with a simplified but faithful coat of arms",
+      "tags": [
+        "bayrak",
+        "Amerika"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-harita-034",
+      "file": "034-kirgizistan-bayragi.png",
+      "tier": 3,
+      "titles": {
+        "tr": "Kırgızistan Bayrağı",
+        "en": "Flag of Kyrgyzstan",
+        "az": "Qırğızıstan bayrağı",
+        "es": "Bandera de Kirguistán",
+        "ru": "Флаг Киргизии"
+      },
+      "subject": "the flag of Kyrgyzstan on a flagpole",
+      "tags": [
+        "bayrak",
+        "Asya"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-harita-035",
+      "file": "035-ozbekistan-bayragi.png",
+      "tier": 3,
+      "titles": {
+        "tr": "Özbekistan Bayrağı",
+        "en": "Flag of Uzbekistan",
+        "az": "Özbəkistan bayrağı",
+        "es": "Bandera de Uzbekistán",
+        "ru": "Флаг Узбекистана"
+      },
+      "subject": "the flag of Uzbekistan on a flagpole",
+      "tags": [
+        "bayrak",
+        "Asya"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-harita-036",
+      "file": "036-turkmenistan-bayragi.png",
+      "tier": 3,
+      "titles": {
+        "tr": "Türkmenistan Bayrağı",
+        "en": "Flag of Turkmenistan",
+        "az": "Türkmənistan bayrağı",
+        "es": "Bandera de Turkmenistán",
+        "ru": "Флаг Туркменистана"
+      },
+      "subject": "the flag of Turkmenistan with its carpet guls simplified faithfully",
+      "tags": [
+        "bayrak",
+        "Asya"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-harita-037",
+      "file": "037-kenya-bayragi.png",
+      "tier": 3,
+      "titles": {
+        "tr": "Kenya Bayrağı",
+        "en": "Flag of Kenya",
+        "az": "Keniya bayrağı",
+        "es": "Bandera de Kenia",
+        "ru": "Флаг Кении"
+      },
+      "subject": "the flag of Kenya on a flagpole over the savanna",
+      "tags": [
+        "bayrak",
+        "Afrika"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-harita-038",
+      "file": "038-haritacinin-masasi.png",
+      "tier": 3,
+      "titles": {
+        "tr": "Haritacının Masası",
+        "en": "Cartographer's Desk",
+        "az": "Kartoqrafın masası",
+        "es": "Mesa del cartógrafo",
+        "ru": "Стол картографа"
+      },
+      "subject": "a desk with dividers, ink, a magnifier and a half-drawn coastline",
+      "tags": [
+        "harita aracı"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-harita-039",
+      "file": "039-eski-dunya-haritasi.png",
+      "tier": 3,
+      "titles": {
+        "tr": "Eski Dünya Haritası",
+        "en": "Old World Map",
+        "az": "Köhnə dünya xəritəsi",
+        "es": "Mapa del mundo antiguo",
+        "ru": "Старинная карта мира"
+      },
+      "subject": "an antique-style world map with sea monsters drawn gently and a compass rose, no text",
+      "tags": [
+        "harita",
+        "dünya"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-harita-040",
+      "file": "040-ada-haritasi.png",
+      "tier": 4,
+      "titles": {
+        "tr": "Ada Haritası",
+        "en": "Island Map",
+        "az": "Ada xəritəsi",
+        "es": "Mapa de una isla",
+        "ru": "Карта острова"
+      },
+      "subject": "a pictorial map of an imaginary island with hills, a village and a lighthouse",
+      "tags": [
+        "harita"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-harita-041",
+      "file": "041-yukselti-haritasi.png",
+      "tier": 4,
+      "titles": {
+        "tr": "Yükselti Haritası",
+        "en": "Relief Map",
+        "az": "Relyef xəritəsi",
+        "es": "Mapa en relieve",
+        "ru": "Рельефная карта"
+      },
+      "subject": "a raised relief model of mountains and valleys in green to brown",
+      "tags": [
+        "harita"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-harita-042",
+      "file": "042-gokyuzu-haritasi.png",
+      "tier": 4,
+      "titles": {
+        "tr": "Gökyüzü Haritası",
+        "en": "Star Chart",
+        "az": "Ulduz xəritəsi",
+        "es": "Carta celeste",
+        "ru": "Звёздная карта"
+      },
+      "subject": "a round chart of constellations as connected dots, no names",
+      "tags": [
+        "harita",
+        "gökyüzü"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-harita-043",
+      "file": "043-bayrak-direkleri.png",
+      "tier": 4,
+      "titles": {
+        "tr": "Bayrak Direkleri",
+        "en": "Row of Flagpoles",
+        "az": "Bayraq dirəkləri",
+        "es": "Fila de mástiles",
+        "ru": "Ряд флагштоков"
+      },
+      "subject": "a row of flagpoles with the flags of Türkiye, Azerbaijan, Japan, Italy and Canada",
+      "tags": [
+        "bayrak"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-harita-044",
+      "file": "044-gemide-seyir-haritasi.png",
+      "tier": 4,
+      "titles": {
+        "tr": "Gemide Seyir Haritası",
+        "en": "Navigating on a Ship",
+        "az": "Gəmidə naviqasiya",
+        "es": "Navegando en el barco",
+        "ru": "Навигация на корабле"
+      },
+      "subject": "a navigator seen from behind with dividers over a chart in a ship cabin",
+      "tags": [
+        "harita aracı",
+        "deniz"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-harita-045",
+      "file": "045-dag-patikasi-haritasi.png",
+      "tier": 4,
+      "titles": {
+        "tr": "Dağ Patikası Haritası",
+        "en": "Hiking Trail Map",
+        "az": "Dağ cığırı xəritəsi",
+        "es": "Mapa de senderismo",
+        "ru": "Карта туристической тропы"
+      },
+      "subject": "a pictorial trail map with a dotted path, huts and lakes, no text",
+      "tags": [
+        "harita"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-harita-046",
+      "file": "046-metro-agi.png",
+      "tier": 4,
+      "titles": {
+        "tr": "Metro Ağı",
+        "en": "Metro Network",
+        "az": "Metro şəbəkəsi",
+        "es": "Red de metro",
+        "ru": "Схема метро"
+      },
+      "subject": "a colorful transit diagram with lines and dots, no names",
+      "tags": [
+        "harita"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-harita-047",
+      "file": "047-sehir-haritasi.png",
+      "tier": 4,
+      "titles": {
+        "tr": "Şehir Haritası",
+        "en": "Pictorial City Map",
+        "az": "Şəkilli şəhər xəritəsi",
+        "es": "Mapa ilustrado de ciudad",
+        "ru": "Иллюстрированная карта города"
+      },
+      "subject": "a bird's-eye pictorial map of an imaginary town with a river and parks",
+      "tags": [
+        "harita"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-harita-048",
+      "file": "048-ulke-bayraklari-senligi.png",
+      "tier": 4,
+      "titles": {
+        "tr": "Ülke Bayrakları Şenliği",
+        "en": "Festival of Flags",
+        "az": "Bayraqlar festivalı",
+        "es": "Festival de banderas",
+        "ru": "Праздник флагов"
+      },
+      "subject": "bunting of many national flags over a school yard",
+      "tags": [
+        "bayrak"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-harita-049",
+      "file": "049-eski-usturlap.png",
+      "tier": 4,
+      "titles": {
+        "tr": "Eski Usturlap",
+        "en": "Old Astrolabe",
+        "az": "Köhnə usturlab",
+        "es": "Astrolabio antiguo",
+        "ru": "Старинная астролябия"
+      },
+      "subject": "a brass astrolabe with pierced plates, no letters",
+      "tags": [
+        "harita aracı",
+        "tarih"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-harita-050",
+      "file": "050-kum-saati-ve-harita.png",
+      "tier": 4,
+      "titles": {
+        "tr": "Kum Saati ve Harita",
+        "en": "Hourglass and Chart",
+        "az": "Qum saatı və xəritə",
+        "es": "Reloj de arena y carta",
+        "ru": "Песочные часы и карта"
+      },
+      "subject": "an hourglass, a compass and a chart on a ship table",
+      "tags": [
+        "harita aracı"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-harita-051",
+      "file": "051-dunya-haritasi-bulmacasi.png",
+      "tier": 4,
+      "titles": {
+        "tr": "Dünya Haritası Bulmacası",
+        "en": "World Map Puzzle",
+        "az": "Dünya xəritəsi tapmacası",
+        "es": "Rompecabezas del mundo",
+        "ru": "Пазл карта мира"
+      },
+      "subject": "a jigsaw puzzle of a physical world map with pieces scattered",
+      "tags": [
+        "harita",
+        "dünya"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-harita-052",
+      "file": "052-bayrakli-kale.png",
+      "tier": 4,
+      "titles": {
+        "tr": "Bayraklı Kale",
+        "en": "Castle with Banners",
+        "az": "Bayraqlı qala",
+        "es": "Castillo con estandartes",
+        "ru": "Замок со знамёнами"
+      },
+      "subject": "a castle with plain colorful banners without symbols",
+      "tags": [
+        "bayrak"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-harita-053",
+      "file": "053-haritaci-gemisi.png",
+      "tier": 5,
+      "titles": {
+        "tr": "Haritacı Gemisi",
+        "en": "Survey Ship",
+        "az": "Kəşfiyyat gəmisi",
+        "es": "Barco cartográfico",
+        "ru": "Гидрографическое судно"
+      },
+      "subject": "a small survey ship measuring a coastline with soundings",
+      "tags": [
+        "harita aracı",
+        "deniz"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-harita-054",
+      "file": "054-turkiye-nin-kiyilari.png",
+      "tier": 5,
+      "titles": {
+        "tr": "Türkiye'nin Kıyıları",
+        "en": "Coasts of Türkiye",
+        "az": "Türkiyənin sahilləri",
+        "es": "Costas de Turquía",
+        "ru": "Побережья Турции"
+      },
+      "subject": "a pictorial map of Türkiye's four seas with boats and lighthouses, no text",
+      "tags": [
+        "harita",
+        "Türkiye"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-harita-055",
+      "file": "055-azerbaycan-fiziki-haritasi.png",
+      "tier": 5,
+      "titles": {
+        "tr": "Azerbaycan Fiziki Haritası",
+        "en": "Physical Map of Azerbaijan",
+        "az": "Azərbaycanın fiziki xəritəsi",
+        "es": "Mapa físico de Azerbaiyán",
+        "ru": "Физическая карта Азербайджана"
+      },
+      "subject": "a physical relief map of Azerbaijan with the Caspian coast and mountains, no text",
+      "tags": [
+        "harita",
+        "Asya"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-harita-056",
+      "file": "056-avrupa-fiziki-haritasi.png",
+      "tier": 5,
+      "titles": {
+        "tr": "Avrupa Fiziki Haritası",
+        "en": "Physical Map of Europe",
+        "az": "Avropanın fiziki xəritəsi",
+        "es": "Mapa físico de Europa",
+        "ru": "Физическая карта Европы"
+      },
+      "subject": "a physical relief map of Europe with rivers and mountains, no borders or text",
+      "tags": [
+        "harita",
+        "Avrupa"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-harita-057",
+      "file": "057-guney-amerika-fiziki-haritasi.png",
+      "tier": 5,
+      "titles": {
+        "tr": "Güney Amerika Fiziki Haritası",
+        "en": "Physical Map of South America",
+        "az": "Cənubi Amerikanın fiziki xəritəsi",
+        "es": "Mapa físico de Sudamérica",
+        "ru": "Физическая карта Южной Америки"
+      },
+      "subject": "the Andes, Amazon and coasts in relief colors, no borders or text",
+      "tags": [
+        "harita",
+        "Amerika"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-harita-058",
+      "file": "058-afrika-fiziki-haritasi.png",
+      "tier": 5,
+      "titles": {
+        "tr": "Afrika Fiziki Haritası",
+        "en": "Physical Map of Africa",
+        "az": "Afrikanın fiziki xəritəsi",
+        "es": "Mapa físico de África",
+        "ru": "Физическая карта Африки"
+      },
+      "subject": "deserts, rivers, lakes and highlands of Africa in relief colors, no borders or text",
+      "tags": [
+        "harita",
+        "Afrika"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-harita-059",
+      "file": "059-asya-fiziki-haritasi.png",
+      "tier": 5,
+      "titles": {
+        "tr": "Asya Fiziki Haritası",
+        "en": "Physical Map of Asia",
+        "az": "Asiyanın fiziki xəritəsi",
+        "es": "Mapa físico de Asia",
+        "ru": "Физическая карта Азии"
+      },
+      "subject": "the Himalaya, steppes and seas of Asia in relief colors, no borders or text",
+      "tags": [
+        "harita",
+        "Asya"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-harita-060",
+      "file": "060-kutup-haritasi.png",
+      "tier": 5,
+      "titles": {
+        "tr": "Kutup Haritası",
+        "en": "Polar Map",
+        "az": "Qütb xəritəsi",
+        "es": "Mapa polar",
+        "ru": "Полярная карта"
+      },
+      "subject": "a round view from above the North Pole with ice and coasts, no text",
+      "tags": [
+        "harita",
+        "dünya"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-harita-061",
+      "file": "061-okyanus-akintilari.png",
+      "tier": 5,
+      "titles": {
+        "tr": "Okyanus Akıntıları",
+        "en": "Ocean Currents",
+        "az": "Okean axınları",
+        "es": "Corrientes oceánicas",
+        "ru": "Океанские течения"
+      },
+      "subject": "a world map with warm and cold current arrows in red and blue, no text",
+      "tags": [
+        "harita",
+        "dünya"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-harita-062",
+      "file": "062-bayraklarla-dolu-liman.png",
+      "tier": 5,
+      "titles": {
+        "tr": "Bayraklarla Dolu Liman",
+        "en": "Harbor of Flags",
+        "az": "Bayraqlı liman",
+        "es": "Puerto de banderas",
+        "ru": "Гавань флагов"
+      },
+      "subject": "ships of many countries in a harbor, each with its correct ensign",
+      "tags": [
+        "bayrak",
+        "deniz"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-harita-063",
+      "file": "063-atlas-sayfalari.png",
+      "tier": 5,
+      "titles": {
+        "tr": "Atlas Sayfaları",
+        "en": "Atlas Pages",
+        "az": "Atlas səhifələri",
+        "es": "Páginas del atlas",
+        "ru": "Страницы атласа"
+      },
+      "subject": "an open atlas showing two physical maps, no text",
+      "tags": [
+        "harita"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-harita-064",
+      "file": "064-eski-seyir-aletleri.png",
+      "tier": 5,
+      "titles": {
+        "tr": "Eski Seyir Aletleri",
+        "en": "Old Navigation Tools",
+        "az": "Köhnə naviqasiya alətləri",
+        "es": "Antiguos instrumentos de navegación",
+        "ru": "Старинные навигационные приборы"
+      },
+      "subject": "a sextant, a compass, an astrolabe and a log line on a chart",
+      "tags": [
+        "harita aracı"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-harita-065",
+      "file": "065-turk-dunyasi-bayraklari.png",
+      "tier": 5,
+      "titles": {
+        "tr": "Türk Dünyası Bayrakları",
+        "en": "Flags of the Turkic States",
+        "az": "Türk dövlətlərinin bayraqları",
+        "es": "Banderas de los estados túrquicos",
+        "ru": "Флаги тюркских государств"
+      },
+      "subject": "the flags of Türkiye, Azerbaijan, Kazakhstan, Kyrgyzstan, Uzbekistan and Turkmenistan side by side",
+      "tags": [
+        "bayrak",
+        "Asya"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-harita-066",
+      "file": "066-antik-harita-odasi.png",
+      "tier": 6,
+      "titles": {
+        "tr": "Antik Harita Odası",
+        "en": "Antique Map Room",
+        "az": "Qədim xəritə otağı",
+        "es": "Sala de mapas antiguos",
+        "ru": "Комната старинных карт"
+      },
+      "subject": "a room with rolled maps on shelves, a globe and a big table",
+      "tags": [
+        "harita aracı"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-harita-067",
+      "file": "067-kitalar-arasi-ucus.png",
+      "tier": 6,
+      "titles": {
+        "tr": "Kıtalar Arası Uçuş",
+        "en": "Flight Across Continents",
+        "az": "Qitələrarası uçuş",
+        "es": "Vuelo entre continentes",
+        "ru": "Полёт между континентами"
+      },
+      "subject": "a stylized world map with curved flight paths, no text",
+      "tags": [
+        "harita",
+        "dünya"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-harita-068",
+      "file": "068-kure-atolyesi.png",
+      "tier": 6,
+      "titles": {
+        "tr": "Küre Atölyesi",
+        "en": "Globe Workshop",
+        "az": "Qlobus emalatxanası",
+        "es": "Taller de globos terráqueos",
+        "ru": "Мастерская глобусов"
+      },
+      "subject": "craftspeople pasting map strips onto a globe",
+      "tags": [
+        "harita aracı"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-harita-069",
+      "file": "069-gece-deniz-haritasi.png",
+      "tier": 6,
+      "titles": {
+        "tr": "Gece Deniz Haritası",
+        "en": "Night Sea Chart",
+        "az": "Gecə dəniz xəritəsi",
+        "es": "Carta náutica nocturna",
+        "ru": "Ночная морская карта"
+      },
+      "subject": "a chart lit by a lamp with a compass and star chart beside it",
+      "tags": [
+        "harita aracı",
+        "deniz"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-harita-070",
+      "file": "070-haritaci-ekibi.png",
+      "tier": 6,
+      "titles": {
+        "tr": "Haritacı Ekibi",
+        "en": "Mapping Team",
+        "az": "Xəritəçəkmə qrupu",
+        "es": "Equipo de cartografía",
+        "ru": "Картографы в поле"
+      },
+      "subject": "surveyors seen from behind with a tripod and rods in a valley",
+      "tags": [
+        "harita aracı"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-harita-071",
+      "file": "071-okul-spor-gunu-flamalari.png",
+      "tier": 6,
+      "titles": {
+        "tr": "Okul Spor Günü Flamaları",
+        "en": "School Sports Day Flags",
+        "az": "Məktəb idman günü bayraqları",
+        "es": "Banderas del día deportivo",
+        "ru": "Флаги школьного спортивного дня"
+      },
+      "subject": "colorful plain pennants over a school sports field, no symbols",
+      "tags": [
+        "bayrak"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-harita-072",
+      "file": "072-dunya-haritasi-duvari.png",
+      "tier": 6,
+      "titles": {
+        "tr": "Dünya Haritası Duvarı",
+        "en": "World Map Wall",
+        "az": "Dünya xəritəsi divarı",
+        "es": "Pared del mapa mundial",
+        "ru": "Стена с картой мира"
+      },
+      "subject": "a classroom wall with a large physical world map and pins, no text",
+      "tags": [
+        "harita",
+        "dünya"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-harita-073",
+      "file": "073-ruzgarda-bayraklar.png",
+      "tier": 6,
+      "titles": {
+        "tr": "Rüzgârda Bayraklar",
+        "en": "Flags in the Wind",
+        "az": "Küləkdə bayraqlar",
+        "es": "Banderas al viento",
+        "ru": "Флаги на ветру"
+      },
+      "subject": "a row of the flags of Japan, Sweden, Greece, Ghana and Colombia blowing in the wind",
+      "tags": [
+        "bayrak"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-harita-074",
+      "file": "074-pusulayla-yon-bulmak.png",
+      "tier": 6,
+      "titles": {
+        "tr": "Pusulayla Yön Bulmak",
+        "en": "Finding the Way",
+        "az": "Kompasla yol tapmaq",
+        "es": "Encontrando el camino",
+        "ru": "Ориентирование"
+      },
+      "subject": "a hiker seen from behind with a compass and map at a forest junction",
+      "tags": [
+        "harita aracı"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-harita-075",
+      "file": "075-dunya-turu-haritasi.png",
+      "tier": 6,
+      "titles": {
+        "tr": "Dünya Turu Haritası",
+        "en": "Round-the-World Map",
+        "az": "Dünya səyahəti xəritəsi",
+        "es": "Mapa de la vuelta al mundo",
+        "ru": "Карта кругосветного путешествия"
+      },
+      "subject": "a pictorial world map with a ship, a train and a plane following a dotted route",
+      "tags": [
+        "harita",
+        "dünya"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-harita-076",
+      "file": "076-bayraklar-salonu.png",
+      "tier": 6,
+      "titles": {
+        "tr": "Bayraklar Salonu",
+        "en": "Hall of Flags",
+        "az": "Bayraqlar zalı",
+        "es": "Salón de banderas",
+        "ru": "Зал флагов"
+      },
+      "subject": "a long hall with many national flags hanging from the ceiling",
+      "tags": [
+        "bayrak"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-harita-077",
+      "file": "077-eski-liman-haritasi.png",
+      "tier": 6,
+      "titles": {
+        "tr": "Eski Liman Haritası",
+        "en": "Old Harbor Chart",
+        "az": "Köhnə liman xəritəsi",
+        "es": "Carta del puerto antiguo",
+        "ru": "Старинная карта гавани"
+      },
+      "subject": "a detailed antique-style harbor chart with depth lines and a compass rose, no text",
+      "tags": [
+        "harita",
+        "deniz"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-harita-078",
+      "file": "078-haritalar-ve-gemiler.png",
+      "tier": 6,
+      "titles": {
+        "tr": "Haritalar ve Gemiler",
+        "en": "Maps and Ships",
+        "az": "Xəritələr və gəmilər",
+        "es": "Mapas y barcos",
+        "ru": "Карты и корабли"
+      },
+      "subject": "a sea chart with small sailing ships placed along routes",
+      "tags": [
+        "harita",
+        "deniz"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-harita-079",
+      "file": "079-buyuk-dunya-haritasi.png",
+      "tier": 7,
+      "titles": {
+        "tr": "Büyük Dünya Haritası",
+        "en": "The Great World Map",
+        "az": "Böyük dünya xəritəsi",
+        "es": "El gran mapa del mundo",
+        "ru": "Большая карта мира"
+      },
+      "subject": "a detailed physical world map with mountains, rivers, deserts and ice, no text",
+      "tags": [
+        "harita",
+        "dünya"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-harita-080",
+      "file": "080-bayraklar-dunyasi.png",
+      "tier": 7,
+      "titles": {
+        "tr": "Bayraklar Dünyası",
+        "en": "World of Flags",
+        "az": "Bayraqlar dünyası",
+        "es": "Mundo de banderas",
+        "ru": "Мир флагов"
+      },
+      "subject": "a grid of twenty-four correct national flags from all continents",
+      "tags": [
+        "bayrak"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-harita-081",
+      "file": "081-turkiye-resimli-haritasi.png",
+      "tier": 7,
+      "titles": {
+        "tr": "Türkiye Resimli Haritası",
+        "en": "Pictorial Map of Türkiye",
+        "az": "Türkiyənin şəkilli xəritəsi",
+        "es": "Mapa ilustrado de Turquía",
+        "ru": "Иллюстрированная карта Турции"
+      },
+      "subject": "a pictorial map of Türkiye with small drawings of landmarks and nature, no text",
+      "tags": [
+        "harita",
+        "Türkiye"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-harita-082",
+      "file": "082-eski-harita-atolyesi.png",
+      "tier": 7,
+      "titles": {
+        "tr": "Eski Harita Atölyesi",
+        "en": "Old Map Workshop",
+        "az": "Köhnə xəritə emalatxanası",
+        "es": "Taller de mapas antiguos",
+        "ru": "Старинная картографическая мастерская"
+      },
+      "subject": "engravers and colorists working on a large world map",
+      "tags": [
+        "harita aracı"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-harita-083",
+      "file": "083-okyanus-tabani-haritasi.png",
+      "tier": 7,
+      "titles": {
+        "tr": "Okyanus Tabanı Haritası",
+        "en": "Map of the Ocean Floor",
+        "az": "Okean dibinin xəritəsi",
+        "es": "Mapa del fondo oceánico",
+        "ru": "Карта океанского дна"
+      },
+      "subject": "ridges, trenches and seamounts of an ocean floor in blue tones, no text",
+      "tags": [
+        "harita",
+        "deniz"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-harita-084",
+      "file": "084-gokyuzu-ve-yeryuzu-haritasi.png",
+      "tier": 7,
+      "titles": {
+        "tr": "Gökyüzü ve Yeryüzü Haritası",
+        "en": "Map of Sky and Earth",
+        "az": "Səma və yer xəritəsi",
+        "es": "Mapa del cielo y la Tierra",
+        "ru": "Карта неба и земли"
+      },
+      "subject": "a star chart above a world map in one decorative frame, no text",
+      "tags": [
+        "harita"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-harita-085",
+      "file": "085-kitalar-ve-hayvanlar.png",
+      "tier": 7,
+      "titles": {
+        "tr": "Kıtalar ve Hayvanlar",
+        "en": "Continents and Animals",
+        "az": "Qitələr və heyvanlar",
+        "es": "Continentes y animales",
+        "ru": "Континенты и животные"
+      },
+      "subject": "a world map with typical animals drawn on each continent, no text",
+      "tags": [
+        "harita",
+        "dünya"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-harita-086",
+      "file": "086-bayrak-senligi-meydani.png",
+      "tier": 7,
+      "titles": {
+        "tr": "Bayrak Şenliği Meydanı",
+        "en": "Square of Flags",
+        "az": "Bayraqlar meydanı",
+        "es": "Plaza de banderas",
+        "ru": "Площадь флагов"
+      },
+      "subject": "a city square ringed by flagpoles with many national flags",
+      "tags": [
+        "bayrak"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-harita-087",
+      "file": "087-seyir-defteri.png",
+      "tier": 7,
+      "titles": {
+        "tr": "Seyir Defteri",
+        "en": "Navigator's Log",
+        "az": "Naviqator gündəliyi",
+        "es": "Cuaderno de bitácora",
+        "ru": "Судовой журнал"
+      },
+      "subject": "an open logbook with sketches of coasts and a compass, no text",
+      "tags": [
+        "harita aracı"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-harita-088",
+      "file": "088-dunya-kureleri-koleksiyonu.png",
+      "tier": 7,
+      "titles": {
+        "tr": "Dünya Küreleri Koleksiyonu",
+        "en": "Collection of Globes",
+        "az": "Qlobuslar kolleksiyası",
+        "es": "Colección de globos",
+        "ru": "Коллекция глобусов"
+      },
+      "subject": "old and new globes of different sizes in a library",
+      "tags": [
+        "harita aracı"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-harita-089",
+      "file": "089-haritalarin-dunyasi.png",
+      "tier": 7,
+      "titles": {
+        "tr": "Haritaların Dünyası",
+        "en": "World of Maps",
+        "az": "Xəritələr dünyası",
+        "es": "Mundo de mapas",
+        "ru": "Мир карт"
+      },
+      "subject": "a collage of world, island, city, star and sea maps, no text",
+      "tags": [
+        "harita"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-harita-090",
+      "file": "090-kitalar-panoramasi.png",
+      "tier": 7,
+      "titles": {
+        "tr": "Kıtalar Panoraması",
+        "en": "Panorama of the Continents",
+        "az": "Qitələr panoraması",
+        "es": "Panorama de los continentes",
+        "ru": "Панорама континентов"
+      },
+      "subject": "a curved horizon showing all continents from space-like height, no text",
+      "tags": [
+        "harita",
+        "dünya"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-harita-091",
+      "file": "091-bayraklar-ve-haritalar.png",
+      "tier": 7,
+      "titles": {
+        "tr": "Bayraklar ve Haritalar",
+        "en": "Flags and Maps",
+        "az": "Bayraqlar və xəritələr",
+        "es": "Banderas y mapas",
+        "ru": "Флаги и карты"
+      },
+      "subject": "a grand finale scene with a globe, maps, compass and correct flags",
+      "tags": [
+        "bayrak",
+        "harita"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    }
+  ]
+}

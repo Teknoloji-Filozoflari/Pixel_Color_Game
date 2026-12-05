@@ -1,0 +1,14 @@
+Asset type: one full-color landscape 4:3 artwork for "Piksel Atölyesi", a numbered pixel color-by-number game. Category: Dünya Masalları. Difficulty: Zor (tier 6 of 7), later reduced to about 356x267 cells and 38 colors.
+
+Subject: mice freeing a herd of elephants from nets in a forest.
+
+Composition for this difficulty: a detailed scene with many elements and a clear foreground, middle ground and background.
+Keep the main subject large, centered and entirely inside the frame, with breathing space on every side (about 6 percent margin). Simple, readable silhouette that stays recognizable at 356x267.
+
+Style: polished retro pixel-art storybook illustration. Broad flat color areas, crisp stepped pixel-cluster contours, connected color regions, a limited palette of about 38 clearly different colors. Simple soft daylight with at most one shadow tone per color; no strong gradients, no glow, no lens effects. Background calmer and less detailed than the subject.
+
+Folk tales from many cultures retold in pixel art with original character designs, inspired in general by each culture's traditional folk art (woodcut prints, miniatures, flat-color woodblock prints, woven textiles) without copying any specific artwork. Not based on any film, cartoon, picture book or toy designs. Gentle and friendly: no violence, scary faces, skulls or blood. Respectful of every culture: clothing and buildings drawn with care, no stereotypes or caricatures. No text or letters.
+
+Must not contain: any writing, letters, numerals, signatures, logos, brand names, watermarks, borders, frames, UI, collage, coloring grid, dithering, grain, noise, photographic textures, smooth gradients. No real or identifiable people, no celebrities, no sports clubs, teams or league emblems, no flags of organizations, no characters from films, cartoons, books or games, no imitation of a living artist's style, no copy of an existing artwork or photograph.
+
+Fully opaque finished colored artwork, landscape 4:3, about 1448x1086 pixels.

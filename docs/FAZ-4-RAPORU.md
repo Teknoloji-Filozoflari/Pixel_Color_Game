@@ -82,8 +82,24 @@ Bulgu: Türkçe başlık seviye dosyasının içinden okunuyor (`painting_title`
 Bu yüzden başlık tek başına değiştirilemez; Ironman ve Olimpiyat başlıkları da görsel fazında yeni seviye
 dosyasıyla değişecek. Genişletme paketleri (Dünya Masalları, Orta Çağ, Gerçek Gökyüzü) başlatılmadı.
 
+## 4c. Ek: tüm kategorilerin istemleri (5 Aralık 2026)
+
+Karar: "tüm kategoriler için yap hazırda promtları bulunsun".
+
+| Görev | Sonuç |
+|---|---|
+| 4C'nin kalan 7 kategorisi | Müzik ve Enstrümanlar, Mevsimler ve Özel Günler, Mimari ve Köprüler, Sevimli Dostlar, Bayraklar ve Haritalar, Kuşlar ve Böcekler, Gökyüzü ve Hava Olayları: 91'er öğe, 5 dilde başlık, istemler, mağaza kaydı |
+| 3 genişletme paketi | Dünya Masalları, Orta Çağ Dünyası, Astronomi; ayrı kategori olarak, 91'er öğe |
+| Çakışmalar | Yeni başlıklar katalogla ve diğer planlarla tr ve en'de çakışmıyor (testli); az/es/ru'da da temizlendi |
+| Testler | `tests/test_category_plans.py` 17 plana genişledi ve riskli kategorilerin kural bloklarını denetliyor; 411 test geçiyor |
+
+Planlı kategori sayısı 18 oldu (Su Altı dahil): 1638 yeni görsel ve 4 masal yenilemesi en sondaki görsel
+fazını bekliyor. Mağaza 34 kategoriye çıkacağı için Faz 5'teki `STORE_COLUMNS` ve kategori listesi işi daha
+önemli hale geldi. Sevimli Dostlar ve Bayraklar ve Haritalar görselden önce ek kontrol ister (bkz.
+[ONERILEN-KATEGORILER.md](kategoriler/ONERILEN-KATEGORILER.md)).
+
 ## 5. Sonraki faz için başlangıç noktası
 
-Faz 5 (mağaza deneyimi, çeviri ve erişilebilirlik). 24 kategoriye çıkan mağaza için `STORE_COLUMNS = 2`
+Faz 5 (mağaza deneyimi, çeviri ve erişilebilirlik). 34 kategoriye çıkan mağaza için `STORE_COLUMNS = 2`
 ölçeklenmeli. Çeviri tarafında B-07 kapandı. Kalan işler: tekrarlanan başlıklar ve `i18n.tr` eksik anahtar
 günlüğü.

@@ -1,0 +1,2020 @@
+{
+  "schema": 1,
+  "category": "Astronomi",
+  "id_prefix": "sample-astronomi-",
+  "interpretation": "Gerçek gökyüzünün ve gökbilimin sanatsal piksel yorumu.",
+  "prompt_block": "Real astronomy drawn as current science shows it: true colors, ring and moon arrangements, and constellation star patterns as seen from Earth. Simplified, not photographic; planet sizes may be shown simply. No spacecraft fantasy, aliens or invented worlds. Constellation lines thin; no labels, text, numbers or zodiac figures. People, when present, are small and generic. Eclipses are watched only through eclipse glasses.",
+  "items": [
+    {
+      "id": "sample-astronomi-001",
+      "file": "001-uranus.png",
+      "tier": 1,
+      "titles": {
+        "tr": "Uranüs",
+        "en": "Uranus",
+        "az": "Uran",
+        "es": "Urano",
+        "ru": "Уран"
+      },
+      "subject": "the planet Uranus, pale cyan, with faint vertical rings",
+      "tags": [
+        "gezegen"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-astronomi-002",
+      "file": "002-neptun.png",
+      "tier": 1,
+      "titles": {
+        "tr": "Neptün",
+        "en": "Neptune",
+        "az": "Neptun",
+        "es": "Neptuno",
+        "ru": "Нептун"
+      },
+      "subject": "the planet Neptune, deep blue with thin white cloud streaks",
+      "tags": [
+        "gezegen"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-astronomi-003",
+      "file": "003-gunes-lekeleri.png",
+      "tier": 1,
+      "titles": {
+        "tr": "Güneş Lekeleri",
+        "en": "Sunspots",
+        "az": "Günəş ləkələri",
+        "es": "Manchas solares",
+        "ru": "Солнечные пятна"
+      },
+      "subject": "the sun's disk with a few dark sunspots, seen through a safe filter",
+      "tags": [
+        "güneş"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-astronomi-004",
+      "file": "004-kutup-yildizi.png",
+      "tier": 1,
+      "titles": {
+        "tr": "Kutup Yıldızı",
+        "en": "Pole Star",
+        "az": "Qütb ulduzu",
+        "es": "Estrella Polar",
+        "ru": "Полярная звезда"
+      },
+      "subject": "one bright star above a dark horizon with faint stars around it",
+      "tags": [
+        "yıldız"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-astronomi-005",
+      "file": "005-buyukayi.png",
+      "tier": 1,
+      "titles": {
+        "tr": "Büyükayı",
+        "en": "Big Dipper",
+        "az": "Böyük Ayı",
+        "es": "Osa Mayor",
+        "ru": "Большая Медведица"
+      },
+      "subject": "the seven stars of the Big Dipper joined by thin lines on a night sky",
+      "tags": [
+        "takımyıldız"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-astronomi-006",
+      "file": "006-avci-takimyildizi.png",
+      "tier": 1,
+      "titles": {
+        "tr": "Avcı Takımyıldızı",
+        "en": "Orion",
+        "az": "Orion bürcü",
+        "es": "Orión",
+        "ru": "Орион"
+      },
+      "subject": "the stars of Orion with its three-star belt and thin connecting lines",
+      "tags": [
+        "takımyıldız"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-astronomi-007",
+      "file": "007-pluton.png",
+      "tier": 1,
+      "titles": {
+        "tr": "Plüton",
+        "en": "Pluto",
+        "az": "Pluton",
+        "es": "Plutón",
+        "ru": "Плутон"
+      },
+      "subject": "dwarf planet Pluto with its pale heart-shaped plain",
+      "tags": [
+        "cüce gezegen"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-astronomi-008",
+      "file": "008-ceres.png",
+      "tier": 1,
+      "titles": {
+        "tr": "Ceres",
+        "en": "Ceres",
+        "az": "Ceres",
+        "es": "Ceres",
+        "ru": "Церера"
+      },
+      "subject": "dwarf planet Ceres, grey with a few bright spots",
+      "tags": [
+        "cüce gezegen"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-astronomi-009",
+      "file": "009-goktasi.png",
+      "tier": 1,
+      "titles": {
+        "tr": "Göktaşı",
+        "en": "Meteorite",
+        "az": "Meteorit",
+        "es": "Meteorito",
+        "ru": "Метеорит"
+      },
+      "subject": "one dark iron meteorite with thumbprint-like dents on a stand",
+      "tags": [
+        "göktaşı"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-astronomi-010",
+      "file": "010-durbunle-ay.png",
+      "tier": 1,
+      "titles": {
+        "tr": "Dürbünle Ay",
+        "en": "Moon Through Binoculars",
+        "az": "Durbinlə Ay",
+        "es": "La Luna con prismáticos",
+        "ru": "Луна в бинокль"
+      },
+      "subject": "a pair of binoculars beside a round view of the moon showing craters",
+      "tags": [
+        "ay",
+        "gözlem"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-astronomi-011",
+      "file": "011-doner-yildiz-haritasi.png",
+      "tier": 1,
+      "titles": {
+        "tr": "Döner Yıldız Haritası",
+        "en": "Planisphere",
+        "az": "Planisfer",
+        "es": "Planisferio",
+        "ru": "Подвижная карта звёздного неба"
+      },
+      "subject": "one round star wheel with dots for stars and no letters",
+      "tags": [
+        "gözlem"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-astronomi-012",
+      "file": "012-ay-in-evreleri.png",
+      "tier": 1,
+      "titles": {
+        "tr": "Ay'ın Evreleri",
+        "en": "Phases of the Moon",
+        "az": "Ayın fazaları",
+        "es": "Fases de la Luna",
+        "ru": "Фазы Луны"
+      },
+      "subject": "eight moon shapes in a row from new to full and back",
+      "tags": [
+        "ay"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-astronomi-013",
+      "file": "013-kizil-gezegen-mars.png",
+      "tier": 1,
+      "titles": {
+        "tr": "Kızıl Gezegen Mars",
+        "en": "Red Planet Mars",
+        "az": "Qırmızı planet Mars",
+        "es": "El planeta rojo Marte",
+        "ru": "Красная планета Марс"
+      },
+      "subject": "Mars as a globe with a white polar cap and dark markings",
+      "tags": [
+        "gezegen"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-astronomi-014",
+      "file": "014-tam-gunes-tutulmasi.png",
+      "tier": 2,
+      "titles": {
+        "tr": "Tam Güneş Tutulması",
+        "en": "Total Solar Eclipse",
+        "az": "Tam Günəş tutulması",
+        "es": "Eclipse total de Sol",
+        "ru": "Полное солнечное затмение"
+      },
+      "subject": "the black moon covering the sun with the white corona around it",
+      "tags": [
+        "tutulma"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-astronomi-015",
+      "file": "015-ay-tutulmasi.png",
+      "tier": 2,
+      "titles": {
+        "tr": "Ay Tutulması",
+        "en": "Lunar Eclipse",
+        "az": "Ay tutulması",
+        "es": "Eclipse lunar",
+        "ru": "Лунное затмение"
+      },
+      "subject": "a coppery red full moon over dark hills",
+      "tags": [
+        "tutulma",
+        "ay"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-astronomi-016",
+      "file": "016-halkali-tutulma.png",
+      "tier": 2,
+      "titles": {
+        "tr": "Halkalı Tutulma",
+        "en": "Annular Eclipse",
+        "az": "Həlqəvi tutulma",
+        "es": "Eclipse anular",
+        "ru": "Кольцеобразное затмение"
+      },
+      "subject": "a thin ring of sunlight around the dark moon",
+      "tags": [
+        "tutulma"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-astronomi-017",
+      "file": "017-jupiter-in-kirmizi-lekesi.png",
+      "tier": 2,
+      "titles": {
+        "tr": "Jüpiter'in Kırmızı Lekesi",
+        "en": "Jupiter's Great Red Spot",
+        "az": "Yupiterin Böyük Qırmızı Ləkəsi",
+        "es": "La Gran Mancha Roja de Júpiter",
+        "ru": "Большое Красное Пятно Юпитера"
+      },
+      "subject": "Jupiter's cloud bands with the great red storm",
+      "tags": [
+        "gezegen"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-astronomi-018",
+      "file": "018-saturn-un-halkalari.png",
+      "tier": 2,
+      "titles": {
+        "tr": "Satürn'ün Halkaları",
+        "en": "Rings of Saturn",
+        "az": "Saturnun halqaları",
+        "es": "Los anillos de Saturno",
+        "ru": "Кольца Сатурна"
+      },
+      "subject": "Saturn tilted with its wide rings and the dark gap between them",
+      "tags": [
+        "gezegen"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-astronomi-019",
+      "file": "019-venus-gecisi.png",
+      "tier": 2,
+      "titles": {
+        "tr": "Venüs Geçişi",
+        "en": "Transit of Venus",
+        "az": "Veneranın keçidi",
+        "es": "Tránsito de Venus",
+        "ru": "Прохождение Венеры"
+      },
+      "subject": "the small black dot of Venus crossing the sun's disk",
+      "tags": [
+        "gezegen",
+        "güneş"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-astronomi-020",
+      "file": "020-ulker.png",
+      "tier": 2,
+      "titles": {
+        "tr": "Ülker",
+        "en": "Pleiades",
+        "az": "Ülkər",
+        "es": "Las Pléyades",
+        "ru": "Плеяды"
+      },
+      "subject": "a small cluster of blue stars with faint haze",
+      "tags": [
+        "yıldız"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-astronomi-021",
+      "file": "021-andromeda-gokadasi.png",
+      "tier": 2,
+      "titles": {
+        "tr": "Andromeda Gökadası",
+        "en": "Andromeda Galaxy",
+        "az": "Andromeda qalaktikası",
+        "es": "Galaxia de Andrómeda",
+        "ru": "Галактика Андромеды"
+      },
+      "subject": "a tilted oval galaxy with a bright core and two small companions",
+      "tags": [
+        "gökada"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-astronomi-022",
+      "file": "022-halley-kuyruklu-yildizi.png",
+      "tier": 2,
+      "titles": {
+        "tr": "Halley Kuyruklu Yıldızı",
+        "en": "Halley's Comet",
+        "az": "Halley kometi",
+        "es": "Cometa Halley",
+        "ru": "Комета Галлея"
+      },
+      "subject": "a comet with a long tail over a dark countryside",
+      "tags": [
+        "kuyruklu yıldız"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-astronomi-023",
+      "file": "023-perseid-meteor-yagmuru.png",
+      "tier": 2,
+      "titles": {
+        "tr": "Perseid Meteor Yağmuru",
+        "en": "Perseid Meteor Shower",
+        "az": "Perseid meteor yağışı",
+        "es": "Lluvia de meteoros Perseidas",
+        "ru": "Метеорный поток Персеиды"
+      },
+      "subject": "many meteor streaks over a summer field",
+      "tags": [
+        "göktaşı"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-astronomi-024",
+      "file": "024-gece-gogunde-samanyolu.png",
+      "tier": 2,
+      "titles": {
+        "tr": "Gece Göğünde Samanyolu",
+        "en": "Milky Way at Night",
+        "az": "Gecə səmasında Süd Yolu",
+        "es": "La Vía Láctea de noche",
+        "ru": "Млечный Путь ночью"
+      },
+      "subject": "the milky band of our galaxy over a dark mountain lake",
+      "tags": [
+        "gökada"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-astronomi-025",
+      "file": "025-kirmizi-dev.png",
+      "tier": 2,
+      "titles": {
+        "tr": "Kırmızı Dev",
+        "en": "Red Giant Star",
+        "az": "Qırmızı nəhəng",
+        "es": "Gigante roja",
+        "ru": "Красный гигант"
+      },
+      "subject": "a huge glowing red star beside a small yellow sun for size",
+      "tags": [
+        "yıldız"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-astronomi-026",
+      "file": "026-ay-kraterleri.png",
+      "tier": 2,
+      "titles": {
+        "tr": "Ay Kraterleri",
+        "en": "Lunar Craters",
+        "az": "Ay kraterləri",
+        "es": "Cráteres lunares",
+        "ru": "Лунные кратеры"
+      },
+      "subject": "close view of craters along the line between the moon's day and night",
+      "tags": [
+        "ay"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-astronomi-027",
+      "file": "027-kubbeli-gozlemevi.png",
+      "tier": 3,
+      "titles": {
+        "tr": "Kubbeli Gözlemevi",
+        "en": "Domed Observatory",
+        "az": "Günbəzli rəsədxana",
+        "es": "Observatorio con cúpula",
+        "ru": "Обсерватория с куполом"
+      },
+      "subject": "a white observatory dome open to the night with a telescope inside",
+      "tags": [
+        "gözlemevi"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-astronomi-028",
+      "file": "028-radyo-teleskobu.png",
+      "tier": 3,
+      "titles": {
+        "tr": "Radyo Teleskobu",
+        "en": "Radio Telescope",
+        "az": "Radioteleskop",
+        "es": "Radiotelescopio",
+        "ru": "Радиотелескоп"
+      },
+      "subject": "a large dish radio telescope in a green valley",
+      "tags": [
+        "gözlemevi"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-astronomi-029",
+      "file": "029-bahcede-gunes-saati.png",
+      "tier": 3,
+      "titles": {
+        "tr": "Bahçede Güneş Saati",
+        "en": "Garden Sundial",
+        "az": "Bağda günəş saatı",
+        "es": "Reloj de sol del jardín",
+        "ru": "Солнечные часы в саду"
+      },
+      "subject": "a stone sundial casting a sharp shadow in a garden",
+      "tags": [
+        "güneş"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-astronomi-030",
+      "file": "030-orion-bulutsusu.png",
+      "tier": 3,
+      "titles": {
+        "tr": "Orion Bulutsusu",
+        "en": "Orion Nebula",
+        "az": "Orion dumanlığı",
+        "es": "Nebulosa de Orión",
+        "ru": "Туманность Ориона"
+      },
+      "subject": "the glowing pink and blue nebula below Orion's belt",
+      "tags": [
+        "bulutsu"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-astronomi-031",
+      "file": "031-yengec-bulutsusu.png",
+      "tier": 3,
+      "titles": {
+        "tr": "Yengeç Bulutsusu",
+        "en": "Crab Nebula",
+        "az": "Xərçəng dumanlığı",
+        "es": "Nebulosa del Cangrejo",
+        "ru": "Крабовидная туманность"
+      },
+      "subject": "a tangled orange and blue cloud left by an exploded star",
+      "tags": [
+        "bulutsu"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-astronomi-032",
+      "file": "032-halka-bulutsusu.png",
+      "tier": 3,
+      "titles": {
+        "tr": "Halka Bulutsusu",
+        "en": "Ring Nebula",
+        "az": "Üzük dumanlığı",
+        "es": "Nebulosa del Anillo",
+        "ru": "Туманность Кольцо"
+      },
+      "subject": "a glowing ring of gas around a tiny white star",
+      "tags": [
+        "bulutsu"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-astronomi-033",
+      "file": "033-uranus-un-uydulari.png",
+      "tier": 3,
+      "titles": {
+        "tr": "Uranüs'ün Uyduları",
+        "en": "Moons of Uranus",
+        "az": "Uranın peykləri",
+        "es": "Las lunas de Urano",
+        "ru": "Спутники Урана"
+      },
+      "subject": "Uranus with its five large moons in a row",
+      "tags": [
+        "gezegen",
+        "uydu"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-astronomi-034",
+      "file": "034-triton-uydusu.png",
+      "tier": 3,
+      "titles": {
+        "tr": "Triton Uydusu",
+        "en": "Triton, Moon of Neptune",
+        "az": "Triton peyki",
+        "es": "Tritón, luna de Neptuno",
+        "ru": "Тритон, спутник Нептуна"
+      },
+      "subject": "Neptune's moon Triton with pinkish ice and dark streaks, blue Neptune behind",
+      "tags": [
+        "uydu"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-astronomi-035",
+      "file": "035-titan-in-golleri.png",
+      "tier": 3,
+      "titles": {
+        "tr": "Titan'ın Gölleri",
+        "en": "Lakes of Titan",
+        "az": "Titanın gölləri",
+        "es": "Los lagos de Titán",
+        "ru": "Озёра Титана"
+      },
+      "subject": "an orange hazy moon surface with dark lakes, based on radar maps",
+      "tags": [
+        "uydu"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-astronomi-036",
+      "file": "036-teleskopla-gozlem.png",
+      "tier": 3,
+      "titles": {
+        "tr": "Teleskopla Gözlem",
+        "en": "Stargazing with a Telescope",
+        "az": "Teleskopla müşahidə",
+        "es": "Observación con telescopio",
+        "ru": "Наблюдение в телескоп"
+      },
+      "subject": "a family with a small telescope in a backyard under stars",
+      "tags": [
+        "gözlem"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-astronomi-037",
+      "file": "037-zodyak-isigi.png",
+      "tier": 3,
+      "titles": {
+        "tr": "Zodyak Işığı",
+        "en": "Zodiacal Light",
+        "az": "Zodiak işığı",
+        "es": "Luz zodiacal",
+        "ru": "Зодиакальный свет"
+      },
+      "subject": "a faint cone of light rising from the horizon after sunset",
+      "tags": [
+        "gökyüzü"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-astronomi-038",
+      "file": "038-venus-ve-hilal.png",
+      "tier": 3,
+      "titles": {
+        "tr": "Venüs ve Hilal",
+        "en": "Venus and the Crescent",
+        "az": "Venera və hilal",
+        "es": "Venus y la luna creciente",
+        "ru": "Венера и полумесяц"
+      },
+      "subject": "a thin crescent moon beside bright Venus at dusk over rooftops",
+      "tags": [
+        "gezegen",
+        "ay"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-astronomi-039",
+      "file": "039-gezegen-dizilimi.png",
+      "tier": 3,
+      "titles": {
+        "tr": "Gezegen Dizilimi",
+        "en": "Planet Parade",
+        "az": "Planetlərin düzülüşü",
+        "es": "Desfile de planetas",
+        "ru": "Парад планет"
+      },
+      "subject": "several bright planets in a line across the twilight sky",
+      "tags": [
+        "gezegen"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-astronomi-040",
+      "file": "040-kuzey-gogunun-yildizlari.png",
+      "tier": 4,
+      "titles": {
+        "tr": "Kuzey Göğünün Yıldızları",
+        "en": "Northern Constellations",
+        "az": "Şimal səmasının ulduzları",
+        "es": "Constelaciones del norte",
+        "ru": "Созвездия северного неба"
+      },
+      "subject": "Cassiopeia, the Big Dipper and the Pole Star around the north of the sky",
+      "tags": [
+        "takımyıldız"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-astronomi-041",
+      "file": "041-guney-haci.png",
+      "tier": 4,
+      "titles": {
+        "tr": "Güney Haçı",
+        "en": "Southern Cross",
+        "az": "Cənub Xaçı",
+        "es": "Cruz del Sur",
+        "ru": "Южный Крест"
+      },
+      "subject": "the four stars of the Southern Cross beside a dark dust cloud",
+      "tags": [
+        "takımyıldız"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-astronomi-042",
+      "file": "042-macellan-bulutlari.png",
+      "tier": 4,
+      "titles": {
+        "tr": "Macellan Bulutları",
+        "en": "Magellanic Clouds",
+        "az": "Magellan buludları",
+        "es": "Nubes de Magallanes",
+        "ru": "Магеллановы Облака"
+      },
+      "subject": "two fuzzy small galaxies in a southern night sky over a desert",
+      "tags": [
+        "gökada"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-astronomi-043",
+      "file": "043-yildiz-izleri.png",
+      "tier": 4,
+      "titles": {
+        "tr": "Yıldız İzleri",
+        "en": "Star Trails",
+        "az": "Ulduz izləri",
+        "es": "Estelas de estrellas",
+        "ru": "Звёздные треки"
+      },
+      "subject": "circular star trails around the pole over a lone tree",
+      "tags": [
+        "gözlem"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-astronomi-044",
+      "file": "044-super-ay.png",
+      "tier": 4,
+      "titles": {
+        "tr": "Süper Ay",
+        "en": "Supermoon",
+        "az": "Superay",
+        "es": "Superluna",
+        "ru": "Суперлуние"
+      },
+      "subject": "a large rising full moon behind a lighthouse",
+      "tags": [
+        "ay"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-astronomi-045",
+      "file": "045-gunes-puskurtusu.png",
+      "tier": 4,
+      "titles": {
+        "tr": "Güneş Püskürtüsü",
+        "en": "Solar Prominence",
+        "az": "Günəş protuberansı",
+        "es": "Protuberancia solar",
+        "ru": "Солнечный протуберанец"
+      },
+      "subject": "a loop of glowing gas arching from the sun's edge",
+      "tags": [
+        "güneş"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-astronomi-046",
+      "file": "046-kuyruklu-yildiz-cekirdegi.png",
+      "tier": 4,
+      "titles": {
+        "tr": "Kuyruklu Yıldız Çekirdeği",
+        "en": "Comet Nucleus",
+        "az": "Kometin nüvəsi",
+        "es": "Núcleo de un cometa",
+        "ru": "Ядро кометы"
+      },
+      "subject": "a dark potato-shaped comet core with jets of gas",
+      "tags": [
+        "kuyruklu yıldız"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-astronomi-047",
+      "file": "047-vesta.png",
+      "tier": 4,
+      "titles": {
+        "tr": "Vesta",
+        "en": "Vesta",
+        "az": "Vesta",
+        "es": "Vesta",
+        "ru": "Веста"
+      },
+      "subject": "asteroid Vesta with a huge crater and a central peak",
+      "tags": [
+        "göktaşı"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-astronomi-048",
+      "file": "048-albireo-cift-yildizi.png",
+      "tier": 4,
+      "titles": {
+        "tr": "Albireo Çift Yıldızı",
+        "en": "Albireo Double Star",
+        "az": "Albireo qoşa ulduzu",
+        "es": "Estrella doble Albireo",
+        "ru": "Двойная звезда Альбирео"
+      },
+      "subject": "a gold star and a blue star close together",
+      "tags": [
+        "yıldız"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-astronomi-049",
+      "file": "049-beyaz-cuce.png",
+      "tier": 4,
+      "titles": {
+        "tr": "Beyaz Cüce",
+        "en": "White Dwarf",
+        "az": "Ağ cırtdan",
+        "es": "Enana blanca",
+        "ru": "Белый карлик"
+      },
+      "subject": "a tiny bright white star with a faint shell of gas",
+      "tags": [
+        "yıldız"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-astronomi-050",
+      "file": "050-atarca.png",
+      "tier": 4,
+      "titles": {
+        "tr": "Atarca",
+        "en": "Pulsar",
+        "az": "Pulsar",
+        "es": "Púlsar",
+        "ru": "Пульсар"
+      },
+      "subject": "a small spinning star sending out two beams of light",
+      "tags": [
+        "yıldız"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-astronomi-051",
+      "file": "051-carpisan-gokadalar.png",
+      "tier": 4,
+      "titles": {
+        "tr": "Çarpışan Gökadalar",
+        "en": "Colliding Galaxies",
+        "az": "Toqquşan qalaktikalar",
+        "es": "Galaxias en colisión",
+        "ru": "Сталкивающиеся галактики"
+      },
+      "subject": "two spiral galaxies pulling long tails of stars from each other",
+      "tags": [
+        "gökada"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-astronomi-052",
+      "file": "052-otegezegen-gecisi.png",
+      "tier": 4,
+      "titles": {
+        "tr": "Ötegezegen Geçişi",
+        "en": "Exoplanet Transit",
+        "az": "Ekzoplanet keçidi",
+        "es": "Tránsito de un exoplaneta",
+        "ru": "Транзит экзопланеты"
+      },
+      "subject": "a dark planet passing in front of a distant orange star",
+      "tags": [
+        "gezegen"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-astronomi-053",
+      "file": "053-dag-basinda-gozlemevi.png",
+      "tier": 5,
+      "titles": {
+        "tr": "Dağ Başında Gözlemevi",
+        "en": "Mountaintop Observatory",
+        "az": "Dağ başında rəsədxana",
+        "es": "Observatorio en la cima",
+        "ru": "Обсерватория на вершине"
+      },
+      "subject": "several white telescope domes on a high desert mountain under stars",
+      "tags": [
+        "gözlemevi"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-astronomi-054",
+      "file": "054-tutulmayi-izleyenler.png",
+      "tier": 5,
+      "titles": {
+        "tr": "Tutulmayı İzleyenler",
+        "en": "Eclipse Watchers",
+        "az": "Tutulmanı izləyənlər",
+        "es": "Observadores del eclipse",
+        "ru": "Наблюдатели затмения"
+      },
+      "subject": "people wearing eclipse glasses on a hill watching a partial eclipse",
+      "tags": [
+        "tutulma",
+        "gözlem"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-astronomi-055",
+      "file": "055-koy-ustunde-kuyruklu-yildiz.png",
+      "tier": 5,
+      "titles": {
+        "tr": "Köy Üstünde Kuyruklu Yıldız",
+        "en": "Comet over a Village",
+        "az": "Kənd üzərində kometa",
+        "es": "Cometa sobre una aldea",
+        "ru": "Комета над деревней"
+      },
+      "subject": "a bright two-tailed comet over a sleeping village",
+      "tags": [
+        "kuyruklu yıldız"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-astronomi-056",
+      "file": "056-gunes-sistemi-ailesi.png",
+      "tier": 5,
+      "titles": {
+        "tr": "Güneş Sistemi Ailesi",
+        "en": "Solar System Family",
+        "az": "Günəş sistemi ailəsi",
+        "es": "La familia del sistema solar",
+        "ru": "Семья Солнечной системы"
+      },
+      "subject": "the sun and eight planets in order, sizes shown simply",
+      "tags": [
+        "gezegen"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-astronomi-057",
+      "file": "057-dis-gezegenler.png",
+      "tier": 5,
+      "titles": {
+        "tr": "Dış Gezegenler",
+        "en": "Outer Planets",
+        "az": "Xarici planetlər",
+        "es": "Planetas exteriores",
+        "ru": "Внешние планеты"
+      },
+      "subject": "Jupiter, Saturn, Uranus and Neptune side by side by size",
+      "tags": [
+        "gezegen"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-astronomi-058",
+      "file": "058-karina-bulutsusu.png",
+      "tier": 5,
+      "titles": {
+        "tr": "Karina Bulutsusu",
+        "en": "Carina Nebula",
+        "az": "Karina dumanlığı",
+        "es": "Nebulosa de Carina",
+        "ru": "Туманность Киля"
+      },
+      "subject": "glowing cliffs of gas and dust with young stars above",
+      "tags": [
+        "bulutsu"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-astronomi-059",
+      "file": "059-at-basi-bulutsusu.png",
+      "tier": 5,
+      "titles": {
+        "tr": "At Başı Bulutsusu",
+        "en": "Horsehead Nebula",
+        "az": "At başı dumanlığı",
+        "es": "Nebulosa Cabeza de Caballo",
+        "ru": "Туманность Конская Голова"
+      },
+      "subject": "a dark horse-head shaped dust cloud against glowing red gas",
+      "tags": [
+        "bulutsu"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-astronomi-060",
+      "file": "060-gokada-kumesi.png",
+      "tier": 5,
+      "titles": {
+        "tr": "Gökada Kümesi",
+        "en": "Galaxy Cluster",
+        "az": "Qalaktika topası",
+        "es": "Cúmulo de galaxias",
+        "ru": "Скопление галактик"
+      },
+      "subject": "many small galaxies of different shapes in a dark field",
+      "tags": [
+        "gökada"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-astronomi-061",
+      "file": "061-kuresel-yildiz-kumesi.png",
+      "tier": 5,
+      "titles": {
+        "tr": "Küresel Yıldız Kümesi",
+        "en": "Globular Cluster",
+        "az": "Kürəvi ulduz topası",
+        "es": "Cúmulo globular",
+        "ru": "Шаровое скопление"
+      },
+      "subject": "a dense ball of thousands of stars",
+      "tags": [
+        "yıldız"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-astronomi-062",
+      "file": "062-neptun-un-karanlik-lekesi.png",
+      "tier": 5,
+      "titles": {
+        "tr": "Neptün'ün Karanlık Lekesi",
+        "en": "Neptune's Great Dark Spot",
+        "az": "Neptunun Böyük Qara Ləkəsi",
+        "es": "La Gran Mancha Oscura de Neptuno",
+        "ru": "Большое тёмное пятно Нептуна"
+      },
+      "subject": "deep blue Neptune with a dark storm and bright white clouds",
+      "tags": [
+        "gezegen"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-astronomi-063",
+      "file": "063-dunya-dogusu.png",
+      "tier": 5,
+      "titles": {
+        "tr": "Dünya Doğuşu",
+        "en": "Earthrise",
+        "az": "Yerin doğuşu",
+        "es": "Salida de la Tierra",
+        "ru": "Восход Земли"
+      },
+      "subject": "the blue Earth rising over the grey lunar horizon",
+      "tags": [
+        "ay"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-astronomi-064",
+      "file": "064-ay-in-uzak-yuzu.png",
+      "tier": 5,
+      "titles": {
+        "tr": "Ay'ın Uzak Yüzü",
+        "en": "Far Side of the Moon",
+        "az": "Ayın uzaq tərəfi",
+        "es": "La cara oculta de la Luna",
+        "ru": "Обратная сторона Луны"
+      },
+      "subject": "the cratered far side of the moon with few dark plains",
+      "tags": [
+        "ay"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-astronomi-065",
+      "file": "065-eski-gokbilim-aletleri.png",
+      "tier": 5,
+      "titles": {
+        "tr": "Eski Gökbilim Aletleri",
+        "en": "Early Astronomy Tools",
+        "az": "Qədim astronomiya alətləri",
+        "es": "Instrumentos astronómicos antiguos",
+        "ru": "Старинные астрономические инструменты"
+      },
+      "subject": "an armillary sphere, a quadrant and a small brass telescope on a table",
+      "tags": [
+        "gözlem"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-astronomi-066",
+      "file": "066-samanyolu-nun-kalbi.png",
+      "tier": 6,
+      "titles": {
+        "tr": "Samanyolu'nun Kalbi",
+        "en": "Heart of the Milky Way",
+        "az": "Süd Yolunun qəlbi",
+        "es": "El corazón de la Vía Láctea",
+        "ru": "Сердце Млечного Пути"
+      },
+      "subject": "the bright center of the Milky Way with dark dust lanes over desert rocks",
+      "tags": [
+        "gökada"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-astronomi-067",
+      "file": "067-daglar-ustunde-tutulma.png",
+      "tier": 6,
+      "titles": {
+        "tr": "Dağlar Üstünde Tutulma",
+        "en": "Eclipse over the Mountains",
+        "az": "Dağlar üzərində tutulma",
+        "es": "Eclipse sobre las montañas",
+        "ru": "Затмение над горами"
+      },
+      "subject": "totality over a mountain range with the corona and two bright planets in the sky",
+      "tags": [
+        "tutulma"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-astronomi-068",
+      "file": "068-colde-yildiz-gecesi.png",
+      "tier": 6,
+      "titles": {
+        "tr": "Çölde Yıldız Gecesi",
+        "en": "Desert Star Party",
+        "az": "Səhrada ulduz gecəsi",
+        "es": "Fiesta de estrellas en el desierto",
+        "ru": "Звёздная вечеринка в пустыне"
+      },
+      "subject": "many telescopes and people under a dense starry desert sky",
+      "tags": [
+        "gözlem"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-astronomi-069",
+      "file": "069-jupiter-in-buyuk-uydulari.png",
+      "tier": 6,
+      "titles": {
+        "tr": "Jüpiter'in Büyük Uyduları",
+        "en": "Jupiter's Large Moons",
+        "az": "Yupiterin böyük peykləri",
+        "es": "Las grandes lunas de Júpiter",
+        "ru": "Галилеевы спутники Юпитера"
+      },
+      "subject": "Jupiter with Io, Europa, Ganymede and Callisto beside it",
+      "tags": [
+        "gezegen",
+        "uydu"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-astronomi-070",
+      "file": "070-gunesin-katmanlari.png",
+      "tier": 6,
+      "titles": {
+        "tr": "Güneşin Katmanları",
+        "en": "Layers of the Sun",
+        "az": "Günəşin qatları",
+        "es": "Las capas del Sol",
+        "ru": "Слои Солнца"
+      },
+      "subject": "a cutaway sun showing its core, glowing layers and surface granules",
+      "tags": [
+        "güneş"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-astronomi-071",
+      "file": "071-bir-yildizin-yasami.png",
+      "tier": 6,
+      "titles": {
+        "tr": "Bir Yıldızın Yaşamı",
+        "en": "Life of a Star",
+        "az": "Ulduzun həyatı",
+        "es": "La vida de una estrella",
+        "ru": "Жизнь звезды"
+      },
+      "subject": "a row of a star's stages from nebula to sun to red giant to white dwarf",
+      "tags": [
+        "yıldız"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-astronomi-072",
+      "file": "072-gokada-bicimleri.png",
+      "tier": 6,
+      "titles": {
+        "tr": "Gökada Biçimleri",
+        "en": "Galaxy Shapes",
+        "az": "Qalaktika formaları",
+        "es": "Formas de galaxias",
+        "ru": "Формы галактик"
+      },
+      "subject": "spiral, barred, elliptical and irregular galaxies side by side",
+      "tags": [
+        "gökada"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-astronomi-073",
+      "file": "073-kuiper-kusagi.png",
+      "tier": 6,
+      "titles": {
+        "tr": "Kuiper Kuşağı",
+        "en": "Kuiper Belt",
+        "az": "Koyper qurşağı",
+        "es": "Cinturón de Kuiper",
+        "ru": "Пояс Койпера"
+      },
+      "subject": "small icy worlds beyond Neptune with the distant sun as a bright star",
+      "tags": [
+        "cüce gezegen"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-astronomi-074",
+      "file": "074-mars-ta-gun-batimi.png",
+      "tier": 6,
+      "titles": {
+        "tr": "Mars'ta Gün Batımı",
+        "en": "Sunset on Mars",
+        "az": "Marsda gün batımı",
+        "es": "Atardecer en Marte",
+        "ru": "Закат на Марсе"
+      },
+      "subject": "a small bluish sunset over a dusty red plain",
+      "tags": [
+        "gezegen"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-astronomi-075",
+      "file": "075-ay-ile-gezegenler-bulusmasi.png",
+      "tier": 6,
+      "titles": {
+        "tr": "Ay ile Gezegenler Buluşması",
+        "en": "Moon and Planets Meet",
+        "az": "Ay və planetlərin görüşü",
+        "es": "Encuentro de la Luna y los planetas",
+        "ru": "Встреча Луны и планет"
+      },
+      "subject": "a crescent moon with Jupiter and Saturn close together over a lake",
+      "tags": [
+        "ay",
+        "gezegen"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-astronomi-076",
+      "file": "076-leonid-meteor-firtinasi.png",
+      "tier": 6,
+      "titles": {
+        "tr": "Leonid Meteor Fırtınası",
+        "en": "Leonid Meteor Storm",
+        "az": "Leonid meteor fırtınası",
+        "es": "Tormenta de meteoros Leónidas",
+        "ru": "Метеорный шторм Леониды"
+      },
+      "subject": "a sky full of meteors spreading from one point over a farmhouse",
+      "tags": [
+        "göktaşı"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-astronomi-077",
+      "file": "077-karanlik-gokyuzu-parki.png",
+      "tier": 6,
+      "titles": {
+        "tr": "Karanlık Gökyüzü Parkı",
+        "en": "Dark Sky Park",
+        "az": "Qaranlıq səma parkı",
+        "es": "Parque de cielo oscuro",
+        "ru": "Парк тёмного неба"
+      },
+      "subject": "a protected park with dim red lamps under a star-filled sky",
+      "tags": [
+        "gözlem"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-astronomi-078",
+      "file": "078-gozlemevinin-ici.png",
+      "tier": 6,
+      "titles": {
+        "tr": "Gözlemevinin İçi",
+        "en": "Inside the Observatory",
+        "az": "Rəsədxananın içi",
+        "es": "Dentro del observatorio",
+        "ru": "Внутри обсерватории"
+      },
+      "subject": "a big telescope under an opening dome with an astronomer on a ladder",
+      "tags": [
+        "gözlemevi"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-astronomi-079",
+      "file": "079-gogun-takimyildizlari.png",
+      "tier": 7,
+      "titles": {
+        "tr": "Göğün Takımyıldızları",
+        "en": "Constellations of the Sky",
+        "az": "Səmanın bürcləri",
+        "es": "Constelaciones del cielo",
+        "ru": "Созвездия неба"
+      },
+      "subject": "a full night sky dome with many constellations joined by thin lines",
+      "tags": [
+        "takımyıldız"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-astronomi-080",
+      "file": "080-gunes-sistemi-turu.png",
+      "tier": 7,
+      "titles": {
+        "tr": "Güneş Sistemi Turu",
+        "en": "Tour of the Solar System",
+        "az": "Günəş sistemi səyahəti",
+        "es": "Viaje por el sistema solar",
+        "ru": "Путешествие по Солнечной системе"
+      },
+      "subject": "a long panorama from the sun past every planet to icy Pluto",
+      "tags": [
+        "gezegen"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-astronomi-081",
+      "file": "081-yerel-gokada-grubu.png",
+      "tier": 7,
+      "titles": {
+        "tr": "Yerel Gökada Grubu",
+        "en": "Local Group",
+        "az": "Yerli qalaktikalar qrupu",
+        "es": "Grupo Local",
+        "ru": "Местная группа"
+      },
+      "subject": "the Milky Way, Andromeda and Triangulum galaxies with small companions",
+      "tags": [
+        "gökada"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-astronomi-082",
+      "file": "082-ay-tutulmasinin-asamalari.png",
+      "tier": 7,
+      "titles": {
+        "tr": "Ay Tutulmasının Aşamaları",
+        "en": "Stages of a Lunar Eclipse",
+        "az": "Ay tutulmasının mərhələləri",
+        "es": "Etapas de un eclipse lunar",
+        "ru": "Этапы лунного затмения"
+      },
+      "subject": "an arc of moons turning from white to red and back over a city skyline",
+      "tags": [
+        "tutulma",
+        "ay"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-astronomi-083",
+      "file": "083-samanyolu-altinda-gozlemevi.png",
+      "tier": 7,
+      "titles": {
+        "tr": "Samanyolu Altında Gözlemevi",
+        "en": "Observatory under the Milky Way",
+        "az": "Süd Yolu altında rəsədxana",
+        "es": "Observatorio bajo la Vía Láctea",
+        "ru": "Обсерватория под Млечным Путём"
+      },
+      "subject": "telescope domes on a mountain with the Milky Way arching above",
+      "tags": [
+        "gözlemevi"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-astronomi-084",
+      "file": "084-uranus-ve-neptun.png",
+      "tier": 7,
+      "titles": {
+        "tr": "Uranüs ve Neptün",
+        "en": "Uranus and Neptune",
+        "az": "Uran və Neptun",
+        "es": "Urano y Neptuno",
+        "ru": "Уран и Нептун"
+      },
+      "subject": "the two ice giants side by side with their rings and moons",
+      "tags": [
+        "gezegen"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-astronomi-085",
+      "file": "085-yildiz-dogumevi.png",
+      "tier": 7,
+      "titles": {
+        "tr": "Yıldız Doğumevi",
+        "en": "Stellar Nursery",
+        "az": "Ulduz beşiyi",
+        "es": "Guardería estelar",
+        "ru": "Звёздная колыбель"
+      },
+      "subject": "a colorful gas cloud full of newborn stars and dark dust",
+      "tags": [
+        "bulutsu"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-astronomi-086",
+      "file": "086-gunese-yaklasan-kuyruklu-yildiz.png",
+      "tier": 7,
+      "titles": {
+        "tr": "Güneşe Yaklaşan Kuyruklu Yıldız",
+        "en": "Comet Nearing the Sun",
+        "az": "Günəşə yaxınlaşan kometa",
+        "es": "Cometa acercándose al Sol",
+        "ru": "Комета приближается к Солнцу"
+      },
+      "subject": "a comet with growing tails swinging around a bright sun",
+      "tags": [
+        "kuyruklu yıldız"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-astronomi-087",
+      "file": "087-derin-alan.png",
+      "tier": 7,
+      "titles": {
+        "tr": "Derin Alan",
+        "en": "Deep Field",
+        "az": "Dərin sahə",
+        "es": "Campo profundo",
+        "ru": "Глубокое поле"
+      },
+      "subject": "thousands of tiny galaxies of every color filling a black field",
+      "tags": [
+        "gökada"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-astronomi-088",
+      "file": "088-dunya-da-tutulma-golgesi.png",
+      "tier": 7,
+      "titles": {
+        "tr": "Dünya'da Tutulma Gölgesi",
+        "en": "Eclipse Shadow on Earth",
+        "az": "Yer üzərində tutulma kölgəsi",
+        "es": "Sombra del eclipse sobre la Tierra",
+        "ru": "Тень затмения на Земле"
+      },
+      "subject": "the dark moon shadow moving across clouds on Earth seen from far above",
+      "tags": [
+        "tutulma"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-astronomi-089",
+      "file": "089-kutup-gecesinin-gogu.png",
+      "tier": 7,
+      "titles": {
+        "tr": "Kutup Gecesinin Göğü",
+        "en": "Polar Night Sky",
+        "az": "Qütb gecəsinin səması",
+        "es": "Cielo de la noche polar",
+        "ru": "Небо полярной ночи"
+      },
+      "subject": "an ice field under stars with a faint green aurora and the Milky Way",
+      "tags": [
+        "gökyüzü"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-astronomi-090",
+      "file": "090-gokbilimin-tarihi.png",
+      "tier": 7,
+      "titles": {
+        "tr": "Gökbilimin Tarihi",
+        "en": "History of Astronomy",
+        "az": "Astronomiyanın tarixi",
+        "es": "Historia de la astronomía",
+        "ru": "История астрономии"
+      },
+      "subject": "a scene from stone circles and astrolabes to observatory domes and a space telescope, no text",
+      "tags": [
+        "gözlem"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-astronomi-091",
+      "file": "091-astronomi.png",
+      "tier": 7,
+      "titles": {
+        "tr": "Astronomi",
+        "en": "Astronomy",
+        "az": "Astronomiya",
+        "es": "Astronomía",
+        "ru": "Астрономия"
+      },
+      "subject": "a grand finale with planets, a galaxy, a nebula, an eclipse and an observatory in one sky",
+      "tags": [
+        "karma"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    }
+  ]
+}

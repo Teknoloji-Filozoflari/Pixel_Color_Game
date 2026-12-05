@@ -1,0 +1,2016 @@
+{
+  "schema": 1,
+  "category": "Dünya Masalları",
+  "id_prefix": "sample-dunyamasal-",
+  "interpretation": "Dünyanın dört bir yanından halk masallarının sanatsal piksel yorumu.",
+  "prompt_block": "Folk tales from many cultures retold in pixel art with original character designs, inspired in general by each culture's traditional folk art (woodcut prints, miniatures, flat-color woodblock prints, woven textiles) without copying any specific artwork. Not based on any film, cartoon, picture book or toy designs. Gentle and friendly: no violence, scary faces, skulls or blood. Respectful of every culture: clothing and buildings drawn with care, no stereotypes or caricatures. No text or letters.",
+  "items": [
+    {
+      "id": "sample-dunyamasal-001",
+      "file": "001-ates-kusu-tuyu.png",
+      "tier": 1,
+      "titles": {
+        "tr": "Ateş Kuşu Tüyü",
+        "en": "Firebird Feather",
+        "az": "Od quşunun lələyi",
+        "es": "Pluma del pájaro de fuego",
+        "ru": "Перо жар-птицы"
+      },
+      "subject": "one glowing golden-orange feather on a dark blue background",
+      "tags": [
+        "rus"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-dunyamasal-002",
+      "file": "002-kacan-corek.png",
+      "tier": 1,
+      "titles": {
+        "tr": "Kaçan Çörek",
+        "en": "Runaway Bun",
+        "az": "Qaçan kökə",
+        "es": "El panecillo fugitivo",
+        "ru": "Колобок"
+      },
+      "subject": "one round golden bun with a smiling face rolling along a forest path",
+      "tags": [
+        "rus"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-dunyamasal-003",
+      "file": "003-dev-salgam.png",
+      "tier": 1,
+      "titles": {
+        "tr": "Dev Şalgam",
+        "en": "Giant Turnip",
+        "az": "Nəhəng şalğam",
+        "es": "El nabo gigante",
+        "ru": "Репка"
+      },
+      "subject": "one enormous turnip growing in a garden bed",
+      "tags": [
+        "rus"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-dunyamasal-004",
+      "file": "004-cirtdan.png",
+      "tier": 1,
+      "titles": {
+        "tr": "Cırtdan",
+        "en": "Jirtdan",
+        "az": "Cırtdan",
+        "es": "Chirtdán",
+        "ru": "Джыртдан"
+      },
+      "subject": "one tiny clever boy in a felt cap standing beside a big boot",
+      "tags": [
+        "azerbaycan"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-dunyamasal-005",
+      "file": "005-orumcek-anansi.png",
+      "tier": 1,
+      "titles": {
+        "tr": "Örümcek Anansi",
+        "en": "Anansi the Spider",
+        "az": "Hörümçək Anansi",
+        "es": "Anansi la araña",
+        "ru": "Паук Ананси"
+      },
+      "subject": "one friendly spider with a small straw hat resting on a web",
+      "tags": [
+        "afrika"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-dunyamasal-006",
+      "file": "006-seftali-cocuk.png",
+      "tier": 1,
+      "titles": {
+        "tr": "Şeftali Çocuk",
+        "en": "Peach Boy",
+        "az": "Şaftalı oğlan",
+        "es": "El niño melocotón",
+        "ru": "Мальчик-персик"
+      },
+      "subject": "one huge peach floating down a gentle river",
+      "tags": [
+        "japonya"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-dunyamasal-007",
+      "file": "007-dis-faresi.png",
+      "tier": 1,
+      "titles": {
+        "tr": "Diş Faresi",
+        "en": "Tooth Mouse",
+        "az": "Diş siçanı",
+        "es": "El Ratoncito Pérez",
+        "ru": "Мышонок Перес"
+      },
+      "subject": "one small mouse carrying a tiny tooth in a cloth pouch",
+      "tags": [
+        "ispanya"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-dunyamasal-008",
+      "file": "008-sihirli-firca.png",
+      "tier": 1,
+      "titles": {
+        "tr": "Sihirli Fırça",
+        "en": "Magic Paintbrush",
+        "az": "Sehrli fırça",
+        "es": "El pincel mágico",
+        "ru": "Волшебная кисть"
+      },
+      "subject": "one paintbrush whose freshly painted bird is lifting off the paper",
+      "tags": [
+        "çin"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-dunyamasal-009",
+      "file": "009-aydaki-tavsan.png",
+      "tier": 1,
+      "titles": {
+        "tr": "Aydaki Tavşan",
+        "en": "Rabbit in the Moon",
+        "az": "Aydakı dovşan",
+        "es": "El conejo en la luna",
+        "ru": "Заяц на Луне"
+      },
+      "subject": "one white rabbit working a mortar and pestle on the moon",
+      "tags": [
+        "asya"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-dunyamasal-010",
+      "file": "010-turnanin-dokumasi.png",
+      "tier": 1,
+      "titles": {
+        "tr": "Turnanın Dokuması",
+        "en": "Crane's Weaving",
+        "az": "Durnanın toxuması",
+        "es": "El tejido de la grulla",
+        "ru": "Ткань журавля"
+      },
+      "subject": "one white crane beside a wooden loom with shining cloth",
+      "tags": [
+        "japonya"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-dunyamasal-011",
+      "file": "011-yarim-civciv.png",
+      "tier": 1,
+      "titles": {
+        "tr": "Yarım Civciv",
+        "en": "Half-Chick",
+        "az": "Yarım cücə",
+        "es": "Medio Pollito",
+        "ru": "Полцыплёнка"
+      },
+      "subject": "one small chick with one wing and one leg hopping happily",
+      "tags": [
+        "ispanya"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-dunyamasal-012",
+      "file": "012-sihirli-turna-baligi.png",
+      "tier": 1,
+      "titles": {
+        "tr": "Sihirli Turna Balığı",
+        "en": "Magic Pike",
+        "az": "Sehrli durnabalığı",
+        "es": "El lucio mágico",
+        "ru": "Волшебная щука"
+      },
+      "subject": "one big pike fish poking its head out of a hole in the ice",
+      "tags": [
+        "rus"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-dunyamasal-013",
+      "file": "013-kaplumbaganin-kabugu.png",
+      "tier": 1,
+      "titles": {
+        "tr": "Kaplumbağanın Kabuğu",
+        "en": "Tortoise's Shell",
+        "az": "Tısbağanın çanağı",
+        "es": "El caparazón de la tortuga",
+        "ru": "Панцирь черепахи"
+      },
+      "subject": "one smiling tortoise with a cracked patchwork shell",
+      "tags": [
+        "afrika"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-dunyamasal-014",
+      "file": "014-tavuk-ayakli-kulube.png",
+      "tier": 2,
+      "titles": {
+        "tr": "Tavuk Ayaklı Kulübe",
+        "en": "Hut on Chicken Legs",
+        "az": "Toyuq ayaqlı daxma",
+        "es": "La cabaña con patas de gallina",
+        "ru": "Избушка на курьих ножках"
+      },
+      "subject": "a wooden hut standing on two big chicken legs in a forest clearing",
+      "tags": [
+        "rus"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-dunyamasal-015",
+      "file": "015-kar-kizi.png",
+      "tier": 2,
+      "titles": {
+        "tr": "Kar Kızı",
+        "en": "Snow Maiden",
+        "az": "Qar qızı",
+        "es": "La doncella de nieve",
+        "ru": "Снегурочка"
+      },
+      "subject": "a girl in a white and blue fur coat in a snowy birch forest",
+      "tags": [
+        "rus"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-dunyamasal-016",
+      "file": "016-ayaz-dede.png",
+      "tier": 2,
+      "titles": {
+        "tr": "Ayaz Dede",
+        "en": "Grandfather Frost",
+        "az": "Şaxta baba",
+        "es": "El abuelo Escarcha",
+        "ru": "Морозко"
+      },
+      "subject": "an old man with a white beard and a blue coat among frosty pines",
+      "tags": [
+        "rus"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-dunyamasal-017",
+      "file": "017-bambu-prensesi.png",
+      "tier": 2,
+      "titles": {
+        "tr": "Bambu Prensesi",
+        "en": "Bamboo Princess",
+        "az": "Bambuk şahzadəsi",
+        "es": "La princesa del bambú",
+        "ru": "Принцесса бамбука"
+      },
+      "subject": "a tiny glowing girl inside a cut bamboo stalk, an old woodcutter nearby",
+      "tags": [
+        "japonya"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-dunyamasal-018",
+      "file": "018-urashima-ve-kaplumbaga.png",
+      "tier": 2,
+      "titles": {
+        "tr": "Urashima ve Kaplumbağa",
+        "en": "Urashima and the Turtle",
+        "az": "Uraşima və tısbağa",
+        "es": "Urashima y la tortuga",
+        "ru": "Урасима и черепаха"
+      },
+      "subject": "a young fisherman riding a sea turtle over gentle waves",
+      "tags": [
+        "japonya"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-dunyamasal-019",
+      "file": "019-melikmemmed.png",
+      "tier": 2,
+      "titles": {
+        "tr": "Melikmemmed",
+        "en": "Malik-Mammad",
+        "az": "Məlikməmməd",
+        "es": "Malik-Mamed",
+        "ru": "Меликмамед"
+      },
+      "subject": "a young hero climbing out of a deep well toward the light, a huge bird above",
+      "tags": [
+        "azerbaycan"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-dunyamasal-020",
+      "file": "020-tik-tik-hanim.png",
+      "tier": 2,
+      "titles": {
+        "tr": "Tık Tık Hanım",
+        "en": "Lady Tiq-Tiq",
+        "az": "Tıq-tıq xanım",
+        "es": "La señora Tic-Tic",
+        "ru": "Тык-тык ханум"
+      },
+      "subject": "a small cheerful lady in a headscarf sweeping her doorstep",
+      "tags": [
+        "azerbaycan"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-dunyamasal-021",
+      "file": "021-kaplumbaga-ve-kuslar.png",
+      "tier": 2,
+      "titles": {
+        "tr": "Kaplumbağa ve Kuşlar",
+        "en": "Tortoise and the Birds",
+        "az": "Tısbağa və quşlar",
+        "es": "La tortuga y los pájaros",
+        "ru": "Черепаха и птицы"
+      },
+      "subject": "a tortoise wearing borrowed feathers among flying birds",
+      "tags": [
+        "afrika"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-dunyamasal-022",
+      "file": "022-maymun-ile-timsah.png",
+      "tier": 2,
+      "titles": {
+        "tr": "Maymun ile Timsah",
+        "en": "Monkey and the Crocodile",
+        "az": "Meymun və timsah",
+        "es": "El mono y el cocodrilo",
+        "ru": "Обезьяна и крокодил"
+      },
+      "subject": "a monkey riding on a crocodile's back across a river toward a fruit tree",
+      "tags": [
+        "hindistan"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-dunyamasal-023",
+      "file": "023-kirlangicin-kabagi.png",
+      "tier": 2,
+      "titles": {
+        "tr": "Kırlangıcın Kabağı",
+        "en": "Swallow's Gourd",
+        "az": "Qaranquşun balqabağı",
+        "es": "La calabaza de la golondrina",
+        "ru": "Тыква ласточки"
+      },
+      "subject": "a swallow beside a huge gourd growing on a thatched roof",
+      "tags": [
+        "kore"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-dunyamasal-024",
+      "file": "024-ayda-cang-e.png",
+      "tier": 2,
+      "titles": {
+        "tr": "Ayda Çang'e",
+        "en": "Chang'e on the Moon",
+        "az": "Ayda Çanq-e",
+        "es": "Chang'e en la luna",
+        "ru": "Чанъэ на Луне"
+      },
+      "subject": "a woman in flowing robes standing on the moon with a white rabbit",
+      "tags": [
+        "çin"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-dunyamasal-025",
+      "file": "025-coban-ve-dokumaci-kiz.png",
+      "tier": 2,
+      "titles": {
+        "tr": "Çoban ve Dokumacı Kız",
+        "en": "Cowherd and Weaver Girl",
+        "az": "Çoban və toxucu qız",
+        "es": "El pastor y la tejedora",
+        "ru": "Пастух и ткачиха"
+      },
+      "subject": "a bridge of magpies across the starry sky joining two small figures",
+      "tags": [
+        "çin"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-dunyamasal-026",
+      "file": "026-korler-ve-fil.png",
+      "tier": 2,
+      "titles": {
+        "tr": "Körler ve Fil",
+        "en": "Blind Men and the Elephant",
+        "az": "Korlar və fil",
+        "es": "Los ciegos y el elefante",
+        "ru": "Слепцы и слон"
+      },
+      "subject": "six people with closed eyes touching different parts of a gentle elephant",
+      "tags": [
+        "hindistan"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-dunyamasal-027",
+      "file": "027-ivan-ve-boz-kurt.png",
+      "tier": 3,
+      "titles": {
+        "tr": "İvan ve Boz Kurt",
+        "en": "Ivan and the Grey Wolf",
+        "az": "İvan və boz canavar",
+        "es": "Iván y el lobo gris",
+        "ru": "Иван-царевич и серый волк"
+      },
+      "subject": "a young man riding a big grey wolf through a birch forest",
+      "tags": [
+        "rus"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-dunyamasal-028",
+      "file": "028-sadko.png",
+      "tier": 3,
+      "titles": {
+        "tr": "Sadko",
+        "en": "Sadko",
+        "az": "Sadko",
+        "es": "Sadko",
+        "ru": "Садко"
+      },
+      "subject": "a musician playing a zither-like gusli on the sea floor among fish",
+      "tags": [
+        "rus"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-dunyamasal-029",
+      "file": "029-kambur-at.png",
+      "tier": 3,
+      "titles": {
+        "tr": "Kambur At",
+        "en": "Little Humpbacked Horse",
+        "az": "Donqar at",
+        "es": "El caballito jorobado",
+        "ru": "Конёк-Горбунок"
+      },
+      "subject": "a small horse with two humps and long ears beside a boy",
+      "tags": [
+        "rus"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-dunyamasal-030",
+      "file": "030-kugu-kazlar.png",
+      "tier": 3,
+      "titles": {
+        "tr": "Kuğu Kazlar",
+        "en": "Swan-Geese",
+        "az": "Qu-qazlar",
+        "es": "Los gansos cisnes",
+        "ru": "Гуси-лебеди"
+      },
+      "subject": "a girl running with her little brother as grey geese fly overhead, an apple tree hiding them",
+      "tags": [
+        "rus"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-dunyamasal-031",
+      "file": "031-aldar-kose.png",
+      "tier": 3,
+      "titles": {
+        "tr": "Aldar Köse",
+        "en": "Aldar Kose",
+        "az": "Aldar Kosa",
+        "es": "Aldar Kose",
+        "ru": "Алдар-Косе"
+      },
+      "subject": "a cheerful trickster in a patched coat riding a donkey across the steppe",
+      "tags": [
+        "orta asya"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-dunyamasal-032",
+      "file": "032-kolibri-ve-yangin.png",
+      "tier": 3,
+      "titles": {
+        "tr": "Kolibri ve Yangın",
+        "en": "Hummingbird and the Fire",
+        "az": "Kolibri və yanğın",
+        "es": "El colibrí y el incendio",
+        "ru": "Колибри и пожар"
+      },
+      "subject": "a tiny hummingbird carrying a single water drop toward a distant forest fire",
+      "tags": [
+        "latin amerika"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-dunyamasal-033",
+      "file": "033-gunes-ve-ay-kardesler.png",
+      "tier": 3,
+      "titles": {
+        "tr": "Güneş ve Ay Kardeşler",
+        "en": "Sun and Moon Siblings",
+        "az": "Günəş və Ay bacı-qardaş",
+        "es": "Los hermanos Sol y Luna",
+        "ru": "Брат и сестра — Солнце и Месяц"
+      },
+      "subject": "a brother and sister climbing a rope toward the sky, a tiger looking up from below a tree",
+      "tags": [
+        "kore"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-dunyamasal-034",
+      "file": "034-baobab-masali.png",
+      "tier": 3,
+      "titles": {
+        "tr": "Baobab Masalı",
+        "en": "Tale of the Baobab",
+        "az": "Baobab nağılı",
+        "es": "La leyenda del baobab",
+        "ru": "Сказка о баобабе"
+      },
+      "subject": "a huge baobab tree whose branches look like roots, animals beneath at sunset",
+      "tags": [
+        "afrika"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-dunyamasal-035",
+      "file": "035-sihirli-nar.png",
+      "tier": 3,
+      "titles": {
+        "tr": "Sihirli Nar",
+        "en": "Magic Pomegranate",
+        "az": "Sehrli nar",
+        "es": "La granada mágica",
+        "ru": "Волшебный гранат"
+      },
+      "subject": "a pomegranate split open with glowing seeds in a walled garden",
+      "tags": [
+        "azerbaycan"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-dunyamasal-036",
+      "file": "036-akilli-tavsan.png",
+      "tier": 3,
+      "titles": {
+        "tr": "Akıllı Tavşan",
+        "en": "Clever Hare",
+        "az": "Ağıllı dovşan",
+        "es": "La liebre astuta",
+        "ru": "Хитрый заяц"
+      },
+      "subject": "a hare showing a lion its own reflection in a well",
+      "tags": [
+        "hindistan",
+        "afrika"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-dunyamasal-037",
+      "file": "037-popokatepetl-ve-iztaksiuatl.png",
+      "tier": 3,
+      "titles": {
+        "tr": "Popokatepetl ve İztaksiuatl",
+        "en": "Popocatépetl and Iztaccíhuatl",
+        "az": "Popokatepetl və İstaksiuatl",
+        "es": "Popocatépetl e Iztaccíhuatl",
+        "ru": "Попокатепетль и Истаксиуатль"
+      },
+      "subject": "two snowy volcanoes shaped like a sleeping princess and a kneeling warrior",
+      "tags": [
+        "meksika"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-dunyamasal-038",
+      "file": "038-el-dorado-golu.png",
+      "tier": 3,
+      "titles": {
+        "tr": "El Dorado Gölü",
+        "en": "Lake of El Dorado",
+        "az": "El Dorado gölü",
+        "es": "La laguna de El Dorado",
+        "ru": "Озеро Эльдорадо"
+      },
+      "subject": "a reed raft with golden offerings on a misty mountain lake",
+      "tags": [
+        "kolombiya"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-dunyamasal-039",
+      "file": "039-korkusuz-juan.png",
+      "tier": 3,
+      "titles": {
+        "tr": "Korkusuz Juan",
+        "en": "Fearless Juan",
+        "az": "Qorxmaz Xuan",
+        "es": "Juan sin Miedo",
+        "ru": "Хуан Бесстрашный"
+      },
+      "subject": "a young man walking calmly through an old castle hall lit by candles",
+      "tags": [
+        "ispanya"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-dunyamasal-040",
+      "file": "040-koroglu-nun-kirati.png",
+      "tier": 4,
+      "titles": {
+        "tr": "Koroğlu'nun Kıratı",
+        "en": "Koroglu's Horse Qirat",
+        "az": "Koroğlunun Qıratı",
+        "es": "El caballo de Koroglu",
+        "ru": "Конь Кёроглу"
+      },
+      "subject": "a hero on a grey horse at a high mountain pass",
+      "tags": [
+        "azerbaycan"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-dunyamasal-041",
+      "file": "041-bilge-vasilisa.png",
+      "tier": 4,
+      "titles": {
+        "tr": "Bilge Vasilisa",
+        "en": "Vasilisa the Wise",
+        "az": "Müdrik Vasilisa",
+        "es": "Vasilisa la Sabia",
+        "ru": "Василиса Премудрая"
+      },
+      "subject": "a girl with a small doll in her apron walking through a dark forest holding a glowing lantern",
+      "tags": [
+        "rus"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-dunyamasal-042",
+      "file": "042-seftali-cocugun-dostlari.png",
+      "tier": 4,
+      "titles": {
+        "tr": "Şeftali Çocuğun Dostları",
+        "en": "Peach Boy's Friends",
+        "az": "Şaftalı oğlanın dostları",
+        "es": "Los amigos del niño melocotón",
+        "ru": "Друзья мальчика-персика"
+      },
+      "subject": "a boy with a dog, a monkey and a pheasant setting off along a country road",
+      "tags": [
+        "japonya"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-dunyamasal-043",
+      "file": "043-maymun-kral.png",
+      "tier": 4,
+      "titles": {
+        "tr": "Maymun Kral",
+        "en": "Monkey King",
+        "az": "Meymun kral",
+        "es": "El Rey Mono",
+        "ru": "Царь обезьян"
+      },
+      "subject": "a monkey with a golden staff riding a small cloud",
+      "tags": [
+        "çin"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-dunyamasal-044",
+      "file": "044-anansi-nin-masal-kutusu.png",
+      "tier": 4,
+      "titles": {
+        "tr": "Anansi'nin Masal Kutusu",
+        "en": "Anansi's Story Box",
+        "az": "Anansinin nağıl qutusu",
+        "es": "La caja de cuentos de Anansi",
+        "ru": "Ларец историй Ананси"
+      },
+      "subject": "a spider climbing a silk thread to the sky carrying a carved wooden box",
+      "tags": [
+        "afrika"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-dunyamasal-045",
+      "file": "045-zurafanin-uzun-boynu.png",
+      "tier": 4,
+      "titles": {
+        "tr": "Zürafanın Uzun Boynu",
+        "en": "Why the Giraffe Is Tall",
+        "az": "Zürafənin uzun boynu",
+        "es": "Por qué la jirafa es alta",
+        "ru": "Почему у жирафа длинная шея"
+      },
+      "subject": "a giraffe stretching to reach acacia leaves while other animals watch",
+      "tags": [
+        "afrika"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-dunyamasal-046",
+      "file": "046-gunes-ile-ay-neden-gokte.png",
+      "tier": 4,
+      "titles": {
+        "tr": "Güneş ile Ay Neden Gökte",
+        "en": "Why the Sun and Moon Live in the Sky",
+        "az": "Günəş və Ay niyə göydədir",
+        "es": "Por qué el Sol y la Luna viven en el cielo",
+        "ru": "Почему Солнце и Луна живут на небе"
+      },
+      "subject": "the sun and moon sitting on a hut roof as sea water with fish flows in",
+      "tags": [
+        "afrika"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-dunyamasal-047",
+      "file": "047-pedro-urdemales.png",
+      "tier": 4,
+      "titles": {
+        "tr": "Pedro Urdemales",
+        "en": "Pedro Urdemales",
+        "az": "Pedro Urdemales",
+        "es": "Pedro Urdemales",
+        "ru": "Педро Урдемалес"
+      },
+      "subject": "a grinning trickster boy under a tree hung with coins while a rich man stares",
+      "tags": [
+        "latin amerika"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-dunyamasal-048",
+      "file": "048-simurg-un-tuyu.png",
+      "tier": 4,
+      "titles": {
+        "tr": "Simurg'un Tüyü",
+        "en": "Simurgh's Feather",
+        "az": "Simurqun lələyi",
+        "es": "La pluma del Simurg",
+        "ru": "Перо Симурга"
+      },
+      "subject": "a huge bird with a long colorful tail giving a feather to a boy on a mountain",
+      "tags": [
+        "iran",
+        "azerbaycan"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-dunyamasal-049",
+      "file": "049-talihli-caydanlik.png",
+      "tier": 4,
+      "titles": {
+        "tr": "Talihli Çaydanlık",
+        "en": "Lucky Tea Kettle",
+        "az": "Bəxtli çaydan",
+        "es": "La tetera de la suerte",
+        "ru": "Счастливый чайник"
+      },
+      "subject": "a tea kettle with the head and tail of a raccoon dog walking a tightrope",
+      "tags": [
+        "japonya"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-dunyamasal-050",
+      "file": "050-bir-pirinc-tanesi.png",
+      "tier": 4,
+      "titles": {
+        "tr": "Bir Pirinç Tanesi",
+        "en": "One Grain of Rice",
+        "az": "Bir düyü dənəsi",
+        "es": "Un grano de arroz",
+        "ru": "Одно рисовое зёрнышко"
+      },
+      "subject": "a girl leading elephants that carry baskets of rice to a village",
+      "tags": [
+        "hindistan"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-dunyamasal-051",
+      "file": "051-balta-lapasi.png",
+      "tier": 4,
+      "titles": {
+        "tr": "Balta Lapası",
+        "en": "Axe Porridge",
+        "az": "Balta sıyığı",
+        "es": "Gachas de hacha",
+        "ru": "Каша из топора"
+      },
+      "subject": "a soldier stirring a pot with an axe in it while an old woman watches",
+      "tags": [
+        "rus"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-dunyamasal-052",
+      "file": "052-kurbaga-goge-cikiyor.png",
+      "tier": 4,
+      "titles": {
+        "tr": "Kurbağa Göğe Çıkıyor",
+        "en": "Toad Goes to the Sky",
+        "az": "Qurbağa göyə gedir",
+        "es": "El sapo va al cielo",
+        "ru": "Жаба идёт на небо"
+      },
+      "subject": "a toad leading a tiger, bees and a rooster up a cloud path to the sky palace",
+      "tags": [
+        "vietnam"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-dunyamasal-053",
+      "file": "053-ates-kusunun-bahcesi.png",
+      "tier": 5,
+      "titles": {
+        "tr": "Ateş Kuşunun Bahçesi",
+        "en": "Firebird's Garden",
+        "az": "Od quşunun bağı",
+        "es": "El jardín del pájaro de fuego",
+        "ru": "Сад жар-птицы"
+      },
+      "subject": "a glowing bird taking golden apples from a tree at night",
+      "tags": [
+        "rus"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-dunyamasal-054",
+      "file": "054-kar-kizi-ve-bahar.png",
+      "tier": 5,
+      "titles": {
+        "tr": "Kar Kızı ve Bahar",
+        "en": "Snow Maiden in Spring",
+        "az": "Qar qızı və bahar",
+        "es": "La doncella de nieve en primavera",
+        "ru": "Снегурочка и весна"
+      },
+      "subject": "a girl in white among birch trees as spring flowers bloom and villagers dance in a ring",
+      "tags": [
+        "rus"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-dunyamasal-055",
+      "file": "055-ucan-gemi.png",
+      "tier": 5,
+      "titles": {
+        "tr": "Uçan Gemi",
+        "en": "Flying Ship",
+        "az": "Uçan gəmi",
+        "es": "El barco volador",
+        "ru": "Летучий корабль"
+      },
+      "subject": "a wooden sailing ship flying over fields with odd companions aboard",
+      "tags": [
+        "rus"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-dunyamasal-056",
+      "file": "056-ejder-kralin-sarayi.png",
+      "tier": 5,
+      "titles": {
+        "tr": "Ejder Kralın Sarayı",
+        "en": "Dragon King's Palace",
+        "az": "Əjdaha hökmdarının sarayı",
+        "es": "El palacio del Rey Dragón",
+        "ru": "Дворец Короля-дракона"
+      },
+      "subject": "an underwater palace with coral halls, fish and a turtle at the gate",
+      "tags": [
+        "japonya",
+        "çin"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-dunyamasal-057",
+      "file": "057-manko-kapak-in-asasi.png",
+      "tier": 5,
+      "titles": {
+        "tr": "Manko Kapak'ın Asası",
+        "en": "Manco Cápac's Staff",
+        "az": "Manko Kapakın əsası",
+        "es": "El bastón de Manco Cápac",
+        "ru": "Жезл Манко Капака"
+      },
+      "subject": "two figures stepping from a high mountain lake holding a golden staff at sunrise",
+      "tags": [
+        "peru"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-dunyamasal-058",
+      "file": "058-jaguarin-atesi.png",
+      "tier": 5,
+      "titles": {
+        "tr": "Jaguarın Ateşi",
+        "en": "Jaguar's Fire",
+        "az": "Yaquarın odu",
+        "es": "El fuego del jaguar",
+        "ru": "Огонь ягуара"
+      },
+      "subject": "a jaguar beside a small campfire in the rainforest as a boy watches",
+      "tags": [
+        "brezilya"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-dunyamasal-059",
+      "file": "059-mavi-cakal.png",
+      "tier": 5,
+      "titles": {
+        "tr": "Mavi Çakal",
+        "en": "Blue Jackal",
+        "az": "Mavi çaqqal",
+        "es": "El chacal azul",
+        "ru": "Синий шакал"
+      },
+      "subject": "a blue-dyed jackal standing proudly among surprised jungle animals",
+      "tags": [
+        "hindistan"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-dunyamasal-060",
+      "file": "060-tilki-ile-turna.png",
+      "tier": 5,
+      "titles": {
+        "tr": "Tilki ile Turna",
+        "en": "Fox and Crane",
+        "az": "Tülkü və durna",
+        "es": "El zorro y la grulla",
+        "ru": "Лиса и журавль"
+      },
+      "subject": "a fox and a crane at a table with a tall jug and a flat plate",
+      "tags": [
+        "rus"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-dunyamasal-061",
+      "file": "061-orman-evcigi.png",
+      "tier": 5,
+      "titles": {
+        "tr": "Orman Evciği",
+        "en": "Teremok",
+        "az": "Meşə evciyi",
+        "es": "La casita del bosque",
+        "ru": "Теремок"
+      },
+      "subject": "a small carved wooden house with a mouse, frog, hare, fox and wolf in its windows",
+      "tags": [
+        "rus"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-dunyamasal-062",
+      "file": "062-kayip-eldiven.png",
+      "tier": 5,
+      "titles": {
+        "tr": "Kayıp Eldiven",
+        "en": "The Mitten",
+        "az": "İtmiş əlcək",
+        "es": "El guante perdido",
+        "ru": "Рукавичка"
+      },
+      "subject": "a lost mitten in the snow with many animals squeezing inside",
+      "tags": [
+        "ukrayna"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-dunyamasal-063",
+      "file": "063-kaplan-ve-kuru-hurma.png",
+      "tier": 5,
+      "titles": {
+        "tr": "Kaplan ve Kuru Hurma",
+        "en": "Tiger and the Dried Persimmon",
+        "az": "Pələng və quru xurma",
+        "es": "El tigre y el caqui seco",
+        "ru": "Тигр и сушёная хурма"
+      },
+      "subject": "a tiger listening outside a cottage window at night",
+      "tags": [
+        "kore"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-dunyamasal-064",
+      "file": "064-daglari-tasiyan-ihtiyar.png",
+      "tier": 5,
+      "titles": {
+        "tr": "Dağları Taşıyan İhtiyar",
+        "en": "Old Man Who Moved Mountains",
+        "az": "Dağları daşıyan qoca",
+        "es": "El viejo que movió montañas",
+        "ru": "Старик, который сдвинул горы"
+      },
+      "subject": "an old man and his family carrying baskets of rocks away from a huge mountain",
+      "tags": [
+        "çin"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-dunyamasal-065",
+      "file": "065-selaleyi-asan-sazan.png",
+      "tier": 5,
+      "titles": {
+        "tr": "Şelaleyi Aşan Sazan",
+        "en": "Carp Leaping the Waterfall",
+        "az": "Şəlaləni aşan çəki",
+        "es": "La carpa que salta la cascada",
+        "ru": "Карп, прыгающий через водопад"
+      },
+      "subject": "a golden carp leaping up a tall waterfall while other fish watch",
+      "tags": [
+        "çin"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-dunyamasal-066",
+      "file": "066-baba-yaga-nin-ormani.png",
+      "tier": 6,
+      "titles": {
+        "tr": "Baba Yaga'nın Ormanı",
+        "en": "Baba Yaga's Forest",
+        "az": "Baba Yaqanın meşəsi",
+        "es": "El bosque de Baba Yagá",
+        "ru": "Лес Бабы-яги"
+      },
+      "subject": "a misty forest clearing with the hut on chicken legs and a mortar flying above the trees",
+      "tags": [
+        "rus"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-dunyamasal-067",
+      "file": "067-kitej-sehri.png",
+      "tier": 6,
+      "titles": {
+        "tr": "Kitej Şehri",
+        "en": "Kitezh, the Hidden City",
+        "az": "Kitej şəhəri",
+        "es": "Kítezh, la ciudad oculta",
+        "ru": "Град Китеж"
+      },
+      "subject": "white towers with golden domes reflected under a calm lake",
+      "tags": [
+        "rus"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-dunyamasal-068",
+      "file": "068-ay-prensesinin-donusu.png",
+      "tier": 6,
+      "titles": {
+        "tr": "Ay Prensesinin Dönüşü",
+        "en": "Moon Princess's Return",
+        "az": "Ay şahzadəsinin qayıdışı",
+        "es": "El regreso de la princesa de la luna",
+        "ru": "Возвращение лунной принцессы"
+      },
+      "subject": "a procession on clouds descending under a full moon toward a bamboo grove",
+      "tags": [
+        "japonya"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-dunyamasal-069",
+      "file": "069-altin-elma-agaci.png",
+      "tier": 6,
+      "titles": {
+        "tr": "Altın Elma Ağacı",
+        "en": "Golden Apple Tree",
+        "az": "Qızıl alma ağacı",
+        "es": "El manzano de oro",
+        "ru": "Золотая яблоня"
+      },
+      "subject": "a king's garden at night with a tree of golden apples and a watchful young prince",
+      "tags": [
+        "azerbaycan"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-dunyamasal-070",
+      "file": "070-goygol-efsanesi.png",
+      "tier": 6,
+      "titles": {
+        "tr": "Göygöl Efsanesi",
+        "en": "Legend of Goygol",
+        "az": "Göygöl əfsanəsi",
+        "es": "La leyenda de Goygol",
+        "ru": "Легенда о Гёйгёле"
+      },
+      "subject": "a deep blue lake among pine mountains beside a great fallen rock",
+      "tags": [
+        "azerbaycan"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-dunyamasal-071",
+      "file": "071-ketsal-in-sarkisi.png",
+      "tier": 6,
+      "titles": {
+        "tr": "Ketsal'ın Şarkısı",
+        "en": "Song of the Quetzal",
+        "az": "Ketsalın nəğməsi",
+        "es": "El canto del quetzal",
+        "ru": "Песня кетсаля"
+      },
+      "subject": "a green quetzal with long tail feathers singing in a cloud forest",
+      "tags": [
+        "maya",
+        "latin amerika"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-dunyamasal-072",
+      "file": "072-kaktus-ustundeki-kartal.png",
+      "tier": 6,
+      "titles": {
+        "tr": "Kaktüs Üstündeki Kartal",
+        "en": "Eagle on the Cactus",
+        "az": "Kaktus üstündə qartal",
+        "es": "El águila sobre el nopal",
+        "ru": "Орёл на кактусе"
+      },
+      "subject": "an eagle perched on a prickly pear cactus on a rock in a lake",
+      "tags": [
+        "meksika"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-dunyamasal-073",
+      "file": "073-masalcinin-agaci.png",
+      "tier": 6,
+      "titles": {
+        "tr": "Masalcının Ağacı",
+        "en": "Storyteller's Tree",
+        "az": "Nağılçının ağacı",
+        "es": "El árbol del narrador",
+        "ru": "Дерево сказителя"
+      },
+      "subject": "a storyteller under a great tree with children and animals listening at dusk",
+      "tags": [
+        "afrika"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-dunyamasal-074",
+      "file": "074-filler-ve-fareler.png",
+      "tier": 6,
+      "titles": {
+        "tr": "Filler ve Fareler",
+        "en": "Elephants and the Mice",
+        "az": "Fillər və siçanlar",
+        "es": "Los elefantes y los ratones",
+        "ru": "Слоны и мыши"
+      },
+      "subject": "mice freeing a herd of elephants from nets in a forest",
+      "tags": [
+        "hindistan"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-dunyamasal-075",
+      "file": "075-on-iki-ay.png",
+      "tier": 6,
+      "titles": {
+        "tr": "On İki Ay",
+        "en": "Twelve Months",
+        "az": "On iki ay",
+        "es": "Los doce meses",
+        "ru": "Двенадцать месяцев"
+      },
+      "subject": "twelve figures of the months sitting around a campfire in a winter forest, a girl with a basket",
+      "tags": [
+        "slav"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-dunyamasal-076",
+      "file": "076-balina-ada.png",
+      "tier": 6,
+      "titles": {
+        "tr": "Balina Ada",
+        "en": "Whale Island",
+        "az": "Balina ada",
+        "es": "La isla ballena",
+        "ru": "Чудо-юдо рыба-кит"
+      },
+      "subject": "sailors camping on what turns out to be a huge sleeping whale",
+      "tags": [
+        "rus"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-dunyamasal-077",
+      "file": "077-elhamra-masallari.png",
+      "tier": 6,
+      "titles": {
+        "tr": "Elhamra Masalları",
+        "en": "Tales of the Alhambra",
+        "az": "Əlhambra nağılları",
+        "es": "Cuentos de la Alhambra",
+        "ru": "Сказки Альгамбры"
+      },
+      "subject": "a moonlit Moorish courtyard with fountains and a hidden treasure glowing",
+      "tags": [
+        "ispanya"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-dunyamasal-078",
+      "file": "078-kuzey-isigi-tilkisi.png",
+      "tier": 6,
+      "titles": {
+        "tr": "Kuzey Işığı Tilkisi",
+        "en": "Fox of the Northern Lights",
+        "az": "Şimal parıltısı tülküsü",
+        "es": "El zorro de las auroras",
+        "ru": "Лиса северного сияния"
+      },
+      "subject": "a fox running over snowy hills, its tail sweeping sparks into green auroras",
+      "tags": [
+        "finlandiya"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-dunyamasal-079",
+      "file": "079-ates-kusunun-pesinde.png",
+      "tier": 7,
+      "titles": {
+        "tr": "Ateş Kuşunun Peşinde",
+        "en": "Chasing the Firebird",
+        "az": "Od quşunun izində",
+        "es": "En busca del pájaro de fuego",
+        "ru": "В погоне за жар-птицей"
+      },
+      "subject": "a prince on a grey wolf chasing a glowing bird over a moonlit kingdom",
+      "tags": [
+        "rus"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-dunyamasal-080",
+      "file": "080-kasey-in-kalesi.png",
+      "tier": 7,
+      "titles": {
+        "tr": "Kaşey'in Kalesi",
+        "en": "Koschei's Castle",
+        "az": "Kaşeyin qalası",
+        "es": "El castillo de Koschéi",
+        "ru": "Замок Кощея"
+      },
+      "subject": "a dark mountain castle under storm clouds, a hero on horseback approaching",
+      "tags": [
+        "rus"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-dunyamasal-081",
+      "file": "081-seftali-cocuk-ve-dev-adasi.png",
+      "tier": 7,
+      "titles": {
+        "tr": "Şeftali Çocuk ve Dev Adası",
+        "en": "Peach Boy and Ogre Island",
+        "az": "Şaftalı oğlan və div adası",
+        "es": "El niño melocotón y la isla de los ogros",
+        "ru": "Мальчик-персик и остров великанов"
+      },
+      "subject": "a boat with a boy, a dog, a monkey and a pheasant sailing toward a rocky island with a gate",
+      "tags": [
+        "japonya"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-dunyamasal-082",
+      "file": "082-maymun-kral-goklerde.png",
+      "tier": 7,
+      "titles": {
+        "tr": "Maymun Kral Göklerde",
+        "en": "Monkey King in the Clouds",
+        "az": "Meymun kral göylərdə",
+        "es": "El Rey Mono en las nubes",
+        "ru": "Царь обезьян в облаках"
+      },
+      "subject": "a monkey on a cloud flying over a heavenly palace of red pillars and golden roofs",
+      "tags": [
+        "çin"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-dunyamasal-083",
+      "file": "083-inkalarin-altin-bahcesi.png",
+      "tier": 7,
+      "titles": {
+        "tr": "İnkaların Altın Bahçesi",
+        "en": "Golden Garden of the Incas",
+        "az": "İnkaların qızıl bağı",
+        "es": "El jardín de oro de los incas",
+        "ru": "Золотой сад инков"
+      },
+      "subject": "a garden of golden plants and llamas beside a stone temple in the Andes",
+      "tags": [
+        "peru"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-dunyamasal-084",
+      "file": "084-anansi-nin-dunyasi.png",
+      "tier": 7,
+      "titles": {
+        "tr": "Anansi'nin Dünyası",
+        "en": "Anansi's World",
+        "az": "Anansinin dünyası",
+        "es": "El mundo de Anansi",
+        "ru": "Мир Ананси"
+      },
+      "subject": "a village and savanna under a sky webbed with silver threads, a spider at the center",
+      "tags": [
+        "afrika"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-dunyamasal-085",
+      "file": "085-qiz-qalasi-efsanesi.png",
+      "tier": 7,
+      "titles": {
+        "tr": "Qız Qalası Efsanesi",
+        "en": "Maiden Tower Legend",
+        "az": "Qız qalası əfsanəsi",
+        "es": "La leyenda de la Torre de la Doncella",
+        "ru": "Легенда о Девичьей башне"
+      },
+      "subject": "a round stone tower by the Caspian Sea at sunset with sailing ships",
+      "tags": [
+        "azerbaycan"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-dunyamasal-086",
+      "file": "086-ay-sarayi.png",
+      "tier": 7,
+      "titles": {
+        "tr": "Ay Sarayı",
+        "en": "Moon Palace",
+        "az": "Ay sarayı",
+        "es": "El palacio de la luna",
+        "ru": "Лунный дворец"
+      },
+      "subject": "a palace on the moon with a cassia tree, a rabbit and a lady in flowing robes",
+      "tags": [
+        "çin"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-dunyamasal-087",
+      "file": "087-kondorun-yolculugu.png",
+      "tier": 7,
+      "titles": {
+        "tr": "Kondorun Yolculuğu",
+        "en": "Condor's Journey",
+        "az": "Kondorun səyahəti",
+        "es": "El viaje del cóndor",
+        "ru": "Путешествие кондора"
+      },
+      "subject": "a condor carrying a girl over Andean peaks and terraced fields",
+      "tags": [
+        "and",
+        "latin amerika"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-dunyamasal-088",
+      "file": "088-pancatantra-ormani.png",
+      "tier": 7,
+      "titles": {
+        "tr": "Pançatantra Ormanı",
+        "en": "Panchatantra Forest",
+        "az": "Pançatantra meşəsi",
+        "es": "El bosque del Panchatantra",
+        "ru": "Лес Панчатантры"
+      },
+      "subject": "a jungle scene with a lion, a jackal, a crow, a tortoise and monkeys telling stories",
+      "tags": [
+        "hindistan"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-dunyamasal-089",
+      "file": "089-dunya-masallari-gecesi.png",
+      "tier": 7,
+      "titles": {
+        "tr": "Dünya Masalları Gecesi",
+        "en": "Night of World Tales",
+        "az": "Dünya nağılları gecəsi",
+        "es": "La noche de los cuentos del mundo",
+        "ru": "Ночь сказок мира"
+      },
+      "subject": "children around a lantern as shadows of a firebird, a spider, a peach and a hut on chicken legs dance on a wall",
+      "tags": [
+        "karma"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-dunyamasal-090",
+      "file": "090-tanuki-senligi.png",
+      "tier": 7,
+      "titles": {
+        "tr": "Tanuki Şenliği",
+        "en": "Raccoon Dog Festival",
+        "az": "Yenotlar şənliyi",
+        "es": "El festival de los tanukis",
+        "ru": "Праздник тануки"
+      },
+      "subject": "raccoon dogs drumming on their bellies under a full moon in an old garden",
+      "tags": [
+        "japonya"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-dunyamasal-091",
+      "file": "091-dunya-masallari.png",
+      "tier": 7,
+      "titles": {
+        "tr": "Dünya Masalları",
+        "en": "World Tales",
+        "az": "Dünya nağılları",
+        "es": "Cuentos del mundo",
+        "ru": "Сказки мира"
+      },
+      "subject": "a grand finale scene where characters from many lands meet on a bridge between a snowy forest, a savanna and a bamboo grove",
+      "tags": [
+        "karma"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    }
+  ]
+}

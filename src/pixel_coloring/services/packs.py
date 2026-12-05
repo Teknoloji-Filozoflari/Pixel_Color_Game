@@ -34,6 +34,16 @@ REMOTE_CATEGORIES = frozenset(
         "Dinozorlar ve Tarih Öncesi",
         "Türk Mutfağı",
         "Mandala ve Desenler",
+        "Müzik ve Enstrümanlar",
+        "Mevsimler ve Özel Günler",
+        "Mimari ve Köprüler",
+        "Sevimli Dostlar",
+        "Bayraklar ve Haritalar",
+        "Kuşlar ve Böcekler",
+        "Gökyüzü ve Hava Olayları",
+        "Dünya Masalları",
+        "Orta Çağ Dünyası",
+        "Astronomi",
     }
 )
 
@@ -62,6 +72,16 @@ CATEGORY_ORDER = [
     "Dinozorlar ve Tarih Öncesi",
     "Türk Mutfağı",
     "Mandala ve Desenler",
+    "Müzik ve Enstrümanlar",
+    "Mevsimler ve Özel Günler",
+    "Mimari ve Köprüler",
+    "Sevimli Dostlar",
+    "Bayraklar ve Haritalar",
+    "Kuşlar ve Böcekler",
+    "Gökyüzü ve Hava Olayları",
+    "Dünya Masalları",
+    "Orta Çağ Dünyası",
+    "Astronomi",
 ]
 
 

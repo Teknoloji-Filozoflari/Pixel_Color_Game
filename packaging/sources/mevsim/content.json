@@ -1,0 +1,2039 @@
+{
+  "schema": 1,
+  "category": "Mevsimler ve Özel Günler",
+  "id_prefix": "sample-mevsim-",
+  "interpretation": "Mevsimlerin, bayramların ve özel günlerin sanatsal piksel yorumu.",
+  "prompt_block": "Seasons, holidays and family celebrations shown warmly and respectfully. Religious holidays are shown through family, food, lights and visiting, not through sacred figures or scripture. No commercial mascots or branded holiday characters, no logos, no readable text or dates. People are generic, small or seen from behind, with mixed ages.",
+  "items": [
+    {
+      "id": "sample-mevsim-001",
+      "file": "001-atkili-kardan-adam.png",
+      "tier": 1,
+      "titles": {
+        "tr": "Atkılı Kardan Adam",
+        "en": "Snowman with a Scarf",
+        "az": "Şərfli qar adam",
+        "es": "Muñeco de nieve con bufanda",
+        "ru": "Снеговик в шарфе"
+      },
+      "subject": "one snowman with a scarf and a carrot nose",
+      "tags": [
+        "kış"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-mevsim-002",
+      "file": "002-bahar-lalesi.png",
+      "tier": 1,
+      "titles": {
+        "tr": "Bahar Lalesi",
+        "en": "Spring Tulip",
+        "az": "Bahar laləsi",
+        "es": "Tulipán de primavera",
+        "ru": "Весенний тюльпан"
+      },
+      "subject": "one red tulip with two leaves",
+      "tags": [
+        "ilkbahar"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-mevsim-003",
+      "file": "003-dondurma-kulahi.png",
+      "tier": 1,
+      "titles": {
+        "tr": "Dondurma Külahı",
+        "en": "Ice Cream Cone",
+        "az": "Dondurma qıfı",
+        "es": "Cucurucho de helado",
+        "ru": "Рожок мороженого"
+      },
+      "subject": "one ice cream cone with two scoops",
+      "tags": [
+        "yaz"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-mevsim-004",
+      "file": "004-sonbahar-yapragi.png",
+      "tier": 1,
+      "titles": {
+        "tr": "Sonbahar Yaprağı",
+        "en": "Autumn Leaf",
+        "az": "Payız yarpağı",
+        "es": "Hoja de otoño",
+        "ru": "Осенний лист"
+      },
+      "subject": "one orange maple leaf",
+      "tags": [
+        "sonbahar"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-mevsim-005",
+      "file": "005-dogum-gunu-pastasi.png",
+      "tier": 1,
+      "titles": {
+        "tr": "Doğum Günü Pastası",
+        "en": "Birthday Cake",
+        "az": "Ad günü tortu",
+        "es": "Pastel de cumpleaños",
+        "ru": "Праздничный торт"
+      },
+      "subject": "one round cake with three candles, no text",
+      "tags": [
+        "özel gün"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-mevsim-006",
+      "file": "006-hediye-kutusu.png",
+      "tier": 1,
+      "titles": {
+        "tr": "Hediye Kutusu",
+        "en": "Gift Box",
+        "az": "Hədiyyə qutusu",
+        "es": "Caja de regalo",
+        "ru": "Подарочная коробка"
+      },
+      "subject": "one gift box with a big ribbon bow",
+      "tags": [
+        "özel gün"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-mevsim-007",
+      "file": "007-semsiye.png",
+      "tier": 1,
+      "titles": {
+        "tr": "Şemsiye",
+        "en": "Umbrella",
+        "az": "Çətir",
+        "es": "Paraguas",
+        "ru": "Зонтик"
+      },
+      "subject": "one open yellow umbrella with raindrops",
+      "tags": [
+        "sonbahar"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-mevsim-008",
+      "file": "008-bayram-sekeri-kasesi.png",
+      "tier": 1,
+      "titles": {
+        "tr": "Bayram Şekeri Kâsesi",
+        "en": "Bowl of Holiday Candies",
+        "az": "Bayram konfeti qabı",
+        "es": "Cuenco de caramelos",
+        "ru": "Вазочка с конфетами"
+      },
+      "subject": "one glass bowl of wrapped candies",
+      "tags": [
+        "bayram"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-mevsim-009",
+      "file": "009-nevruz-semenisi.png",
+      "tier": 1,
+      "titles": {
+        "tr": "Nevruz Semenisi",
+        "en": "Novruz Semeni",
+        "az": "Novruz səmənisi",
+        "es": "Semeni de Novruz",
+        "ru": "Новрузовский семени"
+      },
+      "subject": "one plate of green wheat sprouts tied with a red ribbon",
+      "tags": [
+        "Nevruz"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-mevsim-010",
+      "file": "010-kandil-isigi.png",
+      "tier": 1,
+      "titles": {
+        "tr": "Kandil Işığı",
+        "en": "Oil Lamp Light",
+        "az": "Çıraq işığı",
+        "es": "Luz de candil",
+        "ru": "Свет лампады"
+      },
+      "subject": "one small oil lamp glowing on a windowsill",
+      "tags": [
+        "bayram"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-mevsim-011",
+      "file": "011-kar-tanesi.png",
+      "tier": 1,
+      "titles": {
+        "tr": "Kar Tanesi",
+        "en": "Snowflake",
+        "az": "Qar dənəciyi",
+        "es": "Copo de nieve",
+        "ru": "Снежинка"
+      },
+      "subject": "one big blue snowflake on a dark sky",
+      "tags": [
+        "kış"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-mevsim-012",
+      "file": "012-gunes-gozlugu-ve-sapka.png",
+      "tier": 1,
+      "titles": {
+        "tr": "Güneş Gözlüğü ve Şapka",
+        "en": "Sunglasses and Hat",
+        "az": "Gün eynəyi və şlyapa",
+        "es": "Gafas de sol y sombrero",
+        "ru": "Очки и шляпа"
+      },
+      "subject": "sunglasses on a straw hat on sand",
+      "tags": [
+        "yaz"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-mevsim-013",
+      "file": "013-kar-kuresi.png",
+      "tier": 1,
+      "titles": {
+        "tr": "Kar Küresi",
+        "en": "Snow Globe",
+        "az": "Qar kürəsi",
+        "es": "Bola de nieve",
+        "ru": "Снежный шар"
+      },
+      "subject": "a snow globe with a tiny house inside",
+      "tags": [
+        "kış"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-mevsim-014",
+      "file": "014-kizakla-kayan-cocuk.png",
+      "tier": 2,
+      "titles": {
+        "tr": "Kızakla Kayan Çocuk",
+        "en": "Sledding",
+        "az": "Xizəkdə sürüşmə",
+        "es": "Paseo en trineo",
+        "ru": "Катание на санках"
+      },
+      "subject": "a child seen from behind sledding down a snowy hill",
+      "tags": [
+        "kış",
+        "çocuk"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-mevsim-015",
+      "file": "015-cicek-acan-agac.png",
+      "tier": 2,
+      "titles": {
+        "tr": "Çiçek Açan Ağaç",
+        "en": "Blossoming Tree",
+        "az": "Çiçəkləyən ağac",
+        "es": "Árbol en flor",
+        "ru": "Цветущее дерево"
+      },
+      "subject": "a cherry tree in full pink blossom",
+      "tags": [
+        "ilkbahar"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-mevsim-016",
+      "file": "016-kumda-kale.png",
+      "tier": 2,
+      "titles": {
+        "tr": "Kumda Kale",
+        "en": "Summer Sandcastle",
+        "az": "Qum qalası",
+        "es": "Castillo de arena de verano",
+        "ru": "Летний замок из песка"
+      },
+      "subject": "a sandcastle with a bucket and spade",
+      "tags": [
+        "yaz"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-mevsim-017",
+      "file": "017-balkabaklari.png",
+      "tier": 2,
+      "titles": {
+        "tr": "Balkabakları",
+        "en": "Pumpkins",
+        "az": "Balqabaqlar",
+        "es": "Calabazas",
+        "ru": "Тыквы"
+      },
+      "subject": "three orange pumpkins on straw",
+      "tags": [
+        "sonbahar"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-mevsim-018",
+      "file": "018-ucurtma-gunu.png",
+      "tier": 2,
+      "titles": {
+        "tr": "Uçurtma Günü",
+        "en": "Kite Day",
+        "az": "Çərpələng günü",
+        "es": "Día de cometas",
+        "ru": "День воздушных змеев"
+      },
+      "subject": "a kite flying over a green hill in spring wind",
+      "tags": [
+        "ilkbahar"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-mevsim-019",
+      "file": "019-yilbasi-agaci.png",
+      "tier": 2,
+      "titles": {
+        "tr": "Yılbaşı Ağacı",
+        "en": "New Year Tree",
+        "az": "Yeni il ağacı",
+        "es": "Árbol de Año Nuevo",
+        "ru": "Новогодняя ёлка"
+      },
+      "subject": "a decorated fir tree with lights and baubles",
+      "tags": [
+        "yılbaşı",
+        "kış"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-mevsim-020",
+      "file": "020-hidirellez-dilek-agaci.png",
+      "tier": 2,
+      "titles": {
+        "tr": "Hıdırellez Dilek Ağacı",
+        "en": "Hıdırellez Wishing Tree",
+        "az": "Xıdır İlyas arzu ağacı",
+        "es": "Árbol de deseos de Hıdırellez",
+        "ru": "Дерево желаний Хыдырэллез"
+      },
+      "subject": "a rose bush with small ribbons and wishes tied on",
+      "tags": [
+        "Hıdırellez",
+        "ilkbahar"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-mevsim-021",
+      "file": "021-karne-gunu.png",
+      "tier": 2,
+      "titles": {
+        "tr": "Karne Günü",
+        "en": "Report Card Day",
+        "az": "Karne günü",
+        "es": "Día de calificaciones",
+        "ru": "День табелей"
+      },
+      "subject": "a happy child seen from behind holding a folder at a school gate, no text",
+      "tags": [
+        "özel gün",
+        "çocuk"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-mevsim-022",
+      "file": "022-yagmurda-botlar.png",
+      "tier": 2,
+      "titles": {
+        "tr": "Yağmurda Botlar",
+        "en": "Rain Boots",
+        "az": "Yağışda çəkmələr",
+        "es": "Botas de lluvia",
+        "ru": "Резиновые сапоги"
+      },
+      "subject": "yellow rain boots splashing in a puddle",
+      "tags": [
+        "sonbahar"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-mevsim-023",
+      "file": "023-yaz-karpuzu.png",
+      "tier": 2,
+      "titles": {
+        "tr": "Yaz Karpuzu",
+        "en": "Summer Watermelon",
+        "az": "Yay qarpızı",
+        "es": "Sandía de verano",
+        "ru": "Летний арбуз"
+      },
+      "subject": "slices of watermelon on a picnic cloth",
+      "tags": [
+        "yaz"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-mevsim-024",
+      "file": "024-kis-corabi.png",
+      "tier": 2,
+      "titles": {
+        "tr": "Kış Çorabı",
+        "en": "Winter Socks",
+        "az": "Qış corabları",
+        "es": "Calcetines de invierno",
+        "ru": "Зимние носки"
+      },
+      "subject": "knitted socks by a warm stove",
+      "tags": [
+        "kış"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-mevsim-025",
+      "file": "025-fener-alayi-feneri.png",
+      "tier": 2,
+      "titles": {
+        "tr": "Fener Alayı Feneri",
+        "en": "Paper Lantern",
+        "az": "Kağız fənər",
+        "es": "Farol de papel",
+        "ru": "Бумажный фонарик"
+      },
+      "subject": "a glowing round paper lantern on a string",
+      "tags": [
+        "özel gün"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-mevsim-026",
+      "file": "026-lale-sepeti.png",
+      "tier": 2,
+      "titles": {
+        "tr": "Lale Sepeti",
+        "en": "Basket of Spring Flowers",
+        "az": "Bahar çiçəkləri səbəti",
+        "es": "Cesta de flores de primavera",
+        "ru": "Корзина весенних цветов"
+      },
+      "subject": "a basket of tulips, daisies and hyacinths",
+      "tags": [
+        "ilkbahar"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-mevsim-027",
+      "file": "027-bahar-temizligi.png",
+      "tier": 3,
+      "titles": {
+        "tr": "Bahar Temizliği",
+        "en": "Spring Cleaning",
+        "az": "Bahar təmizliyi",
+        "es": "Limpieza de primavera",
+        "ru": "Весенняя уборка"
+      },
+      "subject": "rugs hanging from balconies and open windows on a sunny day",
+      "tags": [
+        "ilkbahar"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-mevsim-028",
+      "file": "028-nevruz-atesi.png",
+      "tier": 3,
+      "titles": {
+        "tr": "Nevruz Ateşi",
+        "en": "Novruz Bonfire",
+        "az": "Novruz tonqalı",
+        "es": "Hoguera de Novruz",
+        "ru": "Новрузовский костёр"
+      },
+      "subject": "a small bonfire with people jumping over it safely in a courtyard",
+      "tags": [
+        "Nevruz"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-mevsim-029",
+      "file": "029-bayram-ziyareti.png",
+      "tier": 3,
+      "titles": {
+        "tr": "Bayram Ziyareti",
+        "en": "Holiday Visit",
+        "az": "Bayram ziyarəti",
+        "es": "Visita de fiesta",
+        "ru": "Праздничный визит"
+      },
+      "subject": "a family at a door with a box of sweets, elders welcoming them",
+      "tags": [
+        "bayram",
+        "aile"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-mevsim-030",
+      "file": "030-kar-topu-oyunu.png",
+      "tier": 3,
+      "titles": {
+        "tr": "Kar Topu Oyunu",
+        "en": "Snowball Fun",
+        "az": "Qartopu oyunu",
+        "es": "Juego de bolas de nieve",
+        "ru": "Игра в снежки"
+      },
+      "subject": "children seen from behind playing gently in fresh snow",
+      "tags": [
+        "kış",
+        "çocuk"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-mevsim-031",
+      "file": "031-yaz-tatili.png",
+      "tier": 3,
+      "titles": {
+        "tr": "Yaz Tatili",
+        "en": "Summer Holiday",
+        "az": "Yay tətili",
+        "es": "Vacaciones de verano",
+        "ru": "Летние каникулы"
+      },
+      "subject": "a beach with umbrellas, towels and a sailboat",
+      "tags": [
+        "yaz"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-mevsim-032",
+      "file": "032-sonbahar-parki.png",
+      "tier": 3,
+      "titles": {
+        "tr": "Sonbahar Parkı",
+        "en": "Autumn Park",
+        "az": "Payız parkı",
+        "es": "Parque en otoño",
+        "ru": "Осенний парк"
+      },
+      "subject": "a park path covered in golden leaves with a bench",
+      "tags": [
+        "sonbahar"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-mevsim-033",
+      "file": "033-mevsim-meyveleri.png",
+      "tier": 3,
+      "titles": {
+        "tr": "Mevsim Meyveleri",
+        "en": "Fruits of the Seasons",
+        "az": "Fəsil meyvələri",
+        "es": "Frutas de temporada",
+        "ru": "Сезонные фрукты"
+      },
+      "subject": "cherries, peaches, apples and oranges in four bowls",
+      "tags": [
+        "mevsimler"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-mevsim-034",
+      "file": "034-dogum-gunu-partisi.png",
+      "tier": 3,
+      "titles": {
+        "tr": "Doğum Günü Partisi",
+        "en": "Birthday Party",
+        "az": "Ad günü məclisi",
+        "es": "Fiesta de cumpleaños",
+        "ru": "День рождения"
+      },
+      "subject": "a table with cake, balloons and wrapped gifts, guests seen from behind",
+      "tags": [
+        "özel gün"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-mevsim-035",
+      "file": "035-okulun-ilk-gunu.png",
+      "tier": 3,
+      "titles": {
+        "tr": "Okulun İlk Günü",
+        "en": "First Day of School",
+        "az": "Məktəbin ilk günü",
+        "es": "Primer día de escuela",
+        "ru": "Первый день в школе"
+      },
+      "subject": "children with backpacks walking to a school gate in September",
+      "tags": [
+        "özel gün",
+        "çocuk"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-mevsim-036",
+      "file": "036-hasat-zamani.png",
+      "tier": 3,
+      "titles": {
+        "tr": "Hasat Zamanı",
+        "en": "Harvest Time",
+        "az": "Məhsul vaxtı",
+        "es": "Tiempo de cosecha",
+        "ru": "Время урожая"
+      },
+      "subject": "baskets of apples and pumpkins on a farm cart",
+      "tags": [
+        "sonbahar"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-mevsim-037",
+      "file": "037-kis-penceresi.png",
+      "tier": 3,
+      "titles": {
+        "tr": "Kış Penceresi",
+        "en": "Winter Window",
+        "az": "Qış pəncərəsi",
+        "es": "Ventana de invierno",
+        "ru": "Зимнее окно"
+      },
+      "subject": "a frosty window with a cat and a cup of tea inside",
+      "tags": [
+        "kış"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-mevsim-038",
+      "file": "038-bahar-piknigi.png",
+      "tier": 3,
+      "titles": {
+        "tr": "Bahar Pikniği",
+        "en": "Spring Picnic",
+        "az": "Bahar pikniki",
+        "es": "Pícnic de primavera",
+        "ru": "Весенний пикник"
+      },
+      "subject": "a meadow with picnics, kites and blossoming trees",
+      "tags": [
+        "ilkbahar"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-mevsim-039",
+      "file": "039-ramazan-bayrami-sabahi.png",
+      "tier": 3,
+      "titles": {
+        "tr": "Ramazan Bayramı Sabahı",
+        "en": "Eid al-Fitr Morning",
+        "az": "Ramazan bayramı səhəri",
+        "es": "Mañana de Eid al-Fitr",
+        "ru": "Утро Ураза-байрама"
+      },
+      "subject": "a family in new clothes greeting elders with sweets on the table",
+      "tags": [
+        "bayram",
+        "aile"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-mevsim-040",
+      "file": "040-kurban-bayrami-sofrasi.png",
+      "tier": 4,
+      "titles": {
+        "tr": "Kurban Bayramı Sofrası",
+        "en": "Eid al-Adha Table",
+        "az": "Qurban bayramı süfrəsi",
+        "es": "Mesa de Eid al-Adha",
+        "ru": "Стол Курбан-байрама"
+      },
+      "subject": "a large shared family meal on a courtyard table",
+      "tags": [
+        "bayram",
+        "aile"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-mevsim-041",
+      "file": "041-kandil-simidi.png",
+      "tier": 4,
+      "titles": {
+        "tr": "Kandil Simidi",
+        "en": "Kandil Simit",
+        "az": "Qəndil simiti",
+        "es": "Simit de kandil",
+        "ru": "Кандил-симит"
+      },
+      "subject": "small kandil simits on a tray with tea",
+      "tags": [
+        "bayram"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-mevsim-042",
+      "file": "042-yilbasi-gecesi.png",
+      "tier": 4,
+      "titles": {
+        "tr": "Yılbaşı Gecesi",
+        "en": "New Year's Eve",
+        "az": "Yeni il gecəsi",
+        "es": "Nochevieja",
+        "ru": "Новогодняя ночь"
+      },
+      "subject": "a family at a window watching fireworks over a city",
+      "tags": [
+        "yılbaşı",
+        "kış"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-mevsim-043",
+      "file": "043-nevruz-sofrasi.png",
+      "tier": 4,
+      "titles": {
+        "tr": "Nevruz Sofrası",
+        "en": "Novruz Table",
+        "az": "Novruz süfrəsi",
+        "es": "Mesa de Novruz",
+        "ru": "Стол Новруза"
+      },
+      "subject": "a table with semeni, painted eggs, pakhlava and candles",
+      "tags": [
+        "Nevruz"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-mevsim-044",
+      "file": "044-boyali-yumurtalar.png",
+      "tier": 4,
+      "titles": {
+        "tr": "Boyalı Yumurtalar",
+        "en": "Painted Eggs",
+        "az": "Boyanmış yumurtalar",
+        "es": "Huevos pintados",
+        "ru": "Крашеные яйца"
+      },
+      "subject": "a basket of colorfully painted eggs for a spring festival",
+      "tags": [
+        "ilkbahar",
+        "Nevruz"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-mevsim-045",
+      "file": "045-annelere-cicek.png",
+      "tier": 4,
+      "titles": {
+        "tr": "Annelere Çiçek",
+        "en": "Flowers for Mother",
+        "az": "Analara çiçək",
+        "es": "Flores para mamá",
+        "ru": "Цветы для мамы"
+      },
+      "subject": "a child seen from behind giving a bouquet at a doorway",
+      "tags": [
+        "özel gün",
+        "aile"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-mevsim-046",
+      "file": "046-babaya-hediye.png",
+      "tier": 4,
+      "titles": {
+        "tr": "Babaya Hediye",
+        "en": "Gift for Father",
+        "az": "Ataya hədiyyə",
+        "es": "Regalo para papá",
+        "ru": "Подарок папе"
+      },
+      "subject": "a child handing a small wrapped gift to a parent reading a newspaper without text",
+      "tags": [
+        "özel gün",
+        "aile"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-mevsim-047",
+      "file": "047-ogretmene-cicek.png",
+      "tier": 4,
+      "titles": {
+        "tr": "Öğretmene Çiçek",
+        "en": "Flower for the Teacher",
+        "az": "Müəllimə çiçək",
+        "es": "Flor para la maestra",
+        "ru": "Цветы учителю"
+      },
+      "subject": "children giving flowers to a teacher in a classroom",
+      "tags": [
+        "özel gün",
+        "çocuk"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-mevsim-048",
+      "file": "048-23-nisan-ucurtmalari.png",
+      "tier": 4,
+      "titles": {
+        "tr": "23 Nisan Uçurtmaları",
+        "en": "Children's Day Kites",
+        "az": "Uşaqlar günü çərpələngləri",
+        "es": "Cometas del Día del Niño",
+        "ru": "Воздушные змеи в День детей"
+      },
+      "subject": "children's kites and balloons over a school yard in spring",
+      "tags": [
+        "özel gün",
+        "çocuk"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-mevsim-049",
+      "file": "049-yaz-gecesi.png",
+      "tier": 4,
+      "titles": {
+        "tr": "Yaz Gecesi",
+        "en": "Summer Night",
+        "az": "Yay gecəsi",
+        "es": "Noche de verano",
+        "ru": "Летняя ночь"
+      },
+      "subject": "a garden with fireflies, a hammock and a starry sky",
+      "tags": [
+        "yaz"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-mevsim-050",
+      "file": "050-bagbozumu-senligi.png",
+      "tier": 4,
+      "titles": {
+        "tr": "Bağbozumu Şenliği",
+        "en": "Grape Harvest Festival",
+        "az": "Üzüm bayramı",
+        "es": "Fiesta de la vendimia",
+        "ru": "Праздник сбора винограда"
+      },
+      "subject": "families picking grapes with baskets and music",
+      "tags": [
+        "sonbahar"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-mevsim-051",
+      "file": "051-ilk-kar.png",
+      "tier": 4,
+      "titles": {
+        "tr": "İlk Kar",
+        "en": "First Snow",
+        "az": "İlk qar",
+        "es": "Primera nevada",
+        "ru": "Первый снег"
+      },
+      "subject": "a quiet street as the first snowflakes fall",
+      "tags": [
+        "kış"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-mevsim-052",
+      "file": "052-kis-pazari.png",
+      "tier": 4,
+      "titles": {
+        "tr": "Kış Pazarı",
+        "en": "Winter Market",
+        "az": "Qış bazarı",
+        "es": "Mercado de invierno",
+        "ru": "Зимний рынок"
+      },
+      "subject": "stalls with roasted chestnuts, scarves and lights in snow",
+      "tags": [
+        "kış"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-mevsim-053",
+      "file": "053-hidirellez-gecesi.png",
+      "tier": 5,
+      "titles": {
+        "tr": "Hıdırellez Gecesi",
+        "en": "Hıdırellez Night",
+        "az": "Xıdır İlyas gecəsi",
+        "es": "Noche de Hıdırellez",
+        "ru": "Ночь Хыдырэллез"
+      },
+      "subject": "a spring night with a bonfire, rose bushes and wishes on ribbons",
+      "tags": [
+        "Hıdırellez"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-mevsim-054",
+      "file": "054-cocuk-bayrami.png",
+      "tier": 5,
+      "titles": {
+        "tr": "Çocuk Bayramı",
+        "en": "Children's Day",
+        "az": "Uşaqlar günü",
+        "es": "Día del Niño",
+        "ru": "День детей"
+      },
+      "subject": "a school square with children dancing in folk costumes from many countries",
+      "tags": [
+        "özel gün",
+        "çocuk"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-mevsim-055",
+      "file": "055-yaz-senligi.png",
+      "tier": 5,
+      "titles": {
+        "tr": "Yaz Şenliği",
+        "en": "Summer Fair",
+        "az": "Yay yarmarkası",
+        "es": "Feria de verano",
+        "ru": "Летняя ярмарка"
+      },
+      "subject": "a seaside fair with a carousel and ice cream stands",
+      "tags": [
+        "yaz"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-mevsim-056",
+      "file": "056-sonbahar-yagmuru.png",
+      "tier": 5,
+      "titles": {
+        "tr": "Sonbahar Yağmuru",
+        "en": "Autumn Rain",
+        "az": "Payız yağışı",
+        "es": "Lluvia de otoño",
+        "ru": "Осенний дождь"
+      },
+      "subject": "people with colorful umbrellas on a leafy street",
+      "tags": [
+        "sonbahar"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-mevsim-057",
+      "file": "057-kis-tatili.png",
+      "tier": 5,
+      "titles": {
+        "tr": "Kış Tatili",
+        "en": "Winter Holiday",
+        "az": "Qış tətili",
+        "es": "Vacaciones de invierno",
+        "ru": "Зимние каникулы"
+      },
+      "subject": "a mountain cabin with skis and sleds outside",
+      "tags": [
+        "kış"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-mevsim-058",
+      "file": "058-bayram-arifesi.png",
+      "tier": 5,
+      "titles": {
+        "tr": "Bayram Arifesi",
+        "en": "Holiday Eve",
+        "az": "Bayram ərəfəsi",
+        "es": "Víspera de fiesta",
+        "ru": "Канун праздника"
+      },
+      "subject": "a busy kitchen baking sweets the night before a holiday",
+      "tags": [
+        "bayram",
+        "aile"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-mevsim-059",
+      "file": "059-lale-festivali.png",
+      "tier": 5,
+      "titles": {
+        "tr": "Lale Festivali",
+        "en": "Tulip Festival",
+        "az": "Lalə festivalı",
+        "es": "Festival de tulipanes",
+        "ru": "Фестиваль тюльпанов"
+      },
+      "subject": "a park full of tulip beds in many colors with visitors",
+      "tags": [
+        "ilkbahar"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-mevsim-060",
+      "file": "060-mezuniyet-gunu.png",
+      "tier": 5,
+      "titles": {
+        "tr": "Mezuniyet Günü",
+        "en": "Graduation Day",
+        "az": "Məzun günü",
+        "es": "Día de graduación",
+        "ru": "Выпускной"
+      },
+      "subject": "graduates throwing caps into the sky, no text",
+      "tags": [
+        "özel gün"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-mevsim-061",
+      "file": "061-dugun-bahcesi.png",
+      "tier": 5,
+      "titles": {
+        "tr": "Düğün Bahçesi",
+        "en": "Wedding Garden",
+        "az": "Toy bağı",
+        "es": "Jardín de boda",
+        "ru": "Свадебный сад"
+      },
+      "subject": "a garden with lanterns, a long table and musicians",
+      "tags": [
+        "özel gün"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-mevsim-062",
+      "file": "062-kina-gecesi.png",
+      "tier": 5,
+      "titles": {
+        "tr": "Kına Gecesi",
+        "en": "Henna Night",
+        "az": "Xına gecəsi",
+        "es": "Noche de henna",
+        "ru": "Ночь хны"
+      },
+      "subject": "women singing around candles and a henna tray",
+      "tags": [
+        "özel gün",
+        "gelenek"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-mevsim-063",
+      "file": "063-mevsimlerin-dongusu.png",
+      "tier": 5,
+      "titles": {
+        "tr": "Mevsimlerin Döngüsü",
+        "en": "Circle of Seasons",
+        "az": "Fəsillərin dövrü",
+        "es": "Ciclo de las estaciones",
+        "ru": "Круг времён года"
+      },
+      "subject": "one landscape divided into four seasons in a circle",
+      "tags": [
+        "mevsimler"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-mevsim-064",
+      "file": "064-bayram-sabahi-mahalle.png",
+      "tier": 5,
+      "titles": {
+        "tr": "Bayram Sabahı Mahalle",
+        "en": "Neighborhood on Holiday Morning",
+        "az": "Bayram səhəri məhəllə",
+        "es": "El barrio en la mañana de fiesta",
+        "ru": "Квартал праздничным утром"
+      },
+      "subject": "neighbors visiting each other on a street with sweets and greetings",
+      "tags": [
+        "bayram"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-mevsim-065",
+      "file": "065-yilbasi-meydani.png",
+      "tier": 5,
+      "titles": {
+        "tr": "Yılbaşı Meydanı",
+        "en": "New Year Square",
+        "az": "Yeni il meydanı",
+        "es": "Plaza de Año Nuevo",
+        "ru": "Новогодняя площадь"
+      },
+      "subject": "a city square with a big lit tree, lights and a skating rink",
+      "tags": [
+        "yılbaşı",
+        "kış"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-mevsim-066",
+      "file": "066-nevruz-senligi.png",
+      "tier": 6,
+      "titles": {
+        "tr": "Nevruz Şenliği",
+        "en": "Novruz Festival",
+        "az": "Novruz şənliyi",
+        "es": "Fiesta de Novruz",
+        "ru": "Праздник Новруз"
+      },
+      "subject": "a square with dancers, bonfires, semeni and painted eggs",
+      "tags": [
+        "Nevruz"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-mevsim-067",
+      "file": "067-ramazan-aksami-sokagi.png",
+      "tier": 6,
+      "titles": {
+        "tr": "Ramazan Akşamı Sokağı",
+        "en": "Ramadan Evening Street",
+        "az": "Ramazan axşamı küçəsi",
+        "es": "Calle en noche de Ramadán",
+        "ru": "Улица вечером в Рамадан"
+      },
+      "subject": "a street with lanterns, bakeries and families at dusk",
+      "tags": [
+        "bayram"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-mevsim-068",
+      "file": "068-bahar-bayrami-kirlari.png",
+      "tier": 6,
+      "titles": {
+        "tr": "Bahar Bayramı Kırları",
+        "en": "Spring Festival in the Fields",
+        "az": "Bahar bayramı çölləri",
+        "es": "Fiesta primaveral en el campo",
+        "ru": "Весенний праздник в полях"
+      },
+      "subject": "families picnicking among wildflowers with kites and music",
+      "tags": [
+        "ilkbahar"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-mevsim-069",
+      "file": "069-yaz-kampi.png",
+      "tier": 6,
+      "titles": {
+        "tr": "Yaz Kampı",
+        "en": "Summer Camp",
+        "az": "Yay düşərgəsi",
+        "es": "Campamento de verano",
+        "ru": "Летний лагерь"
+      },
+      "subject": "tents, a lake, canoes and a campfire circle",
+      "tags": [
+        "yaz",
+        "çocuk"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-mevsim-070",
+      "file": "070-sonbahar-hasat-pazari.png",
+      "tier": 6,
+      "titles": {
+        "tr": "Sonbahar Hasat Pazarı",
+        "en": "Autumn Harvest Market",
+        "az": "Payız məhsul bazarı",
+        "es": "Mercado de la cosecha",
+        "ru": "Осенний ярмарочный рынок"
+      },
+      "subject": "stalls of pumpkins, apples, nuts and quince",
+      "tags": [
+        "sonbahar"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-mevsim-071",
+      "file": "071-kisin-kayak-merkezi.png",
+      "tier": 6,
+      "titles": {
+        "tr": "Kışın Kayak Merkezi",
+        "en": "Ski Slope in Winter",
+        "az": "Qışda xizək mərkəzi",
+        "es": "Pista de esquí en invierno",
+        "ru": "Горнолыжный склон зимой"
+      },
+      "subject": "skiers and a chairlift on a sunny snowy mountain",
+      "tags": [
+        "kış"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-mevsim-072",
+      "file": "072-yil-donumu-kutlamasi.png",
+      "tier": 6,
+      "titles": {
+        "tr": "Yıl Dönümü Kutlaması",
+        "en": "Anniversary Celebration",
+        "az": "İldönümü şənliyi",
+        "es": "Celebración de aniversario",
+        "ru": "Празднование годовщины"
+      },
+      "subject": "a family table with a cake and old photo frames without faces",
+      "tags": [
+        "özel gün",
+        "aile"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-mevsim-073",
+      "file": "073-doga-gunu.png",
+      "tier": 6,
+      "titles": {
+        "tr": "Doğa Günü",
+        "en": "Earth Day Planting",
+        "az": "Torpaq günü əkini",
+        "es": "Día de la Tierra",
+        "ru": "День Земли"
+      },
+      "subject": "children planting saplings in a park with watering cans",
+      "tags": [
+        "özel gün",
+        "çocuk"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-mevsim-074",
+      "file": "074-mevsimler-bahcesi.png",
+      "tier": 6,
+      "titles": {
+        "tr": "Mevsimler Bahçesi",
+        "en": "Garden Through the Year",
+        "az": "Fəsillər bağı",
+        "es": "Jardín de las estaciones",
+        "ru": "Сад круглый год"
+      },
+      "subject": "one garden in four panels from spring to winter",
+      "tags": [
+        "mevsimler"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-mevsim-075",
+      "file": "075-bayram-panayiri.png",
+      "tier": 6,
+      "titles": {
+        "tr": "Bayram Panayırı",
+        "en": "Holiday Fairground",
+        "az": "Bayram yarmarkası",
+        "es": "Feria de fiesta",
+        "ru": "Ярмарка в праздник"
+      },
+      "subject": "a fair with swings, a carousel, cotton candy and balloons",
+      "tags": [
+        "bayram"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-mevsim-076",
+      "file": "076-fener-alayi.png",
+      "tier": 6,
+      "titles": {
+        "tr": "Fener Alayı",
+        "en": "Lantern Parade",
+        "az": "Fənər yürüşü",
+        "es": "Desfile de faroles",
+        "ru": "Шествие с фонарями"
+      },
+      "subject": "children carrying paper lanterns through a street at night",
+      "tags": [
+        "özel gün",
+        "çocuk"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-mevsim-077",
+      "file": "077-dort-mevsim-koyu.png",
+      "tier": 6,
+      "titles": {
+        "tr": "Dört Mevsim Köyü",
+        "en": "Village in Four Seasons",
+        "az": "Dörd fəsil kəndi",
+        "es": "Pueblo en cuatro estaciones",
+        "ru": "Деревня в четыре сезона"
+      },
+      "subject": "one village shown in four seasons from left to right",
+      "tags": [
+        "mevsimler"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-mevsim-078",
+      "file": "078-yilbasi-aksami-evi.png",
+      "tier": 6,
+      "titles": {
+        "tr": "Yılbaşı Akşamı Evi",
+        "en": "New Year's Eve at Home",
+        "az": "Evdə Yeni il axşamı",
+        "es": "Nochevieja en casa",
+        "ru": "Новогодний вечер дома"
+      },
+      "subject": "a cosy living room with a lit tree, table and family seen from behind",
+      "tags": [
+        "yılbaşı",
+        "aile"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-mevsim-079",
+      "file": "079-bayram-sofrasi-mahalle.png",
+      "tier": 7,
+      "titles": {
+        "tr": "Bayram Sofrası Mahalle",
+        "en": "Neighborhood Holiday Feast",
+        "az": "Məhəllə bayram süfrəsi",
+        "es": "Banquete de fiesta del barrio",
+        "ru": "Праздничный стол квартала"
+      },
+      "subject": "a long table in a street shared by the whole neighborhood",
+      "tags": [
+        "bayram"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-mevsim-080",
+      "file": "080-nevruz-meydani.png",
+      "tier": 7,
+      "titles": {
+        "tr": "Nevruz Meydanı",
+        "en": "Novruz Square",
+        "az": "Novruz meydanı",
+        "es": "Plaza de Novruz",
+        "ru": "Площадь Новруза"
+      },
+      "subject": "a big square at dusk with bonfires, dancers and a semeni-decorated stage",
+      "tags": [
+        "Nevruz"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-mevsim-081",
+      "file": "081-hidirellez-senligi.png",
+      "tier": 7,
+      "titles": {
+        "tr": "Hıdırellez Şenliği",
+        "en": "Hıdırellez Festival",
+        "az": "Xıdır İlyas şənliyi",
+        "es": "Fiesta de Hıdırellez",
+        "ru": "Праздник Хыдырэллез"
+      },
+      "subject": "a spring meadow festival with rose bushes, bonfires and music",
+      "tags": [
+        "Hıdırellez"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-mevsim-082",
+      "file": "082-yaz-aksami-sahil.png",
+      "tier": 7,
+      "titles": {
+        "tr": "Yaz Akşamı Sahil",
+        "en": "Summer Evening by the Sea",
+        "az": "Yay axşamı sahil",
+        "es": "Tarde de verano junto al mar",
+        "ru": "Летний вечер у моря"
+      },
+      "subject": "a promenade with ice cream, bicycles and a sunset",
+      "tags": [
+        "yaz"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-mevsim-083",
+      "file": "083-sonbahar-ormani-yuruyusu.png",
+      "tier": 7,
+      "titles": {
+        "tr": "Sonbahar Ormanı Yürüyüşü",
+        "en": "Autumn Forest Walk",
+        "az": "Payız meşəsində gəzinti",
+        "es": "Paseo por el bosque otoñal",
+        "ru": "Прогулка по осеннему лесу"
+      },
+      "subject": "a family walking through a red and gold forest",
+      "tags": [
+        "sonbahar",
+        "aile"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-mevsim-084",
+      "file": "084-kis-masali-kasabasi.png",
+      "tier": 7,
+      "titles": {
+        "tr": "Kış Masalı Kasabası",
+        "en": "Winter Fairy-Tale Town",
+        "az": "Qış nağılı qəsəbəsi",
+        "es": "Pueblo de cuento invernal",
+        "ru": "Зимний сказочный городок"
+      },
+      "subject": "a snowy town with lit windows, sleds and a frozen pond",
+      "tags": [
+        "kış"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-mevsim-085",
+      "file": "085-ilkbaharin-gelisi.png",
+      "tier": 7,
+      "titles": {
+        "tr": "İlkbaharın Gelişi",
+        "en": "Arrival of Spring",
+        "az": "Baharın gəlişi",
+        "es": "Llegada de la primavera",
+        "ru": "Приход весны"
+      },
+      "subject": "melting snow, first flowers and returning storks over a village",
+      "tags": [
+        "ilkbahar"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-mevsim-086",
+      "file": "086-bayramlar-takvimi.png",
+      "tier": 7,
+      "titles": {
+        "tr": "Bayramlar Takvimi",
+        "en": "A Year of Celebrations",
+        "az": "Bayramlar ili",
+        "es": "Un año de fiestas",
+        "ru": "Год праздников"
+      },
+      "subject": "twelve small scenes of celebrations through the year in a grid, no text or numbers",
+      "tags": [
+        "mevsimler",
+        "bayram"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-mevsim-087",
+      "file": "087-mevsimler-sehri.png",
+      "tier": 7,
+      "titles": {
+        "tr": "Mevsimler Şehri",
+        "en": "City Through the Seasons",
+        "az": "Fəsillər şəhəri",
+        "es": "Ciudad en las estaciones",
+        "ru": "Город в разные сезоны"
+      },
+      "subject": "one city skyline changing from spring to winter across the frame",
+      "tags": [
+        "mevsimler"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-mevsim-088",
+      "file": "088-buyuk-aile-bayrami.png",
+      "tier": 7,
+      "titles": {
+        "tr": "Büyük Aile Bayramı",
+        "en": "Big Family Holiday",
+        "az": "Böyük ailə bayramı",
+        "es": "Gran fiesta familiar",
+        "ru": "Большой семейный праздник"
+      },
+      "subject": "grandparents, parents and children together around a festive table",
+      "tags": [
+        "bayram",
+        "aile"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-mevsim-089",
+      "file": "089-gokyuzunde-fisekler.png",
+      "tier": 7,
+      "titles": {
+        "tr": "Gökyüzünde Fişekler",
+        "en": "Fireworks in the Sky",
+        "az": "Səmada atəşfəşanlıq",
+        "es": "Fuegos artificiales",
+        "ru": "Фейерверк в небе"
+      },
+      "subject": "colorful fireworks over a harbor town",
+      "tags": [
+        "yılbaşı",
+        "özel gün"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-mevsim-090",
+      "file": "090-bahar-bayrami-panoramasi.png",
+      "tier": 7,
+      "titles": {
+        "tr": "Bahar Bayramı Panoraması",
+        "en": "Spring Festival Panorama",
+        "az": "Bahar bayramı panoraması",
+        "es": "Panorama de la fiesta de primavera",
+        "ru": "Панорама весеннего праздника"
+      },
+      "subject": "a valley full of blossoms, picnics, kites and a village fair",
+      "tags": [
+        "ilkbahar"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-mevsim-091",
+      "file": "091-mevsimler-ve-ozel-gunler.png",
+      "tier": 7,
+      "titles": {
+        "tr": "Mevsimler ve Özel Günler",
+        "en": "Seasons and Special Days",
+        "az": "Fəsillər və xüsusi günlər",
+        "es": "Estaciones y días especiales",
+        "ru": "Времена года и праздники"
+      },
+      "subject": "a grand finale scene of four seasons and celebrations in one landscape",
+      "tags": [
+        "mevsimler"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    }
+  ]
+}

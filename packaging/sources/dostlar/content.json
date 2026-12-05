@@ -1,0 +1,2071 @@
+{
+  "schema": 1,
+  "category": "Sevimli Dostlar",
+  "id_prefix": "sample-dostlar-",
+  "interpretation": "Özgün sevimli karakterlerin sanatsal piksel yorumu.",
+  "prompt_block": "Original cute characters invented for this game, in a simple rounded style with small dot eyes. They must not resemble any existing mascot, cartoon, game or toy character (no Sanrio, Pokémon, Studio Ghibli, Miffy, Pusheen, Kirby or similar look): no bows on cat ears, no lightning-bolt tails, no rabbit with an X mouth. Each character keeps the same design wherever it appears. No text or logos.",
+  "items": [
+    {
+      "id": "sample-dostlar-001",
+      "file": "001-pamuk-bulut.png",
+      "tier": 1,
+      "titles": {
+        "tr": "Pamuk Bulut",
+        "en": "Fluffy Cloud",
+        "az": "Pambıq bulud",
+        "es": "Nube Algodón",
+        "ru": "Облачко Пушок"
+      },
+      "subject": "a round smiling white cloud character with pink cheeks",
+      "tags": [
+        "gökyüzü",
+        "karakter"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-dostlar-002",
+      "file": "002-minik-kaktus-kiki.png",
+      "tier": 1,
+      "titles": {
+        "tr": "Minik Kaktüs Kiki",
+        "en": "Kiki the Little Cactus",
+        "az": "Balaca kaktus Kiki",
+        "es": "Kiki el cactus",
+        "ru": "Кактусёнок Кики"
+      },
+      "subject": "a tiny round cactus in a striped pot with a flower on top and a smile",
+      "tags": [
+        "bitki",
+        "karakter"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-dostlar-003",
+      "file": "003-gulen-gunes.png",
+      "tier": 1,
+      "titles": {
+        "tr": "Gülen Güneş",
+        "en": "Smiling Sun",
+        "az": "Gülən günəş",
+        "es": "Sol sonriente",
+        "ru": "Улыбчивое солнце"
+      },
+      "subject": "a round sun character with short rounded rays and closed happy eyes",
+      "tags": [
+        "gökyüzü",
+        "karakter"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-dostlar-004",
+      "file": "004-uykucu-ay.png",
+      "tier": 1,
+      "titles": {
+        "tr": "Uykucu Ay",
+        "en": "Sleepy Moon",
+        "az": "Yuxulu Ay",
+        "es": "Luna dormilona",
+        "ru": "Сонная луна"
+      },
+      "subject": "a crescent moon character with a nightcap, sleeping",
+      "tags": [
+        "gökyüzü",
+        "karakter"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-dostlar-005",
+      "file": "005-cilekli-kek.png",
+      "tier": 1,
+      "titles": {
+        "tr": "Çilekli Kek",
+        "en": "Strawberry Cupcake",
+        "az": "Çiyələkli keks",
+        "es": "Magdalena de fresa",
+        "ru": "Клубничный кекс"
+      },
+      "subject": "a cupcake character with a strawberry on top and tiny arms",
+      "tags": [
+        "yiyecek",
+        "karakter"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-dostlar-006",
+      "file": "006-minik-kurbaga-bidik.png",
+      "tier": 1,
+      "titles": {
+        "tr": "Minik Kurbağa Bıdık",
+        "en": "Bıdık the Frog",
+        "az": "Qurbağa Bıdık",
+        "es": "Bıdık la rana",
+        "ru": "Лягушонок Быдык"
+      },
+      "subject": "a round green frog with big cheeks sitting on a lily pad",
+      "tags": [
+        "hayvan",
+        "karakter"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-dostlar-007",
+      "file": "007-damla.png",
+      "tier": 1,
+      "titles": {
+        "tr": "Damla",
+        "en": "Droplet",
+        "az": "Damcı",
+        "es": "Gotita",
+        "ru": "Капелька"
+      },
+      "subject": "a blue water drop character with a shy smile",
+      "tags": [
+        "doğa",
+        "karakter"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-dostlar-008",
+      "file": "008-mantar-mimi.png",
+      "tier": 1,
+      "titles": {
+        "tr": "Mantar Mimi",
+        "en": "Mimi the Mushroom",
+        "az": "Göbələk Mimi",
+        "es": "Mimi la seta",
+        "ru": "Грибочек Мими"
+      },
+      "subject": "a small mushroom character with a spotted orange cap",
+      "tags": [
+        "bitki",
+        "karakter"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-dostlar-009",
+      "file": "009-kutup-ayisi-pofi.png",
+      "tier": 1,
+      "titles": {
+        "tr": "Kutup Ayısı Pofi",
+        "en": "Pofi the Polar Bear",
+        "az": "Qütb ayısı Pofi",
+        "es": "Pofi el oso polar",
+        "ru": "Белый медвежонок Пофи"
+      },
+      "subject": "a round white bear cub with a blue scarf",
+      "tags": [
+        "hayvan",
+        "karakter"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-dostlar-010",
+      "file": "010-yildizcik.png",
+      "tier": 1,
+      "titles": {
+        "tr": "Yıldızcık",
+        "en": "Little Star",
+        "az": "Ulduzcuq",
+        "es": "Estrellita",
+        "ru": "Звёздочка"
+      },
+      "subject": "a yellow five-point star character with rounded points",
+      "tags": [
+        "gökyüzü",
+        "karakter"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-dostlar-011",
+      "file": "011-armut-piti.png",
+      "tier": 1,
+      "titles": {
+        "tr": "Armut Pıtı",
+        "en": "Pıtı the Pear",
+        "az": "Armud Pıtı",
+        "es": "Pıtı la pera",
+        "ru": "Грушка Пыты"
+      },
+      "subject": "a pear character with a leaf hat and tiny feet",
+      "tags": [
+        "yiyecek",
+        "karakter"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-dostlar-012",
+      "file": "012-salyangoz-sakin.png",
+      "tier": 1,
+      "titles": {
+        "tr": "Salyangoz Sakin",
+        "en": "Sakin the Snail",
+        "az": "İlbiz Sakin",
+        "es": "Sakin el caracol",
+        "ru": "Улитка Сакин"
+      },
+      "subject": "a snail character with a spiral shell painted like a rainbow",
+      "tags": [
+        "hayvan",
+        "karakter"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-dostlar-013",
+      "file": "013-caydanlik-tifil.png",
+      "tier": 1,
+      "titles": {
+        "tr": "Çaydanlık Tıfıl",
+        "en": "Tıfıl the Teapot",
+        "az": "Çaydan Tıfıl",
+        "es": "Tıfıl la tetera",
+        "ru": "Чайничек Тыфыл"
+      },
+      "subject": "a small teapot character with a steam curl and rosy cheeks",
+      "tags": [
+        "eşya",
+        "karakter"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-dostlar-014",
+      "file": "014-kirpi-diken.png",
+      "tier": 2,
+      "titles": {
+        "tr": "Kirpi Diken",
+        "en": "Diken the Hedgehog",
+        "az": "Kirpi Tikan",
+        "es": "Diken el erizo",
+        "ru": "Ёжик Дикен"
+      },
+      "subject": "a round hedgehog carrying an apple on its back",
+      "tags": [
+        "hayvan",
+        "karakter"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-dostlar-015",
+      "file": "015-penguen-paytak.png",
+      "tier": 2,
+      "titles": {
+        "tr": "Penguen Paytak",
+        "en": "Paytak the Penguin",
+        "az": "Pinqvin Paytaq",
+        "es": "Paytak el pingüino",
+        "ru": "Пингвинёнок Пайтак"
+      },
+      "subject": "a small round penguin with a red hat on ice",
+      "tags": [
+        "hayvan",
+        "karakter"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-dostlar-016",
+      "file": "016-bulut-ve-yagmur-damlalari.png",
+      "tier": 2,
+      "titles": {
+        "tr": "Bulut ve Yağmur Damlaları",
+        "en": "Cloud and Raindrops",
+        "az": "Bulud və damcılar",
+        "es": "Nube y gotitas",
+        "ru": "Облачко и капельки"
+      },
+      "subject": "the cloud character with three tiny raindrop friends",
+      "tags": [
+        "gökyüzü",
+        "karakter"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-dostlar-017",
+      "file": "017-tavsan-fistik.png",
+      "tier": 2,
+      "titles": {
+        "tr": "Tavşan Fıstık",
+        "en": "Fıstık the Bunny",
+        "az": "Dovşan Fıstıq",
+        "es": "Fıstık el conejito",
+        "ru": "Зайчик Фыстык"
+      },
+      "subject": "a round brown bunny with one floppy ear and a carrot backpack",
+      "tags": [
+        "hayvan",
+        "karakter"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-dostlar-018",
+      "file": "018-ayicik-bal.png",
+      "tier": 2,
+      "titles": {
+        "tr": "Ayıcık Bal",
+        "en": "Bal the Bear",
+        "az": "Ayıcıq Bal",
+        "es": "Bal el osito",
+        "ru": "Медвежонок Баль"
+      },
+      "subject": "a round honey-colored bear with a tiny pot",
+      "tags": [
+        "hayvan",
+        "karakter"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-dostlar-019",
+      "file": "019-kedi-mirmir.png",
+      "tier": 2,
+      "titles": {
+        "tr": "Kedi Mırmır",
+        "en": "Mırmır the Cat",
+        "az": "Pişik Mırmır",
+        "es": "Mırmır el gato",
+        "ru": "Котик Мырмыр"
+      },
+      "subject": "a round grey tabby cat with a long curled tail and a green scarf",
+      "tags": [
+        "hayvan",
+        "karakter"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-dostlar-020",
+      "file": "020-kopek-hav.png",
+      "tier": 2,
+      "titles": {
+        "tr": "Köpek Hav",
+        "en": "Hav the Puppy",
+        "az": "Kuçu Hav",
+        "es": "Hav el cachorro",
+        "ru": "Щенок Хав"
+      },
+      "subject": "a round spotted puppy with big floppy ears and a red ball",
+      "tags": [
+        "hayvan",
+        "karakter"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-dostlar-021",
+      "file": "021-ahtapot-sekiz.png",
+      "tier": 2,
+      "titles": {
+        "tr": "Ahtapot Sekiz",
+        "en": "Sekiz the Octopus",
+        "az": "Səkkizayaq Səkkiz",
+        "es": "Sekiz el pulpo",
+        "ru": "Осьминожка Секиз"
+      },
+      "subject": "a pink octopus character holding a tiny umbrella",
+      "tags": [
+        "hayvan",
+        "karakter"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-dostlar-022",
+      "file": "022-kuscuk-cik.png",
+      "tier": 2,
+      "titles": {
+        "tr": "Kuşcuk Cik",
+        "en": "Cik the Bird",
+        "az": "Quşcuq Cik",
+        "es": "Cik el pajarito",
+        "ru": "Птичка Чик"
+      },
+      "subject": "a round blue bird on a branch with a music note bubble without text",
+      "tags": [
+        "hayvan",
+        "karakter"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-dostlar-023",
+      "file": "023-bal-arisi-viz.png",
+      "tier": 2,
+      "titles": {
+        "tr": "Bal Arısı Vız",
+        "en": "Vız the Bee",
+        "az": "Arı Vız",
+        "es": "Vız la abeja",
+        "ru": "Пчёлка Выз"
+      },
+      "subject": "a round striped bee with small wings and a flower",
+      "tags": [
+        "hayvan",
+        "karakter"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-dostlar-024",
+      "file": "024-tost-ve-recel.png",
+      "tier": 2,
+      "titles": {
+        "tr": "Tost ve Reçel",
+        "en": "Toast and Jam",
+        "az": "Tost və mürəbbə",
+        "es": "Tostada y mermelada",
+        "ru": "Тост и джем"
+      },
+      "subject": "two smiling breakfast characters, a toast slice and a jam jar",
+      "tags": [
+        "yiyecek",
+        "karakter"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-dostlar-025",
+      "file": "025-semsiye-sipsip.png",
+      "tier": 2,
+      "titles": {
+        "tr": "Şemsiye Şıpşıp",
+        "en": "Şıpşıp the Umbrella",
+        "az": "Çətir Şıpşıp",
+        "es": "Şıpşıp el paraguas",
+        "ru": "Зонтик Шыпшып"
+      },
+      "subject": "a yellow umbrella character with boots in the rain",
+      "tags": [
+        "eşya",
+        "karakter"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-dostlar-026",
+      "file": "026-fil-pitpit.png",
+      "tier": 2,
+      "titles": {
+        "tr": "Fil Pıtpıt",
+        "en": "Pıtpıt the Elephant",
+        "az": "Fil Pıtpıt",
+        "es": "Pıtpıt el elefante",
+        "ru": "Слонёнок Пытпыт"
+      },
+      "subject": "a small round blue-grey elephant spraying bubbles",
+      "tags": [
+        "hayvan",
+        "karakter"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-dostlar-027",
+      "file": "027-pamuk-bulut-ucuyor.png",
+      "tier": 3,
+      "titles": {
+        "tr": "Pamuk Bulut Uçuyor",
+        "en": "Fluffy Cloud Flies",
+        "az": "Pambıq bulud uçur",
+        "es": "Nube Algodón vuela",
+        "ru": "Облачко Пушок летит"
+      },
+      "subject": "the cloud character floating over a village with a kite",
+      "tags": [
+        "gökyüzü",
+        "karakter"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-dostlar-028",
+      "file": "028-kiki-nin-saksi-bahcesi.png",
+      "tier": 3,
+      "titles": {
+        "tr": "Kiki'nin Saksı Bahçesi",
+        "en": "Kiki's Pot Garden",
+        "az": "Kikinin dibçək bağı",
+        "es": "El jardín de macetas de Kiki",
+        "ru": "Садик Кики"
+      },
+      "subject": "the little cactus with other potted plant friends on a windowsill",
+      "tags": [
+        "bitki",
+        "karakter"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-dostlar-029",
+      "file": "029-bidik-ve-nilufer.png",
+      "tier": 3,
+      "titles": {
+        "tr": "Bıdık ve Nilüfer",
+        "en": "Bıdık and the Lily",
+        "az": "Bıdık və suzanbağı",
+        "es": "Bıdık y el nenúfar",
+        "ru": "Быдык и кувшинка"
+      },
+      "subject": "the frog character jumping between lily pads",
+      "tags": [
+        "hayvan",
+        "karakter"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-dostlar-030",
+      "file": "030-pofi-kayakta.png",
+      "tier": 3,
+      "titles": {
+        "tr": "Pofi Kayakta",
+        "en": "Pofi Goes Skiing",
+        "az": "Pofi xizəkdə",
+        "es": "Pofi va a esquiar",
+        "ru": "Пофи на лыжах"
+      },
+      "subject": "the polar bear cub sliding on tiny skis",
+      "tags": [
+        "hayvan",
+        "karakter",
+        "kış"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-dostlar-031",
+      "file": "031-mimi-nin-orman-evi.png",
+      "tier": 3,
+      "titles": {
+        "tr": "Mimi'nin Orman Evi",
+        "en": "Mimi's Forest Home",
+        "az": "Miminin meşə evi",
+        "es": "La casa de Mimi en el bosque",
+        "ru": "Лесной домик Мими"
+      },
+      "subject": "the mushroom character at a tiny door in a tree root",
+      "tags": [
+        "bitki",
+        "karakter"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-dostlar-032",
+      "file": "032-mirmir-in-uykusu.png",
+      "tier": 3,
+      "titles": {
+        "tr": "Mırmır'ın Uykusu",
+        "en": "Mırmır's Nap",
+        "az": "Mırmırın yuxusu",
+        "es": "La siesta de Mırmır",
+        "ru": "Сон Мырмыра"
+      },
+      "subject": "the cat character asleep in a sunny basket",
+      "tags": [
+        "hayvan",
+        "karakter"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-dostlar-033",
+      "file": "033-hav-top-pesinde.png",
+      "tier": 3,
+      "titles": {
+        "tr": "Hav Top Peşinde",
+        "en": "Hav Chases the Ball",
+        "az": "Hav top dalınca",
+        "es": "Hav persigue la pelota",
+        "ru": "Хав гонится за мячом"
+      },
+      "subject": "the puppy running after a red ball in a park",
+      "tags": [
+        "hayvan",
+        "karakter"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-dostlar-034",
+      "file": "034-paytak-balik-tutuyor.png",
+      "tier": 3,
+      "titles": {
+        "tr": "Paytak Balık Tutuyor",
+        "en": "Paytak Goes Fishing",
+        "az": "Paytaq balıq tutur",
+        "es": "Paytak va de pesca",
+        "ru": "Пайтак рыбачит"
+      },
+      "subject": "the penguin with a tiny fishing rod at an ice hole",
+      "tags": [
+        "hayvan",
+        "karakter",
+        "kış"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-dostlar-035",
+      "file": "035-fistik-in-havuc-bahcesi.png",
+      "tier": 3,
+      "titles": {
+        "tr": "Fıstık'ın Havuç Bahçesi",
+        "en": "Fıstık's Carrot Patch",
+        "az": "Fıstığın kök bağı",
+        "es": "El huerto de Fıstık",
+        "ru": "Морковная грядка Фыстык"
+      },
+      "subject": "the bunny pulling a big carrot from the soil",
+      "tags": [
+        "hayvan",
+        "karakter"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-dostlar-036",
+      "file": "036-bal-ve-arilar.png",
+      "tier": 3,
+      "titles": {
+        "tr": "Bal ve Arılar",
+        "en": "Bal and the Bees",
+        "az": "Bal və arılar",
+        "es": "Bal y las abejas",
+        "ru": "Баль и пчёлы"
+      },
+      "subject": "the bear cub sharing honey with the bee character",
+      "tags": [
+        "hayvan",
+        "karakter"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-dostlar-037",
+      "file": "037-sekiz-in-mercan-evi.png",
+      "tier": 3,
+      "titles": {
+        "tr": "Sekiz'in Mercan Evi",
+        "en": "Sekiz's Coral Home",
+        "az": "Səkkizin mərcan evi",
+        "es": "La casa de coral de Sekiz",
+        "ru": "Коралловый дом Секиза"
+      },
+      "subject": "the octopus character at home among corals and shells",
+      "tags": [
+        "hayvan",
+        "karakter"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-dostlar-038",
+      "file": "038-cik-in-yuvasi.png",
+      "tier": 3,
+      "titles": {
+        "tr": "Cik'in Yuvası",
+        "en": "Cik's Nest",
+        "az": "Cikin yuvası",
+        "es": "El nido de Cik",
+        "ru": "Гнездо Чика"
+      },
+      "subject": "the bird character in a nest with two eggs",
+      "tags": [
+        "hayvan",
+        "karakter"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-dostlar-039",
+      "file": "039-kahvalti-masasi-dostlari.png",
+      "tier": 3,
+      "titles": {
+        "tr": "Kahvaltı Masası Dostları",
+        "en": "Breakfast Table Friends",
+        "az": "Səhər süfrəsi dostları",
+        "es": "Amigos del desayuno",
+        "ru": "Друзья за завтраком"
+      },
+      "subject": "toast, jam, teapot and an egg character together",
+      "tags": [
+        "yiyecek",
+        "karakter"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-dostlar-040",
+      "file": "040-pitpit-in-kopuk-banyosu.png",
+      "tier": 4,
+      "titles": {
+        "tr": "Pıtpıt'ın Köpük Banyosu",
+        "en": "Pıtpıt's Bubble Bath",
+        "az": "Pıtpıtın köpük vannası",
+        "es": "El baño de burbujas de Pıtpıt",
+        "ru": "Пенная ванна Пытпыта"
+      },
+      "subject": "the elephant in a tub full of bubbles with a rubber duck",
+      "tags": [
+        "hayvan",
+        "karakter"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-dostlar-041",
+      "file": "041-diken-in-elma-hasadi.png",
+      "tier": 4,
+      "titles": {
+        "tr": "Diken'in Elma Hasadı",
+        "en": "Diken's Apple Harvest",
+        "az": "Tikanın alma məhsulu",
+        "es": "La cosecha de Diken",
+        "ru": "Яблочный урожай Дикена"
+      },
+      "subject": "the hedgehog collecting apples under a tree",
+      "tags": [
+        "hayvan",
+        "karakter",
+        "sonbahar"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-dostlar-042",
+      "file": "042-yildizcik-ve-ay.png",
+      "tier": 4,
+      "titles": {
+        "tr": "Yıldızcık ve Ay",
+        "en": "Little Star and the Moon",
+        "az": "Ulduzcuq və Ay",
+        "es": "Estrellita y la Luna",
+        "ru": "Звёздочка и Луна"
+      },
+      "subject": "the star and moon characters in a night sky over hills",
+      "tags": [
+        "gökyüzü",
+        "karakter"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-dostlar-043",
+      "file": "043-sakin-in-yagmurlu-gunu.png",
+      "tier": 4,
+      "titles": {
+        "tr": "Sakin'in Yağmurlu Günü",
+        "en": "Sakin's Rainy Day",
+        "az": "Sakinin yağışlı günü",
+        "es": "El día de lluvia de Sakin",
+        "ru": "Дождливый день Сакин"
+      },
+      "subject": "the snail under a leaf umbrella in the rain",
+      "tags": [
+        "hayvan",
+        "karakter"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-dostlar-044",
+      "file": "044-dostlar-piknikte.png",
+      "tier": 4,
+      "titles": {
+        "tr": "Dostlar Piknikte",
+        "en": "Friends at a Picnic",
+        "az": "Dostlar piknikdə",
+        "es": "Amigos de picnic",
+        "ru": "Друзья на пикнике"
+      },
+      "subject": "the bunny, bear, cat and puppy on a picnic blanket",
+      "tags": [
+        "karakter"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-dostlar-045",
+      "file": "045-birlikte-kardan-adam.png",
+      "tier": 4,
+      "titles": {
+        "tr": "Birlikte Kardan Adam",
+        "en": "Building a Snowman Together",
+        "az": "Birlikdə qar adam",
+        "es": "Haciendo un muñeco de nieve",
+        "ru": "Лепим снеговика вместе"
+      },
+      "subject": "the polar bear and penguin building a snowman",
+      "tags": [
+        "karakter",
+        "kış"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-dostlar-046",
+      "file": "046-dostlar-bahcede.png",
+      "tier": 4,
+      "titles": {
+        "tr": "Dostlar Bahçede",
+        "en": "Friends in the Garden",
+        "az": "Dostlar bağda",
+        "es": "Amigos en el jardín",
+        "ru": "Друзья в саду"
+      },
+      "subject": "the frog, snail, bee and mushroom in a flower garden",
+      "tags": [
+        "karakter"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-dostlar-047",
+      "file": "047-agac-ev.png",
+      "tier": 4,
+      "titles": {
+        "tr": "Ağaç Ev",
+        "en": "Treehouse",
+        "az": "Ağac ev",
+        "es": "Casa del árbol",
+        "ru": "Домик на дереве"
+      },
+      "subject": "the friends looking out of a cosy treehouse",
+      "tags": [
+        "karakter"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-dostlar-048",
+      "file": "048-dostlar-denizde.png",
+      "tier": 4,
+      "titles": {
+        "tr": "Dostlar Denizde",
+        "en": "Friends at the Seaside",
+        "az": "Dostlar dənizdə",
+        "es": "Amigos en el mar",
+        "ru": "Друзья на море"
+      },
+      "subject": "the octopus, penguin and cat building a sandcastle",
+      "tags": [
+        "karakter",
+        "yaz"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-dostlar-049",
+      "file": "049-pasta-gunu.png",
+      "tier": 4,
+      "titles": {
+        "tr": "Pasta Günü",
+        "en": "Baking Day",
+        "az": "Pasta günü",
+        "es": "Día de repostería",
+        "ru": "День выпечки"
+      },
+      "subject": "the bear and bunny baking a cake with the cupcake character",
+      "tags": [
+        "karakter",
+        "yiyecek"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-dostlar-050",
+      "file": "050-kitap-okuma-kosesi.png",
+      "tier": 4,
+      "titles": {
+        "tr": "Kitap Okuma Köşesi",
+        "en": "Reading Corner",
+        "az": "Kitab künc",
+        "es": "Rincón de lectura",
+        "ru": "Уголок чтения"
+      },
+      "subject": "the cat and hedgehog reading picture books without text on cushions",
+      "tags": [
+        "karakter"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-dostlar-051",
+      "file": "051-ucurtma-tepesi.png",
+      "tier": 4,
+      "titles": {
+        "tr": "Uçurtma Tepesi",
+        "en": "Kite Hill",
+        "az": "Çərpələng təpəsi",
+        "es": "Colina de cometas",
+        "ru": "Холм воздушных змеев"
+      },
+      "subject": "the puppy and bird flying a kite on a hill",
+      "tags": [
+        "karakter"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-dostlar-052",
+      "file": "052-gece-kampi.png",
+      "tier": 4,
+      "titles": {
+        "tr": "Gece Kampı",
+        "en": "Night Camp",
+        "az": "Gecə düşərgəsi",
+        "es": "Campamento nocturno",
+        "ru": "Ночной лагерь"
+      },
+      "subject": "the friends around a small campfire with a tent and stars",
+      "tags": [
+        "karakter"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-dostlar-053",
+      "file": "053-cay-saati.png",
+      "tier": 5,
+      "titles": {
+        "tr": "Çay Saati",
+        "en": "Tea Time",
+        "az": "Çay vaxtı",
+        "es": "Hora del té",
+        "ru": "Чаепитие"
+      },
+      "subject": "the teapot character pouring tea for the cat and bear",
+      "tags": [
+        "karakter",
+        "yiyecek"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-dostlar-054",
+      "file": "054-dostlar-pazari.png",
+      "tier": 5,
+      "titles": {
+        "tr": "Dostlar Pazarı",
+        "en": "Friends' Market",
+        "az": "Dostlar bazarı",
+        "es": "Mercado de amigos",
+        "ru": "Рынок друзей"
+      },
+      "subject": "small stalls run by the friends with fruit, flowers and bread",
+      "tags": [
+        "karakter"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-dostlar-055",
+      "file": "055-bulut-treni.png",
+      "tier": 5,
+      "titles": {
+        "tr": "Bulut Treni",
+        "en": "Cloud Train",
+        "az": "Bulud qatarı",
+        "es": "Tren de nubes",
+        "ru": "Облачный поезд"
+      },
+      "subject": "a little train carrying the friends over fluffy clouds",
+      "tags": [
+        "karakter",
+        "gökyüzü"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-dostlar-056",
+      "file": "056-yagmurdan-sonra-dostlar.png",
+      "tier": 5,
+      "titles": {
+        "tr": "Yağmurdan Sonra Dostlar",
+        "en": "Friends after the Rain",
+        "az": "Yağışdan sonra dostlar",
+        "es": "Amigos tras la lluvia",
+        "ru": "Друзья после дождя"
+      },
+      "subject": "the umbrella, droplet and snail under a rainbow",
+      "tags": [
+        "karakter"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-dostlar-057",
+      "file": "057-kis-aksami.png",
+      "tier": 5,
+      "titles": {
+        "tr": "Kış Akşamı",
+        "en": "Winter Evening",
+        "az": "Qış axşamı",
+        "es": "Tarde de invierno",
+        "ru": "Зимний вечер"
+      },
+      "subject": "the friends in a snowy cottage by the fire",
+      "tags": [
+        "karakter",
+        "kış"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-dostlar-058",
+      "file": "058-bahar-senligi-dostlar.png",
+      "tier": 5,
+      "titles": {
+        "tr": "Bahar Şenliği Dostlar",
+        "en": "Friends' Spring Fair",
+        "az": "Dostların bahar şənliyi",
+        "es": "La feria de primavera",
+        "ru": "Весенняя ярмарка друзей"
+      },
+      "subject": "the friends at a fair with flowers, balloons and a small carousel",
+      "tags": [
+        "karakter"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-dostlar-059",
+      "file": "059-dostlar-okulu.png",
+      "tier": 5,
+      "titles": {
+        "tr": "Dostlar Okulu",
+        "en": "Friends' School",
+        "az": "Dostlar məktəbi",
+        "es": "La escuela de los amigos",
+        "ru": "Школа друзей"
+      },
+      "subject": "a tiny classroom with the friends at desks and drawings on the wall",
+      "tags": [
+        "karakter"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-dostlar-060",
+      "file": "060-mercan-altinda-saklambac.png",
+      "tier": 5,
+      "titles": {
+        "tr": "Mercan Altında Saklambaç",
+        "en": "Hide-and-Seek Under the Sea",
+        "az": "Dəniz altında gizlənpaç",
+        "es": "Escondite bajo el mar",
+        "ru": "Прятки под водой"
+      },
+      "subject": "the octopus and fish friends hiding among corals",
+      "tags": [
+        "karakter"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-dostlar-061",
+      "file": "061-kar-kuresinin-ici.png",
+      "tier": 5,
+      "titles": {
+        "tr": "Kar Küresinin İçi",
+        "en": "Inside the Snow Globe",
+        "az": "Qar kürəsinin içi",
+        "es": "Dentro de la bola de nieve",
+        "ru": "Внутри снежного шара"
+      },
+      "subject": "the polar bear and penguin in a tiny snowy village",
+      "tags": [
+        "karakter",
+        "kış"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-dostlar-062",
+      "file": "062-fener-alayi-dostlar.png",
+      "tier": 5,
+      "titles": {
+        "tr": "Fener Alayı Dostlar",
+        "en": "Friends' Lantern Walk",
+        "az": "Dostların fənər yürüşü",
+        "es": "Paseo de faroles",
+        "ru": "Прогулка с фонариками"
+      },
+      "subject": "the friends walking with paper lanterns at night",
+      "tags": [
+        "karakter"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-dostlar-063",
+      "file": "063-dostlar-orkestrasi.png",
+      "tier": 5,
+      "titles": {
+        "tr": "Dostlar Orkestrası",
+        "en": "Friends' Band",
+        "az": "Dostlar orkestri",
+        "es": "La banda de amigos",
+        "ru": "Оркестр друзей"
+      },
+      "subject": "the friends playing tiny drums, a flute and a xylophone",
+      "tags": [
+        "karakter"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-dostlar-064",
+      "file": "064-sonbahar-ormaninda.png",
+      "tier": 5,
+      "titles": {
+        "tr": "Sonbahar Ormanında",
+        "en": "In the Autumn Forest",
+        "az": "Payız meşəsində",
+        "es": "En el bosque otoñal",
+        "ru": "В осеннем лесу"
+      },
+      "subject": "the hedgehog, mushroom and bunny among falling leaves",
+      "tags": [
+        "karakter",
+        "sonbahar"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-dostlar-065",
+      "file": "065-dostlar-limani.png",
+      "tier": 5,
+      "titles": {
+        "tr": "Dostlar Limanı",
+        "en": "Friends' Harbor",
+        "az": "Dostlar limanı",
+        "es": "El puerto de los amigos",
+        "ru": "Гавань друзей"
+      },
+      "subject": "tiny boats with the friends sailing in a harbor",
+      "tags": [
+        "karakter"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-dostlar-066",
+      "file": "066-yildiz-seyri.png",
+      "tier": 6,
+      "titles": {
+        "tr": "Yıldız Seyri",
+        "en": "Stargazing",
+        "az": "Ulduz seyri",
+        "es": "Mirando estrellas",
+        "ru": "Наблюдение за звёздами"
+      },
+      "subject": "the friends on a hill with a small telescope and the star character waving",
+      "tags": [
+        "karakter",
+        "gökyüzü"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-dostlar-067",
+      "file": "067-dostlar-koyu.png",
+      "tier": 6,
+      "titles": {
+        "tr": "Dostlar Köyü",
+        "en": "Friends' Village",
+        "az": "Dostlar kəndi",
+        "es": "La aldea de los amigos",
+        "ru": "Деревня друзей"
+      },
+      "subject": "a village of round houses where each friend lives",
+      "tags": [
+        "karakter"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-dostlar-068",
+      "file": "068-buyuk-piknik.png",
+      "tier": 6,
+      "titles": {
+        "tr": "Büyük Piknik",
+        "en": "The Big Picnic",
+        "az": "Böyük piknik",
+        "es": "El gran picnic",
+        "ru": "Большой пикник"
+      },
+      "subject": "all the friends together on a meadow with food and games",
+      "tags": [
+        "karakter"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-dostlar-069",
+      "file": "069-mevsimler-boyu-dostlar.png",
+      "tier": 6,
+      "titles": {
+        "tr": "Mevsimler Boyu Dostlar",
+        "en": "Friends Through the Seasons",
+        "az": "Fəsillər boyu dostlar",
+        "es": "Amigos en todas las estaciones",
+        "ru": "Друзья во все времена года"
+      },
+      "subject": "four panels of the friends in spring, summer, autumn and winter",
+      "tags": [
+        "karakter"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-dostlar-070",
+      "file": "070-bulut-satosu-gezisi.png",
+      "tier": 6,
+      "titles": {
+        "tr": "Bulut Şatosu Gezisi",
+        "en": "Trip to the Cloud Castle",
+        "az": "Bulud qalasına səyahət",
+        "es": "Viaje al castillo de nubes",
+        "ru": "Поездка в облачный замок"
+      },
+      "subject": "the cloud character carrying friends to a castle in the sky",
+      "tags": [
+        "karakter",
+        "gökyüzü"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-dostlar-071",
+      "file": "071-dostlar-sirki.png",
+      "tier": 6,
+      "titles": {
+        "tr": "Dostlar Sirki",
+        "en": "Friends' Circus",
+        "az": "Dostlar sirki",
+        "es": "El circo de los amigos",
+        "ru": "Цирк друзей"
+      },
+      "subject": "a gentle circus tent with the friends juggling and balancing",
+      "tags": [
+        "karakter"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-dostlar-072",
+      "file": "072-gece-bahcesi.png",
+      "tier": 6,
+      "titles": {
+        "tr": "Gece Bahçesi",
+        "en": "Night Garden",
+        "az": "Gecə bağı",
+        "es": "Jardín nocturno",
+        "ru": "Ночной сад"
+      },
+      "subject": "the moon and star characters lighting a garden of sleeping friends",
+      "tags": [
+        "karakter"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-dostlar-073",
+      "file": "073-kayak-tepesi.png",
+      "tier": 6,
+      "titles": {
+        "tr": "Kayak Tepesi",
+        "en": "Ski Hill",
+        "az": "Qarlı xizək yamacı",
+        "es": "Colina de esquí",
+        "ru": "Лыжная горка"
+      },
+      "subject": "the friends sledding and skiing on a snowy slope",
+      "tags": [
+        "karakter",
+        "kış"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-dostlar-074",
+      "file": "074-dostlar-treni-yolculugu.png",
+      "tier": 6,
+      "titles": {
+        "tr": "Dostlar Treni Yolculuğu",
+        "en": "Friends' Train Journey",
+        "az": "Dostların qatar səyahəti",
+        "es": "El viaje en tren",
+        "ru": "Путешествие на поезде"
+      },
+      "subject": "a train with each friend in a window passing hills",
+      "tags": [
+        "karakter"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-dostlar-075",
+      "file": "075-denizalti-macerasi.png",
+      "tier": 6,
+      "titles": {
+        "tr": "Denizaltı Macerası",
+        "en": "Submarine Adventure",
+        "az": "Sualtı macərası",
+        "es": "Aventura en submarino",
+        "ru": "Подводное приключение"
+      },
+      "subject": "the friends in a round yellow submarine with fish around",
+      "tags": [
+        "karakter"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-dostlar-076",
+      "file": "076-dostlar-festivali.png",
+      "tier": 6,
+      "titles": {
+        "tr": "Dostlar Festivali",
+        "en": "Friends' Festival",
+        "az": "Dostlar festivalı",
+        "es": "Festival de amigos",
+        "ru": "Фестиваль друзей"
+      },
+      "subject": "a big festival with music, food stalls and balloons",
+      "tags": [
+        "karakter"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-dostlar-077",
+      "file": "077-agac-ev-koyu.png",
+      "tier": 6,
+      "titles": {
+        "tr": "Ağaç Ev Köyü",
+        "en": "Treehouse Village",
+        "az": "Ağac ev kəndi",
+        "es": "Aldea de casas del árbol",
+        "ru": "Деревня на деревьях"
+      },
+      "subject": "many treehouses linked by rope bridges",
+      "tags": [
+        "karakter"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-dostlar-078",
+      "file": "078-bulutlarin-ustunde.png",
+      "tier": 6,
+      "titles": {
+        "tr": "Bulutların Üstünde",
+        "en": "Above the Clouds",
+        "az": "Buludların üstündə",
+        "es": "Sobre las nubes",
+        "ru": "Над облаками"
+      },
+      "subject": "a world of cloud islands with the friends on each",
+      "tags": [
+        "karakter",
+        "gökyüzü"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-dostlar-079",
+      "file": "079-kis-senligi.png",
+      "tier": 7,
+      "titles": {
+        "tr": "Kış Şenliği",
+        "en": "Winter Festival",
+        "az": "Qış şənliyi",
+        "es": "Festival de invierno",
+        "ru": "Зимний праздник"
+      },
+      "subject": "an ice rink, lights and the friends skating",
+      "tags": [
+        "karakter",
+        "kış"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-dostlar-080",
+      "file": "080-dostlar-kutuphanesi.png",
+      "tier": 7,
+      "titles": {
+        "tr": "Dostlar Kütüphanesi",
+        "en": "Friends' Library",
+        "az": "Dostlar kitabxanası",
+        "es": "Biblioteca de amigos",
+        "ru": "Библиотека друзей"
+      },
+      "subject": "a round library with ladders and the friends reading",
+      "tags": [
+        "karakter"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-dostlar-081",
+      "file": "081-bahcede-bir-gun.png",
+      "tier": 7,
+      "titles": {
+        "tr": "Bahçede Bir Gün",
+        "en": "A Day in the Garden",
+        "az": "Bağda bir gün",
+        "es": "Un día en el jardín",
+        "ru": "День в саду"
+      },
+      "subject": "a detailed garden with all the friends doing different things",
+      "tags": [
+        "karakter"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-dostlar-082",
+      "file": "082-gece-yarisi-atistirmasi.png",
+      "tier": 7,
+      "titles": {
+        "tr": "Gece Yarısı Atıştırması",
+        "en": "Midnight Snack",
+        "az": "Gecəyarısı qəlyanaltı",
+        "es": "Merienda de medianoche",
+        "ru": "Полуночный перекус"
+      },
+      "subject": "the friends sneaking cookies in a moonlit kitchen",
+      "tags": [
+        "karakter",
+        "yiyecek"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-dostlar-083",
+      "file": "083-dostlar-sehri.png",
+      "tier": 7,
+      "titles": {
+        "tr": "Dostlar Şehri",
+        "en": "Friends' Town",
+        "az": "Dostlar şəhəri",
+        "es": "El pueblo de los amigos",
+        "ru": "Город друзей"
+      },
+      "subject": "a bustling little town with shops, a park and the friends everywhere",
+      "tags": [
+        "karakter"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-dostlar-084",
+      "file": "084-gokkusagi-koprusu.png",
+      "tier": 7,
+      "titles": {
+        "tr": "Gökkuşağı Köprüsü",
+        "en": "Rainbow Bridge",
+        "az": "Göy qurşağı körpüsü",
+        "es": "Puente arcoíris",
+        "ru": "Радужный мост"
+      },
+      "subject": "the friends walking across a rainbow between hills",
+      "tags": [
+        "karakter"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-dostlar-085",
+      "file": "085-buyuk-kutlama.png",
+      "tier": 7,
+      "titles": {
+        "tr": "Büyük Kutlama",
+        "en": "The Big Celebration",
+        "az": "Böyük şənlik",
+        "es": "La gran celebración",
+        "ru": "Большое празднование"
+      },
+      "subject": "all the friends celebrating with cake, music and confetti",
+      "tags": [
+        "karakter"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-dostlar-086",
+      "file": "086-dostlar-haritasi.png",
+      "tier": 7,
+      "titles": {
+        "tr": "Dostlar Haritası",
+        "en": "Map of the Friends' World",
+        "az": "Dostlar dünyasının xəritəsi",
+        "es": "Mapa del mundo de los amigos",
+        "ru": "Карта мира друзей"
+      },
+      "subject": "a picture map of the friends' village, forest, sea and cloud castle, no text",
+      "tags": [
+        "karakter"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-dostlar-087",
+      "file": "087-mevsim-senligi.png",
+      "tier": 7,
+      "titles": {
+        "tr": "Mevsim Şenliği",
+        "en": "Festival of the Seasons",
+        "az": "Fəsillər şənliyi",
+        "es": "Fiesta de las estaciones",
+        "ru": "Праздник времён года"
+      },
+      "subject": "the friends celebrating spring, summer, autumn and winter in one scene",
+      "tags": [
+        "karakter"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-dostlar-088",
+      "file": "088-sevimli-dostlar-albumu.png",
+      "tier": 7,
+      "titles": {
+        "tr": "Sevimli Dostlar Albümü",
+        "en": "Cute Friends Album",
+        "az": "Şirin dostlar albomu",
+        "es": "Álbum de amigos adorables",
+        "ru": "Альбом милых друзей"
+      },
+      "subject": "a page of framed portraits of every friend character, no text",
+      "tags": [
+        "karakter"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-dostlar-089",
+      "file": "089-dostlarin-tren-istasyonu.png",
+      "tier": 7,
+      "titles": {
+        "tr": "Dostların Tren İstasyonu",
+        "en": "Friends' Station",
+        "az": "Dostların stansiyası",
+        "es": "La estación de los amigos",
+        "ru": "Станция друзей"
+      },
+      "subject": "a busy little station where the friends wait with suitcases",
+      "tags": [
+        "karakter"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-dostlar-090",
+      "file": "090-dostlar-bahce-partisi.png",
+      "tier": 7,
+      "titles": {
+        "tr": "Dostlar Bahçe Partisi",
+        "en": "Friends' Garden Party",
+        "az": "Dostların bağ şənliyi",
+        "es": "Fiesta en el jardín",
+        "ru": "Садовая вечеринка друзей"
+      },
+      "subject": "a lantern-lit garden party with all the friends dancing",
+      "tags": [
+        "karakter"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-dostlar-091",
+      "file": "091-sevimli-dostlar.png",
+      "tier": 7,
+      "titles": {
+        "tr": "Sevimli Dostlar",
+        "en": "Cute Friends",
+        "az": "Şirin dostlar",
+        "es": "Amigos adorables",
+        "ru": "Милые друзья"
+      },
+      "subject": "a grand finale scene with every friend character together",
+      "tags": [
+        "karakter"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    }
+  ]
+}
