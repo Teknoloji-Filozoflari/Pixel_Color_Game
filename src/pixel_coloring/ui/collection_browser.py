@@ -7,6 +7,7 @@ from PySide6.QtWidgets import (
     QGridLayout,
     QHBoxLayout,
     QLayout,
+    QLineEdit,
     QMenu,
     QPushButton,
     QScrollArea,
@@ -21,7 +22,7 @@ from ..rendering.tile_cache import rgb_image
 from ..services.pack_manager import PackManager
 from ..services.packs import category_order, is_bundled_category
 from .home_actions import HomeAction
-from .i18n import LANGUAGES, number, painting_meaning, painting_title, tr
+from .i18n import LANGUAGES, number, painting_meaning, painting_title, search_key, tr
 from .progress_tile import ProgressTile
 from .widgets import ResponsiveGrid, button, label
 
@@ -281,7 +282,12 @@ def build_collection(window, root):
     def arrange_categories():
         nonlocal category_columns
         required = sum(tab.sizeHint().width() for tab in tabs) + 5 * (len(tabs) - 1) + 12
-        columns = len(tabs) if category_bar.width() >= required else (len(tabs) + 1) // 2
+        if category_bar.width() >= required:
+            columns = len(tabs)
+        else:
+            # Many categories (20+ with packs): as many equal columns as fit, in several rows.
+            widest = max(tab.sizeHint().width() for tab in tabs)
+            columns = max(1, min(len(tabs), (category_bar.width() - 12 + 5) // (widest + 5)))
         if columns == category_columns:
             return
         category_columns = columns
@@ -318,7 +324,18 @@ def build_collection(window, root):
     grid.setAlignment(Qt.AlignmentFlag.AlignTop)
     grid.setSpacing(10)
     scroll.setWidget(container)
-    content.addWidget(scroll, 1)
+    gallery = QVBoxLayout()
+    gallery.setSpacing(8)
+    search = QLineEdit()
+    search.setObjectName('collectionSearch')
+    search.setPlaceholderText(tr('Resim ara'))
+    search.setAccessibleName(tr('Resim ara'))
+    search.setClearButtonEnabled(True)
+    search.setText(window.collection_query if isinstance(getattr(window, 'collection_query', ''), str) else '')
+    gallery.addWidget(search)
+    gallery.addWidget(scroll, 1)
+    content.addLayout(gallery, 1)
+    window.collection_search = search
     tiles = []
     loaded_icons = set()
     icon_timer = QTimer(container)
@@ -439,6 +456,7 @@ def build_collection(window, root):
         tile.setProperty('level_tier', meta.get('tier', 99))
         tile.setProperty('level_difficulty', meta.get('difficulty', ''))
         tile.setProperty('level_category', cat)
+        tile.setProperty('search_text', search_key(display_title + ' ' + str(title)))
         tile.setProperty('progress_percent', float(percent or 0))
         tile.setProperty('last_played', float((progress.get(key) or (0, 0, 0, 0))[3] or 0))
         tile.clicked.connect(lambda checked=False, chosen=key: select(chosen))
@@ -448,6 +466,9 @@ def build_collection(window, root):
 
     def matches(key, cat, tile):
         if window.collection_category not in ('Tüm kategoriler', cat):
+            return False
+        query = search_key(search.text().strip())
+        if query and not all(word in tile.property('search_text') for word in query.split()):
             return False
         wanted_difficulty = difficulty.currentData()
         if wanted_difficulty and tile.property('level_difficulty') != wanted_difficulty:
@@ -481,7 +502,7 @@ def build_collection(window, root):
         visible = [(t, k) for t, k, c in sorted(tiles, key=sort_key) if matches(k, c, t)]
         columns = max(1, scroll.viewport().width() // 108)
         arrangement = (columns, status.currentData(), difficulty.currentData(), sort.currentData(),
-                       window.collection_category, tuple(key for _, key in visible))
+                       window.collection_category, search.text(), tuple(key for _, key in visible))
         if not force and arrangement == last_arrangement:
             if not icon_timer.isActive():
                 icon_timer.start(0)
@@ -533,6 +554,11 @@ def build_collection(window, root):
         arrange(force=True)
     for name, tab in window.category_buttons.items():
         tab.clicked.connect(lambda checked=False, selected=name: category_changed(selected))
+    def search_changed(text):
+        window.collection_query = text
+        arrange(force=True)
+
+    search.textChanged.connect(search_changed)
     container.resized.connect(arrange)
     scroll.viewport_resized.connect(arrange)
     previous_selection = window.collection_selected

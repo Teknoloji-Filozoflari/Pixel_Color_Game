@@ -2,6 +2,7 @@
 import json
 import logging
 import re
+import unicodedata
 from pathlib import Path
 
 from PySide6.QtCore import QLocale, QTranslator
@@ -61,6 +62,12 @@ def painting_title(painting_id, original):
         _missing.add((_language, painting_id))
         log.debug("Missing %s title for %s", _language, painting_id)
     return text
+
+
+def search_key(text):
+    """Fold text for searching: case, accents and the Turkish dotted/dotless i do not matter."""
+    decomposed = unicodedata.normalize('NFKD', str(text).casefold())
+    return ''.join(c for c in decomposed if not unicodedata.combining(c)).replace('ı', 'i')
 
 
 def number(value, decimals=0):

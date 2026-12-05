@@ -69,6 +69,7 @@ class MainWindow(QMainWindow):
         self.thumbnail_cache = {}
         self.collection_category = "Tüm kategoriler"
         self.collection_selected = None
+        self.collection_query = ""
         self.setWindowTitle("Piksel Atölyesi")
         self.resize(1280, 820)
         self.setMinimumSize(960, 640)
@@ -178,14 +179,22 @@ class MainWindow(QMainWindow):
                 painting = read_level(self.paths[id])
                 pixmap = QPixmap.fromImage(rgb_image(painting.palette[painting.target_map]))
             self.thumbnail_cache[id] = pixmap
-        return self.thumbnail_cache[id].scaled(
-            width,
-            height,
-            Qt.AspectRatioMode.KeepAspectRatio,
-            Qt.TransformationMode.SmoothTransformation
-            if max(self.metadata[id][2:4]) > 512
-            else Qt.TransformationMode.FastTransformation,
-        )
+        # Scaled copies are cached too, so scrolling a large collection back and forth never rescales.
+        key = (id, width, height)
+        if key not in self.thumbnail_cache:
+            self.thumbnail_cache[key] = self.thumbnail_cache[id].scaled(
+                width,
+                height,
+                Qt.AspectRatioMode.KeepAspectRatio,
+                Qt.TransformationMode.SmoothTransformation
+                if max(self.metadata[id][2:4]) > 512
+                else Qt.TransformationMode.FastTransformation,
+            )
+        return self.thumbnail_cache[key]
+
+    def forget_thumbnail(self, id):
+        for key in [key for key in self.thumbnail_cache if key == id or (isinstance(key, tuple) and key[0] == id)]:
+            del self.thumbnail_cache[key]
 
     def change_language(self, language):
         if language not in LANGUAGES or language == self.settings['language']:
@@ -342,7 +351,7 @@ class MainWindow(QMainWindow):
         try:
             self.saver.flush()
             delete_imported(self.database, id, self.data_dir / "paintings")
-            self.thumbnail_cache.pop(id, None)
+            self.forget_thumbnail(id)
             self.refresh_library()
             self.show_collection()
             self.statusBar().showMessage(tr("Resim ve boyama ilerlemesi silindi."), 5000)
