@@ -21,6 +21,7 @@ sys.path.insert(0, str(TOOLS))
 
 import content_meta  # noqa: E402
 import content_prompts  # noqa: E402
+import export_prompts_md  # noqa: E402
 import pipeline as cli  # noqa: E402
 
 RES = ROOT / "src/pixel_coloring/resources"
@@ -349,3 +350,11 @@ def test_missing_translation_stops_before_conversion(tmp_path):
     out = tmp_path / "out"
     assert cli.main(["build", str(folder), "--out", str(out), "--root", str(fake_root(tmp_path))]) == 1
     assert not out.exists()
+
+
+def test_export_matches_committed_prompts():
+    text = export_prompts_md.export(ROOT / "packaging/sources/sualti")
+    assert text.startswith("# Su Altı: 91 görsel istemi\n")
+    assert "## sample-sualti-091 · Su Altı Dünyası · kademe 7 · `091-" in text
+    committed = (ROOT / "packaging/sources/sualti/prompts/sample-sualti-091.txt").read_text("utf-8")
+    assert "```\n" + committed + "```\n" in text
