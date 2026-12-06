@@ -107,7 +107,7 @@
         "es": "Quipu inca",
         "ru": "Кипу инков"
       },
-      "subject": "one quipu: a main cord with many hanging knotted colored strings",
+      "subject": "one quipu: a thick main cord with five hanging knotted cords in bright colors",
       "tags": [
         "İnka"
       ],
@@ -558,7 +558,7 @@
         "es": "Colibrí de Nazca",
         "ru": "Колибри Наски"
       },
-      "subject": "the giant hummingbird line drawing on desert ground seen from above",
+      "subject": "the Nazca hummingbird drawn as a thick pale line on red desert ground, seen from above",
       "tags": [
         "And"
       ],
@@ -1552,7 +1552,7 @@
         "es": "Ciudad mercado Han",
         "ru": "Рыночный город Хань"
       },
-      "subject": "a walled market with stalls, ox-carts, a drum tower and silk sellers",
+      "subject": "a walled market street with silk stalls and one ox-cart, a drum tower behind",
       "tags": [
         "Çin",
         "günlük yaşam"
@@ -1575,7 +1575,7 @@
         "es": "Mañana en el Ganges",
         "ru": "Утро на Ганге"
       },
-      "subject": "an ancient riverside town with steps, boats, potters and cattle at dawn",
+      "subject": "riverside stone steps at dawn with a few wooden boats",
       "tags": [
         "Hint",
         "günlük yaşam"
@@ -1784,7 +1784,12 @@
         "date": "",
         "prompt_sha256": "",
         "edited": false
-      }
+      },
+      "grid": [
+        500,
+        400
+      ],
+      "colors": 44
     },
     {
       "id": "sample-antik-080",
@@ -1797,7 +1802,7 @@
         "es": "La ciudad de Çatalhöyük",
         "ru": "Город Чаталхёюк"
       },
-      "subject": "a panorama of the mud-brick town with rooftops, ladders, fields and a twin-peaked volcano behind",
+      "subject": "a wide view of the Çatalhöyük mound town beside a marsh, a twin-peaked volcano far behind",
       "tags": [
         "Çatalhöyük"
       ],
@@ -1806,7 +1811,12 @@
         "date": "",
         "prompt_sha256": "",
         "edited": false
-      }
+      },
+      "grid": [
+        800,
+        640
+      ],
+      "colors": 52
     },
     {
       "id": "sample-antik-081",
@@ -1828,7 +1838,12 @@
         "date": "",
         "prompt_sha256": "",
         "edited": false
-      }
+      },
+      "grid": [
+        1080,
+        864
+      ],
+      "colors": 60
     },
     {
       "id": "sample-antik-082",
@@ -1841,7 +1856,7 @@
         "es": "Ciudad maya",
         "ru": "Город майя"
       },
-      "subject": "temples, palaces, plazas, raised roads and fields of a Maya city at its height",
+      "subject": "a Maya ball court with sloped stone walls and a stone ring, a temple behind",
       "tags": [
         "Maya"
       ],
@@ -1850,7 +1865,12 @@
         "date": "",
         "prompt_sha256": "",
         "edited": false
-      }
+      },
+      "grid": [
+        1280,
+        800
+      ],
+      "colors": 60
     },
     {
       "id": "sample-antik-083",
@@ -1872,7 +1892,12 @@
         "date": "",
         "prompt_sha256": "",
         "edited": false
-      }
+      },
+      "grid": [
+        1280,
+        800
+      ],
+      "colors": 60
     },
     {
       "id": "sample-antik-084",
@@ -1885,7 +1910,7 @@
         "es": "Ciudad china antigua",
         "ru": "Древнекитайский город"
       },
-      "subject": "a walled Han capital with gate towers, wide avenues, markets and palaces",
+      "subject": "a great Han city gate tower over a wide avenue, city walls on both sides",
       "tags": [
         "Çin"
       ],
@@ -1894,7 +1919,12 @@
         "date": "",
         "prompt_sha256": "",
         "edited": false
-      }
+      },
+      "grid": [
+        1440,
+        960
+      ],
+      "colors": 60
     },
     {
       "id": "sample-antik-085",
@@ -1907,7 +1937,7 @@
         "es": "Mohenjo-daro",
         "ru": "Мохенджо-Даро"
       },
-      "subject": "a panorama of the brick city with its citadel mound, Great Bath, granary and lower town",
+      "subject": "the citadel mound of Mohenjo-Daro with its brick granary at sunset",
       "tags": [
         "İndus"
       ],
@@ -1916,7 +1946,12 @@
         "date": "",
         "prompt_sha256": "",
         "edited": false
-      }
+      },
+      "grid": [
+        1600,
+        1000
+      ],
+      "colors": 60
     },
     {
       "id": "sample-antik-086",
@@ -1929,7 +1964,7 @@
         "es": "Lidia y Frigia",
         "ru": "Лидия и Фригия"
       },
-      "subject": "a panorama from Phrygian highlands with rock monuments down to the Lydian gold river",
+      "subject": "the Pactolus river in Lydia with gold-washing fleeces on stones, Phrygian highlands far behind",
       "tags": [
         "Lidya",
         "Frig"
@@ -1939,7 +1974,12 @@
         "date": "",
         "prompt_sha256": "",
         "edited": false
-      }
+      },
+      "grid": [
+        1600,
+        1000
+      ],
+      "colors": 60
     },
     {
       "id": "sample-antik-087",
@@ -1961,7 +2001,12 @@
         "date": "",
         "prompt_sha256": "",
         "edited": false
-      }
+      },
+      "grid": [
+        1600,
+        1000
+      ],
+      "colors": 60
     },
     {
       "id": "sample-antik-088",
@@ -1974,7 +2019,7 @@
         "es": "Un día en los Andes",
         "ru": "День в Андах"
       },
-      "subject": "llamas, terraces, weavers, runners and a rope bridge in one mountain panorama",
+      "subject": "a llama herd on a high Andean pass with snowy peaks behind",
       "tags": [
         "İnka",
         "günlük yaşam"
@@ -1984,7 +2029,12 @@
         "date": "",
         "prompt_sha256": "",
         "edited": false
-      }
+      },
+      "grid": [
+        1600,
+        1000
+      ],
+      "colors": 60
     },
     {
       "id": "sample-antik-089",
@@ -1997,7 +2047,7 @@
         "es": "Ciudad de Meroe",
         "ru": "Город Мероэ"
       },
-      "subject": "Meroë, capital of Kush, with pyramids, iron furnaces and a river port",
+      "subject": "iron-smelting furnaces of Meroë by the Nile with palm trees",
       "tags": [
         "Nubya"
       ],
@@ -2006,7 +2056,12 @@
         "date": "",
         "prompt_sha256": "",
         "edited": false
-      }
+      },
+      "grid": [
+        1920,
+        1080
+      ],
+      "colors": 60
     },
     {
       "id": "sample-antik-090",
@@ -2019,7 +2074,7 @@
         "es": "Calle de oficios antiguos",
         "ru": "Улица древних ремёсел"
       },
-      "subject": "potters, weavers, bronze smiths, bead makers and papermakers side by side in an imagined street",
+      "subject": "an ancient potters' street with wheels, drying jars and a kiln",
       "tags": [
         "zanaat"
       ],
@@ -2028,7 +2083,12 @@
         "date": "",
         "prompt_sha256": "",
         "edited": false
-      }
+      },
+      "grid": [
+        1920,
+        1080
+      ],
+      "colors": 60
     },
     {
       "id": "sample-antik-091",
@@ -2041,7 +2101,7 @@
         "es": "El mundo antiguo",
         "ru": "Древний мир"
       },
-      "subject": "a grand panorama linking Göbeklitepe, the Indus, China, the Maya and the Andes, no text",
+      "subject": "a wide ancient river valley at sunset with a walled town, fields and boats",
       "tags": [
         "günlük yaşam"
       ],
@@ -2050,7 +2110,12 @@
         "date": "",
         "prompt_sha256": "",
         "edited": false
-      }
+      },
+      "grid": [
+        1920,
+        1080
+      ],
+      "colors": 60
     }
   ]
 }

@@ -75,7 +75,7 @@ def convert(image, tier, width, height, colors):
     """Run the cleanup chain; returns a :class:`Conversion` with its quality verdict."""
     gate = GATES[tier]
     _, (cmin, cmax) = tier_bounds(tier)
-    aspect_error = abs(image.width / image.height - ASPECT) / ASPECT
+    aspect_error = abs(image.width / image.height - width / height) / (width / height)
     grid = fit_to_grid(image, width, height)
     budget = colors
     for _ in range(RETRIES):

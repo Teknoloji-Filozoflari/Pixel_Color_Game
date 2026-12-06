@@ -2,7 +2,7 @@ Asset type: one full-color landscape 4:3 artwork for "Piksel Atölyesi", a numbe
 
 Subject: a blue water drop character with a shy smile.
 
-Composition for this difficulty: one or two large objects on a plain, single-color background; no small parts at all.
+Composition for this difficulty: one big object filling most of the frame on a plain single-color background that contrasts strongly with it; bold shapes, no thin lines, no tiny dots or marks, no small parts at all. It must read clearly as a small icon.
 Keep the main subject large, centered and entirely inside the frame, with breathing space on every side (about 6 percent margin). Simple, readable silhouette that stays recognizable at 73x55.
 
 Style: polished retro pixel-art storybook illustration. Broad flat color areas, crisp stepped pixel-cluster contours, connected color regions, a limited palette of about 12 clearly different colors. Simple soft daylight with at most one shadow tone per color; no strong gradients, no glow, no lens effects. Background calmer and less detailed than the subject.

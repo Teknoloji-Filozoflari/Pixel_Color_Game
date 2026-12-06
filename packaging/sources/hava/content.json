@@ -82,7 +82,7 @@
         "es": "Nevada",
         "ru": "Снегопад"
       },
-      "subject": "big snowflakes falling on a dark blue sky",
+      "subject": "five big white snowflakes on a dark blue sky",
       "tags": [
         "kar"
       ],
@@ -104,7 +104,7 @@
         "es": "Luna creciente y lucero",
         "ru": "Месяц и вечерняя звезда"
       },
-      "subject": "a thin crescent moon and one bright planet above a dark hill",
+      "subject": "a big crescent moon and one bright planet above a dark hill",
       "tags": [
         "gece"
       ],
@@ -192,7 +192,7 @@
         "es": "Carámbanos",
         "ru": "Сосульки"
       },
-      "subject": "icicles hanging from a roof edge",
+      "subject": "a row of thick icicles hanging from a red roof edge",
       "tags": [
         "kar"
       ],
@@ -214,7 +214,7 @@
         "es": "Gota de rocío",
         "ru": "Капля росы"
       },
-      "subject": "one dewdrop on a blade of grass in morning light",
+      "subject": "one big round dewdrop on a wide green leaf",
       "tags": [
         "su"
       ],
@@ -280,7 +280,7 @@
         "es": "Banco de niebla",
         "ru": "Полоса тумана"
       },
-      "subject": "a band of fog lying in a valley under clear sky",
+      "subject": "a thick white band of fog between two big green hills",
       "tags": [
         "sis"
       ],
@@ -302,7 +302,7 @@
         "es": "Chaparrón de verano",
         "ru": "Летний ливень"
       },
-      "subject": "a dark cloud dropping a rain curtain far over fields",
+      "subject": "a dark cloud dropping a rain curtain over a field with one red barn",
       "tags": [
         "yağmur"
       ],
@@ -324,7 +324,7 @@
         "es": "Cumulonimbo",
         "ru": "Кучево-дождевое облако"
       },
-      "subject": "a tall anvil-shaped storm cloud far away at sunset",
+      "subject": "a tall anvil-shaped storm cloud at sunset over flat fields",
       "tags": [
         "bulut",
         "fırtına"
@@ -347,7 +347,7 @@
         "es": "Cirros",
         "ru": "Перистые облака"
       },
-      "subject": "thin feathery clouds high in a blue sky",
+      "subject": "long white feathery clouds high in a blue sky above a green hill",
       "tags": [
         "bulut"
       ],
@@ -413,7 +413,7 @@
         "es": "Relámpago lejano",
         "ru": "Далёкая молния"
       },
-      "subject": "a thin lightning bolt far over the sea at night, calm shore in front",
+      "subject": "a bright lightning bolt over the sea at night, calm shore in front",
       "tags": [
         "fırtına"
       ],
@@ -501,7 +501,7 @@
         "es": "Lago brumoso al amanecer",
         "ru": "Туманное озеро на рассвете"
       },
-      "subject": "mist rising from a calm lake at dawn",
+      "subject": "a calm lake at dawn with flat bands of white mist and one rowing boat",
       "tags": [
         "sis"
       ],
@@ -545,7 +545,7 @@
         "es": "Granizo",
         "ru": "Град"
       },
-      "subject": "small round hailstones bouncing on a garden table",
+      "subject": "big round hailstones bouncing on a red garden table",
       "tags": [
         "yağmur"
       ],
@@ -1476,7 +1476,7 @@
         "es": "Capas del cielo",
         "ru": "Слои неба"
       },
-      "subject": "a tall view from fog at the ground to clouds, a plane and deep blue above",
+      "subject": "a plane flying above a sea of clouds, fog far below",
       "tags": [
         "bulut"
       ],
@@ -1580,13 +1580,13 @@
       "file": "072-mevsimlerin-gokyuzu.png",
       "tier": 6,
       "titles": {
-        "tr": "Mevsimlerin Gökyüzü",
-        "en": "Skies of the Seasons",
-        "az": "Fəsillərin səması",
-        "es": "Cielos de las estaciones",
-        "ru": "Небо времён года"
+        "tr": "Sonbahar Gökyüzü",
+        "en": "Autumn Sky",
+        "az": "Payız səması",
+        "es": "Cielo de otoño",
+        "ru": "Осеннее небо"
       },
-      "subject": "one landscape with four skies for spring, summer, autumn and winter",
+      "subject": "a late-autumn sky with low grey clouds over golden poplars",
       "tags": [
         "gökyüzü"
       ],
@@ -1744,7 +1744,7 @@
         "es": "Panorama del cielo",
         "ru": "Панорама неба"
       },
-      "subject": "a huge sky from sunrise on the left to night on the right",
+      "subject": "a long golden sunset over rolling hills with streaky clouds",
       "tags": [
         "gökyüzü"
       ],
@@ -1753,7 +1753,12 @@
         "date": "",
         "prompt_sha256": "",
         "edited": false
-      }
+      },
+      "grid": [
+        500,
+        400
+      ],
+      "colors": 44
     },
     {
       "id": "sample-hava-080",
@@ -1776,7 +1781,12 @@
         "date": "",
         "prompt_sha256": "",
         "edited": false
-      }
+      },
+      "grid": [
+        800,
+        640
+      ],
+      "colors": 52
     },
     {
       "id": "sample-hava-081",
@@ -1798,7 +1808,12 @@
         "date": "",
         "prompt_sha256": "",
         "edited": false
-      }
+      },
+      "grid": [
+        1080,
+        864
+      ],
+      "colors": 60
     },
     {
       "id": "sample-hava-082",
@@ -1820,7 +1835,12 @@
         "date": "",
         "prompt_sha256": "",
         "edited": false
-      }
+      },
+      "grid": [
+        1280,
+        800
+      ],
+      "colors": 60
     },
     {
       "id": "sample-hava-083",
@@ -1842,7 +1862,12 @@
         "date": "",
         "prompt_sha256": "",
         "edited": false
-      }
+      },
+      "grid": [
+        1280,
+        800
+      ],
+      "colors": 60
     },
     {
       "id": "sample-hava-084",
@@ -1855,7 +1880,7 @@
         "es": "Mundo del tiempo",
         "ru": "Мир погоды"
       },
-      "subject": "rain, sun, snow and fog in four parts of one valley",
+      "subject": "a sun shower: rain falling from one cloud while the sun lights a valley",
       "tags": [
         "gökyüzü"
       ],
@@ -1864,7 +1889,12 @@
         "date": "",
         "prompt_sha256": "",
         "edited": false
-      }
+      },
+      "grid": [
+        1440,
+        960
+      ],
+      "colors": 60
     },
     {
       "id": "sample-hava-085",
@@ -1886,7 +1916,12 @@
         "date": "",
         "prompt_sha256": "",
         "edited": false
-      }
+      },
+      "grid": [
+        1600,
+        1000
+      ],
+      "colors": 60
     },
     {
       "id": "sample-hava-086",
@@ -1909,7 +1944,12 @@
         "date": "",
         "prompt_sha256": "",
         "edited": false
-      }
+      },
+      "grid": [
+        1600,
+        1000
+      ],
+      "colors": 60
     },
     {
       "id": "sample-hava-087",
@@ -1922,7 +1962,7 @@
         "es": "Colores del cielo",
         "ru": "Цвета неба"
       },
-      "subject": "a band of skies from dawn pink to noon blue to dusk orange to night",
+      "subject": "a dawn sky in flat pink and gold bands over snowy mountains",
       "tags": [
         "gökyüzü"
       ],
@@ -1931,7 +1971,12 @@
         "date": "",
         "prompt_sha256": "",
         "edited": false
-      }
+      },
+      "grid": [
+        1600,
+        1000
+      ],
+      "colors": 60
     },
     {
       "id": "sample-hava-088",
@@ -1953,7 +1998,12 @@
         "date": "",
         "prompt_sha256": "",
         "edited": false
-      }
+      },
+      "grid": [
+        1600,
+        1000
+      ],
+      "colors": 60
     },
     {
       "id": "sample-hava-089",
@@ -1976,7 +2026,12 @@
         "date": "",
         "prompt_sha256": "",
         "edited": false
-      }
+      },
+      "grid": [
+        1920,
+        1080
+      ],
+      "colors": 60
     },
     {
       "id": "sample-hava-090",
@@ -1999,7 +2054,12 @@
         "date": "",
         "prompt_sha256": "",
         "edited": false
-      }
+      },
+      "grid": [
+        1920,
+        1080
+      ],
+      "colors": 60
     },
     {
       "id": "sample-hava-091",
@@ -2012,7 +2072,7 @@
         "es": "Cielo y fenómenos meteorológicos",
         "ru": "Небо и погода"
       },
-      "subject": "a grand finale scene with clouds, rainbow, snow, sun and aurora in one sky",
+      "subject": "fair-weather clouds sailing over a sunny valley with a winding river",
       "tags": [
         "gökyüzü"
       ],
@@ -2021,7 +2081,12 @@
         "date": "",
         "prompt_sha256": "",
         "edited": false
-      }
+      },
+      "grid": [
+        1920,
+        1080
+      ],
+      "colors": 60
     }
   ]
 }

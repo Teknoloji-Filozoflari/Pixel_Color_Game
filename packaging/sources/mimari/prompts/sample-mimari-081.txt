@@ -1,14 +1,14 @@
-Asset type: one full-color landscape 4:3 artwork for "Piksel Atölyesi", a numbered pixel color-by-number game. Category: Mimari ve Köprüler. Difficulty: Uzman (tier 7 of 7), later reduced to about 673x505 cells and 52 colors.
+Asset type: one full-color landscape 5:4 artwork for "Piksel Atölyesi", a numbered pixel color-by-number game. Category: Mimari ve Köprüler. Difficulty: Uzman (tier 7 of 7), later reduced to about 1080x864 cells and 60 colors.
 
 Subject: roofs, towers, bridges and walls of a generic old town.
 
-Composition for this difficulty: a rich, full scene with many details across the whole frame, still built from flat color areas.
-Keep the main subject large, centered and entirely inside the frame, with breathing space on every side (about 6 percent margin). Simple, readable silhouette that stays recognizable at 673x505.
+Composition for this difficulty: a wallpaper-quality, full-frame scene built around one main subject or one single place, rich in detail across the whole frame from its own setting: sky, landscape, architecture, textures and patterns. At most two or three kinds of supporting elements, one moment and one season. No collage, panels, split views, timelines or everything-at-once scenes; still built from flat color areas.
+The scene fills the frame edge to edge like a wallpaper; the main subject stays large and clearly readable at 1080x864.
 
-Style: polished retro pixel-art storybook illustration. Broad flat color areas, crisp stepped pixel-cluster contours, connected color regions, a limited palette of about 52 clearly different colors. Simple soft daylight with at most one shadow tone per color; no strong gradients, no glow, no lens effects. Background calmer and less detailed than the subject.
+Style: polished retro pixel-art storybook illustration. Broad flat color areas, crisp stepped pixel-cluster contours, connected color regions, a limited palette of about 60 clearly different colors. Simple soft daylight with at most one shadow tone per color; no strong gradients, no glow, no lens effects. The setting is detailed across the whole frame, calmer in contrast than the main subject.
 
 Building types and construction ideas shown clearly: arches, domes, bridges, towers and traditional houses. Historic or generic buildings only; no recognizable designs by living architects and no corporate buildings, signs, logos or readable text. World-famous landmarks belong to other categories, so prefer typical examples over specific monuments.
 
 Must not contain: any writing, letters, numerals, signatures, logos, brand names, watermarks, borders, frames, UI, collage, coloring grid, dithering, grain, noise, photographic textures, smooth gradients. No real or identifiable people, no celebrities, no sports clubs, teams or league emblems, no flags of organizations, no characters from films, cartoons, books or games, no imitation of a living artist's style, no copy of an existing artwork or photograph.
 
-Fully opaque finished colored artwork, landscape 4:3, about 1448x1086 pixels.
+Fully opaque finished colored artwork, landscape 5:4, about 1448x1158 pixels.

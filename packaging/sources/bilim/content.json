@@ -104,7 +104,7 @@
         "es": "Modelo de átomo",
         "ru": "Модель атома"
       },
-      "subject": "one simple atom model with three orbit rings around a round nucleus",
+      "subject": "one simple atom model with three thick orbit rings around a round nucleus",
       "tags": [
         "fizik"
       ],
@@ -325,7 +325,7 @@
         "es": "Imán y clavos",
         "ru": "Магнит и гвозди"
       },
-      "subject": "a horseshoe magnet lifting small iron nails",
+      "subject": "a horseshoe magnet lifting three big iron nails",
       "tags": [
         "fizik",
         "deney"
@@ -552,7 +552,7 @@
         "es": "Vida en una gota",
         "ru": "Жизнь в капле"
       },
-      "subject": "a round magnified view of a water drop with tiny paramecia and green algae",
+      "subject": "a round magnified view of a water drop with two big paramecia and green algae",
       "tags": [
         "biyoloji"
       ],
@@ -1478,7 +1478,7 @@
         "es": "Sala del centro de ciencias",
         "ru": "Зал научного центра"
       },
-      "subject": "an interactive science hall with a pendulum, a giant bubble ring and a light wall, visitors seen from behind",
+      "subject": "an interactive science hall with a giant bubble ring, visitors seen from behind",
       "tags": [
         "deney",
         "müze"
@@ -1723,7 +1723,7 @@
         "es": "Las mareas",
         "ru": "Приливы и отливы"
       },
-      "subject": "the same rocky bay shown at high tide and at low tide side by side",
+      "subject": "a rocky bay at low tide with wet sand, tide pools and a stranded rowing boat",
       "tags": [
         "su"
       ],
@@ -1767,7 +1767,7 @@
         "es": "Museo de ciencias naturales",
         "ru": "Музей естественных наук"
       },
-      "subject": "a grand museum atrium with a hanging whale skeleton, a dinosaur and minerals, visitors seen from behind",
+      "subject": "a museum atrium with a huge hanging whale skeleton, visitors seen from behind",
       "tags": [
         "müze",
         "fosil"
@@ -1777,7 +1777,12 @@
         "date": "",
         "prompt_sha256": "",
         "edited": false
-      }
+      },
+      "grid": [
+        500,
+        400
+      ],
+      "colors": 44
     },
     {
       "id": "sample-bilim-080",
@@ -1799,7 +1804,12 @@
         "date": "",
         "prompt_sha256": "",
         "edited": false
-      }
+      },
+      "grid": [
+        800,
+        640
+      ],
+      "colors": 52
     },
     {
       "id": "sample-bilim-081",
@@ -1812,7 +1822,7 @@
         "es": "Un mundo en una gota",
         "ru": "Мир в капле"
       },
-      "subject": "a huge magnified circle filled with diatoms, rotifers, algae and other tiny life in detail",
+      "subject": "a huge magnified circle with a few large diatoms and one rotifer",
       "tags": [
         "biyoloji"
       ],
@@ -1821,7 +1831,12 @@
         "date": "",
         "prompt_sha256": "",
         "edited": false
-      }
+      },
+      "grid": [
+        1080,
+        864
+      ],
+      "colors": 60
     },
     {
       "id": "sample-bilim-082",
@@ -1834,7 +1849,7 @@
         "es": "Ecosistema del lago",
         "ru": "Экосистема озера"
       },
-      "subject": "cross-section of a lake from shore to bottom with plants, fish, insects and birds",
+      "subject": "a calm lake shore with reeds, a heron and fish visible in the clear shallow water",
       "tags": [
         "ekoloji",
         "su"
@@ -1844,7 +1859,12 @@
         "date": "",
         "prompt_sha256": "",
         "edited": false
-      }
+      },
+      "grid": [
+        1280,
+        800
+      ],
+      "colors": 60
     },
     {
       "id": "sample-bilim-083",
@@ -1857,7 +1877,7 @@
         "es": "Ecosistema del bosque",
         "ru": "Лесная экосистема"
       },
-      "subject": "a forest from treetops to soil with animals, fungi and roots",
+      "subject": "a forest floor around a big old tree with mushrooms, mossy roots and a fox",
       "tags": [
         "ekoloji"
       ],
@@ -1866,7 +1886,12 @@
         "date": "",
         "prompt_sha256": "",
         "edited": false
-      }
+      },
+      "grid": [
+        1280,
+        800
+      ],
+      "colors": 60
     },
     {
       "id": "sample-bilim-084",
@@ -1879,7 +1904,7 @@
         "es": "Sala de minerales",
         "ru": "Зал минералов"
       },
-      "subject": "a museum room with glowing display cases of many colorful minerals and crystals",
+      "subject": "a museum room with a few glass cases of large colorful crystals",
       "tags": [
         "yer bilimi",
         "müze"
@@ -1889,7 +1914,12 @@
         "date": "",
         "prompt_sha256": "",
         "edited": false
-      }
+      },
+      "grid": [
+        1440,
+        960
+      ],
+      "colors": 60
     },
     {
       "id": "sample-bilim-085",
@@ -1902,7 +1932,7 @@
         "es": "Festival de ciencia",
         "ru": "Научный фестиваль"
       },
-      "subject": "an outdoor festival with tents, giant bubbles, water-bottle rockets and a weather balloon, people seen from behind",
+      "subject": "a big water-bottle rocket launching over a school field, children seen from behind",
       "tags": [
         "deney"
       ],
@@ -1911,7 +1941,12 @@
         "date": "",
         "prompt_sha256": "",
         "edited": false
-      }
+      },
+      "grid": [
+        1600,
+        1000
+      ],
+      "colors": 60
     },
     {
       "id": "sample-bilim-086",
@@ -1933,7 +1968,12 @@
         "date": "",
         "prompt_sha256": "",
         "edited": false
-      }
+      },
+      "grid": [
+        1600,
+        1000
+      ],
+      "colors": 60
     },
     {
       "id": "sample-bilim-087",
@@ -1946,7 +1986,7 @@
         "es": "Hacia el interior de la Tierra",
         "ru": "В глубины Земли"
       },
-      "subject": "a tall cut-away from a mountain top down through rock layers, caves and magma to the glowing core",
+      "subject": "a mountain cut-away showing rock layers and a cave down to a glowing magma pocket",
       "tags": [
         "yer bilimi"
       ],
@@ -1955,7 +1995,12 @@
         "date": "",
         "prompt_sha256": "",
         "edited": false
-      }
+      },
+      "grid": [
+        1600,
+        1000
+      ],
+      "colors": 60
     },
     {
       "id": "sample-bilim-088",
@@ -1968,7 +2013,7 @@
         "es": "Rutas migratorias",
         "ru": "Пути миграции"
       },
-      "subject": "a wide landscape with birds, whales and butterflies following curved migration paths, no text",
+      "subject": "a long V of storks flying over a wide green valley with a river and a village below",
       "tags": [
         "biyoloji"
       ],
@@ -1977,7 +2022,12 @@
         "date": "",
         "prompt_sha256": "",
         "edited": false
-      }
+      },
+      "grid": [
+        1600,
+        1000
+      ],
+      "colors": 60
     },
     {
       "id": "sample-bilim-089",
@@ -1990,7 +2040,7 @@
         "es": "Capas de la atmósfera",
         "ru": "Слои атмосферы"
       },
-      "subject": "a tall view from the ground through clouds, a plane, a weather balloon and auroras to dark blue sky",
+      "subject": "a weather balloon rising above a sea of clouds into a dark blue sky, mountain tops below",
       "tags": [
         "hava"
       ],
@@ -1999,7 +2049,12 @@
         "date": "",
         "prompt_sha256": "",
         "edited": false
-      }
+      },
+      "grid": [
+        1920,
+        1080
+      ],
+      "colors": 60
     },
     {
       "id": "sample-bilim-090",
@@ -2012,7 +2067,7 @@
         "es": "Patrones de la naturaleza",
         "ru": "Узоры природы"
       },
-      "subject": "a mosaic of natural spirals and hexagons: sunflower, shell, honeycomb, snow crystal and fern",
+      "subject": "a sunflower head close up showing its spiral seed pattern, a bee on the edge",
       "tags": [
         "desen"
       ],
@@ -2021,7 +2076,12 @@
         "date": "",
         "prompt_sha256": "",
         "edited": false
-      }
+      },
+      "grid": [
+        1920,
+        1080
+      ],
+      "colors": 60
     },
     {
       "id": "sample-bilim-091",
@@ -2034,7 +2094,7 @@
         "es": "Mundo de la ciencia",
         "ru": "Мир науки"
       },
-      "subject": "a grand scene joining a lab, a garden, a museum and a field station in one landscape",
+      "subject": "a field research tent by a mountain lake with a weather mast and a canoe",
       "tags": [
         "deney",
         "müze"
@@ -2044,7 +2104,12 @@
         "date": "",
         "prompt_sha256": "",
         "edited": false
-      }
+      },
+      "grid": [
+        1920,
+        1080
+      ],
+      "colors": 60
     }
   ]
 }

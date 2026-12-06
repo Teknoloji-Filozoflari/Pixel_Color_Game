@@ -21,6 +21,7 @@ sys.path.insert(0, str(TOOLS))
 
 import content_meta  # noqa: E402
 import content_prompts  # noqa: E402
+import export_prompts_md  # noqa: E402
 import pipeline as cli  # noqa: E402
 
 RES = ROOT / "src/pixel_coloring/resources"
@@ -214,6 +215,71 @@ def test_protected_subjects_are_refused(tmp_path):
     assert cli.main(["check", str(folder), "--root", str(fake_root(tmp_path))]) == 1
 
 
+
+@pytest.mark.parametrize("subject", [
+    "grand underwater scene combining reef, kelp, wreck, whales and divers",
+    "a grand finale scene with every friend character together",
+    "a collage of world, island, city, star and sea maps, no text",
+    "one garden in four panels from spring to winter",
+    "musicians and instruments from everywhere",
+    "dozens of instruments arranged by family on a big table",
+])
+def test_crowded_subjects_are_refused(subject):
+    assert content_prompts.subject_scope_problems(subject)
+
+
+@pytest.mark.parametrize("subject", [
+    "grandparents, parents and children together around a festive table",
+    "a mandala in four quarters: blossoms, sun, leaves and snow",
+    "a dense ball of thousands of stars",
+    "one tree split into four quarters: spring, summer, autumn and winter",
+    "cumulus, stratus and cirrus at different heights in one sky",
+])
+def test_scope_rules_allow_ordinary_subjects(subject):
+    assert content_prompts.subject_scope_problems(subject) == []
+
+
+@pytest.mark.parametrize("subject", [
+    "one quipu: a main cord with many hanging knotted colored strings",
+    "a thin lightning bolt far over the sea at night",
+    "a plate of tiny mantı with yogurt",
+    "one bright star above a dark horizon with faint stars around it",
+])
+def test_illegible_small_subjects_are_refused(subject):
+    assert content_prompts.subject_legibility_problems(subject, 1)
+
+
+def test_legibility_applies_only_to_low_tiers():
+    assert content_prompts.subject_legibility_problems("a plate of tiny mantı", 3) == []
+
+
+@pytest.mark.parametrize("grid, expected", [
+    ((1920, 1080), ("landscape 16:9", 1920, 1080)),
+    ((1600, 1000), ("landscape 16:10", 1600, 1000)),
+    ((1440, 960), ("landscape 3:2", 1448, 965)),
+    ((500, 400), ("landscape 5:4", 1448, 1158)),
+    ((73, 55), ("landscape 4:3", 1448, 1086)),
+])
+def test_output_size_follows_the_grid(grid, expected):
+    assert content_prompts.output_size(*grid) == expected
+
+
+def test_rich_tier_prompt_asks_for_the_grid_aspect(tmp_path):
+    loaded = content_meta.load_package(package(tmp_path, [item(tier=7, grid=[1920, 1080], colors=60)]))
+    text = content_prompts.render(loaded, loaded.items[0])
+    assert "1920x1080 cells and 60 colors" in text and "landscape 16:9, about 1920x1080 pixels" in text
+    assert "wallpaper" in text and "one main subject" in text
+
+
+def test_check_reports_crowded_and_illegible_subjects(tmp_path):
+    loaded = content_meta.load_package(package(tmp_path, [
+        item(subject="a grand finale scene of kites"),
+        item(id="sample-deneme-002", file="002.png", subject="many tiny kites far away"),
+    ]))
+    errors, _ = cli.check(loaded, tmp_path, require_files=False)
+    assert any("sample-deneme-001" in e and "kalabalık" in e for e in errors)
+    assert any("sample-deneme-002" in e and "küçük boyutta" in e for e in errors)
+
 # ------------------------------------------------------------------- CLI
 def fake_root(tmp_path):
     root = tmp_path / "root"
@@ -284,3 +350,37 @@ def test_missing_translation_stops_before_conversion(tmp_path):
     out = tmp_path / "out"
     assert cli.main(["build", str(folder), "--out", str(out), "--root", str(fake_root(tmp_path))]) == 1
     assert not out.exists()
+
+
+def test_export_matches_committed_prompts():
+    text = export_prompts_md.export(ROOT / "packaging/sources/sualti")
+    assert text.startswith("# Su Altı: 91 görsel istemi\n")
+    assert "## sample-sualti-091 · Su Altı Dünyası · kademe 7 · `091-" in text
+    committed = (ROOT / "packaging/sources/sualti/prompts/sample-sualti-091.txt").read_text("utf-8")
+    assert "```\n" + committed + "```\n" in text
+
+
+def test_rich_tier_prompt_never_mentions_another_aspect(tmp_path):
+    loaded = content_meta.load_package(package(tmp_path, [item(tier=7, grid=[1920, 1080], colors=60)]))
+    text = content_prompts.render(loaded, loaded.items[0])
+    assert "4:3" not in text and text.count("landscape 16:9") == 2
+
+
+def test_rich_tier_prompt_fills_the_frame(tmp_path):
+    loaded = content_meta.load_package(package(tmp_path, [item(), item(id="sample-deneme-002", file="002.png",
+                                                                       tier=7, grid=[1920, 1080], colors=60)]))
+    easy, rich = (content_prompts.render(loaded, entry) for entry in loaded.items)
+    assert "6 percent margin" in easy and "Background calmer and less detailed than the subject" in easy
+    assert "6 percent margin" not in rich and "Background calmer" not in rich
+    assert "edge to edge" in rich
+
+
+def test_aspect_error_is_measured_against_the_grid():
+    wide = Image.new("RGB", (192, 108), "white")
+    assert convert(wide, 7, 1920, 1080, 60).aspect_error < 0.01
+    assert convert(Image.new("RGB", (160, 120), "white"), 7, 1920, 1080, 60).aspect_error > 0.2
+
+
+def test_export_heading_counts_the_items():
+    text = export_prompts_md.export(ROOT / "packaging/sources/masallar-yenileme")
+    assert text.startswith("# Masallar ve Efsaneler: 4 görsel istemi\n")

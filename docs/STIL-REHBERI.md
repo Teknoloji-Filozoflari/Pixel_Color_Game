@@ -98,6 +98,13 @@ kategorilere hizmet eder.
 alanında marka, ünlü, "in the style of" gibi korumalı içerik çağrıştıran sözcükler varsa `check`
 hata verir.
 
+**Bir resim, bir konu.** Oyundaki Uzman resimlerinde (Kar Kaplanı, Lokomotif Deposu) tek bir ana konu
+ya da tek bir mekân büyük durur, zenginliği kendi çevresi verir. Kolaj, pano, bölünmüş görünüm ve
+"hepsi bir arada" finaller kullanılmaz; `check` bunları `subject_scope_problems` ile yakalar. 1–2.
+kademe (~70x55 ve ~120x90 hücre) kareyi dolduran tek büyük nesnedir: ince çizgi, minik nokta, soluk ya
+da uzak öğe küçük ızgarada kaybolur (`subject_legibility_problems`). Uzman kademesinin ızgarası oyundaki
+merdiveni izler (500x400'den 1920x1080'e); istem görseli ızgaranın kendi oranında ister (`output_size`).
+
 Kategori eki örneği (Su Altı): *"Underwater scenes in clear tropical water: fish, corals, sea turtles,
 shipwreck silhouettes. Light from above as two or three flat blue bands; no caustics or light rays."*
 

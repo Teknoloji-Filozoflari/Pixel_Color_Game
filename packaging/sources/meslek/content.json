@@ -246,7 +246,7 @@
         "es": "Cinta de sastre",
         "ru": "Портновский сантиметр"
       },
-      "subject": "a tailor's measuring tape without numbers, pins and a spool of thread",
+      "subject": "a rolled tailor's tape without numbers and a big spool of thread",
       "tags": [
         "zanaat",
         "araç gereç"
@@ -1469,7 +1469,7 @@
         "es": "Hospital infantil",
         "ru": "Детская больница"
       },
-      "subject": "a cheerful ward with nurses, doctors, balloons and painted walls, patients small or seen from behind",
+      "subject": "a cheerful children's ward with a nurse reading to a patient seen from behind",
       "tags": [
         "sağlık"
       ],
@@ -1758,7 +1758,7 @@
         "es": "Pueblo de oficios",
         "ru": "Город профессий"
       },
-      "subject": "a busy town cut-away with dozens of workers in shops, a clinic, a school and a fire station",
+      "subject": "a small town main street with a baker, a postman and a street sweeper at work",
       "tags": [
         "şehir"
       ],
@@ -1767,7 +1767,12 @@
         "date": "",
         "prompt_sha256": "",
         "edited": false
-      }
+      },
+      "grid": [
+        500,
+        400
+      ],
+      "colors": 44
     },
     {
       "id": "sample-meslek-080",
@@ -1780,7 +1785,7 @@
         "es": "Un día en el aeropuerto",
         "ru": "День в аэропорту"
       },
-      "subject": "pilots, cabin crew, baggage handlers, mechanics and caterers around a plain plane",
+      "subject": "a baggage team loading suitcases into a plain plane on the apron",
       "tags": [
         "ulaşım"
       ],
@@ -1789,7 +1794,12 @@
         "date": "",
         "prompt_sha256": "",
         "edited": false
-      }
+      },
+      "grid": [
+        800,
+        640
+      ],
+      "colors": 52
     },
     {
       "id": "sample-meslek-081",
@@ -1802,7 +1812,7 @@
         "es": "Artesanos del bazar",
         "ru": "Ремесленники базара"
       },
-      "subject": "a covered bazaar lane with a coppersmith, a spice seller, a tailor and a shoemaker",
+      "subject": "a covered bazaar lane with a coppersmith hammering a pot in an open shop",
       "tags": [
         "zanaat",
         "Türkiye"
@@ -1812,7 +1822,12 @@
         "date": "",
         "prompt_sha256": "",
         "edited": false
-      }
+      },
+      "grid": [
+        1080,
+        864
+      ],
+      "colors": 60
     },
     {
       "id": "sample-meslek-082",
@@ -1825,7 +1840,7 @@
         "es": "Gran obra",
         "ru": "Большая стройка"
       },
-      "subject": "a large site with cranes, an excavator, surveyors, welders and builders",
+      "subject": "a construction site with a tall crane and builders in helmets on scaffolding",
       "tags": [
         "inşaat"
       ],
@@ -1834,7 +1849,12 @@
         "date": "",
         "prompt_sha256": "",
         "edited": false
-      }
+      },
+      "grid": [
+        1280,
+        800
+      ],
+      "colors": 60
     },
     {
       "id": "sample-meslek-083",
@@ -1847,7 +1867,7 @@
         "es": "Un día en la escuela",
         "ru": "День в школе"
       },
-      "subject": "a school cut-away: teachers, a cook, a caretaker, a nurse and a librarian at work",
+      "subject": "a school kitchen with cooks serving lunch, children seen from behind",
       "tags": [
         "eğitim"
       ],
@@ -1856,7 +1876,12 @@
         "date": "",
         "prompt_sha256": "",
         "edited": false
-      }
+      },
+      "grid": [
+        1280,
+        800
+      ],
+      "colors": 60
     },
     {
       "id": "sample-meslek-084",
@@ -1869,7 +1894,7 @@
         "es": "Noche de teatro",
         "ru": "Театральный вечер"
       },
-      "subject": "a play on stage with actors, a lighting crew above and musicians in the pit, audience from behind",
+      "subject": "actors on a theatre stage under spotlights, audience seen from behind",
       "tags": [
         "sanat"
       ],
@@ -1878,7 +1903,12 @@
         "date": "",
         "prompt_sha256": "",
         "edited": false
-      }
+      },
+      "grid": [
+        1440,
+        960
+      ],
+      "colors": 60
     },
     {
       "id": "sample-meslek-085",
@@ -1891,7 +1921,7 @@
         "es": "Del campo al mercado",
         "ru": "С поля на рынок"
       },
-      "subject": "a panorama from fields and orchards to a truck and a lively market",
+      "subject": "a farmer driving a tractor with crates of apples out of an orchard",
       "tags": [
         "doğa",
         "hizmet"
@@ -1901,7 +1931,12 @@
         "date": "",
         "prompt_sha256": "",
         "edited": false
-      }
+      },
+      "grid": [
+        1600,
+        1000
+      ],
+      "colors": 60
     },
     {
       "id": "sample-meslek-086",
@@ -1914,7 +1949,7 @@
         "es": "Turno de noche",
         "ru": "Ночная смена"
       },
-      "subject": "a moonlit town cut-away with a nurse, a baker, a guard, a bus driver and a cleaner at work",
+      "subject": "a night nurse at a desk in a quiet hospital corridor, moonlight through the windows",
       "tags": [
         "şehir"
       ],
@@ -1923,7 +1958,12 @@
         "date": "",
         "prompt_sha256": "",
         "edited": false
-      }
+      },
+      "grid": [
+        1600,
+        1000
+      ],
+      "colors": 60
     },
     {
       "id": "sample-meslek-087",
@@ -1945,7 +1985,12 @@
         "date": "",
         "prompt_sha256": "",
         "edited": false
-      }
+      },
+      "grid": [
+        1600,
+        1000
+      ],
+      "colors": 60
     },
     {
       "id": "sample-meslek-088",
@@ -1958,7 +2003,7 @@
         "es": "Calle de los talleres",
         "ru": "Улица мастерских"
       },
-      "subject": "a street of open workshops: a blacksmith, a potter, a weaver and a carpenter",
+      "subject": "a blacksmith at an anvil in an open workshop on an old street",
       "tags": [
         "zanaat"
       ],
@@ -1967,7 +2012,12 @@
         "date": "",
         "prompt_sha256": "",
         "edited": false
-      }
+      },
+      "grid": [
+        1600,
+        1000
+      ],
+      "colors": 60
     },
     {
       "id": "sample-meslek-089",
@@ -1980,7 +2030,7 @@
         "es": "Preparando la fiesta",
         "ru": "Подготовка к празднику"
       },
-      "subject": "decorators, electricians, cooks and musicians setting up a town square fair",
+      "subject": "workers hanging string lights over a town square",
       "tags": [
         "şehir"
       ],
@@ -1989,7 +2039,12 @@
         "date": "",
         "prompt_sha256": "",
         "edited": false
-      }
+      },
+      "grid": [
+        1920,
+        1080
+      ],
+      "colors": 60
     },
     {
       "id": "sample-meslek-090",
@@ -2002,7 +2057,7 @@
         "es": "El oficio de mis sueños",
         "ru": "Профессия моей мечты"
       },
-      "subject": "a child seen from behind facing a wall of open doors, each showing a different job",
+      "subject": "a child seen from behind looking up at a big airplane in a hangar",
       "tags": [
         "eğitim"
       ],
@@ -2011,7 +2066,12 @@
         "date": "",
         "prompt_sha256": "",
         "edited": false
-      }
+      },
+      "grid": [
+        1920,
+        1080
+      ],
+      "colors": 60
     },
     {
       "id": "sample-meslek-091",
@@ -2024,7 +2084,7 @@
         "es": "Mundo de los oficios",
         "ru": "Мир профессий"
       },
-      "subject": "workers from many jobs together on a hill over a town at sunrise",
+      "subject": "a builder, a doctor and a farmer standing together on a hill over a town at sunrise",
       "tags": [
         "şehir"
       ],
@@ -2033,7 +2093,12 @@
         "date": "",
         "prompt_sha256": "",
         "edited": false
-      }
+      },
+      "grid": [
+        1920,
+        1080
+      ],
+      "colors": 60
     }
   ]
 }

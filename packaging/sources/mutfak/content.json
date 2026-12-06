@@ -193,7 +193,7 @@
         "es": "Mantı",
         "ru": "Манты"
       },
-      "subject": "a plate of tiny mantı with yogurt and red pepper butter",
+      "subject": "a plate of mantı dumplings under white yogurt with a red pepper butter swirl",
       "tags": [
         "ana yemek"
       ],
@@ -237,7 +237,7 @@
         "es": "Pişmaniye",
         "ru": "Пишмание"
       },
-      "subject": "a small pile of fluffy white pişmaniye threads",
+      "subject": "one round fluffy nest of white pişmaniye on a plate",
       "tags": [
         "tatlı"
       ],
@@ -1753,7 +1753,7 @@
         "es": "La mesa de siete regiones",
         "ru": "Стол семи регионов"
       },
-      "subject": "a long table with famous dishes from every region of Turkey, no map or text",
+      "subject": "a long table with a few regional dishes: mantı, kebap, hamsi and baklava, no text",
       "tags": [
         "yöresel"
       ],
@@ -1762,7 +1762,12 @@
         "date": "",
         "prompt_sha256": "",
         "edited": false
-      }
+      },
+      "grid": [
+        500,
+        400
+      ],
+      "colors": 44
     },
     {
       "id": "sample-mutfak-080",
@@ -1784,7 +1789,12 @@
         "date": "",
         "prompt_sha256": "",
         "edited": false
-      }
+      },
+      "grid": [
+        800,
+        640
+      ],
+      "colors": 52
     },
     {
       "id": "sample-mutfak-081",
@@ -1806,7 +1816,12 @@
         "date": "",
         "prompt_sha256": "",
         "edited": false
-      }
+      },
+      "grid": [
+        1080,
+        864
+      ],
+      "colors": 60
     },
     {
       "id": "sample-mutfak-082",
@@ -1828,7 +1843,12 @@
         "date": "",
         "prompt_sha256": "",
         "edited": false
-      }
+      },
+      "grid": [
+        1280,
+        800
+      ],
+      "colors": 60
     },
     {
       "id": "sample-mutfak-083",
@@ -1850,7 +1870,12 @@
         "date": "",
         "prompt_sha256": "",
         "edited": false
-      }
+      },
+      "grid": [
+        1280,
+        800
+      ],
+      "colors": 60
     },
     {
       "id": "sample-mutfak-084",
@@ -1873,7 +1898,12 @@
         "date": "",
         "prompt_sha256": "",
         "edited": false
-      }
+      },
+      "grid": [
+        1440,
+        960
+      ],
+      "colors": 60
     },
     {
       "id": "sample-mutfak-085",
@@ -1886,7 +1916,7 @@
         "es": "Festival de comida callejera",
         "ru": "Фестиваль уличной еды"
       },
-      "subject": "a lively square with carts of simit, kumpir, corn and chestnuts",
+      "subject": "a simit cart and a roasted corn cart on a lively square",
       "tags": [
         "sokak lezzeti"
       ],
@@ -1895,7 +1925,12 @@
         "date": "",
         "prompt_sha256": "",
         "edited": false
-      }
+      },
+      "grid": [
+        1600,
+        1000
+      ],
+      "colors": 60
     },
     {
       "id": "sample-mutfak-086",
@@ -1917,7 +1952,12 @@
         "date": "",
         "prompt_sha256": "",
         "edited": false
-      }
+      },
+      "grid": [
+        1600,
+        1000
+      ],
+      "colors": 60
     },
     {
       "id": "sample-mutfak-087",
@@ -1939,7 +1979,12 @@
         "date": "",
         "prompt_sha256": "",
         "edited": false
-      }
+      },
+      "grid": [
+        1600,
+        1000
+      ],
+      "colors": 60
     },
     {
       "id": "sample-mutfak-088",
@@ -1962,7 +2007,12 @@
         "date": "",
         "prompt_sha256": "",
         "edited": false
-      }
+      },
+      "grid": [
+        1600,
+        1000
+      ],
+      "colors": 60
     },
     {
       "id": "sample-mutfak-089",
@@ -1975,7 +2025,7 @@
         "es": "Bazar del sureste",
         "ru": "Базар юго-востока"
       },
-      "subject": "a stone bazaar with pistachio, peppers, coppersmiths and kebab grills",
+      "subject": "a stone bazaar with pistachio sacks and a coppersmith's shop",
       "tags": [
         "pazar",
         "yöresel"
@@ -1985,7 +2035,12 @@
         "date": "",
         "prompt_sha256": "",
         "edited": false
-      }
+      },
+      "grid": [
+        1920,
+        1080
+      ],
+      "colors": 60
     },
     {
       "id": "sample-mutfak-090",
@@ -2007,7 +2062,12 @@
         "date": "",
         "prompt_sha256": "",
         "edited": false
-      }
+      },
+      "grid": [
+        1920,
+        1080
+      ],
+      "colors": 60
     },
     {
       "id": "sample-mutfak-091",
@@ -2020,7 +2080,7 @@
         "es": "Cocina turca",
         "ru": "Турецкая кухня"
       },
-      "subject": "a grand finale scene of a festive table with dishes from all over Turkey",
+      "subject": "a big copper pot of pilaf being served at a long village feast table, guests seen from behind",
       "tags": [
         "yöresel"
       ],
@@ -2029,7 +2089,12 @@
         "date": "",
         "prompt_sha256": "",
         "edited": false
-      }
+      },
+      "grid": [
+        1920,
+        1080
+      ],
+      "colors": 60
     }
   ]
 }

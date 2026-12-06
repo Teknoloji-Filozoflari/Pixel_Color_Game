@@ -106,7 +106,7 @@
         "es": "Abeja melífera",
         "ru": "Медоносная пчела"
       },
-      "subject": "one honeybee on a daisy",
+      "subject": "one big honeybee on a daisy, close up",
       "tags": [
         "böcek"
       ],
@@ -239,7 +239,7 @@
         "es": "Luciérnaga",
         "ru": "Светлячок"
       },
-      "subject": "one glowing firefly at dusk",
+      "subject": "one big firefly on a leaf, close up, its tail glowing yellow",
       "tags": [
         "böcek"
       ],
@@ -1486,7 +1486,7 @@
         "es": "Pueblo de cigüeñas",
         "ru": "Деревня аистов"
       },
-      "subject": "storks nesting on every roof and chimney of a village",
+      "subject": "storks nesting on the roofs and chimneys of a village",
       "tags": [
         "kuş",
         "göçmen"
@@ -1664,7 +1664,7 @@
         "es": "Jardín de aves e insectos",
         "ru": "Сад птиц и насекомых"
       },
-      "subject": "a garden with birds, butterflies and bees at every flower and branch",
+      "subject": "a flowering garden with a hoopoe on the lawn and bees on the flowers",
       "tags": [
         "kuş",
         "böcek"
@@ -1764,7 +1764,12 @@
         "date": "",
         "prompt_sha256": "",
         "edited": false
-      }
+      },
+      "grid": [
+        500,
+        400
+      ],
+      "colors": 44
     },
     {
       "id": "sample-kus-080",
@@ -1777,7 +1782,7 @@
         "es": "Coro del amanecer",
         "ru": "Утренний хор"
       },
-      "subject": "many songbirds singing in a blossoming orchard at sunrise",
+      "subject": "a few songbirds singing in a blossoming orchard at sunrise",
       "tags": [
         "kuş"
       ],
@@ -1786,7 +1791,12 @@
         "date": "",
         "prompt_sha256": "",
         "edited": false
-      }
+      },
+      "grid": [
+        800,
+        640
+      ],
+      "colors": 52
     },
     {
       "id": "sample-kus-081",
@@ -1799,7 +1809,7 @@
         "es": "Arriba y abajo del suelo",
         "ru": "Над и под землёй"
       },
-      "subject": "birds and bees above, ants, beetles and worms below ground in a cut-away",
+      "subject": "a cut-away anthill under a meadow with ants carrying food",
       "tags": [
         "böcek"
       ],
@@ -1808,7 +1818,12 @@
         "date": "",
         "prompt_sha256": "",
         "edited": false
-      }
+      },
+      "grid": [
+        1080,
+        864
+      ],
+      "colors": 60
     },
     {
       "id": "sample-kus-082",
@@ -1821,7 +1836,7 @@
         "es": "Panorama del santuario de aves",
         "ru": "Панорама птичьего заповедника"
       },
-      "subject": "a wide wetland with thousands of birds, reeds and islands",
+      "subject": "a wide wetland with flocks of birds over reed islands",
       "tags": [
         "kuş",
         "Türkiye"
@@ -1831,7 +1846,12 @@
         "date": "",
         "prompt_sha256": "",
         "edited": false
-      }
+      },
+      "grid": [
+        1280,
+        800
+      ],
+      "colors": 60
     },
     {
       "id": "sample-kus-083",
@@ -1844,7 +1864,7 @@
         "es": "Reino de los insectos",
         "ru": "Царство насекомых"
       },
-      "subject": "a detailed meadow at insect height with dozens of species",
+      "subject": "a meadow at insect height with a stag beetle, a ladybird and a bee",
       "tags": [
         "böcek"
       ],
@@ -1853,7 +1873,12 @@
         "date": "",
         "prompt_sha256": "",
         "edited": false
-      }
+      },
+      "grid": [
+        1280,
+        800
+      ],
+      "colors": 60
     },
     {
       "id": "sample-kus-084",
@@ -1866,7 +1891,7 @@
         "es": "Jardín de mariposas",
         "ru": "Сад бабочек"
       },
-      "subject": "a summer garden full of butterflies of every color",
+      "subject": "a summer cottage garden full of flowers and colorful butterflies, a wooden fence and a path",
       "tags": [
         "kelebek"
       ],
@@ -1875,7 +1900,12 @@
         "date": "",
         "prompt_sha256": "",
         "edited": false
-      }
+      },
+      "grid": [
+        1440,
+        960
+      ],
+      "colors": 60
     },
     {
       "id": "sample-kus-085",
@@ -1898,7 +1928,12 @@
         "date": "",
         "prompt_sha256": "",
         "edited": false
-      }
+      },
+      "grid": [
+        1600,
+        1000
+      ],
+      "colors": 60
     },
     {
       "id": "sample-kus-086",
@@ -1921,7 +1956,12 @@
         "date": "",
         "prompt_sha256": "",
         "edited": false
-      }
+      },
+      "grid": [
+        1600,
+        1000
+      ],
+      "colors": 60
     },
     {
       "id": "sample-kus-087",
@@ -1943,7 +1983,12 @@
         "date": "",
         "prompt_sha256": "",
         "edited": false
-      }
+      },
+      "grid": [
+        1600,
+        1000
+      ],
+      "colors": 60
     },
     {
       "id": "sample-kus-088",
@@ -1956,7 +2001,7 @@
         "es": "Aves en cada estación",
         "ru": "Птицы во все сезоны"
       },
-      "subject": "one tree in four seasons with the birds that visit it",
+      "subject": "one big blossoming tree in spring with several small birds visiting",
       "tags": [
         "kuş"
       ],
@@ -1965,7 +2010,12 @@
         "date": "",
         "prompt_sha256": "",
         "edited": false
-      }
+      },
+      "grid": [
+        1600,
+        1000
+      ],
+      "colors": 60
     },
     {
       "id": "sample-kus-089",
@@ -1988,7 +2038,12 @@
         "date": "",
         "prompt_sha256": "",
         "edited": false
-      }
+      },
+      "grid": [
+        1920,
+        1080
+      ],
+      "colors": 60
     },
     {
       "id": "sample-kus-090",
@@ -2001,7 +2056,7 @@
         "es": "Alas en los estratos del bosque",
         "ru": "Крылья в ярусах леса"
       },
-      "subject": "a forest cut-away from canopy to floor with birds and insects at each level",
+      "subject": "a tall old oak with an owl in a hollow and beetles on the bark",
       "tags": [
         "kuş",
         "böcek"
@@ -2011,7 +2066,12 @@
         "date": "",
         "prompt_sha256": "",
         "edited": false
-      }
+      },
+      "grid": [
+        1920,
+        1080
+      ],
+      "colors": 60
     },
     {
       "id": "sample-kus-091",
@@ -2024,7 +2084,7 @@
         "es": "Aves e insectos",
         "ru": "Птицы и насекомые"
       },
-      "subject": "a grand finale scene of birds and insects in a meadow, forest and lake",
+      "subject": "a tall reed bed with bearded reedlings and a hovering dragonfly",
       "tags": [
         "kuş",
         "böcek"
@@ -2034,7 +2094,12 @@
         "date": "",
         "prompt_sha256": "",
         "edited": false
-      }
+      },
+      "grid": [
+        1920,
+        1080
+      ],
+      "colors": 60
     }
   ]
 }

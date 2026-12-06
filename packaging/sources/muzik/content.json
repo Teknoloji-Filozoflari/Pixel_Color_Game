@@ -1485,7 +1485,7 @@
         "es": "Museo de instrumentos",
         "ru": "Музей инструментов"
       },
-      "subject": "glass cases of instruments from many countries",
+      "subject": "glass cases of a few old instruments in a quiet museum hall",
       "tags": [
         "dünya çalgısı"
       ],
@@ -1575,7 +1575,7 @@
         "es": "Fiesta de tambores",
         "ru": "Праздник барабанов"
       },
-      "subject": "drummers from many cultures playing together on a square",
+      "subject": "a ring of drummers playing on a square at dusk",
       "tags": [
         "vurmalı",
         "dünya çalgısı"
@@ -1732,7 +1732,7 @@
         "es": "Árbol de la música",
         "ru": "Музыкальное дерево"
       },
-      "subject": "a tree whose branches hold instruments of every kind, playful but realistic instruments",
+      "subject": "a tree whose branches hold a hanging saz, a drum and a violin, playful but realistic instruments",
       "tags": [
         "çocuk"
       ],
@@ -1754,7 +1754,7 @@
         "es": "Orquesta del mundo",
         "ru": "Оркестр мира"
       },
-      "subject": "musicians with instruments from many countries on one stage",
+      "subject": "three musicians playing a saz, a sitar and a guitar together on a small stage",
       "tags": [
         "dünya çalgısı",
         "topluluk"
@@ -1787,7 +1787,12 @@
         "date": "",
         "prompt_sha256": "",
         "edited": false
-      }
+      },
+      "grid": [
+        500,
+        400
+      ],
+      "colors": 44
     },
     {
       "id": "sample-muzik-080",
@@ -1800,7 +1805,7 @@
         "es": "Panorama de la música turca",
         "ru": "Панорама турецкой музыки"
       },
-      "subject": "mehter, fasıl, folk and Black Sea musicians in one scene",
+      "subject": "Black Sea musicians with kemençe and tulum on a green hillside",
       "tags": [
         "Türk çalgısı"
       ],
@@ -1809,7 +1814,12 @@
         "date": "",
         "prompt_sha256": "",
         "edited": false
-      }
+      },
+      "grid": [
+        800,
+        640
+      ],
+      "colors": 52
     },
     {
       "id": "sample-muzik-081",
@@ -1822,7 +1832,7 @@
         "es": "Fiesta de música callejera",
         "ru": "Праздник уличной музыки"
       },
-      "subject": "musicians on every corner of an old town square",
+      "subject": "a few street musicians playing on an old town square",
       "tags": [
         "sokak"
       ],
@@ -1831,7 +1841,12 @@
         "date": "",
         "prompt_sha256": "",
         "edited": false
-      }
+      },
+      "grid": [
+        1080,
+        864
+      ],
+      "colors": 60
     },
     {
       "id": "sample-muzik-082",
@@ -1844,7 +1859,7 @@
         "es": "Atlas de instrumentos",
         "ru": "Атлас инструментов"
       },
-      "subject": "dozens of instruments arranged by family on a big table, no text",
+      "subject": "a table with one instrument from each family: a violin, a flute, a trumpet and a drum, no text",
       "tags": [
         "dünya çalgısı"
       ],
@@ -1853,7 +1868,12 @@
         "date": "",
         "prompt_sha256": "",
         "edited": false
-      }
+      },
+      "grid": [
+        1280,
+        800
+      ],
+      "colors": 60
     },
     {
       "id": "sample-muzik-083",
@@ -1875,7 +1895,12 @@
         "date": "",
         "prompt_sha256": "",
         "edited": false
-      }
+      },
+      "grid": [
+        1280,
+        800
+      ],
+      "colors": 60
     },
     {
       "id": "sample-muzik-084",
@@ -1888,7 +1913,7 @@
         "es": "Ciudad de la música",
         "ru": "Город музыки"
       },
-      "subject": "a town where every window shows someone playing music",
+      "subject": "a narrow street where a few windows show people playing music",
       "tags": [
         "topluluk"
       ],
@@ -1897,7 +1922,12 @@
         "date": "",
         "prompt_sha256": "",
         "edited": false
-      }
+      },
+      "grid": [
+        1440,
+        960
+      ],
+      "colors": 60
     },
     {
       "id": "sample-muzik-085",
@@ -1920,7 +1950,12 @@
         "date": "",
         "prompt_sha256": "",
         "edited": false
-      }
+      },
+      "grid": [
+        1600,
+        1000
+      ],
+      "colors": 60
     },
     {
       "id": "sample-muzik-086",
@@ -1943,7 +1978,12 @@
         "date": "",
         "prompt_sha256": "",
         "edited": false
-      }
+      },
+      "grid": [
+        1600,
+        1000
+      ],
+      "colors": 60
     },
     {
       "id": "sample-muzik-087",
@@ -1965,7 +2005,12 @@
         "date": "",
         "prompt_sha256": "",
         "edited": false
-      }
+      },
+      "grid": [
+        1600,
+        1000
+      ],
+      "colors": 60
     },
     {
       "id": "sample-muzik-088",
@@ -1987,7 +2032,12 @@
         "date": "",
         "prompt_sha256": "",
         "edited": false
-      }
+      },
+      "grid": [
+        1600,
+        1000
+      ],
+      "colors": 60
     },
     {
       "id": "sample-muzik-089",
@@ -2000,7 +2050,7 @@
         "es": "El viaje de la música",
         "ru": "Путешествие музыки"
       },
-      "subject": "instruments from ancient flutes to pianos along a winding path",
+      "subject": "an old music room with a harp, a lute and a piano by a tall window",
       "tags": [
         "dünya çalgısı"
       ],
@@ -2009,7 +2059,12 @@
         "date": "",
         "prompt_sha256": "",
         "edited": false
-      }
+      },
+      "grid": [
+        1920,
+        1080
+      ],
+      "colors": 60
     },
     {
       "id": "sample-muzik-090",
@@ -2031,7 +2086,12 @@
         "date": "",
         "prompt_sha256": "",
         "edited": false
-      }
+      },
+      "grid": [
+        1920,
+        1080
+      ],
+      "colors": 60
     },
     {
       "id": "sample-muzik-091",
@@ -2044,7 +2104,7 @@
         "es": "Música e instrumentos",
         "ru": "Музыка и инструменты"
       },
-      "subject": "a grand finale scene of musicians and instruments from everywhere",
+      "subject": "a luthier's workshop with a saz and an oud being made, tools on the wall",
       "tags": [
         "topluluk"
       ],
@@ -2053,7 +2113,12 @@
         "date": "",
         "prompt_sha256": "",
         "edited": false
-      }
+      },
+      "grid": [
+        1920,
+        1080
+      ],
+      "colors": 60
     }
   ]
 }

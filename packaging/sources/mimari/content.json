@@ -1639,7 +1639,7 @@
         "es": "Ciudad de muchos puentes",
         "ru": "Город многих мостов"
       },
-      "subject": "a river city with many bridges of different types",
+      "subject": "a river city with three bridges of different types",
       "tags": [
         "köprü"
       ],
@@ -1728,7 +1728,7 @@
         "es": "Camino de la arquitectura",
         "ru": "Путь через архитектуру"
       },
-      "subject": "a road passing a hut, a stone house, a castle, a mansion and a modern house",
+      "subject": "an old street where a wooden house, a stone house and a modern house stand side by side",
       "tags": [
         "yapı"
       ],
@@ -1759,7 +1759,12 @@
         "date": "",
         "prompt_sha256": "",
         "edited": false
-      }
+      },
+      "grid": [
+        500,
+        400
+      ],
+      "colors": 44
     },
     {
       "id": "sample-mimari-080",
@@ -1772,7 +1777,7 @@
         "es": "Casas del mundo",
         "ru": "Дома мира"
       },
-      "subject": "an igloo, a yurt, a stilt house, a cave house and a log cabin in one landscape",
+      "subject": "a yurt camp on a green steppe with mountains behind",
       "tags": [
         "geleneksel ev"
       ],
@@ -1781,7 +1786,12 @@
         "date": "",
         "prompt_sha256": "",
         "edited": false
-      }
+      },
+      "grid": [
+        800,
+        640
+      ],
+      "colors": 52
     },
     {
       "id": "sample-mimari-081",
@@ -1803,7 +1813,12 @@
         "date": "",
         "prompt_sha256": "",
         "edited": false
-      }
+      },
+      "grid": [
+        1080,
+        864
+      ],
+      "colors": 60
     },
     {
       "id": "sample-mimari-082",
@@ -1826,7 +1841,12 @@
         "date": "",
         "prompt_sha256": "",
         "edited": false
-      }
+      },
+      "grid": [
+        1280,
+        800
+      ],
+      "colors": 60
     },
     {
       "id": "sample-mimari-083",
@@ -1849,7 +1869,12 @@
         "date": "",
         "prompt_sha256": "",
         "edited": false
-      }
+      },
+      "grid": [
+        1280,
+        800
+      ],
+      "colors": 60
     },
     {
       "id": "sample-mimari-084",
@@ -1872,7 +1897,12 @@
         "date": "",
         "prompt_sha256": "",
         "edited": false
-      }
+      },
+      "grid": [
+        1440,
+        960
+      ],
+      "colors": 60
     },
     {
       "id": "sample-mimari-085",
@@ -1895,7 +1925,12 @@
         "date": "",
         "prompt_sha256": "",
         "edited": false
-      }
+      },
+      "grid": [
+        1600,
+        1000
+      ],
+      "colors": 60
     },
     {
       "id": "sample-mimari-086",
@@ -1917,7 +1952,12 @@
         "date": "",
         "prompt_sha256": "",
         "edited": false
-      }
+      },
+      "grid": [
+        1600,
+        1000
+      ],
+      "colors": 60
     },
     {
       "id": "sample-mimari-087",
@@ -1939,7 +1979,12 @@
         "date": "",
         "prompt_sha256": "",
         "edited": false
-      }
+      },
+      "grid": [
+        1600,
+        1000
+      ],
+      "colors": 60
     },
     {
       "id": "sample-mimari-088",
@@ -1952,7 +1997,7 @@
         "es": "Panorama de la ciudad portuaria",
         "ru": "Панорама портового города"
       },
-      "subject": "a harbor with lighthouse, warehouses, houses and bridges",
+      "subject": "a harbor with a lighthouse and warehouses along the quay",
       "tags": [
         "su"
       ],
@@ -1961,7 +2006,12 @@
         "date": "",
         "prompt_sha256": "",
         "edited": false
-      }
+      },
+      "grid": [
+        1600,
+        1000
+      ],
+      "colors": 60
     },
     {
       "id": "sample-mimari-089",
@@ -1974,7 +2024,7 @@
         "es": "Mundo de construcciones",
         "ru": "Мир построек"
       },
-      "subject": "many building types from around the world in one imagined city",
+      "subject": "an imagined old city square ringed by buildings with domes, towers and arches",
       "tags": [
         "yapı"
       ],
@@ -1983,7 +2033,12 @@
         "date": "",
         "prompt_sha256": "",
         "edited": false
-      }
+      },
+      "grid": [
+        1920,
+        1080
+      ],
+      "colors": 60
     },
     {
       "id": "sample-mimari-090",
@@ -2006,7 +2061,12 @@
         "date": "",
         "prompt_sha256": "",
         "edited": false
-      }
+      },
+      "grid": [
+        1920,
+        1080
+      ],
+      "colors": 60
     },
     {
       "id": "sample-mimari-091",
@@ -2019,7 +2079,7 @@
         "es": "Arquitectura y puentes",
         "ru": "Архитектура и мосты"
       },
-      "subject": "a grand finale scene of arches, domes, towers and bridges at sunset",
+      "subject": "a sunset view of a hill town with arches, a dome and a clock tower",
       "tags": [
         "yapı"
       ],
@@ -2028,7 +2088,12 @@
         "date": "",
         "prompt_sha256": "",
         "edited": false
-      }
+      },
+      "grid": [
+        1920,
+        1080
+      ],
+      "colors": 60
     }
   ]
 }

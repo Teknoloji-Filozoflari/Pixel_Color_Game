@@ -2,7 +2,7 @@ Asset type: one full-color landscape 4:3 artwork for "Piksel Atölyesi", a numbe
 
 Subject: early flowering plants with small dinosaurs and insects.
 
-Composition for this difficulty: a detailed scene with many elements and a clear foreground, middle ground and background.
+Composition for this difficulty: a detailed full-frame scene around one main subject or one place, with a clear foreground, middle ground and background; the detail belongs to that subject and its own setting, not to extra separate subjects.
 Keep the main subject large, centered and entirely inside the frame, with breathing space on every side (about 6 percent margin). Simple, readable silhouette that stays recognizable at 356x267.
 
 Style: polished retro pixel-art storybook illustration. Broad flat color areas, crisp stepped pixel-cluster contours, connected color regions, a limited palette of about 38 clearly different colors. Simple soft daylight with at most one shadow tone per color; no strong gradients, no glow, no lens effects. Background calmer and less detailed than the subject.

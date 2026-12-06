@@ -39,7 +39,7 @@
         "es": "Kiki el cactus",
         "ru": "Кактусёнок Кики"
       },
-      "subject": "a tiny round cactus in a striped pot with a flower on top and a smile",
+      "subject": "a small round cactus in a striped pot with a flower on top and a smile",
       "tags": [
         "bitki",
         "karakter"
@@ -108,7 +108,7 @@
         "es": "Magdalena de fresa",
         "ru": "Клубничный кекс"
       },
-      "subject": "a cupcake character with a strawberry on top and tiny arms",
+      "subject": "a cupcake character with a strawberry on top and short arms",
       "tags": [
         "yiyecek",
         "karakter"
@@ -246,7 +246,7 @@
         "es": "Pıtı la pera",
         "ru": "Грушка Пыты"
       },
-      "subject": "a pear character with a leaf hat and tiny feet",
+      "subject": "a pear character with a leaf hat and short feet",
       "tags": [
         "yiyecek",
         "karakter"
@@ -361,7 +361,7 @@
         "es": "Nube y gotitas",
         "ru": "Облачко и капельки"
       },
-      "subject": "the cloud character with three tiny raindrop friends",
+      "subject": "the cloud character with three raindrop friends",
       "tags": [
         "gökyüzü",
         "karakter"
@@ -407,7 +407,7 @@
         "es": "Bal el osito",
         "ru": "Медвежонок Баль"
       },
-      "subject": "a round honey-colored bear with a tiny pot",
+      "subject": "a round honey-colored bear with a small honey pot",
       "tags": [
         "hayvan",
         "karakter"
@@ -476,7 +476,7 @@
         "es": "Sekiz el pulpo",
         "ru": "Осьминожка Секиз"
       },
-      "subject": "a pink octopus character holding a tiny umbrella",
+      "subject": "a pink octopus character holding a small umbrella",
       "tags": [
         "hayvan",
         "karakter"
@@ -1545,7 +1545,7 @@
         "es": "El gran picnic",
         "ru": "Большой пикник"
       },
-      "subject": "all the friends together on a meadow with food and games",
+      "subject": "three friends flying a big kite on a meadow",
       "tags": [
         "karakter"
       ],
@@ -1561,13 +1561,13 @@
       "file": "069-mevsimler-boyu-dostlar.png",
       "tier": 6,
       "titles": {
-        "tr": "Mevsimler Boyu Dostlar",
-        "en": "Friends Through the Seasons",
-        "az": "Fəsillər boyu dostlar",
-        "es": "Amigos en todas las estaciones",
-        "ru": "Друзья во все времена года"
+        "tr": "Bahar Yağmurunda Dostlar",
+        "en": "Friends in the Spring Rain",
+        "az": "Yaz yağışında dostlar",
+        "es": "Amigos bajo la lluvia de primavera",
+        "ru": "Друзья под весенним дождём"
       },
-      "subject": "four panels of the friends in spring, summer, autumn and winter",
+      "subject": "the friends jumping in puddles in spring rain",
       "tags": [
         "karakter"
       ],
@@ -1800,7 +1800,12 @@
         "date": "",
         "prompt_sha256": "",
         "edited": false
-      }
+      },
+      "grid": [
+        500,
+        400
+      ],
+      "colors": 44
     },
     {
       "id": "sample-dostlar-080",
@@ -1822,7 +1827,12 @@
         "date": "",
         "prompt_sha256": "",
         "edited": false
-      }
+      },
+      "grid": [
+        800,
+        640
+      ],
+      "colors": 52
     },
     {
       "id": "sample-dostlar-081",
@@ -1835,7 +1845,7 @@
         "es": "Un día en el jardín",
         "ru": "День в саду"
       },
-      "subject": "a detailed garden with all the friends doing different things",
+      "subject": "a garden where two friends water flowers and one friend swings",
       "tags": [
         "karakter"
       ],
@@ -1844,7 +1854,12 @@
         "date": "",
         "prompt_sha256": "",
         "edited": false
-      }
+      },
+      "grid": [
+        1080,
+        864
+      ],
+      "colors": 60
     },
     {
       "id": "sample-dostlar-082",
@@ -1867,7 +1882,12 @@
         "date": "",
         "prompt_sha256": "",
         "edited": false
-      }
+      },
+      "grid": [
+        1280,
+        800
+      ],
+      "colors": 60
     },
     {
       "id": "sample-dostlar-083",
@@ -1889,7 +1909,12 @@
         "date": "",
         "prompt_sha256": "",
         "edited": false
-      }
+      },
+      "grid": [
+        1280,
+        800
+      ],
+      "colors": 60
     },
     {
       "id": "sample-dostlar-084",
@@ -1911,7 +1936,12 @@
         "date": "",
         "prompt_sha256": "",
         "edited": false
-      }
+      },
+      "grid": [
+        1440,
+        960
+      ],
+      "colors": 60
     },
     {
       "id": "sample-dostlar-085",
@@ -1924,7 +1954,7 @@
         "es": "La gran celebración",
         "ru": "Большое празднование"
       },
-      "subject": "all the friends celebrating with cake, music and confetti",
+      "subject": "three friends celebrating with a big cake and confetti",
       "tags": [
         "karakter"
       ],
@@ -1933,7 +1963,12 @@
         "date": "",
         "prompt_sha256": "",
         "edited": false
-      }
+      },
+      "grid": [
+        1600,
+        1000
+      ],
+      "colors": 60
     },
     {
       "id": "sample-dostlar-086",
@@ -1946,7 +1981,7 @@
         "es": "Mapa del mundo de los amigos",
         "ru": "Карта мира друзей"
       },
-      "subject": "a picture map of the friends' village, forest, sea and cloud castle, no text",
+      "subject": "a picture map of the friends' little village by a river, no text",
       "tags": [
         "karakter"
       ],
@@ -1955,7 +1990,12 @@
         "date": "",
         "prompt_sha256": "",
         "edited": false
-      }
+      },
+      "grid": [
+        1600,
+        1000
+      ],
+      "colors": 60
     },
     {
       "id": "sample-dostlar-087",
@@ -1968,7 +2008,7 @@
         "es": "Fiesta de las estaciones",
         "ru": "Праздник времён года"
       },
-      "subject": "the friends celebrating spring, summer, autumn and winter in one scene",
+      "subject": "the friends raking autumn leaves into a big pile",
       "tags": [
         "karakter"
       ],
@@ -1977,7 +2017,12 @@
         "date": "",
         "prompt_sha256": "",
         "edited": false
-      }
+      },
+      "grid": [
+        1600,
+        1000
+      ],
+      "colors": 60
     },
     {
       "id": "sample-dostlar-088",
@@ -1990,7 +2035,7 @@
         "es": "Álbum de amigos adorables",
         "ru": "Альбом милых друзей"
       },
-      "subject": "a page of framed portraits of every friend character, no text",
+      "subject": "the friends posing together for one group photo on a bench",
       "tags": [
         "karakter"
       ],
@@ -1999,7 +2044,12 @@
         "date": "",
         "prompt_sha256": "",
         "edited": false
-      }
+      },
+      "grid": [
+        1600,
+        1000
+      ],
+      "colors": 60
     },
     {
       "id": "sample-dostlar-089",
@@ -2021,7 +2071,12 @@
         "date": "",
         "prompt_sha256": "",
         "edited": false
-      }
+      },
+      "grid": [
+        1920,
+        1080
+      ],
+      "colors": 60
     },
     {
       "id": "sample-dostlar-090",
@@ -2034,7 +2089,7 @@
         "es": "Fiesta en el jardín",
         "ru": "Садовая вечеринка друзей"
       },
-      "subject": "a lantern-lit garden party with all the friends dancing",
+      "subject": "a lantern-lit garden party with four friends dancing",
       "tags": [
         "karakter"
       ],
@@ -2043,7 +2098,12 @@
         "date": "",
         "prompt_sha256": "",
         "edited": false
-      }
+      },
+      "grid": [
+        1920,
+        1080
+      ],
+      "colors": 60
     },
     {
       "id": "sample-dostlar-091",
@@ -2056,7 +2116,7 @@
         "es": "Amigos adorables",
         "ru": "Милые друзья"
       },
-      "subject": "a grand finale scene with every friend character together",
+      "subject": "four friends waving from a hilltop under a big tree at sunset",
       "tags": [
         "karakter"
       ],
@@ -2065,7 +2125,12 @@
         "date": "",
         "prompt_sha256": "",
         "edited": false
-      }
+      },
+      "grid": [
+        1920,
+        1080
+      ],
+      "colors": 60
     }
   ]
 }

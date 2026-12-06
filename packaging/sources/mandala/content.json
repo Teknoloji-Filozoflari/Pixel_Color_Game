@@ -284,7 +284,7 @@
         "es": "Mandala de la luna",
         "ru": "Лунная мандала"
       },
-      "subject": "a crescent in the middle of a ring of small circles",
+      "subject": "a crescent in the middle of a ring of eight big round dots",
       "tags": [
         "mandala",
         "gökyüzü"
@@ -1779,7 +1779,12 @@
         "date": "",
         "prompt_sha256": "",
         "edited": false
-      }
+      },
+      "grid": [
+        500,
+        400
+      ],
+      "colors": 44
     },
     {
       "id": "sample-mandala-080",
@@ -1801,7 +1806,12 @@
         "date": "",
         "prompt_sha256": "",
         "edited": false
-      }
+      },
+      "grid": [
+        800,
+        640
+      ],
+      "colors": 52
     },
     {
       "id": "sample-mandala-081",
@@ -1823,7 +1833,12 @@
         "date": "",
         "prompt_sha256": "",
         "edited": false
-      }
+      },
+      "grid": [
+        1080,
+        864
+      ],
+      "colors": 60
     },
     {
       "id": "sample-mandala-082",
@@ -1845,7 +1860,12 @@
         "date": "",
         "prompt_sha256": "",
         "edited": false
-      }
+      },
+      "grid": [
+        1280,
+        800
+      ],
+      "colors": 60
     },
     {
       "id": "sample-mandala-083",
@@ -1867,7 +1887,12 @@
         "date": "",
         "prompt_sha256": "",
         "edited": false
-      }
+      },
+      "grid": [
+        1280,
+        800
+      ],
+      "colors": 60
     },
     {
       "id": "sample-mandala-084",
@@ -1889,7 +1914,12 @@
         "date": "",
         "prompt_sha256": "",
         "edited": false
-      }
+      },
+      "grid": [
+        1440,
+        960
+      ],
+      "colors": 60
     },
     {
       "id": "sample-mandala-085",
@@ -1912,7 +1942,12 @@
         "date": "",
         "prompt_sha256": "",
         "edited": false
-      }
+      },
+      "grid": [
+        1600,
+        1000
+      ],
+      "colors": 60
     },
     {
       "id": "sample-mandala-086",
@@ -1935,7 +1970,12 @@
         "date": "",
         "prompt_sha256": "",
         "edited": false
-      }
+      },
+      "grid": [
+        1600,
+        1000
+      ],
+      "colors": 60
     },
     {
       "id": "sample-mandala-087",
@@ -1958,7 +1998,12 @@
         "date": "",
         "prompt_sha256": "",
         "edited": false
-      }
+      },
+      "grid": [
+        1600,
+        1000
+      ],
+      "colors": 60
     },
     {
       "id": "sample-mandala-088",
@@ -1980,7 +2025,12 @@
         "date": "",
         "prompt_sha256": "",
         "edited": false
-      }
+      },
+      "grid": [
+        1600,
+        1000
+      ],
+      "colors": 60
     },
     {
       "id": "sample-mandala-089",
@@ -2003,7 +2053,12 @@
         "date": "",
         "prompt_sha256": "",
         "edited": false
-      }
+      },
+      "grid": [
+        1920,
+        1080
+      ],
+      "colors": 60
     },
     {
       "id": "sample-mandala-090",
@@ -2026,7 +2081,12 @@
         "date": "",
         "prompt_sha256": "",
         "edited": false
-      }
+      },
+      "grid": [
+        1920,
+        1080
+      ],
+      "colors": 60
     },
     {
       "id": "sample-mandala-091",
@@ -2039,7 +2099,7 @@
         "es": "Mandalas y patrones",
         "ru": "Мандалы и узоры"
       },
-      "subject": "a grand finale sheet combining a mandala, a mosaic, stained glass and a kaleidoscope",
+      "subject": "a large detailed mandala built from stained-glass style segments",
       "tags": [
         "mandala"
       ],
@@ -2048,7 +2108,12 @@
         "date": "",
         "prompt_sha256": "",
         "edited": false
-      }
+      },
+      "grid": [
+        1920,
+        1080
+      ],
+      "colors": 60
     }
   ]
 }
