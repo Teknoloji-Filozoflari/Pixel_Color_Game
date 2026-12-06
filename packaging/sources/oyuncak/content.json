@@ -1754,7 +1754,12 @@
         "date": "",
         "prompt_sha256": "",
         "edited": false
-      }
+      },
+      "grid": [
+        500,
+        400
+      ],
+      "colors": 44
     },
     {
       "id": "sample-oyuncak-080",
@@ -1776,7 +1781,12 @@
         "date": "",
         "prompt_sha256": "",
         "edited": false
-      }
+      },
+      "grid": [
+        800,
+        640
+      ],
+      "colors": 52
     },
     {
       "id": "sample-oyuncak-081",
@@ -1799,7 +1809,12 @@
         "date": "",
         "prompt_sha256": "",
         "edited": false
-      }
+      },
+      "grid": [
+        1080,
+        864
+      ],
+      "colors": 60
     },
     {
       "id": "sample-oyuncak-082",
@@ -1821,7 +1836,12 @@
         "date": "",
         "prompt_sha256": "",
         "edited": false
-      }
+      },
+      "grid": [
+        1280,
+        800
+      ],
+      "colors": 60
     },
     {
       "id": "sample-oyuncak-083",
@@ -1843,7 +1863,12 @@
         "date": "",
         "prompt_sha256": "",
         "edited": false
-      }
+      },
+      "grid": [
+        1280,
+        800
+      ],
+      "colors": 60
     },
     {
       "id": "sample-oyuncak-084",
@@ -1865,7 +1890,12 @@
         "date": "",
         "prompt_sha256": "",
         "edited": false
-      }
+      },
+      "grid": [
+        1440,
+        960
+      ],
+      "colors": 60
     },
     {
       "id": "sample-oyuncak-085",
@@ -1887,7 +1917,12 @@
         "date": "",
         "prompt_sha256": "",
         "edited": false
-      }
+      },
+      "grid": [
+        1600,
+        1000
+      ],
+      "colors": 60
     },
     {
       "id": "sample-oyuncak-086",
@@ -1909,7 +1944,12 @@
         "date": "",
         "prompt_sha256": "",
         "edited": false
-      }
+      },
+      "grid": [
+        1600,
+        1000
+      ],
+      "colors": 60
     },
     {
       "id": "sample-oyuncak-087",
@@ -1931,7 +1971,12 @@
         "date": "",
         "prompt_sha256": "",
         "edited": false
-      }
+      },
+      "grid": [
+        1600,
+        1000
+      ],
+      "colors": 60
     },
     {
       "id": "sample-oyuncak-088",
@@ -1953,7 +1998,12 @@
         "date": "",
         "prompt_sha256": "",
         "edited": false
-      }
+      },
+      "grid": [
+        1600,
+        1000
+      ],
+      "colors": 60
     },
     {
       "id": "sample-oyuncak-089",
@@ -1966,7 +2016,7 @@
         "es": "Plaza de juegos tradicionales",
         "ru": "Площадь народных игр"
       },
-      "subject": "a square full of traditional Turkish children's games at once",
+      "subject": "children seen from behind spinning tops on a village square",
       "tags": [
         "geleneksel",
         "Türk oyunu"
@@ -1976,7 +2026,12 @@
         "date": "",
         "prompt_sha256": "",
         "edited": false
-      }
+      },
+      "grid": [
+        1920,
+        1080
+      ],
+      "colors": 60
     },
     {
       "id": "sample-oyuncak-090",
@@ -1989,7 +2044,7 @@
         "es": "Mundo de juguetes",
         "ru": "Мир игрушек"
       },
-      "subject": "a grand scene of toys of every kind coming together",
+      "subject": "a playroom with a tall cardboard castle and toy knights on a rug",
       "tags": [
         "oyuncak"
       ],
@@ -1998,7 +2053,12 @@
         "date": "",
         "prompt_sha256": "",
         "edited": false
-      }
+      },
+      "grid": [
+        1920,
+        1080
+      ],
+      "colors": 60
     },
     {
       "id": "sample-oyuncak-091",
@@ -2020,7 +2080,12 @@
         "date": "",
         "prompt_sha256": "",
         "edited": false
-      }
+      },
+      "grid": [
+        1920,
+        1080
+      ],
+      "colors": 60
     }
   ]
 }

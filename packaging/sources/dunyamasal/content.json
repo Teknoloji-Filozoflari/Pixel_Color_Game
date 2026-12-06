@@ -82,7 +82,7 @@
         "es": "Chirtdán",
         "ru": "Джыртдан"
       },
-      "subject": "one tiny clever boy in a felt cap standing beside a big boot",
+      "subject": "one small clever boy in a felt cap standing beside a big boot",
       "tags": [
         "azerbaycan"
       ],
@@ -104,7 +104,7 @@
         "es": "Anansi la araña",
         "ru": "Паук Ананси"
       },
-      "subject": "one friendly spider with a small straw hat resting on a web",
+      "subject": "one friendly spider with a small straw hat sitting on a big simple web of thick threads",
       "tags": [
         "afrika"
       ],
@@ -148,7 +148,7 @@
         "es": "El Ratoncito Pérez",
         "ru": "Мышонок Перес"
       },
-      "subject": "one small mouse carrying a tiny tooth in a cloth pouch",
+      "subject": "one small mouse carrying a white tooth in a cloth pouch",
       "tags": [
         "ispanya"
       ],
@@ -368,7 +368,7 @@
         "es": "La princesa del bambú",
         "ru": "Принцесса бамбука"
       },
-      "subject": "a tiny glowing girl inside a cut bamboo stalk, an old woodcutter nearby",
+      "subject": "a small glowing girl inside a cut bamboo stalk, an old woodcutter nearby",
       "tags": [
         "japonya"
       ],
@@ -544,7 +544,7 @@
         "es": "El pastor y la tejedora",
         "ru": "Пастух и ткачиха"
       },
-      "subject": "a bridge of magpies across the starry sky joining two small figures",
+      "subject": "a bridge of big magpies across the starry sky joining two figures in red and blue",
       "tags": [
         "çin"
       ],
@@ -1745,7 +1745,12 @@
         "date": "",
         "prompt_sha256": "",
         "edited": false
-      }
+      },
+      "grid": [
+        500,
+        400
+      ],
+      "colors": 44
     },
     {
       "id": "sample-dunyamasal-080",
@@ -1767,7 +1772,12 @@
         "date": "",
         "prompt_sha256": "",
         "edited": false
-      }
+      },
+      "grid": [
+        800,
+        640
+      ],
+      "colors": 52
     },
     {
       "id": "sample-dunyamasal-081",
@@ -1789,7 +1799,12 @@
         "date": "",
         "prompt_sha256": "",
         "edited": false
-      }
+      },
+      "grid": [
+        1080,
+        864
+      ],
+      "colors": 60
     },
     {
       "id": "sample-dunyamasal-082",
@@ -1811,7 +1826,12 @@
         "date": "",
         "prompt_sha256": "",
         "edited": false
-      }
+      },
+      "grid": [
+        1280,
+        800
+      ],
+      "colors": 60
     },
     {
       "id": "sample-dunyamasal-083",
@@ -1833,7 +1853,12 @@
         "date": "",
         "prompt_sha256": "",
         "edited": false
-      }
+      },
+      "grid": [
+        1280,
+        800
+      ],
+      "colors": 60
     },
     {
       "id": "sample-dunyamasal-084",
@@ -1855,7 +1880,12 @@
         "date": "",
         "prompt_sha256": "",
         "edited": false
-      }
+      },
+      "grid": [
+        1440,
+        960
+      ],
+      "colors": 60
     },
     {
       "id": "sample-dunyamasal-085",
@@ -1877,7 +1907,12 @@
         "date": "",
         "prompt_sha256": "",
         "edited": false
-      }
+      },
+      "grid": [
+        1600,
+        1000
+      ],
+      "colors": 60
     },
     {
       "id": "sample-dunyamasal-086",
@@ -1899,7 +1934,12 @@
         "date": "",
         "prompt_sha256": "",
         "edited": false
-      }
+      },
+      "grid": [
+        1600,
+        1000
+      ],
+      "colors": 60
     },
     {
       "id": "sample-dunyamasal-087",
@@ -1922,7 +1962,12 @@
         "date": "",
         "prompt_sha256": "",
         "edited": false
-      }
+      },
+      "grid": [
+        1600,
+        1000
+      ],
+      "colors": 60
     },
     {
       "id": "sample-dunyamasal-088",
@@ -1935,7 +1980,7 @@
         "es": "El bosque del Panchatantra",
         "ru": "Лес Панчатантры"
       },
-      "subject": "a jungle scene with a lion, a jackal, a crow, a tortoise and monkeys telling stories",
+      "subject": "a lion and a jackal talking under a big banyan tree, a crow above",
       "tags": [
         "hindistan"
       ],
@@ -1944,7 +1989,12 @@
         "date": "",
         "prompt_sha256": "",
         "edited": false
-      }
+      },
+      "grid": [
+        1600,
+        1000
+      ],
+      "colors": 60
     },
     {
       "id": "sample-dunyamasal-089",
@@ -1966,7 +2016,12 @@
         "date": "",
         "prompt_sha256": "",
         "edited": false
-      }
+      },
+      "grid": [
+        1920,
+        1080
+      ],
+      "colors": 60
     },
     {
       "id": "sample-dunyamasal-090",
@@ -1988,7 +2043,12 @@
         "date": "",
         "prompt_sha256": "",
         "edited": false
-      }
+      },
+      "grid": [
+        1920,
+        1080
+      ],
+      "colors": 60
     },
     {
       "id": "sample-dunyamasal-091",
@@ -2001,7 +2061,7 @@
         "es": "Cuentos del mundo",
         "ru": "Сказки мира"
       },
-      "subject": "a grand finale scene where characters from many lands meet on a bridge between a snowy forest, a savanna and a bamboo grove",
+      "subject": "a flying carpet over a sleeping desert town under a full moon",
       "tags": [
         "karma"
       ],
@@ -2010,7 +2070,12 @@
         "date": "",
         "prompt_sha256": "",
         "edited": false
-      }
+      },
+      "grid": [
+        1920,
+        1080
+      ],
+      "colors": 60
     }
   ]
 }

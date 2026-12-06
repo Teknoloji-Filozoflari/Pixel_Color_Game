@@ -175,7 +175,7 @@
         "es": "Chincheta roja",
         "ru": "Красная кнопка"
       },
-      "subject": "one red map pin on a plain map texture",
+      "subject": "one big red map pin stuck in a plain pale green paper map",
       "tags": [
         "harita aracı"
       ],
@@ -540,7 +540,7 @@
         "es": "Banderas de señales",
         "ru": "Сигнальные флаги"
       },
-      "subject": "a string of colorful international maritime signal flags on a ship's line",
+      "subject": "four big maritime signal flags on a ship's line against a blue sky",
       "tags": [
         "bayrak",
         "deniz"
@@ -1794,7 +1794,12 @@
         "date": "",
         "prompt_sha256": "",
         "edited": false
-      }
+      },
+      "grid": [
+        500,
+        400
+      ],
+      "colors": 44
     },
     {
       "id": "sample-harita-080",
@@ -1816,7 +1821,12 @@
         "date": "",
         "prompt_sha256": "",
         "edited": false
-      }
+      },
+      "grid": [
+        800,
+        640
+      ],
+      "colors": 52
     },
     {
       "id": "sample-harita-081",
@@ -1839,7 +1849,12 @@
         "date": "",
         "prompt_sha256": "",
         "edited": false
-      }
+      },
+      "grid": [
+        1080,
+        864
+      ],
+      "colors": 60
     },
     {
       "id": "sample-harita-082",
@@ -1861,7 +1876,12 @@
         "date": "",
         "prompt_sha256": "",
         "edited": false
-      }
+      },
+      "grid": [
+        1280,
+        800
+      ],
+      "colors": 60
     },
     {
       "id": "sample-harita-083",
@@ -1884,7 +1904,12 @@
         "date": "",
         "prompt_sha256": "",
         "edited": false
-      }
+      },
+      "grid": [
+        1280,
+        800
+      ],
+      "colors": 60
     },
     {
       "id": "sample-harita-084",
@@ -1906,7 +1931,12 @@
         "date": "",
         "prompt_sha256": "",
         "edited": false
-      }
+      },
+      "grid": [
+        1440,
+        960
+      ],
+      "colors": 60
     },
     {
       "id": "sample-harita-085",
@@ -1929,7 +1959,12 @@
         "date": "",
         "prompt_sha256": "",
         "edited": false
-      }
+      },
+      "grid": [
+        1600,
+        1000
+      ],
+      "colors": 60
     },
     {
       "id": "sample-harita-086",
@@ -1951,7 +1986,12 @@
         "date": "",
         "prompt_sha256": "",
         "edited": false
-      }
+      },
+      "grid": [
+        1600,
+        1000
+      ],
+      "colors": 60
     },
     {
       "id": "sample-harita-087",
@@ -1973,7 +2013,12 @@
         "date": "",
         "prompt_sha256": "",
         "edited": false
-      }
+      },
+      "grid": [
+        1600,
+        1000
+      ],
+      "colors": 60
     },
     {
       "id": "sample-harita-088",
@@ -1995,7 +2040,12 @@
         "date": "",
         "prompt_sha256": "",
         "edited": false
-      }
+      },
+      "grid": [
+        1600,
+        1000
+      ],
+      "colors": 60
     },
     {
       "id": "sample-harita-089",
@@ -2008,7 +2058,7 @@
         "es": "Mundo de mapas",
         "ru": "Мир карт"
       },
-      "subject": "a collage of world, island, city, star and sea maps, no text",
+      "subject": "a big old wall map in a sunlit study with a rolling ladder, no text",
       "tags": [
         "harita"
       ],
@@ -2017,7 +2067,12 @@
         "date": "",
         "prompt_sha256": "",
         "edited": false
-      }
+      },
+      "grid": [
+        1920,
+        1080
+      ],
+      "colors": 60
     },
     {
       "id": "sample-harita-090",
@@ -2040,7 +2095,12 @@
         "date": "",
         "prompt_sha256": "",
         "edited": false
-      }
+      },
+      "grid": [
+        1920,
+        1080
+      ],
+      "colors": 60
     },
     {
       "id": "sample-harita-091",
@@ -2053,7 +2113,7 @@
         "es": "Banderas y mapas",
         "ru": "Флаги и карты"
       },
-      "subject": "a grand finale scene with a globe, maps, compass and correct flags",
+      "subject": "a hot-air balloon over a patchwork of fields, rivers and villages like a living map",
       "tags": [
         "bayrak",
         "harita"
@@ -2063,7 +2123,12 @@
         "date": "",
         "prompt_sha256": "",
         "edited": false
-      }
+      },
+      "grid": [
+        1920,
+        1080
+      ],
+      "colors": 60
     }
   ]
 }

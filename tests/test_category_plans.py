@@ -122,3 +122,33 @@ def test_risky_plans_carry_their_safety_rules():
     assert "no political borders" in package("harita").prompt_block
     assert "Not based on any film" in package("dunyamasal").prompt_block
     assert "No portraits or recognizable historical people" in package("ortacag").prompt_block
+
+
+LADDER = [(500, 400, 44), (800, 640, 52), (1080, 864, 60), (1280, 800, 60), (1280, 800, 60),
+          (1440, 960, 60), *[(1600, 1000, 60)] * 4, *[(1920, 1080, 60)] * 3]
+
+
+@pytest.mark.parametrize("slug", PLANNED)
+def test_subjects_pass_both_checks(slug):
+    for item in package(slug).items:
+        assert content_prompts.subject_scope_problems(item.subject) == [], item.id
+        assert content_prompts.subject_legibility_problems(item.subject, item.tier) == [], item.id
+
+
+@pytest.mark.parametrize("slug", PLANNED)
+def test_subjects_are_unique_within_the_plan(slug):
+    assert len({item.subject.casefold() for item in package(slug).items}) == 91
+
+
+@pytest.mark.parametrize("slug", PLANNED)
+def test_rich_tier_follows_the_shipped_ladder(slug):
+    rich = [item for item in package(slug).items if item.tier == 7]
+    assert [(*item.grid, item.colors) for item in rich] == LADDER
+    assert all(item.grid is None and item.colors is None for item in package(slug).items if item.tier < 7)
+
+
+def test_spec_examples_are_applied():
+    assert package("sualti").items[90].subject.startswith("a manta ray gliding along a coral reef wall")
+    assert package("hava").items[71].titles["tr"] == "Sonbahar Gökyüzü"
+    assert package("astronomi").items[86].titles["en"] == "Butterfly Nebula"
+    assert package("antik").items[4].subject.startswith("one quipu: a thick main cord")

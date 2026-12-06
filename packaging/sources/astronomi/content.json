@@ -16,7 +16,7 @@
         "es": "Urano",
         "ru": "Уран"
       },
-      "subject": "the planet Uranus, pale cyan, with faint vertical rings",
+      "subject": "the planet Uranus, pale cyan, with pale vertical rings",
       "tags": [
         "gezegen"
       ],
@@ -38,7 +38,7 @@
         "es": "Neptuno",
         "ru": "Нептун"
       },
-      "subject": "the planet Neptune, deep blue with thin white cloud streaks",
+      "subject": "the planet Neptune, deep blue with white cloud streaks",
       "tags": [
         "gezegen"
       ],
@@ -82,7 +82,7 @@
         "es": "Estrella Polar",
         "ru": "Полярная звезда"
       },
-      "subject": "one bright star above a dark horizon with faint stars around it",
+      "subject": "one big bright five-point star above a dark hill",
       "tags": [
         "yıldız"
       ],
@@ -104,7 +104,7 @@
         "es": "Osa Mayor",
         "ru": "Большая Медведица"
       },
-      "subject": "the seven stars of the Big Dipper joined by thin lines on a night sky",
+      "subject": "the seven stars of the Big Dipper drawn as big bright stars joined by thick lines",
       "tags": [
         "takımyıldız"
       ],
@@ -126,7 +126,7 @@
         "es": "Orión",
         "ru": "Орион"
       },
-      "subject": "the stars of Orion with its three-star belt and thin connecting lines",
+      "subject": "Orion drawn as big bright stars with its three-star belt, joined by thick lines",
       "tags": [
         "takımyıldız"
       ],
@@ -237,7 +237,7 @@
         "es": "Planisferio",
         "ru": "Подвижная карта звёздного неба"
       },
-      "subject": "one round star wheel with dots for stars and no letters",
+      "subject": "one big round star wheel with a dark blue window showing a few large stars",
       "tags": [
         "gözlem"
       ],
@@ -259,7 +259,7 @@
         "es": "Fases de la Luna",
         "ru": "Фазы Луны"
       },
-      "subject": "eight moon shapes in a row from new to full and back",
+      "subject": "four large moon shapes in a row: crescent, half, gibbous and full",
       "tags": [
         "ay"
       ],
@@ -348,7 +348,7 @@
         "es": "Eclipse anular",
         "ru": "Кольцеобразное затмение"
       },
-      "subject": "a thin ring of sunlight around the dark moon",
+      "subject": "the dark moon inside a bright golden ring of sunlight",
       "tags": [
         "tutulma"
       ],
@@ -437,7 +437,7 @@
         "es": "Las Pléyades",
         "ru": "Плеяды"
       },
-      "subject": "a small cluster of blue stars with faint haze",
+      "subject": "seven big blue-white stars of the Pleiades close together in a dark sky",
       "tags": [
         "yıldız"
       ],
@@ -503,7 +503,7 @@
         "es": "Lluvia de meteoros Perseidas",
         "ru": "Метеорный поток Персеиды"
       },
-      "subject": "many meteor streaks over a summer field",
+      "subject": "three bright meteor streaks over a summer field and one tree",
       "tags": [
         "göktaşı"
       ],
@@ -525,7 +525,7 @@
         "es": "La Vía Láctea de noche",
         "ru": "Млечный Путь ночью"
       },
-      "subject": "the milky band of our galaxy over a dark mountain lake",
+      "subject": "the Milky Way as a broad pale band of flat shapes over a dark mountain",
       "tags": [
         "gökada"
       ],
@@ -1496,7 +1496,7 @@
         "es": "Fiesta de estrellas en el desierto",
         "ru": "Звёздная вечеринка в пустыне"
       },
-      "subject": "many telescopes and people under a dense starry desert sky",
+      "subject": "two telescopes on a desert dune under a dense starry sky, people seen from behind",
       "tags": [
         "gözlem"
       ],
@@ -1563,7 +1563,7 @@
         "es": "La vida de una estrella",
         "ru": "Жизнь звезды"
       },
-      "subject": "a row of a star's stages from nebula to sun to red giant to white dwarf",
+      "subject": "a huge red giant star with a small rocky planet in its glow",
       "tags": [
         "yıldız"
       ],
@@ -1585,7 +1585,7 @@
         "es": "Formas de galaxias",
         "ru": "Формы галактик"
       },
-      "subject": "spiral, barred, elliptical and irregular galaxies side by side",
+      "subject": "one barred spiral galaxy seen face-on with two small companion galaxies",
       "tags": [
         "gökada"
       ],
@@ -1740,7 +1740,7 @@
         "es": "Constelaciones del cielo",
         "ru": "Созвездия неба"
       },
-      "subject": "a full night sky dome with many constellations joined by thin lines",
+      "subject": "the bright summer triangle stars joined by thin lines over a calm lake",
       "tags": [
         "takımyıldız"
       ],
@@ -1749,7 +1749,12 @@
         "date": "",
         "prompt_sha256": "",
         "edited": false
-      }
+      },
+      "grid": [
+        500,
+        400
+      ],
+      "colors": 44
     },
     {
       "id": "sample-astronomi-080",
@@ -1762,7 +1767,7 @@
         "es": "Viaje por el sistema solar",
         "ru": "Путешествие по Солнечной системе"
       },
-      "subject": "a long panorama from the sun past every planet to icy Pluto",
+      "subject": "Saturn and its rings seen from the icy surface of one of its moons",
       "tags": [
         "gezegen"
       ],
@@ -1771,7 +1776,12 @@
         "date": "",
         "prompt_sha256": "",
         "edited": false
-      }
+      },
+      "grid": [
+        800,
+        640
+      ],
+      "colors": 52
     },
     {
       "id": "sample-astronomi-081",
@@ -1793,7 +1803,12 @@
         "date": "",
         "prompt_sha256": "",
         "edited": false
-      }
+      },
+      "grid": [
+        1080,
+        864
+      ],
+      "colors": 60
     },
     {
       "id": "sample-astronomi-082",
@@ -1816,7 +1831,12 @@
         "date": "",
         "prompt_sha256": "",
         "edited": false
-      }
+      },
+      "grid": [
+        1280,
+        800
+      ],
+      "colors": 60
     },
     {
       "id": "sample-astronomi-083",
@@ -1838,7 +1858,12 @@
         "date": "",
         "prompt_sha256": "",
         "edited": false
-      }
+      },
+      "grid": [
+        1280,
+        800
+      ],
+      "colors": 60
     },
     {
       "id": "sample-astronomi-084",
@@ -1860,7 +1885,12 @@
         "date": "",
         "prompt_sha256": "",
         "edited": false
-      }
+      },
+      "grid": [
+        1440,
+        960
+      ],
+      "colors": 60
     },
     {
       "id": "sample-astronomi-085",
@@ -1882,7 +1912,12 @@
         "date": "",
         "prompt_sha256": "",
         "edited": false
-      }
+      },
+      "grid": [
+        1600,
+        1000
+      ],
+      "colors": 60
     },
     {
       "id": "sample-astronomi-086",
@@ -1904,20 +1939,25 @@
         "date": "",
         "prompt_sha256": "",
         "edited": false
-      }
+      },
+      "grid": [
+        1600,
+        1000
+      ],
+      "colors": 60
     },
     {
       "id": "sample-astronomi-087",
       "file": "087-derin-alan.png",
       "tier": 7,
       "titles": {
-        "tr": "Derin Alan",
-        "en": "Deep Field",
-        "az": "Dərin sahə",
-        "es": "Campo profundo",
-        "ru": "Глубокое поле"
+        "tr": "Kelebek Bulutsusu",
+        "en": "Butterfly Nebula",
+        "az": "Kəpənək dumanlığı",
+        "es": "Nebulosa de la Mariposa",
+        "ru": "Туманность Бабочка"
       },
-      "subject": "thousands of tiny galaxies of every color filling a black field",
+      "subject": "the Butterfly Nebula: two glowing wings of gas spreading from a tiny bright star",
       "tags": [
         "gökada"
       ],
@@ -1926,7 +1966,12 @@
         "date": "",
         "prompt_sha256": "",
         "edited": false
-      }
+      },
+      "grid": [
+        1600,
+        1000
+      ],
+      "colors": 60
     },
     {
       "id": "sample-astronomi-088",
@@ -1948,7 +1993,12 @@
         "date": "",
         "prompt_sha256": "",
         "edited": false
-      }
+      },
+      "grid": [
+        1600,
+        1000
+      ],
+      "colors": 60
     },
     {
       "id": "sample-astronomi-089",
@@ -1970,7 +2020,12 @@
         "date": "",
         "prompt_sha256": "",
         "edited": false
-      }
+      },
+      "grid": [
+        1920,
+        1080
+      ],
+      "colors": 60
     },
     {
       "id": "sample-astronomi-090",
@@ -1983,7 +2038,7 @@
         "es": "Historia de la astronomía",
         "ru": "История астрономии"
       },
-      "subject": "a scene from stone circles and astrolabes to observatory domes and a space telescope, no text",
+      "subject": "a stone circle on a hill aligned to the rising midsummer sun",
       "tags": [
         "gözlem"
       ],
@@ -1992,7 +2047,12 @@
         "date": "",
         "prompt_sha256": "",
         "edited": false
-      }
+      },
+      "grid": [
+        1920,
+        1080
+      ],
+      "colors": 60
     },
     {
       "id": "sample-astronomi-091",
@@ -2005,7 +2065,7 @@
         "es": "Astronomía",
         "ru": "Астрономия"
       },
-      "subject": "a grand finale with planets, a galaxy, a nebula, an eclipse and an observatory in one sky",
+      "subject": "a large telescope dome open at night on a desert mountain, the Milky Way above",
       "tags": [
         "karma"
       ],
@@ -2014,7 +2074,12 @@
         "date": "",
         "prompt_sha256": "",
         "edited": false
-      }
+      },
+      "grid": [
+        1920,
+        1080
+      ],
+      "colors": 60
     }
   ]
 }

@@ -11,4 +11,4 @@ Storybook illustration of a folk tale, fable or legend in the public domain. Ori
 
 Must not contain: any writing, letters, numerals, signatures, logos, brand names, watermarks, borders, frames, UI, collage, coloring grid, dithering, grain, noise, photographic textures, smooth gradients. No real or identifiable people, no celebrities, no sports clubs, teams or league emblems, no flags of organizations, no characters from films, cartoons, books or games, no imitation of a living artist's style, no copy of an existing artwork or photograph.
 
-Fully opaque finished colored artwork, landscape 4:3, about 1448x1086 pixels.
+Fully opaque finished colored artwork, landscape 5:4, about 1448x1158 pixels.

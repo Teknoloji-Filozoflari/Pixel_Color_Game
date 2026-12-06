@@ -1463,7 +1463,7 @@
         "es": "Dinosaurios en la selva",
         "ru": "Динозавры в тропическом лесу"
       },
-      "subject": "a dense prehistoric forest with dinosaurs at every level",
+      "subject": "a dense prehistoric forest with one tall long-necked dinosaur among the trees",
       "tags": [
         "dinozor",
         "bitki"
@@ -1486,7 +1486,7 @@
         "es": "Delta del Cretácico",
         "ru": "Меловая дельта"
       },
-      "subject": "a wide delta with channels, sandbars, dinosaurs and pterosaurs",
+      "subject": "a wide river delta with sandbars at low sun, crocodile-like reptiles basking",
       "tags": [
         "dinozor"
       ],
@@ -1530,7 +1530,7 @@
         "es": "Valle de la edad de hielo",
         "ru": "Долина ледникового периода"
       },
-      "subject": "a valley with glaciers, mammoths, deer and woolly rhinos",
+      "subject": "a giant elk with wide antlers standing by a glacier lake",
       "tags": [
         "buzul çağı"
       ],
@@ -1761,7 +1761,12 @@
         "date": "",
         "prompt_sha256": "",
         "edited": false
-      }
+      },
+      "grid": [
+        500,
+        400
+      ],
+      "colors": 44
     },
     {
       "id": "sample-dinozor-080",
@@ -1774,7 +1779,7 @@
         "es": "El mundo del Cretácico",
         "ru": "Мир мелового периода"
       },
-      "subject": "a rich Cretaceous landscape from sea to mountains",
+      "subject": "an ankylosaur walking through a Cretaceous flower meadow, a volcano far behind",
       "tags": [
         "dinozor"
       ],
@@ -1783,7 +1788,12 @@
         "date": "",
         "prompt_sha256": "",
         "edited": false
-      }
+      },
+      "grid": [
+        800,
+        640
+      ],
+      "colors": 52
     },
     {
       "id": "sample-dinozor-081",
@@ -1796,7 +1806,7 @@
         "es": "Un día en el Jurásico",
         "ru": "День в юрском периоде"
       },
-      "subject": "a busy Jurassic valley with many kinds of dinosaurs",
+      "subject": "a brachiosaur reaching into tall conifers in a Jurassic valley",
       "tags": [
         "dinozor"
       ],
@@ -1805,7 +1815,12 @@
         "date": "",
         "prompt_sha256": "",
         "edited": false
-      }
+      },
+      "grid": [
+        1080,
+        864
+      ],
+      "colors": 60
     },
     {
       "id": "sample-dinozor-082",
@@ -1827,7 +1842,12 @@
         "date": "",
         "prompt_sha256": "",
         "edited": false
-      }
+      },
+      "grid": [
+        1280,
+        800
+      ],
+      "colors": 60
     },
     {
       "id": "sample-dinozor-083",
@@ -1840,7 +1860,7 @@
         "es": "Panorama de la edad de hielo",
         "ru": "Панорама ледникового периода"
       },
-      "subject": "a vast snowy landscape with mammoths, bison, cave bears and early humans far away",
+      "subject": "a herd of steppe bison walking through falling snow, glaciers behind",
       "tags": [
         "buzul çağı"
       ],
@@ -1849,7 +1869,12 @@
         "date": "",
         "prompt_sha256": "",
         "edited": false
-      }
+      },
+      "grid": [
+        1280,
+        800
+      ],
+      "colors": 60
     },
     {
       "id": "sample-dinozor-084",
@@ -1862,7 +1887,7 @@
         "es": "Océanos antiguos",
         "ru": "Древние океаны"
       },
-      "subject": "marine reptiles, ammonites and fish from surface to sea floor",
+      "subject": "giant ammonites drifting over an ancient sea floor with sea lilies",
       "tags": [
         "deniz sürüngeni"
       ],
@@ -1871,7 +1896,12 @@
         "date": "",
         "prompt_sha256": "",
         "edited": false
-      }
+      },
+      "grid": [
+        1440,
+        960
+      ],
+      "colors": 60
     },
     {
       "id": "sample-dinozor-085",
@@ -1884,7 +1914,7 @@
         "es": "El camino de la vida",
         "ru": "Путь жизни"
       },
-      "subject": "a spiral path from early sea life to dinosaurs to mammoths, no text",
+      "subject": "a tall cliff of colorful rock layers holding fossils, a dinosaur skeleton near the top",
       "tags": [
         "ilk canlılar"
       ],
@@ -1893,7 +1923,12 @@
         "date": "",
         "prompt_sha256": "",
         "edited": false
-      }
+      },
+      "grid": [
+        1600,
+        1000
+      ],
+      "colors": 60
     },
     {
       "id": "sample-dinozor-086",
@@ -1906,7 +1941,7 @@
         "es": "Gran valle fluvial",
         "ru": "Великая речная долина"
       },
-      "subject": "a huge valley with a river, forests, herds and flying reptiles",
+      "subject": "a huge valley with a waterfall into a river and a few duck-billed dinosaurs drinking",
       "tags": [
         "dinozor"
       ],
@@ -1915,7 +1950,12 @@
         "date": "",
         "prompt_sha256": "",
         "edited": false
-      }
+      },
+      "grid": [
+        1600,
+        1000
+      ],
+      "colors": 60
     },
     {
       "id": "sample-dinozor-087",
@@ -1937,7 +1977,12 @@
         "date": "",
         "prompt_sha256": "",
         "edited": false
-      }
+      },
+      "grid": [
+        1600,
+        1000
+      ],
+      "colors": 60
     },
     {
       "id": "sample-dinozor-088",
@@ -1959,7 +2004,12 @@
         "date": "",
         "prompt_sha256": "",
         "edited": false
-      }
+      },
+      "grid": [
+        1600,
+        1000
+      ],
+      "colors": 60
     },
     {
       "id": "sample-dinozor-089",
@@ -1981,7 +2031,12 @@
         "date": "",
         "prompt_sha256": "",
         "edited": false
-      }
+      },
+      "grid": [
+        1920,
+        1080
+      ],
+      "colors": 60
     },
     {
       "id": "sample-dinozor-090",
@@ -2003,7 +2058,12 @@
         "date": "",
         "prompt_sha256": "",
         "edited": false
-      }
+      },
+      "grid": [
+        1920,
+        1080
+      ],
+      "colors": 60
     },
     {
       "id": "sample-dinozor-091",
@@ -2016,7 +2076,7 @@
         "es": "Mundo de los dinosaurios",
         "ru": "Мир динозавров"
       },
-      "subject": "a grand finale scene with dinosaurs of every kind in one landscape",
+      "subject": "a calm tyrannosaur resting under a giant tree at sunset, ferns in the foreground",
       "tags": [
         "dinozor"
       ],
@@ -2025,7 +2085,12 @@
         "date": "",
         "prompt_sha256": "",
         "edited": false
-      }
+      },
+      "grid": [
+        1920,
+        1080
+      ],
+      "colors": 60
     }
   ]
 }

@@ -1758,7 +1758,12 @@
         "date": "",
         "prompt_sha256": "",
         "edited": false
-      }
+      },
+      "grid": [
+        500,
+        400
+      ],
+      "colors": 44
     },
     {
       "id": "sample-sualti-080",
@@ -1781,7 +1786,12 @@
         "date": "",
         "prompt_sha256": "",
         "edited": false
-      }
+      },
+      "grid": [
+        800,
+        640
+      ],
+      "colors": 52
     },
     {
       "id": "sample-sualti-081",
@@ -1794,7 +1804,7 @@
         "es": "Capas del océano",
         "ru": "Слои океана"
       },
-      "subject": "cutaway of ocean zones from the sunny surface to the dark deep with typical animals",
+      "subject": "a sperm whale diving past a school of silver fish into deep blue water, sunlit surface far above",
       "tags": [
         "derin deniz"
       ],
@@ -1803,7 +1813,12 @@
         "date": "",
         "prompt_sha256": "",
         "edited": false
-      }
+      },
+      "grid": [
+        1080,
+        864
+      ],
+      "colors": 60
     },
     {
       "id": "sample-sualti-082",
@@ -1826,7 +1841,12 @@
         "date": "",
         "prompt_sha256": "",
         "edited": false
-      }
+      },
+      "grid": [
+        1280,
+        800
+      ],
+      "colors": 60
     },
     {
       "id": "sample-sualti-083",
@@ -1848,7 +1868,12 @@
         "date": "",
         "prompt_sha256": "",
         "edited": false
-      }
+      },
+      "grid": [
+        1280,
+        800
+      ],
+      "colors": 60
     },
     {
       "id": "sample-sualti-084",
@@ -1871,7 +1896,12 @@
         "date": "",
         "prompt_sha256": "",
         "edited": false
-      }
+      },
+      "grid": [
+        1440,
+        960
+      ],
+      "colors": 60
     },
     {
       "id": "sample-sualti-085",
@@ -1884,7 +1914,7 @@
         "es": "Costa del Egeo, arriba y abajo",
         "ru": "Эгейский берег над и под водой"
       },
-      "subject": "split view: white Aegean village and boats above, rocky reef with fish below",
+      "subject": "a shallow Aegean cove with clear water over sand and a school of fish",
       "tags": [
         "Ege"
       ],
@@ -1893,7 +1923,12 @@
         "date": "",
         "prompt_sha256": "",
         "edited": false
-      }
+      },
+      "grid": [
+        1600,
+        1000
+      ],
+      "colors": 60
     },
     {
       "id": "sample-sualti-086",
@@ -1906,7 +1941,7 @@
         "es": "Profundidades del mar Negro",
         "ru": "Глубины Чёрного моря"
       },
-      "subject": "Black Sea underwater scene with mussel beds, gobies, dolphins and an old wreck",
+      "subject": "a Black Sea mussel bed on rocks with gobies and two dolphins above",
       "tags": [
         "Karadeniz"
       ],
@@ -1915,7 +1950,12 @@
         "date": "",
         "prompt_sha256": "",
         "edited": false
-      }
+      },
+      "grid": [
+        1600,
+        1000
+      ],
+      "colors": 60
     },
     {
       "id": "sample-sualti-087",
@@ -1938,7 +1978,12 @@
         "date": "",
         "prompt_sha256": "",
         "edited": false
-      }
+      },
+      "grid": [
+        1600,
+        1000
+      ],
+      "colors": 60
     },
     {
       "id": "sample-sualti-088",
@@ -1961,7 +2006,12 @@
         "date": "",
         "prompt_sha256": "",
         "edited": false
-      }
+      },
+      "grid": [
+        1600,
+        1000
+      ],
+      "colors": 60
     },
     {
       "id": "sample-sualti-089",
@@ -1984,7 +2034,12 @@
         "date": "",
         "prompt_sha256": "",
         "edited": false
-      }
+      },
+      "grid": [
+        1920,
+        1080
+      ],
+      "colors": 60
     },
     {
       "id": "sample-sualti-090",
@@ -2006,7 +2061,12 @@
         "date": "",
         "prompt_sha256": "",
         "edited": false
-      }
+      },
+      "grid": [
+        1920,
+        1080
+      ],
+      "colors": 60
     },
     {
       "id": "sample-sualti-091",
@@ -2019,7 +2079,7 @@
         "es": "El mundo submarino",
         "ru": "Подводный мир"
       },
-      "subject": "grand underwater scene combining reef, kelp, wreck, whales and divers, faces not visible",
+      "subject": "a manta ray gliding along a coral reef wall full of sea fans, clear blue water and reef fish around",
       "tags": [
         "mercan",
         "balina",
@@ -2030,7 +2090,12 @@
         "date": "",
         "prompt_sha256": "",
         "edited": false
-      }
+      },
+      "grid": [
+        1920,
+        1080
+      ],
+      "colors": 60
     }
   ]
 }

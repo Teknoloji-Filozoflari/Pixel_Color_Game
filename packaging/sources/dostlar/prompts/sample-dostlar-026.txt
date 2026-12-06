@@ -2,7 +2,7 @@ Asset type: one full-color landscape 4:3 artwork for "Piksel Atölyesi", a numbe
 
 Subject: a small round blue-grey elephant spraying bubbles.
 
-Composition for this difficulty: one main subject with two or three large supporting shapes and a simple two-tone background.
+Composition for this difficulty: one main subject filling most of the frame with two or three large supporting shapes and a simple two-tone background; bold shapes, no thin lines or tiny details.
 Keep the main subject large, centered and entirely inside the frame, with breathing space on every side (about 6 percent margin). Simple, readable silhouette that stays recognizable at 119x89.
 
 Style: polished retro pixel-art storybook illustration. Broad flat color areas, crisp stepped pixel-cluster contours, connected color regions, a limited palette of about 18 clearly different colors. Simple soft daylight with at most one shadow tone per color; no strong gradients, no glow, no lens effects. Background calmer and less detailed than the subject.
