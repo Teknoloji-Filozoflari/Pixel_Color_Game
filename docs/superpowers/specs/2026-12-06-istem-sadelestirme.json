@@ -1,5 +1,7 @@
 {
  "subjects": {
+  "antik-005": "one quipu: a thick main cord with five hanging knotted cords in bright colors",
+  "antik-025": "the Nazca hummingbird drawn as a thick pale line on red desert ground, seen from above",
   "antik-069": "a walled market street with silk stalls and one ox-cart, a drum tower behind",
   "antik-070": "riverside stone steps at dawn with a few wooden boats",
   "antik-080": "a wide view of the Çatalhöyük mound town beside a marsh, a twin-peaked volcano far behind",
@@ -11,6 +13,17 @@
   "antik-089": "iron-smelting furnaces of Meroë by the Nile with palm trees",
   "antik-090": "an ancient potters' street with wheels, drying jars and a kiln",
   "antik-091": "a wide ancient river valley at sunset with a walled town, fields and boats",
+  "astronomi-001": "the planet Uranus, pale cyan, with pale vertical rings",
+  "astronomi-002": "the planet Neptune, deep blue with white cloud streaks",
+  "astronomi-004": "one big bright five-point star above a dark hill",
+  "astronomi-005": "the seven stars of the Big Dipper drawn as big bright stars joined by thick lines",
+  "astronomi-006": "Orion drawn as big bright stars with its three-star belt, joined by thick lines",
+  "astronomi-011": "one big round star wheel with a dark blue window showing a few large stars",
+  "astronomi-012": "four large moon shapes in a row: crescent, half, gibbous and full",
+  "astronomi-016": "the dark moon inside a bright golden ring of sunlight",
+  "astronomi-020": "seven big blue-white stars of the Pleiades close together in a dark sky",
+  "astronomi-023": "three bright meteor streaks over a summer field and one tree",
+  "astronomi-024": "the Milky Way as a broad pale band of flat shapes over a dark mountain",
   "astronomi-068": "two telescopes on a desert dune under a dense starry sky, people seen from behind",
   "astronomi-071": "a huge red giant star with a small rocky planet in its glow",
   "astronomi-072": "one barred spiral galaxy seen face-on with two small companion galaxies",
@@ -19,6 +32,9 @@
   "astronomi-087": "the Butterfly Nebula: two glowing wings of gas spreading from a tiny bright star",
   "astronomi-090": "a stone circle on a hill aligned to the rising midsummer sun",
   "astronomi-091": "a large telescope dome open at night on a desert mountain, the Milky Way above",
+  "bilim-005": "one simple atom model with three thick orbit rings around a round nucleus",
+  "bilim-015": "a horseshoe magnet lifting three big iron nails",
+  "bilim-025": "a round magnified view of a water drop with two big paramecia and green algae",
   "bilim-066": "an interactive science hall with a giant bubble ring, visitors seen from behind",
   "bilim-077": "a rocky bay at low tide with wet sand, tide pools and a stranded rowing boat",
   "bilim-079": "a museum atrium with a huge hanging whale skeleton, visitors seen from behind",
@@ -28,8 +44,8 @@
   "bilim-084": "a museum room with a few glass cases of large colorful crystals",
   "bilim-085": "a big water-bottle rocket launching over a school field, children seen from behind",
   "bilim-087": "a mountain cut-away showing rock layers and a cave down to a glowing magma pocket",
-  "bilim-088": "a long V of storks flying over a wide valley",
-  "bilim-089": "a weather balloon rising above the clouds into a dark blue sky",
+  "bilim-088": "a long V of storks flying over a wide green valley with a river and a village below",
+  "bilim-089": "a weather balloon rising above a sea of clouds into a dark blue sky, mountain tops below",
   "bilim-090": "a sunflower head close up showing its spiral seed pattern, a bee on the edge",
   "bilim-091": "a field research tent by a mountain lake with a weather mast and a canoe",
   "dinozor-066": "a dense prehistoric forest with one tall long-necked dinosaur among the trees",
@@ -42,6 +58,12 @@
   "dinozor-085": "a tall cliff of colorful rock layers holding fossils, a dinosaur skeleton near the top",
   "dinozor-086": "a huge valley with a waterfall into a river and a few duck-billed dinosaurs drinking",
   "dinozor-091": "a calm tyrannosaur resting under a giant tree at sunset, ferns in the foreground",
+  "dostlar-002": "a small round cactus in a striped pot with a flower on top and a smile",
+  "dostlar-005": "a cupcake character with a strawberry on top and short arms",
+  "dostlar-011": "a pear character with a leaf hat and short feet",
+  "dostlar-016": "the cloud character with three raindrop friends",
+  "dostlar-018": "a round honey-colored bear with a small honey pot",
+  "dostlar-021": "a pink octopus character holding a small umbrella",
   "dostlar-068": "three friends flying a big kite on a meadow",
   "dostlar-069": "the friends jumping in puddles in spring rain",
   "dostlar-081": "a garden where two friends water flowers and one friend swings",
@@ -51,28 +73,49 @@
   "dostlar-088": "the friends posing together for one group photo on a bench",
   "dostlar-090": "a lantern-lit garden party with four friends dancing",
   "dostlar-091": "four friends waving from a hilltop under a big tree at sunset",
+  "dunyamasal-004": "one small clever boy in a felt cap standing beside a big boot",
+  "dunyamasal-005": "one friendly spider with a small straw hat sitting on a big simple web of thick threads",
+  "dunyamasal-007": "one small mouse carrying a white tooth in a cloth pouch",
+  "dunyamasal-017": "a small glowing girl inside a cut bamboo stalk, an old woodcutter nearby",
+  "dunyamasal-025": "a bridge of big magpies across the starry sky joining two figures in red and blue",
   "dunyamasal-088": "a lion and a jackal talking under a big banyan tree, a crow above",
   "dunyamasal-091": "a flying carpet over a sleeping desert town under a full moon",
+  "harita-008": "one big red map pin stuck in a plain pale green paper map",
+  "harita-024": "four big maritime signal flags on a ship's line against a blue sky",
   "harita-089": "a big old wall map in a sunlit study with a rolling ladder, no text",
   "harita-091": "a hot-air balloon over a patchwork of fields, rivers and villages like a living map",
-  "hava-050": "cumulus, stratus and cirrus at different heights in the same sky",
+  "hava-004": "five big white snowflakes on a dark blue sky",
+  "hava-005": "a big crescent moon and one bright planet above a dark hill",
+  "hava-009": "a row of thick icicles hanging from a red roof edge",
+  "hava-010": "one big round dewdrop on a wide green leaf",
+  "hava-013": "a thick white band of fog between two big green hills",
+  "hava-014": "a dark cloud dropping a rain curtain over a field with one red barn",
+  "hava-015": "a tall anvil-shaped storm cloud at sunset over flat fields",
+  "hava-016": "long white feathery clouds high in a blue sky above a green hill",
+  "hava-019": "a bright lightning bolt over the sea at night, calm shore in front",
+  "hava-023": "a calm lake at dawn with flat bands of white mist and one rowing boat",
+  "hava-025": "big round hailstones bouncing on a red garden table",
   "hava-067": "a plane flying above a sea of clouds, fog far below",
   "hava-072": "a late-autumn sky with low grey clouds over golden poplars",
   "hava-079": "a long golden sunset over rolling hills with streaky clouds",
   "hava-084": "a sun shower: rain falling from one cloud while the sun lights a valley",
   "hava-087": "a dawn sky in flat pink and gold bands over snowy mountains",
   "hava-091": "fair-weather clouds sailing over a sunny valley with a winding river",
+  "kus-005": "one big honeybee on a daisy, close up",
+  "kus-011": "one big firefly on a leaf, close up, its tail glowing yellow",
   "kus-067": "storks nesting on the roofs and chimneys of a village",
   "kus-075": "a flowering garden with a hoopoe on the lawn and bees on the flowers",
   "kus-080": "a few songbirds singing in a blossoming orchard at sunrise",
   "kus-081": "a cut-away anthill under a meadow with ants carrying food",
   "kus-082": "a wide wetland with flocks of birds over reed islands",
   "kus-083": "a meadow at insect height with a stag beetle, a ladybird and a bee",
-  "kus-084": "a summer garden full of colorful butterflies",
+  "kus-084": "a summer cottage garden full of flowers and colorful butterflies, a wooden fence and a path",
   "kus-088": "one big blossoming tree in spring with several small birds visiting",
   "kus-090": "a tall old oak with an owl in a hollow and beetles on the bark",
   "kus-091": "a tall reed bed with bearded reedlings and a hovering dragonfly",
+  "mandala-013": "a crescent in the middle of a ring of eight big round dots",
   "mandala-091": "a large detailed mandala built from stained-glass style segments",
+  "meslek-011": "a rolled tailor's tape without numbers and a big spool of thread",
   "meslek-066": "a cheerful children's ward with a nurse reading to a patient seen from behind",
   "meslek-079": "a small town main street with a baker, a postman and a street sweeper at work",
   "meslek-080": "a baggage team loading suitcases into a plain plane on the apron",
@@ -86,6 +129,9 @@
   "meslek-089": "workers hanging string lights over a town square",
   "meslek-090": "a child seen from behind looking up at a big airplane in a hangar",
   "meslek-091": "a builder, a doctor and a farmer standing together on a hill over a town at sunrise",
+  "mevsim-008": "a glass bowl with five big wrapped candies",
+  "mevsim-013": "a big snow globe with a small red house inside",
+  "mevsim-020": "a rose bush with big colorful ribbons tied on",
   "mevsim-054": "a school square with children dancing in folk costumes",
   "mevsim-063": "one round tree in a circle divided into spring, summer, autumn and winter",
   "mevsim-066": "children in costumes holding semeni plates in a sunny courtyard",
@@ -100,6 +146,8 @@
   "mimari-088": "a harbor with a lighthouse and warehouses along the quay",
   "mimari-089": "an imagined old city square ringed by buildings with domes, towers and arches",
   "mimari-091": "a sunset view of a hill town with arches, a dome and a clock tower",
+  "mutfak-009": "a plate of mantı dumplings under white yogurt with a red pepper butter swirl",
+  "mutfak-011": "one round fluffy nest of white pişmaniye on a plate",
   "mutfak-079": "a long table with a few regional dishes: mantı, kebap, hamsi and baklava, no text",
   "mutfak-085": "a simit cart and a roasted corn cart on a lively square",
   "mutfak-089": "a stone bazaar with pistachio sacks and a coppersmith's shop",
@@ -114,6 +162,7 @@
   "muzik-084": "a narrow street where a few windows show people playing music",
   "muzik-089": "an old music room with a harp, a lute and a piano by a tall window",
   "muzik-091": "a luthier's workshop with a saz and an oud being made, tools on the wall",
+  "ortacag-001": "one big brass astrolabe with a few bold rings and a pointer",
   "ortacag-071": "galleys and merchants trading spices and cloth in a Mediterranean port",
   "ortacag-079": "a camel caravan crossing a high mountain pass on the Silk Road with snowy peaks",
   "ortacag-080": "a great library hall in Baghdad with scholars reading among tall shelves",
@@ -122,10 +171,10 @@
   "ortacag-091": "a walled harbor town at sunset with a castle, a domed hall and ships in the bay",
   "oyuncak-089": "children seen from behind spinning tops on a village square",
   "oyuncak-090": "a playroom with a tall cardboard castle and toy knights on a rug",
-  "sualti-081": "a sperm whale diving down into deep blue water",
+  "sualti-081": "a sperm whale diving past a school of silver fish into deep blue water, sunlit surface far above",
   "sualti-085": "a shallow Aegean cove with clear water over sand and a school of fish",
   "sualti-086": "a Black Sea mussel bed on rocks with gobies and two dolphins above",
-  "sualti-091": "a manta ray gliding along a coral reef wall"
+  "sualti-091": "a manta ray gliding along a coral reef wall full of sea fans, clear blue water and reef fish around"
  },
  "titles": {
   "mevsim-077": {
@@ -170,5 +219,72 @@
    "es": "Nebulosa de la Mariposa",
    "ru": "Туманность Бабочка"
   }
- }
+ },
+ "t7_ladder": [
+  [
+   500,
+   400,
+   44
+  ],
+  [
+   800,
+   640,
+   52
+  ],
+  [
+   1080,
+   864,
+   60
+  ],
+  [
+   1280,
+   800,
+   60
+  ],
+  [
+   1280,
+   800,
+   60
+  ],
+  [
+   1440,
+   960,
+   60
+  ],
+  [
+   1600,
+   1000,
+   60
+  ],
+  [
+   1600,
+   1000,
+   60
+  ],
+  [
+   1600,
+   1000,
+   60
+  ],
+  [
+   1600,
+   1000,
+   60
+  ],
+  [
+   1920,
+   1080,
+   60
+  ],
+  [
+   1920,
+   1080,
+   60
+  ],
+  [
+   1920,
+   1080,
+   60
+  ]
+ ]
 }
