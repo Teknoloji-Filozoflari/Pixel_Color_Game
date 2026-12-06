@@ -33,7 +33,12 @@ sys.path.insert(0, str(HERE))
 
 import numpy as np  # noqa: E402
 from content_meta import LANGUAGES, check_package, load_package, today  # noqa: E402
-from content_prompts import subject_problems, write_prompts  # noqa: E402
+from content_prompts import (  # noqa: E402
+    subject_legibility_problems,
+    subject_problems,
+    subject_scope_problems,
+    write_prompts,
+)
 from content_report import contact_sheet, markdown_report, store_previews  # noqa: E402
 from PIL import Image  # noqa: E402
 
@@ -72,6 +77,12 @@ def check(package, root: Path, require_files: bool = True):
         bad = subject_problems(item.subject)
         if bad:
             errors.append(f"{item.id}: subject korumalı içerik çağrıştırıyor ({', '.join(bad)})")
+        crowded = subject_scope_problems(item.subject)
+        if crowded:
+            errors.append(f"{item.id}: subject kalabalık, tek konuya indir ({', '.join(crowded)})")
+        small = subject_legibility_problems(item.subject, item.tier)
+        if small:
+            errors.append(f"{item.id}: subject küçük boyutta okunmaz ({', '.join(small)})")
     return errors, warnings
 
 
