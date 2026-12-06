@@ -19,7 +19,7 @@ from content_meta import load_package  # noqa: E402
 def export(source: Path) -> str:
     source = Path(source)
     package = load_package(source)
-    lines = [f"# {package.category}: 91 görsel istemi",
+    lines = [f"# {package.category}: {len(package.items)} görsel istemi",
              f"Her istem `packaging/sources/{source.name}/prompts/<id>.txt` dosyasının aynısıdır. "
              "PNG adı `file` alanındadır.", ""]
     blocks = []

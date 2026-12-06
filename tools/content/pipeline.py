@@ -130,7 +130,7 @@ def build(package, out: Path, progress=print):
             "passed": not result.problems,
         }
         if result.aspect_error > 0.02:
-            entry["warning"] = "kaynak 4:3 değil; kenarlar yansıtılarak dolduruldu"
+            entry["warning"] = "kaynak ızgaranın oranında değil; kenarlar yansıtılarak dolduruldu"
         results.append(entry)
         progress(f"[{'ok' if entry['passed'] else 'RED'}] {item.id} tier {item.tier} "
                  f"{width}x{height} {result.quality.colors} renk"

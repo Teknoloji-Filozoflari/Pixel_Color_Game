@@ -358,3 +358,29 @@ def test_export_matches_committed_prompts():
     assert "## sample-sualti-091 · Su Altı Dünyası · kademe 7 · `091-" in text
     committed = (ROOT / "packaging/sources/sualti/prompts/sample-sualti-091.txt").read_text("utf-8")
     assert "```\n" + committed + "```\n" in text
+
+
+def test_rich_tier_prompt_never_mentions_another_aspect(tmp_path):
+    loaded = content_meta.load_package(package(tmp_path, [item(tier=7, grid=[1920, 1080], colors=60)]))
+    text = content_prompts.render(loaded, loaded.items[0])
+    assert "4:3" not in text and text.count("landscape 16:9") == 2
+
+
+def test_rich_tier_prompt_fills_the_frame(tmp_path):
+    loaded = content_meta.load_package(package(tmp_path, [item(), item(id="sample-deneme-002", file="002.png",
+                                                                       tier=7, grid=[1920, 1080], colors=60)]))
+    easy, rich = (content_prompts.render(loaded, entry) for entry in loaded.items)
+    assert "6 percent margin" in easy and "Background calmer and less detailed than the subject" in easy
+    assert "6 percent margin" not in rich and "Background calmer" not in rich
+    assert "edge to edge" in rich
+
+
+def test_aspect_error_is_measured_against_the_grid():
+    wide = Image.new("RGB", (192, 108), "white")
+    assert convert(wide, 7, 1920, 1080, 60).aspect_error < 0.01
+    assert convert(Image.new("RGB", (160, 120), "white"), 7, 1920, 1080, 60).aspect_error > 0.2
+
+
+def test_export_heading_counts_the_items():
+    text = export_prompts_md.export(ROOT / "packaging/sources/masallar-yenileme")
+    assert text.startswith("# Masallar ve Efsaneler: 4 görsel istemi\n")

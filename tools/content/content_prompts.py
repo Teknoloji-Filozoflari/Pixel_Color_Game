@@ -64,6 +64,14 @@ LEGIBLE_TIERS = (1, 2)
 ASPECTS = {"4:3": 4 / 3, "5:4": 5 / 4, "3:2": 3 / 2, "16:10": 16 / 10, "16:9": 16 / 9}
 MIN_ARTWORK_WIDTH = 1448
 
+# Tiers 1-6 keep a centered subject with a margin; tier 7 is a wallpaper that fills the frame.
+FRAMING = ("Keep the main subject large, centered and entirely inside the frame, with breathing space on every "
+           "side (about 6 percent margin). Simple, readable silhouette that stays recognizable at {width}x{height}.")
+WALLPAPER_FRAMING = ("The scene fills the frame edge to edge like a wallpaper; the main subject stays large and "
+                     "clearly readable at {width}x{height}.")
+BACKGROUND = " Background calmer and less detailed than the subject."
+WALLPAPER_BACKGROUND = " The setting is detailed across the whole frame, calmer in contrast than the main subject."
+
 
 def _matches(patterns, text: str) -> list[str]:
     return [pattern for pattern in patterns if re.search(pattern, text, re.IGNORECASE)]
@@ -102,6 +110,8 @@ def render(package, item, template: str | None = None) -> str:
         difficulty=DIFFICULTY_BY_TIER[item.tier], tier=item.tier, composition=COMPOSITION[item.tier],
         width=width, height=height, colors=colors, category_block=block,
         aspect=aspect, px_width=px_width, px_height=px_height,
+        framing=(WALLPAPER_FRAMING if item.tier == 7 else FRAMING).format(width=width, height=height),
+        background=WALLPAPER_BACKGROUND if item.tier == 7 else BACKGROUND,
     )
     return text.strip() + "\n"
 
