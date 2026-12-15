@@ -139,3 +139,23 @@ def test_saved_ui_scale_ignores_missing_or_odd_values(tmp_path):
     assert theme.saved_ui_scale(tmp_path) == 1.0
     Database(tmp_path / "progress.sqlite3").set_settings({"ui_scale": json.loads("1.15")})
     assert theme.saved_ui_scale(tmp_path) == 1.15
+
+
+def test_settings_use_two_columns_when_wide_and_one_when_narrow(app, window):
+    window.resize(1600, 900)
+    window.show_settings()
+    window.show()
+    app.processEvents()
+    assert window.settings_columns.side_by_side
+    save = next(w for w in window.findChildren(QAbstractButton) if w.text() == "Tercihleri kaydet")
+    assert save.isVisible()  # outside the scroll area
+    window.settings_columns.arrange(600)  # the window's minimum width is wider than this
+    assert not window.settings_columns.side_by_side
+    window.settings_columns.arrange(1200)
+    assert window.settings_columns.side_by_side
+
+
+def test_check_boxes_have_a_visible_box(app):
+    sheet = app.styleSheet()
+    assert "QCheckBox::indicator" in sheet
+    assert "check.svg" in sheet and "CHECK_ICON" not in sheet

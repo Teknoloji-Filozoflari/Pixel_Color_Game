@@ -67,8 +67,27 @@ QToolTip { background: #000000; color: #FFFFFF; border: 2px solid #FFFF00; }
 UI_SCALES = (1.0, 1.15, 1.3, 1.5)
 
 
+# Check boxes get a visible box in both states (the Fusion default vanished on the dark theme).
+CHECKBOX = """
+QCheckBox::indicator { width: 18px; height: 18px; border: 2px solid #7A8594; border-radius: 6px;
+    background: #1C232C; }
+QCheckBox::indicator:hover { border-color: #F3946F; }
+QCheckBox::indicator:checked { background: #77CBB9; border-color: #77CBB9; image: url("CHECK_ICON"); }
+"""
+HIGH_CONTRAST_CHECKBOX = """
+QCheckBox::indicator { border: 2px solid #FFFFFF; background: #000000; }
+QCheckBox::indicator:checked { background: #FFFF00; border-color: #FFFFFF; }
+"""
+
+
 def stylesheet(high_contrast=False):
-    return STYLE + (HIGH_CONTRAST if high_contrast else "")
+    from pathlib import Path
+
+    check = (Path(__file__).resolve().parents[1] / "resources/icons/check.svg").as_posix()
+    checkbox = CHECKBOX.replace("CHECK_ICON", check)
+    if high_contrast:
+        return STYLE + checkbox + HIGH_CONTRAST + HIGH_CONTRAST_CHECKBOX
+    return STYLE + checkbox
 
 
 def apply_theme(app, high_contrast=False):

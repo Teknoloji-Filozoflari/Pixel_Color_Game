@@ -1,9 +1,10 @@
-"""Category completion badges: only finished categories get one, and it is celebrated once."""
+"""Category badges: a ring fills as pictures are finished; a full ring earns a gold badge, celebrated once."""
 
 import time
 
 import numpy as np
 import pytest
+from PySide6.QtWidgets import QWidget
 from test_store_experience import GALLERY, register
 
 from pixel_coloring.importer.level_writer import read_level
@@ -52,12 +53,34 @@ def test_only_fully_finished_categories_count():
     assert badges.completed_categories(meta, {}) == set()
 
 
-def test_unfinished_categories_show_nothing(window):
+def test_category_progress_counts_finished_pictures():
+    meta = {"a": ("A", "Hayvanlar"), "b": ("B", "Hayvanlar"), "c": ("C", "Doğa"), "d": ("D", "İçe aktarılan")}
+    progress = {"a": (100.0,), "b": (60.0,), "d": (100.0,)}
+    assert badges.category_progress(meta, progress) == {"Hayvanlar": (1, 2), "Doğa": (0, 1)}
+
+
+def test_untouched_categories_show_an_empty_ring_only_on_the_shelf(window):
     window.show_collection()
-    assert not any(tab.property("badge") for tab in window.category_buttons.values())
-    assert all("/" not in tab.text() for tab in window.category_buttons.values())
+    tabs = window.category_buttons
+    assert not any(tab.property("badge") or tab.property("ring") for tab in tabs.values())
     shelf = badges.BadgeShelf(window)
-    assert shelf.cards == 0
+    assert (shelf.cards, shelf.rings) == (0, 2)
+    shelf.close()
+
+
+def test_ring_fills_as_pictures_are_finished(window):
+    finish(window.database, ANIMALS[0])
+    finish(window.database, ANIMALS[1], 50.0)
+    window.show_collection()
+    assert window.badge_dialog is None  # half a category is not celebrated
+    tab = window.category_buttons["Hayvanlar"]
+    assert tab.property("ring") == 0.5 and not tab.property("badge")
+    assert tab.accessibleName() == "Hayvanlar, 1 / 2 resim"
+    assert not window.category_buttons["Doğa"].property("ring")
+    shelf = badges.BadgeShelf(window)
+    assert (shelf.cards, shelf.rings) == (0, 2)
+    names = [card.accessibleName() for card in shelf.findChildren(QWidget, "badgeCard")]
+    assert "Hayvanlar rozeti, 1 / 2 resim" in names
     shelf.close()
 
 
@@ -82,7 +105,7 @@ def test_finishing_a_category_earns_and_celebrates_its_badge_once(app, window):
     assert window.badge_dialog is None  # celebrated only once
 
     shelf = badges.BadgeShelf(window)
-    assert shelf.cards == 1
+    assert (shelf.cards, shelf.rings) == (1, 1)
     shelf.close()
 
 

@@ -8,18 +8,13 @@ from PySide6.QtCore import QIODevice, QSaveFile, Qt, QTimer
 from PySide6.QtGui import QPixmap
 from PySide6.QtWidgets import (
     QApplication,
-    QButtonGroup,
-    QCheckBox,
     QDialog,
     QFileDialog,
-    QFrame,
     QHBoxLayout,
     QMainWindow,
     QMenu,
     QMessageBox,
     QProgressDialog,
-    QScrollArea,
-    QSlider,
     QStackedWidget,
     QVBoxLayout,
     QWidget,
@@ -589,146 +584,9 @@ class MainWindow(QMainWindow):
         root = self.page("settings", tr("Senin ritmin, senin atölyen."), tr("Tercihlerin bu cihazda saklanır."))
         if root is None:
             return
-        scroll = QScrollArea()
-        scroll.setWidgetResizable(True)
-        body = QWidget()
-        settings_layout = QVBoxLayout(body)
-        settings_layout.setContentsMargins(0, 0, 10, 0)
-        scroll.setWidget(body)
-        root.addWidget(scroll, 1)
-        root = settings_layout
-        card = QFrame()
-        card.setObjectName('settingsCard')
-        card.setMaximumWidth(580)
-        form = QVBoxLayout(card)
-        form.setContentsMargins(24, 20, 24, 24)
-        form.setSpacing(12)
-        controls = {}
-        for key, title in [
-            ("grid", tr("Hücre ızgarası")),
-            ("numbers", tr("Yakından bakarken numaralar")),
-            ("sound", tr("Tamamlandığında sistem sesi")),
-        ]:
-            cb = QCheckBox(title)
-            cb.setMinimumHeight(36)
-            cb.setChecked(self.settings[key])
-            controls[key] = cb
-            form.addWidget(cb)
-        form.addSpacing(8)
-        form.addWidget(label(tr('Otomatik kayıt aralığı')))
-        intervals = QButtonGroup(card)
-        intervals.setExclusive(True)
-        interval_row = QHBoxLayout()
-        interval_row.setSpacing(8)
-        for minutes in (5, 10, 15, 30):
-            choice = button(str(minutes) + tr(' dk'), lambda: None)
-            choice.setObjectName('intervalChoice')
-            choice.setCheckable(True)
-            choice.setMinimumWidth(72)
-            choice.setFixedHeight(44)
-            intervals.addButton(choice, minutes * 60)
-            choice.setChecked(self.settings['autosave'] == minutes * 60)
-            interval_row.addWidget(choice)
-        interval_row.addStretch()
-        form.addLayout(interval_row)
-        sliders = {}
-        for key, title in [("highlight", tr("Seçili renk vurgusu")), ("grid_opacity", tr("Izgara yoğunluğu"))]:
-            form.addSpacing(10)
-            heading = QHBoxLayout()
-            heading.addWidget(label(title))
-            heading.addStretch()
-            value = label(f'{round(self.settings[key] * 100)}%')
-            value.setObjectName('settingPercent')
-            value.setAlignment(Qt.AlignmentFlag.AlignCenter)
-            value.setFixedWidth(56)
-            heading.addWidget(value)
-            form.addLayout(heading)
-            slider = QSlider(Qt.Orientation.Horizontal)
-            slider.setObjectName('settingSlider')
-            slider.setProperty('settingKey', key)
-            slider.setAccessibleName(title)
-            slider.setMinimumHeight(28)
-            slider.setRange(0, 100)
-            slider.setValue(round(self.settings[key] * 100))
-            slider.valueChanged.connect(lambda amount, output=value: output.setText(f'{amount}%'))
-            sliders[key] = slider
-            form.addWidget(slider)
-        form.addSpacing(10)
-        form.addWidget(label(tr('Erişilebilirlik'), 'subheading'))
-        contrast = QCheckBox(tr('Yüksek kontrast'))
-        contrast.setMinimumHeight(36)
-        contrast.setChecked(bool(self.settings.get('high_contrast')))
-        controls['high_contrast'] = contrast
-        form.addWidget(contrast)
-        form.addWidget(label(tr('Arayüz boyutu (yeniden başlatınca uygulanır)')))
-        scales = QButtonGroup(card)
-        scales.setExclusive(True)
-        scale_row = QHBoxLayout()
-        scale_row.setSpacing(8)
-        from .theme import UI_SCALES, apply_theme
+        from .settings_page import build
 
-        for scale in UI_SCALES:
-            choice = button(f'{round(scale * 100)}%', lambda: None)
-            choice.setObjectName('intervalChoice')
-            choice.setCheckable(True)
-            choice.setAccessibleName(tr('Arayüz boyutu') + f' {round(scale * 100)}%')
-            choice.setMinimumWidth(72)
-            choice.setFixedHeight(44)
-            scales.addButton(choice, round(scale * 100))
-            choice.setChecked(abs(float(self.settings.get('ui_scale') or 1.0) - scale) < 1e-6)
-            scale_row.addWidget(choice)
-        scale_row.addStretch()
-        form.addLayout(scale_row)
-        root.addWidget(card)
-
-        def apply():
-            updated = {key: cb.isChecked() for key, cb in controls.items()}
-            updated.update({key: slider.value() / 100 for key, slider in sliders.items()})
-            updated["autosave"] = intervals.checkedId()
-            updated['ui_scale'] = (scales.checkedId() / 100) if scales.checkedId() > 0 else 1.0
-            try:
-                self.database.set_settings(updated)
-                self.settings.update(updated)
-                self.autosave_timer.start(updated["autosave"] * 1000)
-                apply_theme(QApplication.instance(), high_contrast=updated['high_contrast'])
-                self.statusBar().showMessage(tr("✓ Ayarlar kaydedildi"), 5000)
-            except Exception as exc:
-                self.error(tr("Ayarlar kaydedilemedi"), exc)
-
-        root.addWidget(button(tr("Tercihleri kaydet"), apply, True), alignment=Qt.AlignmentFlag.AlignLeft)
-        root.addWidget(
-            button(tr("İçerik mağazası"), self.show_pack_store, False),
-            alignment=Qt.AlignmentFlag.AlignLeft,
-        )
-        guide = QFrame()
-        guide.setObjectName('importGuide')
-        guide.setMaximumWidth(580)
-        guide.setStyleSheet('QFrame#importGuide {background:#253B3B; border:1px solid #496B62; border-radius:14px;}')
-        guide_box = QVBoxLayout(guide)
-        guide_box.setContentsMargins(24, 20, 24, 20)
-        guide_box.setSpacing(12)
-        guide_box.addWidget(label(tr('Kendi resmini ekle'), 'subheading'))
-        for text in (
-            'Ana sayfadaki resim ekle simgesini kullan. PNG, JPG, JPEG, WEBP ve .pcolor dosyaları desteklenir.',
-            'Boyama boyutu en fazla 1920 × 1080 piksel olabilir. Daha büyük resimleri önizlemede küçültebilirsin.',
-            'Önizlemede piksel boyutunu ve renk sayısını ayarlayabilirsin. Her piksel bir boyama hücresi olur; küçük resimler daha kolay tamamlanır.',
-            'Renk sayısını otomatik seçebilir veya 2–256 arasında ayarlayabilirsin. Özgün resim ve boyama önizlemesi yan yana gösterilir. Şeffaf alanlar beyaz olur. .pcolor dosyalarının hazır paleti korunur.',
-            'Resmin Yüklenenler sekmesine eklenir. Buradan resmi ve boyama kaydını silebilirsin; bilgisayarındaki özgün dosya silinmez.',
-        ):
-            paragraph = label(tr(text), 'muted')
-            paragraph.setWordWrap(True)
-            guide_box.addWidget(paragraph)
-        root.addWidget(guide)
-        root.addWidget(
-            label(
-                tr("Kısayollar: Ctrl+S kaydet\n"
-                "F sığdır · G ızgara · M mini harita · Ok tuşları: bir kare ilerle\n"
-                "Sağ tık: hücrenin rengini seç · Toplu boya: bitişik alanı doldur\n"
-                "Orta fare: taşı · Tekerlek: yakınlaştır"),
-                "muted",
-            )
-        )
-        root.addStretch()
+        build(self, root)
 
     def closeEvent(self, event):
         try:
