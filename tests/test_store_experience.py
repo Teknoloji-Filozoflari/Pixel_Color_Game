@@ -7,6 +7,7 @@ from pathlib import Path
 from types import SimpleNamespace
 
 import pytest
+from PySide6.QtWidgets import QScrollArea
 
 from pixel_coloring.persistence.database import Database
 from pixel_coloring.services import packs
@@ -80,6 +81,19 @@ def test_store_scales_to_many_packs_with_search_and_filters(app, window, monkeyp
     assert pack_store.STORE_COLUMNS <= window.pack_store_columns <= pack_store.MAX_STORE_COLUMNS
     assert window.pack_store_columns >= 3  # a wide window uses the room
     assert pack_store.store_columns(500) == pack_store.STORE_COLUMNS  # never a one-column list
+
+    # Shrinking the window drops columns and previews; nothing is cut off on the right.
+    window.resize(980, 700)
+    app.processEvents()
+    app.processEvents()
+    scroll = window.findChild(QScrollArea, "packStoreScroll")
+    assert window.pack_store_columns == pack_store.STORE_COLUMNS
+    assert scroll.widget().width() <= scroll.viewport().width()
+    assert scroll.horizontalScrollBar().maximum() == 0
+    window.resize(1900, 1000)
+    app.processEvents()
+    app.processEvents()
+    assert window.pack_store_columns >= 3
 
     # Previews load lazily, from the event loop: visible cards decode theirs, cards far below do not.
     wait_until(app, lambda: any(card.previews_loaded for card in cards.values()))
