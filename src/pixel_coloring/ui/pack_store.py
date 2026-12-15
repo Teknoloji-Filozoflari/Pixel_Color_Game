@@ -7,7 +7,7 @@ import threading
 from collections import Counter
 from concurrent.futures import ThreadPoolExecutor
 
-from PySide6.QtCore import Qt, QTimer, Signal
+from PySide6.QtCore import QEvent, QObject, Qt, QTimer, Signal
 from PySide6.QtGui import QKeySequence, QPixmap, QShortcut
 from PySide6.QtWidgets import (
     QComboBox,
@@ -198,6 +198,12 @@ class PackCard(QFrame):
         self.is_new = False
         self.apply_status(pack.get("status", "available"))
 
+    def fit_previews(self, width: int):
+        """Show only the previews that fit a card this wide, so cards never push the grid past the window."""
+        fits = max(1, (width - 32 + 8) // (118 + 8))
+        for index, (thumb, _) in enumerate(self.preview_slots):
+            thumb.setVisible(index < fits)
+
     def load_previews(self):
         if self.previews_loaded:
             return
@@ -270,6 +276,20 @@ class StoreGrid(QWidget):
     def resizeEvent(self, event):
         super().resizeEvent(event)
         self.resized.emit()
+
+
+class ResizeWatch(QObject):
+    """Calls back when the watched widget (the store's viewport) changes size."""
+
+    def __init__(self, target, callback):
+        super().__init__(target)
+        self.callback = callback
+        target.installEventFilter(self)
+
+    def eventFilter(self, watched, event):
+        if event.type() == QEvent.Type.Resize:
+            self.callback()
+        return False
 
 
 def store_columns(width: int) -> int:
@@ -592,8 +612,14 @@ def build_pack_store(window, root):
         except RuntimeError:  # a resize arriving after the store page was replaced
             return
         status = status_filter.currentData()
-        columns = store_columns(container.width())
+        # The viewport, not the grid: the grid never gets narrower than its own cards, so its
+        # width would keep a wide layout after the window shrinks and clip the right column.
+        room = scroll.viewport().width() - 8  # the grid's right margin
+        columns = store_columns(room)
+        card_width = (room - 16 * (columns - 1)) // columns
         visible = [card for card in cards.values() if matches_filter(card, query, status)]
+        for card in visible:
+            card.fit_previews(card_width)
         layout_key = (columns, tuple(id(card) for card in visible))
         if force or layout_key != last["layout"]:
             last["layout"] = layout_key
@@ -622,6 +648,7 @@ def build_pack_store(window, root):
     search.textChanged.connect(lambda _: filters_changed())
     status_filter.currentIndexChanged.connect(lambda _: filters_changed())
     container.resized.connect(arrange)
+    ResizeWatch(scroll.viewport(), arrange)
     arrange(force=True)
     QTimer.singleShot(0, arrange)
     window.pack_cards = cards

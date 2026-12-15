@@ -85,6 +85,10 @@
 - Kategorinin son resmi bitip koleksiyona dönülünce bir kez "Yeni rozet" penceresi çıkar.
 - Rozet ayarlar tablosunda (`badges`) tarihiyle saklanır; bir resmi baştan boyamak rozeti geri almaz.
   Bu sürümden önce bitirilmiş kategoriler sessizce rozet alır, kutlama çıkmaz.
+- Güncelleme (15 Aralık, kullanıcı kararı): her kategorinin bir rozet halkası var ve kategoride bir resim
+  bittikçe dolar. Rozetlerim penceresi kazanılan altın rozetleri önce, sonra bütün kategorilerin halkasını
+  "3 / 41 resim" sayısıyla gösterir. Koleksiyonda bir kategoride ilk resim bitince sekmenin yanında küçük
+  bir halka çıkar. Halka dolunca altın rozet ve kutlama eskisi gibi.
 - Günün resmi ve sakin mod kullanıcı kararıyla yapılmadı.
 
 **B-12 (karar: olduğu gibi kalsın).** Çekirdek resimlerin kullanıcı klasörüne kopyalanması değişmedi.

@@ -260,6 +260,7 @@ def build_collection(window, root):
     group.setExclusive(True)
     window.category_buttons = {}
     earned_badges = badges.earned(window)
+    ring_counts = badges.progress_of(window)
     for name in categories:
         if name == 'Tüm kategoriler':
             caption = tr('Tümü')
@@ -276,6 +277,15 @@ def build_collection(window, root):
             tab.setLayoutDirection(Qt.LayoutDirection.RightToLeft)
             tab.setAccessibleName(tr('{category}, tamamlandı', category=caption))
             tab.setProperty('badge', True)
+        elif ring_counts.get(name, (0, 0))[0]:  # the ring appears once a picture is finished
+            done, total = ring_counts[name]
+            tab.setIcon(QIcon(badges.ring_icon(done / total)))
+            tab.setText(caption + '  ')
+            tab.setLayoutDirection(Qt.LayoutDirection.RightToLeft)
+            status = badges.count_text(done, total)
+            tab.setToolTip(status)
+            tab.setAccessibleName(caption + ', ' + status)
+            tab.setProperty('ring', done / total)
         tab.setCheckable(True)
         tab.setChecked(name == window.collection_category)
         # Keep the caption on one line; grow tabs to fit instead of wrapping text.

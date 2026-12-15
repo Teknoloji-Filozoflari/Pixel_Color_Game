@@ -2447,12 +2447,6 @@
     "es": "Completada",
     "ru": "Завершено"
   },
-  "Bir kategorideki bütün resimleri boyadığında o kategorinin rozeti burada görünür.": {
-    "en": "When you paint every picture in a category, its badge appears here.",
-    "az": "Bir kateqoriyadakı bütün şəkilləri rənglədikdə o kateqoriyanın nişanı burada görünəcək.",
-    "es": "Cuando pintes todas las imágenes de una categoría, su insignia aparecerá aquí.",
-    "ru": "Когда вы раскрасите все картинки категории, её значок появится здесь."
-  },
   "Yeni rozet": {
     "en": "New badge",
     "az": "Yeni nişan",
@@ -2494,5 +2488,17 @@
     "az": "{category}, tamamlandı",
     "es": "{category}, completada",
     "ru": "{category}, завершено"
+  },
+  "{done} / {total} resim": {
+    "en": "{done} / {total} pictures",
+    "az": "{done} / {total} şəkil",
+    "es": "{done} / {total} imágenes",
+    "ru": "{done} / {total} картинок"
+  },
+  "Bir kategoride resim bitirdikçe halkası dolar. Halka dolunca altın rozet kazanırsın.": {
+    "en": "A category's ring fills as you finish its pictures. When the ring is full, you earn a gold badge.",
+    "az": "Kateqoriyada şəkil bitirdikcə onun halqası dolur. Halqa dolanda qızıl nişan qazanırsan.",
+    "es": "El anillo de una categoría se llena a medida que terminas sus imágenes. Cuando se completa, ganas una insignia de oro.",
+    "ru": "Кольцо категории заполняется по мере того, как вы заканчиваете её картинки. Когда оно заполнится, вы получите золотой значок."
   }
 }

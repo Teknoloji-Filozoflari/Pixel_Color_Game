@@ -16,7 +16,7 @@ TARIH = [item for item in CATALOG if item["category"] == CATEGORY]
 def test_tarih_count_and_tiers():
     assert len(TARIH) == 91
     assert Counter(item["tier"] for item in TARIH) == Counter({tier: 13 for tier in range(1, 8)})
-    assert {item["order"] for item in TARIH} == set(range(1, 92))
+    assert {item["order"] for item in TARIH} == set(range(92, 183))  # the second source series (92–182) is the one kept
 
 
 def test_tarih_files_match_catalog():

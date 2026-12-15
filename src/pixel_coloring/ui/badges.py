@@ -1,7 +1,9 @@
 """Category completion badges: earned once every picture of a category is finished.
 
-Only earned badges are shown anywhere. Unfinished categories show no count, ring or lock.
-An earned badge is kept in the settings table, so restarting a picture never takes it away.
+Every category has a badge ring that fills as its pictures are finished (Rozetlerim shows
+all of them; a category tab shows its ring once one picture is done). When the ring is
+full the category earns a gold badge. An earned badge is kept in the settings table, so
+restarting a picture never takes it away.
 """
 
 import datetime
@@ -26,18 +28,31 @@ IMPORTED = 'İçe aktarılan'
 GOLD_LIGHT, GOLD_DARK, CHECK = '#FFE08A', '#B8860B', '#2FA36B'
 
 
-def completed_categories(metadata, progress):
-    """Categories whose every picture in the library is at 100%. Imported pictures never count."""
-    totals, finished = {}, {}
+def category_progress(metadata, progress):
+    """{category: (finished pictures, all pictures)}. Imported pictures never count."""
+    counts = {}
     for painting_id, meta in metadata.items():
         category = meta[1]
         if not category or category == IMPORTED:
             continue
-        totals[category] = totals.get(category, 0) + 1
+        done, total = counts.get(category, (0, 0))
         row = progress.get(painting_id)
-        if row is not None and (row[0] or 0) >= 100:
-            finished[category] = finished.get(category, 0) + 1
-    return {name for name, total in totals.items() if total and finished.get(name, 0) == total}
+        finished = row is not None and (row[0] or 0) >= 100
+        counts[category] = (done + finished, total + 1)
+    return counts
+
+
+def completed_categories(metadata, progress):
+    """Categories whose every picture in the library is at 100%."""
+    return {name for name, (done, total) in category_progress(metadata, progress).items()
+            if total and done == total}
+
+
+def progress_of(window):
+    try:
+        return category_progress(window.metadata, window.database.progress_map())
+    except Exception:  # a ring must never stop the collection from opening
+        return {}
 
 
 def earned(window):
@@ -109,6 +124,56 @@ def paint_check(painter, center, radius, fill=CHECK, mark='white'):
     painter.drawPath(path)
 
 
+def paint_ring(painter, center, radius, fraction, width):
+    """A grey track with a gold arc that fills clockwise from twelve o'clock."""
+    track = QPen(QColor('#4A525E'), width)
+    painter.setPen(track)
+    painter.setBrush(Qt.BrushStyle.NoBrush)
+    painter.drawEllipse(center, radius, radius)
+    if fraction <= 0:
+        return
+    arc = QPen(QColor('#F2C14E'), width)
+    arc.setCapStyle(Qt.PenCapStyle.RoundCap)
+    painter.setPen(arc)
+    rect = QRectF(center.x() - radius, center.y() - radius, 2 * radius, 2 * radius)
+    painter.drawArc(rect, 90 * 16, -round(min(1.0, fraction) * 360 * 16))
+
+
+def paint_progress_medal(painter, center, radius, image, fraction):
+    """An unfinished badge: the cover, dimmed, inside a ring that fills as pictures are finished."""
+    width = max(3.0, radius * .12)
+    inner = radius - width * 1.6
+    clip = QPainterPath()
+    clip.addEllipse(center, inner, inner)
+    painter.save()
+    painter.setClipPath(clip)
+    painter.fillRect(QRectF(center.x() - inner, center.y() - inner, 2 * inner, 2 * inner), QColor('#1C2229'))
+    if not image.isNull():
+        scale = 2 * inner / max(1, min(image.width(), image.height()))
+        w, h = image.width() * scale, image.height() * scale
+        painter.setOpacity(.35 + .45 * min(1.0, fraction))  # the cover brightens as the ring fills
+        painter.drawPixmap(QRectF(center.x() - w / 2, center.y() - h / 2, w, h), image, QRectF(image.rect()))
+    painter.restore()
+    paint_ring(painter, center, radius - width / 2, fraction, width)
+
+
+def ring_icon(fraction, size=18):
+    """The small ring shown beside a category's name while it is being painted."""
+    ratio = 2
+    pixmap = QPixmap(size * ratio, size * ratio)
+    pixmap.setDevicePixelRatio(ratio)
+    pixmap.fill(Qt.GlobalColor.transparent)
+    painter = QPainter(pixmap)
+    painter.setRenderHint(QPainter.RenderHint.Antialiasing)
+    paint_ring(painter, QPointF(size / 2, size / 2), size / 2 - 2.5, fraction, 3.0)
+    painter.end()
+    return pixmap
+
+
+def count_text(done, total):
+    return tr('{done} / {total} resim', done=done, total=total)
+
+
 def tab_icon(size=18):
     """The small gold check shown beside a completed category's name."""
     ratio = 2
@@ -123,16 +188,23 @@ def tab_icon(size=18):
 
 
 class Medal(QWidget):
-    def __init__(self, image, diameter=140, parent=None):
+    """A gold badge, or with a fraction below 1 the ring of a category still being painted."""
+
+    def __init__(self, image, diameter=140, parent=None, fraction=None):
         super().__init__(parent)
         self.image = image
+        self.fraction = fraction
         self.setFixedSize(diameter, diameter)
 
     def paintEvent(self, event):
         painter = QPainter(self)
         painter.setRenderHint(QPainter.RenderHint.Antialiasing)
         radius = self.width() / 2 - 2
-        paint_medal(painter, QPointF(self.width() / 2, self.height() / 2), radius, self.image)
+        center = QPointF(self.width() / 2, self.height() / 2)
+        if self.fraction is None:
+            paint_medal(painter, center, radius, self.image)
+        else:
+            paint_progress_medal(painter, center, radius, self.image, self.fraction)
         painter.end()
 
 
@@ -144,21 +216,29 @@ def _caption(text, style):
     return widget
 
 
-def badge_card(window, category):
+def badge_card(window, category, counts=None):
+    """A gold badge when earned; otherwise the category's ring and how many pictures are finished."""
+    done, total = counts if counts else (0, 0)
+    earned_badge = counts is None
     card = QWidget()
     card.setObjectName('badgeCard')
-    card.setAccessibleName(tr('{category} rozeti', category=tr(category)))
+    card.setProperty('earned', earned_badge)
+    status = tr('Tamamlandı') if earned_badge else count_text(done, total)
+    card.setAccessibleName(tr('{category} rozeti', category=tr(category)) + ', ' + status)
     layout = QVBoxLayout(card)
     layout.setContentsMargins(4, 4, 4, 4)
     layout.setSpacing(6)
-    layout.addWidget(Medal(cover_image(window, category), 120), alignment=Qt.AlignmentFlag.AlignHCenter)
+    fraction = None if earned_badge else (done / total if total else 0.0)
+    medal = Medal(cover_image(window, category), 110, fraction=fraction)
+    layout.addWidget(medal, alignment=Qt.AlignmentFlag.AlignHCenter)
     layout.addWidget(_caption(tr(category), 'color:#F0F5F3; font-size:14px; font-weight:600;'))
-    layout.addWidget(_caption(tr('Tamamlandı'), 'color:#F2C14E; font-size:12px;'))
+    color = '#F2C14E' if earned_badge else '#9CA5B1'
+    layout.addWidget(_caption(status, f'color:{color}; font-size:12px;'))
     return card
 
 
 class BadgeShelf(QDialog):
-    """Rozetlerim: only the badges the player has earned."""
+    """Rozetlerim: earned gold badges first, then every other category's ring."""
 
     COLUMNS = 4
 
@@ -166,33 +246,36 @@ class BadgeShelf(QDialog):
         super().__init__(window)
         self.setWindowTitle(tr('Rozetlerim'))
         self.setAccessibleName(tr('Rozetlerim'))
-        self.setMinimumSize(640, 420)
-        names = self.ordered(earned(window))
+        self.setMinimumSize(720, 560)
+        have = earned(window)
+        counts = progress_of(window)
+        names = self.ordered(have)
+        rings = self.ordered({name for name in counts if name not in have})
         root = QVBoxLayout(self)
         root.setContentsMargins(24, 20, 24, 18)
-        root.setSpacing(12)
+        root.setSpacing(10)
         heading = QLabel(tr('Rozetlerim'))
         heading.setObjectName('heading')
         root.addWidget(heading)
-        if names:
-            body = QWidget()
-            grid = QGridLayout(body)
-            grid.setSpacing(18)
-            grid.setAlignment(Qt.AlignmentFlag.AlignTop | Qt.AlignmentFlag.AlignHCenter)
-            for index, name in enumerate(names):
-                grid.addWidget(badge_card(window, name), index // self.COLUMNS, index % self.COLUMNS)
-            scroll = QScrollArea()
-            scroll.setWidgetResizable(True)
-            scroll.setWidget(body)
-            root.addWidget(scroll, 1)
-            self.cards = len(names)
-        else:
-            empty = QLabel(tr('Bir kategorideki bütün resimleri boyadığında o kategorinin rozeti burada görünür.'))
-            empty.setObjectName('muted')
-            empty.setWordWrap(True)
-            empty.setAlignment(Qt.AlignmentFlag.AlignCenter)
-            root.addWidget(empty, 1)
-            self.cards = 0
+        intro = QLabel(tr('Bir kategoride resim bitirdikçe halkası dolar. Halka dolunca altın rozet kazanırsın.'))
+        intro.setObjectName('muted')
+        intro.setWordWrap(True)
+        root.addWidget(intro)
+        body = QWidget()
+        grid = QGridLayout(body)
+        grid.setSpacing(18)
+        grid.setAlignment(Qt.AlignmentFlag.AlignTop | Qt.AlignmentFlag.AlignHCenter)
+        for index, name in enumerate(names):
+            grid.addWidget(badge_card(window, name), index // self.COLUMNS, index % self.COLUMNS)
+        for offset, name in enumerate(rings, len(names)):
+            card = badge_card(window, name, counts[name])
+            grid.addWidget(card, offset // self.COLUMNS, offset % self.COLUMNS)
+        scroll = QScrollArea()
+        scroll.setWidgetResizable(True)
+        scroll.setWidget(body)
+        root.addWidget(scroll, 1)
+        self.cards = len(names)
+        self.rings = len(rings)
         close = QPushButton(tr('Kapat'))
         close.clicked.connect(self.accept)
         root.addWidget(close, alignment=Qt.AlignmentFlag.AlignRight)
