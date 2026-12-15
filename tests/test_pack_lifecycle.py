@@ -380,3 +380,18 @@ def test_store_card_shows_update_remove_and_cancel(app):
     card.apply_status("installed")
     assert not card.remove_button.isHidden() and card.open_button.isHidden()
     card.deleteLater()
+
+
+def test_local_expansion_adds_levels_and_keeps_progress(tmp_path, monkeypatch):
+    manager, database = manager_for(tmp_path)
+    monkeypatch.setattr(pm, "LOCAL_PACKS", tmp_path / "zips")
+    first = build_zip(tmp_path / "first.zip", {f"{IDS[0]}.pcolor": GALLERY / f"{IDS[0]}.pcolor"})
+    use_pack("https://example.invalid/", painting_ids=IDS[:1], painting_count=1, **first)
+    manager.download_and_install(BASE["id"])
+    save_progress(database, IDS[0])
+    use_pack("https://example.invalid/", version=2, **v1_zip(tmp_path))
+    assert manager.status(BASE["id"]) == "update"
+    manager.download_and_install(BASE["id"])
+    assert manager.status(BASE["id"]) == "installed"
+    with database.connect() as con:
+        assert con.execute("SELECT painted_count FROM progress WHERE painting_id=?", (IDS[0],)).fetchone()[0] == 5

@@ -16,11 +16,11 @@ replacing those libraries or debugging modifications permitted by their licenses
 QML, development headers and unused tooling are omitted from the portable runtime.
 The sample service installs the bundled collection without changing saved progress.
 
-Of the 1446 gallery paintings in `resources/paintings` and the downloadable packs, 1306 were
+Of the original 1446 gallery paintings in `resources/paintings` and the downloadable packs, 1306 were
 created with AI image generation (the original 900 with OpenAI image generation) and 140 were
 drawn procedurally with Python/Pillow; all were converted to indexed color-by-number level data
 (details: `TELIF-VE-YAYIN-NOTU.md`). They do not use the user's
-reference screenshot as a distributed game asset. Titles and dimensions are listed in `catalog.json`.
+reference screenshot as a distributed game asset. The 273 additional levels in Space, Mythology and History were supplied as PNG files with no recorded production method. Titles and dimensions are listed in `catalog.json`.
 
 ## License copies and source distribution
 

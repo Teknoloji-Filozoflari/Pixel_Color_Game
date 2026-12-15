@@ -33,6 +33,8 @@ from .packs import downloadable_packs, load_manifest, pack_by_id, pack_download_
 log = logging.getLogger(__name__)
 
 USER_AGENT = f"PikselAtolyesi/{__version__}"
+# Source checkouts can install locally built packs before a release is published.
+LOCAL_PACKS = Path(__file__).resolve().parents[3] / "dist" / "content-packs"
 STAGING_PREFIXES = ("dl-", "pack-")
 # Limits for untrusted archive contents (manifest hashes make abuse unlikely; this is defence in depth).
 MAX_LEVEL_BYTES = 600 * 1024 * 1024
@@ -128,9 +130,11 @@ class PackManager:
 
     def needs_update(self, pack_id: str) -> bool:
         pack = pack_by_id(pack_id)
-        if pack is None or pack.get("bundled") or not self.is_installed(pack_id):
+        if pack is None or pack.get("bundled"):
             return False
-        return int(pack.get("version", 1)) > (self.installed_version(pack_id) or 0)
+        # A newer pack can add levels that did not exist in the installed version.
+        installed = self.installed_version(pack_id)
+        return installed is not None and int(pack.get("version", 1)) > installed
 
     def status(self, pack_id: str) -> str:
         """``installed``, ``update``, ``available`` or ``unknown``."""
@@ -139,9 +143,9 @@ class PackManager:
             return "unknown"
         if pack.get("bundled"):
             return "installed"
-        if not self.is_installed(pack_id):
-            return "available"
-        return "update" if self.needs_update(pack_id) else "installed"
+        if self.needs_update(pack_id):
+            return "update"
+        return "installed" if self.is_installed(pack_id) else "available"
 
     def list_downloadable(self) -> list[dict]:
         return [{**pack, "status": self.status(pack["id"])} for pack in downloadable_packs()]
@@ -295,6 +299,9 @@ class PackManager:
 
         expected_bytes = int(pack.get("bytes") or 0) or None
         self._check_disk_space(expected_bytes)
+        local = LOCAL_PACKS / Path(pack["file"]).name
+        if local.is_file() and _sha256_file(local) == pack.get("sha256"):
+            return self.install_from_zip(pack_id, local, progress=progress, cancel=cancel)
         url = pack_download_url(pack, load_manifest())  # current catalog, may be refreshed mid-session
         staging = Path(tempfile.mkdtemp(prefix=f"dl-{pack_id}-", dir=self.data_dir))
         archive_path = staging / Path(pack["file"]).name

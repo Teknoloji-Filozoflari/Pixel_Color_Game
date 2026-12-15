@@ -8706,5 +8706,1643 @@
     "az": "Sonsuz üfüq",
     "es": "Horizonte infinito",
     "ru": "Бесконечный горизонт"
+  },
+  "sample-uzay-092": {
+    "en": "Ringed Planet (II)",
+    "az": "Halqalı planet (II)",
+    "es": "Planeta con anillos",
+    "ru": "Планета с кольцами (II)"
+  },
+  "sample-uzay-093": {
+    "en": "Golden Crescent",
+    "az": "Qızıl hilal",
+    "es": "Media luna dorada",
+    "ru": "Золотой полумесяц"
+  },
+  "sample-uzay-094": {
+    "en": "Red Rocket (II)",
+    "az": "Qırmızı raket (II)",
+    "es": "Cohete rojo (II)",
+    "ru": "Красная ракета (II)"
+  },
+  "sample-uzay-095": {
+    "en": "Blue Earth",
+    "az": "Mavi Yer",
+    "es": "Tierra azul",
+    "ru": "Голубая Земля"
+  },
+  "sample-uzay-096": {
+    "en": "Comet",
+    "az": "Quyruqlu ulduz",
+    "es": "Cometa (II)",
+    "ru": "Комета"
+  },
+  "sample-uzay-097": {
+    "en": "Solar Flare (II)",
+    "az": "Günəş alovu (II)",
+    "es": "Llamarada solar (II)",
+    "ru": "Солнечная вспышка (II)"
+  },
+  "sample-uzay-098": {
+    "en": "Little Visitor",
+    "az": "Balaca qonaq",
+    "es": "Pequeño visitante",
+    "ru": "Маленький гость"
+  },
+  "sample-uzay-099": {
+    "en": "Astronaut Helmet",
+    "az": "Astronavt dəbilqəsi",
+    "es": "Casco de astronauta",
+    "ru": "Шлем космонавта"
+  },
+  "sample-uzay-100": {
+    "en": "Satellite in Orbit",
+    "az": "Orbitdəki peyk",
+    "es": "Satélite en órbita (II)",
+    "ru": "Спутник на орбите"
+  },
+  "sample-uzay-101": {
+    "en": "Asteroid",
+    "az": "Asteroid",
+    "es": "Asteroide",
+    "ru": "Астероид"
+  },
+  "sample-uzay-102": {
+    "en": "Stellar Telescope",
+    "az": "Ulduz teleskopu",
+    "es": "Telescopio estelar",
+    "ru": "Звёздный телескоп"
+  },
+  "sample-uzay-103": {
+    "en": "Spiral Galaxy (II)",
+    "az": "Spiral qalaktika (II)",
+    "es": "Galaxia espiral (II)",
+    "ru": "Спиральная галактика (II)"
+  },
+  "sample-uzay-104": {
+    "en": "Mars Rover",
+    "az": "Mars gəzicisi",
+    "es": "Róver de Marte",
+    "ru": "Марсоход"
+  },
+  "sample-uzay-105": {
+    "en": "Full Moon over the Lake",
+    "az": "Göl üzərində bədirlənmiş Ay",
+    "es": "Luna llena sobre el lago",
+    "ru": "Полнолуние над озером"
+  },
+  "sample-uzay-106": {
+    "en": "Ice Giant",
+    "az": "Buz nəhəngi",
+    "es": "Gigante helado",
+    "ru": "Ледяной гигант"
+  },
+  "sample-uzay-107": {
+    "en": "Total Solar Eclipse (II)",
+    "az": "Tam Günəş tutulması (II)",
+    "es": "Eclipse solar total",
+    "ru": "Полное солнечное затмение (II)"
+  },
+  "sample-uzay-108": {
+    "en": "Jupiter’s Storm",
+    "az": "Yupiterin fırtınası",
+    "es": "Tormenta de Júpiter",
+    "ru": "Буря на Юпитере"
+  },
+  "sample-uzay-109": {
+    "en": "Return Capsule",
+    "az": "Dönüş kapsulu",
+    "es": "Cápsula de retorno",
+    "ru": "Спускаемая капсула (II)"
+  },
+  "sample-uzay-110": {
+    "en": "Space Shuttle (II)",
+    "az": "Kosmik gəmi",
+    "es": "Transbordador espacial (II)",
+    "ru": "Космический шаттл"
+  },
+  "sample-uzay-111": {
+    "en": "Orbital Sunrise",
+    "az": "Orbitdə günəşin doğuşu",
+    "es": "Amanecer en órbita",
+    "ru": "Рассвет на орбите"
+  },
+  "sample-uzay-112": {
+    "en": "Radio Telescope (II)",
+    "az": "Radioteleskop (II)",
+    "es": "Radiotelescopio (II)",
+    "ru": "Радиотелескоп (II)"
+  },
+  "sample-uzay-113": {
+    "en": "Hilltop Observatory",
+    "az": "Təpədə rəsədxana",
+    "es": "Observatorio en la colina",
+    "ru": "Обсерватория на холме"
+  },
+  "sample-uzay-114": {
+    "en": "First Step on the Moon",
+    "az": "Ayda ilk addım",
+    "es": "Primer paso en la Luna",
+    "ru": "Первый шаг на Луне"
+  },
+  "sample-uzay-115": {
+    "en": "Lunar Module",
+    "az": "Ay modulu",
+    "es": "Módulo lunar",
+    "ru": "Лунный модуль"
+  },
+  "sample-uzay-116": {
+    "en": "Northern Lights (II)",
+    "az": "Şimal işıqları",
+    "es": "Aurora boreal",
+    "ru": "Северное сияние (II)"
+  },
+  "sample-uzay-117": {
+    "en": "Liftoff",
+    "az": "Qalxış anı",
+    "es": "Despegue",
+    "ru": "Взлёт"
+  },
+  "sample-uzay-118": {
+    "en": "Red Moon and Lighthouse",
+    "az": "Qırmızı Ay və mayak",
+    "es": "Luna roja y faro",
+    "ru": "Красная Луна и маяк"
+  },
+  "sample-uzay-119": {
+    "en": "Meteor Shower",
+    "az": "Meteor yağışı",
+    "es": "Lluvia de meteoros",
+    "ru": "Метеорный поток"
+  },
+  "sample-uzay-120": {
+    "en": "Lunar Footprint",
+    "az": "Ayda ayaq izi",
+    "es": "Huella en la Luna",
+    "ru": "След на Луне"
+  },
+  "sample-uzay-121": {
+    "en": "Golden Mirror Telescope",
+    "az": "Qızıl güzgülü teleskop",
+    "es": "Telescopio de espejo dorado",
+    "ru": "Телескоп с золотым зеркалом"
+  },
+  "sample-uzay-122": {
+    "en": "Black Hole",
+    "az": "Qara dəlik",
+    "es": "Agujero negro",
+    "ru": "Чёрная дыра"
+  },
+  "sample-uzay-123": {
+    "en": "A Dream on Europa",
+    "az": "Avropada bir xəyal",
+    "es": "Un sueño en Europa",
+    "ru": "Сон на Европе"
+  },
+  "sample-uzay-124": {
+    "en": "Asteroid Belt",
+    "az": "Asteroid qurşağı",
+    "es": "Cinturón de asteroides",
+    "ru": "Пояс астероидов"
+  },
+  "sample-uzay-125": {
+    "en": "Martian Arch",
+    "az": "Mars tağı",
+    "es": "Arco marciano",
+    "ru": "Марсианская арка"
+  },
+  "sample-uzay-126": {
+    "en": "Cat in Space",
+    "az": "Kosmosda pişik",
+    "es": "Gato en el espacio",
+    "ru": "Кот в космосе"
+  },
+  "sample-uzay-127": {
+    "en": "Orbital Station",
+    "az": "Orbital stansiya",
+    "es": "Estación orbital",
+    "ru": "Орбитальная станция"
+  },
+  "sample-uzay-128": {
+    "en": "Lunar Greenhouse",
+    "az": "Ay istixanası",
+    "es": "Invernadero lunar",
+    "ru": "Лунная теплица"
+  },
+  "sample-uzay-129": {
+    "en": "Twin Suns on the Horizon",
+    "az": "İki günəşli üfüq",
+    "es": "Horizonte con dos soles",
+    "ru": "Два солнца на горизонте"
+  },
+  "sample-uzay-130": {
+    "en": "Nebula Pillars",
+    "az": "Dumanlıq sütunları",
+    "es": "Pilares de la nebulosa",
+    "ru": "Столпы туманности"
+  },
+  "sample-uzay-131": {
+    "en": "Last Light on Mars",
+    "az": "Marsda son işıq",
+    "es": "Última luz en Marte",
+    "ru": "Последний свет на Марсе"
+  },
+  "sample-uzay-132": {
+    "en": "Emerald Nebula",
+    "az": "Zümrüd dumanlığı",
+    "es": "Nebulosa esmeralda",
+    "ru": "Изумрудная туманность"
+  },
+  "sample-uzay-133": {
+    "en": "Among Saturn’s Rings",
+    "az": "Saturnun halqalarında",
+    "es": "Entre los anillos de Saturno",
+    "ru": "В кольцах Сатурна"
+  },
+  "sample-uzay-134": {
+    "en": "Volcano on Io",
+    "az": "İonun vulkanı",
+    "es": "Volcán de Ío",
+    "ru": "Вулкан Ио"
+  },
+  "sample-uzay-135": {
+    "en": "Spacewalk (II)",
+    "az": "Açıq kosmosda gəzinti",
+    "es": "Paseo espacial (II)",
+    "ru": "Выход в открытый космос (II)"
+  },
+  "sample-uzay-136": {
+    "en": "Voyage to the Galaxy",
+    "az": "Qalaktikaya səyahət",
+    "es": "Viaje a la galaxia",
+    "ru": "Путешествие в галактику"
+  },
+  "sample-uzay-137": {
+    "en": "Stratospheric Balloon",
+    "az": "Stratosfer şarı",
+    "es": "Globo estratosférico",
+    "ru": "Стратостат"
+  },
+  "sample-uzay-138": {
+    "en": "Ion Engine",
+    "az": "İon mühərriki",
+    "es": "Motor iónico",
+    "ru": "Ионный двигатель"
+  },
+  "sample-uzay-139": {
+    "en": "On Red Sands",
+    "az": "Qırmızı qumlarda",
+    "es": "En las arenas rojas",
+    "ru": "На красных песках"
+  },
+  "sample-uzay-140": {
+    "en": "Orbital Shipyard",
+    "az": "Orbital gəmiqayırma zavodu",
+    "es": "Astillero orbital",
+    "ru": "Орбитальная верфь"
+  },
+  "sample-uzay-141": {
+    "en": "Clouds of Venus",
+    "az": "Veneranın buludları",
+    "es": "Nubes de Venus (II)",
+    "ru": "Облака Венеры (II)"
+  },
+  "sample-uzay-142": {
+    "en": "Comet Reflection",
+    "az": "Quyruqlu ulduzun əksi",
+    "es": "Reflejo del cometa",
+    "ru": "Отражение кометы"
+  },
+  "sample-uzay-143": {
+    "en": "Evening on Mars",
+    "az": "Marsda axşam",
+    "es": "Atardecer en Marte (II)",
+    "ru": "Вечер на Марсе"
+  },
+  "sample-uzay-144": {
+    "en": "Night Launch",
+    "az": "Gecə buraxılışı",
+    "es": "Lanzamiento nocturno",
+    "ru": "Ночной запуск"
+  },
+  "sample-uzay-145": {
+    "en": "Seas of Titan",
+    "az": "Titanın dənizləri",
+    "es": "Mares de Titán",
+    "ru": "Моря Титана"
+  },
+  "sample-uzay-146": {
+    "en": "Free Flight in Orbit",
+    "az": "Orbitdə sərbəst uçuş",
+    "es": "Vuelo libre en órbita",
+    "ru": "Свободный полёт на орбите"
+  },
+  "sample-uzay-147": {
+    "en": "Solar Sail",
+    "az": "Günəş yelkəni",
+    "es": "Vela solar",
+    "ru": "Солнечный парус"
+  },
+  "sample-uzay-148": {
+    "en": "Depths of Mars",
+    "az": "Marsın dərinlikləri",
+    "es": "Profundidades de Marte",
+    "ru": "Глубины Марса"
+  },
+  "sample-uzay-149": {
+    "en": "Orbital Harvest",
+    "az": "Orbitdə məhsul yığımı",
+    "es": "Cosecha en órbita",
+    "ru": "Урожай на орбите"
+  },
+  "sample-uzay-150": {
+    "en": "Dance of Galaxies",
+    "az": "Qalaktikaların rəqsi",
+    "es": "Danza de galaxias",
+    "ru": "Танец галактик"
+  },
+  "sample-uzay-151": {
+    "en": "Earth from the Moon",
+    "az": "Aydan Yerə baxış",
+    "es": "La Tierra desde la Luna",
+    "ru": "Земля с Луны"
+  },
+  "sample-uzay-152": {
+    "en": "Geysers of Enceladus",
+    "az": "Enseladın qeyzerləri",
+    "es": "Géiseres de Encélado",
+    "ru": "Гейзеры Энцелада"
+  },
+  "sample-uzay-153": {
+    "en": "Lunar Laboratory",
+    "az": "Ay laboratoriyası",
+    "es": "Laboratorio lunar",
+    "ru": "Лунная лаборатория"
+  },
+  "sample-uzay-154": {
+    "en": "Sky Bridges",
+    "az": "Səma körpüləri",
+    "es": "Puentes celestes",
+    "ru": "Небесные мосты"
+  },
+  "sample-uzay-155": {
+    "en": "Star Archive",
+    "az": "Ulduz arxivi",
+    "es": "Archivo estelar",
+    "ru": "Звёздный архив"
+  },
+  "sample-uzay-156": {
+    "en": "Inside the Cylinder",
+    "az": "Silindrin içində",
+    "es": "Dentro del cilindro",
+    "ru": "Внутри цилиндра"
+  },
+  "sample-uzay-157": {
+    "en": "Night in the Andes",
+    "az": "And dağlarında gecə",
+    "es": "Noche en los Andes",
+    "ru": "Ночь в Андах"
+  },
+  "sample-uzay-158": {
+    "en": "Italy from Orbit",
+    "az": "Orbitdən İtaliya",
+    "es": "Italia desde la órbita",
+    "ru": "Италия с орбиты"
+  },
+  "sample-uzay-159": {
+    "en": "Martian Canyon",
+    "az": "Mars kanyonu (II)",
+    "es": "Cañón marciano",
+    "ru": "Марсианский каньон"
+  },
+  "sample-uzay-160": {
+    "en": "Near a Comet",
+    "az": "Quyruqlu ulduzun yaxınlığında",
+    "es": "Cerca de un cometa",
+    "ru": "Вблизи кометы"
+  },
+  "sample-uzay-161": {
+    "en": "Mission Control",
+    "az": "Uçuş idarəetmə mərkəzi",
+    "es": "Centro de control",
+    "ru": "Центр управления полётами"
+  },
+  "sample-uzay-162": {
+    "en": "Butterfly Nebula (II)",
+    "az": "Kəpənək dumanlığı (II)",
+    "es": "Nebulosa de la Mariposa (II)",
+    "ru": "Туманность Бабочка (II)"
+  },
+  "sample-uzay-163": {
+    "en": "Atmospheric Reentry",
+    "az": "Atmosferə qayıdış",
+    "es": "Reentrada atmosférica",
+    "ru": "Возвращение в атмосферу"
+  },
+  "sample-uzay-164": {
+    "en": "Lunar Solar Mirrors",
+    "az": "Ayın Günəş güzgüləri",
+    "es": "Espejos solares de la Luna",
+    "ru": "Солнечные зеркала Луны"
+  },
+  "sample-uzay-165": {
+    "en": "Ocean Planet",
+    "az": "Okean planeti",
+    "es": "Planeta océano",
+    "ru": "Планета-океан"
+  },
+  "sample-uzay-166": {
+    "en": "Jupiter’s Vortex",
+    "az": "Yupiterin burulğanı",
+    "es": "Vórtice de Júpiter",
+    "ru": "Вихрь Юпитера"
+  },
+  "sample-uzay-167": {
+    "en": "Space Elevator (II)",
+    "az": "Kosmik lift",
+    "es": "Ascensor espacial (II)",
+    "ru": "Космический лифт (II)"
+  },
+  "sample-uzay-168": {
+    "en": "Glowing Forest",
+    "az": "Parlayan meşə",
+    "es": "Bosque luminoso",
+    "ru": "Сияющий лес"
+  },
+  "sample-uzay-169": {
+    "en": "Under the Moon",
+    "az": "Ayın altında",
+    "es": "Bajo la Luna",
+    "ru": "Под Луной"
+  },
+  "sample-uzay-170": {
+    "en": "Eclipse Gate",
+    "az": "Tutulma qapısı",
+    "es": "Puerta del eclipse",
+    "ru": "Врата затмения"
+  },
+  "sample-uzay-171": {
+    "en": "Galaxy on a Fingertip",
+    "az": "Barmaq ucunda qalaktika",
+    "es": "Galaxia en la punta del dedo",
+    "ru": "Галактика на кончике пальца"
+  },
+  "sample-uzay-172": {
+    "en": "Eye of the Hurricane",
+    "az": "Qasırğanın gözü",
+    "es": "Ojo del huracán",
+    "ru": "Глаз урагана"
+  },
+  "sample-uzay-173": {
+    "en": "Ignition",
+    "az": "Alışma",
+    "es": "Encendido",
+    "ru": "Зажигание"
+  },
+  "sample-uzay-174": {
+    "en": "Neutron Star",
+    "az": "Neytron ulduzu",
+    "es": "Estrella de neutrones",
+    "ru": "Нейтронная звезда"
+  },
+  "sample-uzay-175": {
+    "en": "Life on Board",
+    "az": "Gəmidə həyat",
+    "es": "Vida a bordo",
+    "ru": "Жизнь на борту"
+  },
+  "sample-uzay-176": {
+    "en": "Sky Flocks",
+    "az": "Səma sürüləri",
+    "es": "Bandadas celestes",
+    "ru": "Небесные стаи"
+  },
+  "sample-uzay-177": {
+    "en": "Lava and Lightning",
+    "az": "Lava və şimşək",
+    "es": "Lava y relámpagos",
+    "ru": "Лава и молния"
+  },
+  "sample-uzay-178": {
+    "en": "Event Horizon",
+    "az": "Hadisələr üfüqü",
+    "es": "Horizonte de sucesos",
+    "ru": "Горизонт событий"
+  },
+  "sample-uzay-179": {
+    "en": "Asteroid Race",
+    "az": "Asteroid yarışı",
+    "es": "Carrera de asteroides",
+    "ru": "Гонка среди астероидов"
+  },
+  "sample-uzay-180": {
+    "en": "Earth in the Visor",
+    "az": "Dəbilqə şüşəsində Yer",
+    "es": "La Tierra en el visor",
+    "ru": "Земля в стекле шлема"
+  },
+  "sample-uzay-181": {
+    "en": "Sunflower in Orbit",
+    "az": "Orbitdə günəbaxan",
+    "es": "Girasol en órbita",
+    "ru": "Подсолнух на орбите"
+  },
+  "sample-uzay-182": {
+    "en": "Orbital Rescue",
+    "az": "Orbitdə xilasetmə",
+    "es": "Rescate orbital",
+    "ru": "Спасение на орбите"
+  },
+  "sample-mitoloji-092": {
+    "en": "Golden Apple",
+    "az": "Qızıl alma",
+    "es": "Manzana de oro",
+    "ru": "Золотое яблоко"
+  },
+  "sample-mitoloji-093": {
+    "en": "Winged Sandal",
+    "az": "Qanadlı sandal",
+    "es": "Sandalia alada",
+    "ru": "Крылатая сандалия"
+  },
+  "sample-mitoloji-094": {
+    "en": "Sacred Scarab",
+    "az": "Müqəddəs skarabey",
+    "es": "Escarabajo sagrado",
+    "ru": "Священный скарабей"
+  },
+  "sample-mitoloji-095": {
+    "en": "Athena’s Owl",
+    "az": "Afinanın bayquşu (II)",
+    "es": "Búho de Atenea",
+    "ru": "Сова Афины (II)"
+  },
+  "sample-mitoloji-096": {
+    "en": "Aphrodite’s Pearl",
+    "az": "Afroditanın incisi",
+    "es": "Perla de Afrodita",
+    "ru": "Жемчужина Афродиты"
+  },
+  "sample-mitoloji-097": {
+    "en": "Apollo’s Lyre",
+    "az": "Apollonun lirası",
+    "es": "Lira de Apolo",
+    "ru": "Лира Аполлона"
+  },
+  "sample-mitoloji-098": {
+    "en": "Odin’s Raven",
+    "az": "Odinin qarğası (II)",
+    "es": "Cuervo de Odín",
+    "ru": "Ворон Одина (II)"
+  },
+  "sample-mitoloji-099": {
+    "en": "Jade Dragon",
+    "az": "Nefrit əjdaha",
+    "es": "Dragón de jade",
+    "ru": "Нефритовый дракон"
+  },
+  "sample-mitoloji-100": {
+    "en": "Pegasus (II)",
+    "az": "Peqas (II)",
+    "es": "Pegaso (II)",
+    "ru": "Пегас (II)"
+  },
+  "sample-mitoloji-101": {
+    "en": "Kitsune",
+    "az": "Kitsune",
+    "es": "Kitsune",
+    "ru": "Кицунэ"
+  },
+  "sample-mitoloji-102": {
+    "en": "Celestial Wolf",
+    "az": "Göy börü",
+    "es": "Lobo celestial",
+    "ru": "Небесный волк"
+  },
+  "sample-mitoloji-103": {
+    "en": "Phoenix (II)",
+    "az": "Simurq (II)",
+    "es": "Ave fénix",
+    "ru": "Феникс (II)"
+  },
+  "sample-mitoloji-104": {
+    "en": "Yggdrasil (II)",
+    "az": "İqqdrasil",
+    "es": "Yggdrasil (II)",
+    "ru": "Иггдрасиль (II)"
+  },
+  "sample-mitoloji-105": {
+    "en": "Key of Life on the Nile",
+    "az": "Nilin həyat açarı",
+    "es": "Llave de la vida del Nilo",
+    "ru": "Ключ жизни Нила"
+  },
+  "sample-mitoloji-106": {
+    "en": "Torii Gate",
+    "az": "Torii qapısı",
+    "es": "Puerta torii",
+    "ru": "Врата тории"
+  },
+  "sample-mitoloji-107": {
+    "en": "Pandora’s Box",
+    "az": "Pandoranın qutusu",
+    "es": "Caja de Pandora",
+    "ru": "Ящик Пандоры"
+  },
+  "sample-mitoloji-108": {
+    "en": "Moon Rabbit (II)",
+    "az": "Ay dovşanı (II)",
+    "es": "Conejo lunar (II)",
+    "ru": "Лунный кролик (II)"
+  },
+  "sample-mitoloji-109": {
+    "en": "Golden Fleece",
+    "az": "Qızıl yun (II)",
+    "es": "Vellocino de oro",
+    "ru": "Золотое руно (II)"
+  },
+  "sample-mitoloji-110": {
+    "en": "Crowned Swan",
+    "az": "Taclı qu quşu",
+    "es": "Cisne coronado",
+    "ru": "Лебедь в короне"
+  },
+  "sample-mitoloji-111": {
+    "en": "Hippocampus",
+    "az": "Hippokamp",
+    "es": "Hipocampo",
+    "ru": "Гиппокамп"
+  },
+  "sample-mitoloji-112": {
+    "en": "Anubis (II)",
+    "az": "Anubis (II)",
+    "es": "Anubis (II)",
+    "ru": "Анубис (II)"
+  },
+  "sample-mitoloji-113": {
+    "en": "Dragon Gate",
+    "az": "Əjdaha qapısı",
+    "es": "Puerta del dragón",
+    "ru": "Врата дракона"
+  },
+  "sample-mitoloji-114": {
+    "en": "Feathered Serpent",
+    "az": "Lələkli ilan",
+    "es": "Serpiente emplumada",
+    "ru": "Пернатый змей"
+  },
+  "sample-mitoloji-115": {
+    "en": "White Stag",
+    "az": "Ağ maral",
+    "es": "Ciervo blanco",
+    "ru": "Белый олень"
+  },
+  "sample-mitoloji-116": {
+    "en": "Tulpar",
+    "az": "Tulpar",
+    "es": "Tulpar",
+    "ru": "Тулпар"
+  },
+  "sample-mitoloji-117": {
+    "en": "Griffin (II)",
+    "az": "Qrifon (II)",
+    "es": "Grifo (II)",
+    "ru": "Грифон (II)"
+  },
+  "sample-mitoloji-118": {
+    "en": "Bastet (II)",
+    "az": "Bastet (II)",
+    "es": "Bastet (II)",
+    "ru": "Бастет (II)"
+  },
+  "sample-mitoloji-119": {
+    "en": "Ariadne’s Thread",
+    "az": "Ariadnanın ipi",
+    "es": "Hilo de Ariadna",
+    "ru": "Нить Ариадны"
+  },
+  "sample-mitoloji-120": {
+    "en": "Journey to Bifröst",
+    "az": "Bifrösta səyahət",
+    "es": "Viaje a Bifröst",
+    "ru": "Путь к Биврёсту"
+  },
+  "sample-mitoloji-121": {
+    "en": "Yatagarasu",
+    "az": "Yataqarasu",
+    "es": "Yatagarasu",
+    "ru": "Ятагарасу"
+  },
+  "sample-mitoloji-122": {
+    "en": "Inti the Sun God",
+    "az": "Günəş tanrısı İnti",
+    "es": "Inti, dios del sol",
+    "ru": "Бог солнца Инти"
+  },
+  "sample-mitoloji-123": {
+    "en": "Simurgh on Mount Qaf",
+    "az": "Qaf dağında Simurq",
+    "es": "Simurg en el monte Qaf",
+    "ru": "Симург на горе Каф"
+  },
+  "sample-mitoloji-124": {
+    "en": "Flight of Icarus",
+    "az": "İkarın uçuşu",
+    "es": "Vuelo de Ícaro",
+    "ru": "Полёт Икара"
+  },
+  "sample-mitoloji-125": {
+    "en": "Chang’e the Moon Goddess",
+    "az": "Ay ilahəsi Çan E",
+    "es": "Chang’e, diosa de la Luna",
+    "ru": "Богиня Луны Чанъэ"
+  },
+  "sample-mitoloji-126": {
+    "en": "Cerberus",
+    "az": "Kerber",
+    "es": "Cerbero",
+    "ru": "Цербер"
+  },
+  "sample-mitoloji-127": {
+    "en": "Shahmaran (II)",
+    "az": "Şahmaran (II)",
+    "es": "Shahmaran (II)",
+    "ru": "Шахмаран (II)"
+  },
+  "sample-mitoloji-128": {
+    "en": "Selkie’s Reflection",
+    "az": "Selkinin əksi",
+    "es": "Reflejo de la selkie",
+    "ru": "Отражение селки"
+  },
+  "sample-mitoloji-129": {
+    "en": "Talos the Bronze Giant",
+    "az": "Bürünc nəhəng Talos",
+    "es": "Talos, gigante de bronce",
+    "ru": "Бронзовый великан Талос"
+  },
+  "sample-mitoloji-130": {
+    "en": "Jörmungandr (II)",
+    "az": "Yormunqand",
+    "es": "Jörmungandr (II)",
+    "ru": "Ёрмунганд (II)"
+  },
+  "sample-mitoloji-131": {
+    "en": "Midas Touch",
+    "az": "Midasın toxunuşu",
+    "es": "Toque de Midas",
+    "ru": "Прикосновение Мидаса"
+  },
+  "sample-mitoloji-132": {
+    "en": "Idun’s Apples",
+    "az": "İdunun almaları",
+    "es": "Manzanas de Idun",
+    "ru": "Яблоки Идунн"
+  },
+  "sample-mitoloji-133": {
+    "en": "Ra’s Solar Barque",
+    "az": "Ranın Günəş qayığı (II)",
+    "es": "Barca solar de Ra",
+    "ru": "Солнечная ладья Ра (II)"
+  },
+  "sample-mitoloji-134": {
+    "en": "Spirit of the Steppe",
+    "az": "Bozqırın ruhu",
+    "es": "Espíritu de la estepa",
+    "ru": "Дух степи"
+  },
+  "sample-mitoloji-135": {
+    "en": "Amaterasu Returns",
+    "az": "Amaterasunun qayıdışı",
+    "es": "Regreso de Amaterasu",
+    "ru": "Возвращение Аматэрасу"
+  },
+  "sample-mitoloji-136": {
+    "en": "Reflection of Narcissus",
+    "az": "Narkissin əksi",
+    "es": "Reflejo de Narciso",
+    "ru": "Отражение Нарцисса"
+  },
+  "sample-mitoloji-137": {
+    "en": "The Roc and Sinbad",
+    "az": "Rux quşu və Sindbad",
+    "es": "El roc y Simbad",
+    "ru": "Птица Рух и Синдбад"
+  },
+  "sample-mitoloji-138": {
+    "en": "Salmon of Wisdom",
+    "az": "Müdriklik qızılbalığı",
+    "es": "Salmón de la sabiduría",
+    "ru": "Лосось мудрости"
+  },
+  "sample-mitoloji-139": {
+    "en": "Atlas and the Heavens",
+    "az": "Atlas və göy qübbəsi",
+    "es": "Atlas y la bóveda celeste",
+    "ru": "Атлас и небосвод"
+  },
+  "sample-mitoloji-140": {
+    "en": "Monkey King (II)",
+    "az": "Meymunlar kralı",
+    "es": "Rey Mono",
+    "ru": "Царь обезьян (II)"
+  },
+  "sample-mitoloji-141": {
+    "en": "Dede Korkut’s Kopuz",
+    "az": "Dədə Qorqudun qopuzu",
+    "es": "Kopuz de Dede Korkut",
+    "ru": "Копуз Деде Коркута"
+  },
+  "sample-mitoloji-142": {
+    "en": "Charon’s Boat",
+    "az": "Xaronun qayığı",
+    "es": "Barca de Caronte",
+    "ru": "Лодка Харона"
+  },
+  "sample-mitoloji-143": {
+    "en": "Chariot of Helios",
+    "az": "Heliosun arabası",
+    "es": "Carro de Helios",
+    "ru": "Колесница Гелиоса"
+  },
+  "sample-mitoloji-144": {
+    "en": "Cretan Bull",
+    "az": "Krit öküzü",
+    "es": "Toro de Creta",
+    "ru": "Критский бык"
+  },
+  "sample-mitoloji-145": {
+    "en": "Weighing the Heart",
+    "az": "Ürəyin çəkilməsi (II)",
+    "es": "Pesaje del corazón",
+    "ru": "Взвешивание сердца (II)"
+  },
+  "sample-mitoloji-146": {
+    "en": "Arachne’s Web",
+    "az": "Araxnanın toru",
+    "es": "Tela de Aracne",
+    "ru": "Паутина Арахны"
+  },
+  "sample-mitoloji-147": {
+    "en": "Sleipnir (II)",
+    "az": "Sleypnir (II)",
+    "es": "Sleipnir (II)",
+    "ru": "Слейпнир (II)"
+  },
+  "sample-mitoloji-148": {
+    "en": "Medusa (II)",
+    "az": "Meduza (II)",
+    "es": "Medusa (II)",
+    "ru": "Медуза (II)"
+  },
+  "sample-mitoloji-149": {
+    "en": "Exodus from Ergenekon",
+    "az": "Ərgənəkondan çıxış",
+    "es": "Salida de Ergenekon",
+    "ru": "Исход из Эргенекона"
+  },
+  "sample-mitoloji-150": {
+    "en": "Tanabata Bridge",
+    "az": "Tanabata körpüsü",
+    "es": "Puente de Tanabata",
+    "ru": "Мост Танабаты"
+  },
+  "sample-mitoloji-151": {
+    "en": "Maui and the Sun",
+    "az": "Maui və Günəş",
+    "es": "Maui y el Sol",
+    "ru": "Мауи и Солнце"
+  },
+  "sample-mitoloji-152": {
+    "en": "Orpheus’ Melody",
+    "az": "Orfeyin nəğməsi",
+    "es": "Melodía de Orfeo",
+    "ru": "Мелодия Орфея"
+  },
+  "sample-mitoloji-153": {
+    "en": "Freyja’s Chariot",
+    "az": "Freyanın arabası",
+    "es": "Carro de Freyja",
+    "ru": "Колесница Фрейи"
+  },
+  "sample-mitoloji-154": {
+    "en": "Legend of the Maiden’s Tower",
+    "az": "Qız qalası əfsanəsi (II)",
+    "es": "Leyenda de la Torre de la Doncella",
+    "ru": "Легенда о Девичьей башне (II)"
+  },
+  "sample-mitoloji-155": {
+    "en": "Gilgamesh, King of Uruk",
+    "az": "Uruk hökmdarı Gilqameş",
+    "es": "Gilgamesh, rey de Uruk",
+    "ru": "Гильгамеш, царь Урука"
+  },
+  "sample-mitoloji-156": {
+    "en": "Last Day of Atlantis",
+    "az": "Atlantidanın son günü",
+    "es": "Último día de la Atlántida",
+    "ru": "Последний день Атлантиды"
+  },
+  "sample-mitoloji-157": {
+    "en": "Amber Tears",
+    "az": "Kəhrəba göz yaşları",
+    "es": "Lágrimas de ámbar",
+    "ru": "Янтарные слёзы"
+  },
+  "sample-mitoloji-158": {
+    "en": "Nut the Sky Goddess",
+    "az": "Göy ilahəsi Nut",
+    "es": "Nut, diosa del cielo",
+    "ru": "Богиня неба Нут"
+  },
+  "sample-mitoloji-159": {
+    "en": "Dragon’s Pearl",
+    "az": "Əjdahanın incisi",
+    "es": "Perla del dragón",
+    "ru": "Жемчужина дракона"
+  },
+  "sample-mitoloji-160": {
+    "en": "Mother Umay",
+    "az": "Umay ana",
+    "es": "Madre Umay",
+    "ru": "Мать Умай"
+  },
+  "sample-mitoloji-161": {
+    "en": "Odysseus and the Sirens",
+    "az": "Odissey və sirenalar",
+    "es": "Odiseo y las sirenas",
+    "ru": "Одиссей и сирены"
+  },
+  "sample-mitoloji-162": {
+    "en": "Palace of Ryūjin",
+    "az": "Ryucinin sarayı",
+    "es": "Palacio de Ryūjin",
+    "ru": "Дворец Рюдзина"
+  },
+  "sample-mitoloji-163": {
+    "en": "Valhalla (II)",
+    "az": "Valhalla (II)",
+    "es": "Valhalla (II)",
+    "ru": "Вальхалла (II)"
+  },
+  "sample-mitoloji-164": {
+    "en": "Dawn on Titicaca",
+    "az": "Titikakada sübh",
+    "es": "Alba en el Titicaca",
+    "ru": "Рассвет на Титикаке"
+  },
+  "sample-mitoloji-165": {
+    "en": "Persephone Returns",
+    "az": "Persefonanın qayıdışı",
+    "es": "Regreso de Perséfone",
+    "ru": "Возвращение Персефоны"
+  },
+  "sample-mitoloji-166": {
+    "en": "Tree of Life (II)",
+    "az": "Həyat ağacı (II)",
+    "es": "Árbol de la vida (II)",
+    "ru": "Древо жизни (II)"
+  },
+  "sample-mitoloji-167": {
+    "en": "After the Flood",
+    "az": "Tufandan sonra",
+    "es": "Tras el diluvio",
+    "ru": "После потопа"
+  },
+  "sample-mitoloji-168": {
+    "en": "Children of Lir",
+    "az": "Lirin övladları",
+    "es": "Hijos de Lir",
+    "ru": "Дети Лира"
+  },
+  "sample-mitoloji-169": {
+    "en": "Feast on Olympus",
+    "az": "Olimpdə ziyafət",
+    "es": "Banquete en el Olimpo",
+    "ru": "Пир на Олимпе"
+  },
+  "sample-mitoloji-170": {
+    "en": "Sekhmet",
+    "az": "Sekhmet",
+    "es": "Sejmet",
+    "ru": "Сехмет"
+  },
+  "sample-mitoloji-171": {
+    "en": "Qilin",
+    "az": "Qilin",
+    "es": "Qilin",
+    "ru": "Цилинь"
+  },
+  "sample-mitoloji-172": {
+    "en": "Daedalus’ Workshop",
+    "az": "Dedalın emalatxanası",
+    "es": "Taller de Dédalo",
+    "ru": "Мастерская Дедала"
+  },
+  "sample-mitoloji-173": {
+    "en": "Fenrir Breaks Free",
+    "az": "Fenririn azadlığı",
+    "es": "Liberación de Fenrir",
+    "ru": "Освобождение Фенрира"
+  },
+  "sample-mitoloji-174": {
+    "en": "Descent of the Ganges",
+    "az": "Qanqın yerə enməsi",
+    "es": "Descenso del Ganges",
+    "ru": "Нисхождение Ганга"
+  },
+  "sample-mitoloji-175": {
+    "en": "Kaguya Returns to the Moon",
+    "az": "Kaquyanın Aya dönüşü",
+    "es": "Regreso de Kaguya a la Luna",
+    "ru": "Возвращение Кагуи на Луну"
+  },
+  "sample-mitoloji-176": {
+    "en": "Colossus of Rhodes",
+    "az": "Rodos nəhəngi",
+    "es": "Coloso de Rodas",
+    "ru": "Колосс Родосский"
+  },
+  "sample-mitoloji-177": {
+    "en": "El Dorado",
+    "az": "El Dorado",
+    "es": "El Dorado",
+    "ru": "Эльдорадо"
+  },
+  "sample-mitoloji-178": {
+    "en": "Nine-Headed Dragon",
+    "az": "Doqquzbaşlı əjdaha",
+    "es": "Dragón de nueve cabezas",
+    "ru": "Девятиглавый дракон"
+  },
+  "sample-mitoloji-179": {
+    "en": "Rán’s Net",
+    "az": "Ranın toru",
+    "es": "Red de Rán",
+    "ru": "Сеть Ран"
+  },
+  "sample-mitoloji-180": {
+    "en": "Sky Wolf of Altai",
+    "az": "Altayın göy qurdu",
+    "es": "Lobo celeste de Altái",
+    "ru": "Небесный волк Алтая"
+  },
+  "sample-mitoloji-181": {
+    "en": "Night Voyage through Duat",
+    "az": "Duatda gecə səfəri",
+    "es": "Viaje nocturno por la Duat",
+    "ru": "Ночной путь через Дуат"
+  },
+  "sample-mitoloji-182": {
+    "en": "Double-Headed Eagle",
+    "az": "İkibaşlı qartal",
+    "es": "Águila bicéfala",
+    "ru": "Двуглавый орёл"
+  },
+  "sample-tarih-092": {
+    "en": "Pyramid of Giza",
+    "az": "Giza piramidası",
+    "es": "Pirámide de Guiza",
+    "ru": "Пирамида Гизы"
+  },
+  "sample-tarih-093": {
+    "en": "Ancient Greek Amphora",
+    "az": "Qədim yunan amforası",
+    "es": "Ánfora griega antigua",
+    "ru": "Древнегреческая амфора"
+  },
+  "sample-tarih-094": {
+    "en": "Cave Handprint",
+    "az": "Mağarada əl izi",
+    "es": "Huella de mano en la cueva",
+    "ru": "Отпечаток руки в пещере"
+  },
+  "sample-tarih-095": {
+    "en": "Roman Aqueduct",
+    "az": "Roma su kəməri",
+    "es": "Acueducto romano",
+    "ru": "Римский акведук"
+  },
+  "sample-tarih-096": {
+    "en": "Pharaoh’s Mask",
+    "az": "Fironun maskası",
+    "es": "Máscara del faraón",
+    "ru": "Маска фараона"
+  },
+  "sample-tarih-097": {
+    "en": "Chinese Junk (II)",
+    "az": "Çin yelkənlisi (II)",
+    "es": "Junco chino (II)",
+    "ru": "Китайская джонка (II)"
+  },
+  "sample-tarih-098": {
+    "en": "Mesopotamian Ziggurat",
+    "az": "Mesopotamiya ziqquratı",
+    "es": "Zigurat mesopotámico",
+    "ru": "Зиккурат Месопотамии"
+  },
+  "sample-tarih-099": {
+    "en": "İznik Tile",
+    "az": "İznik kaşısı",
+    "es": "Azulejo de İznik",
+    "ru": "Изникская плитка"
+  },
+  "sample-tarih-100": {
+    "en": "Viking Ship",
+    "az": "Vikinq gəmisi",
+    "es": "Barco vikingo (II)",
+    "ru": "Корабль викингов"
+  },
+  "sample-tarih-101": {
+    "en": "Moai Statue",
+    "az": "Moai heykəli",
+    "es": "Estatua moái",
+    "ru": "Статуя моаи"
+  },
+  "sample-tarih-102": {
+    "en": "Inca Sun Disk",
+    "az": "İnka Günəş diski",
+    "es": "Disco solar inca",
+    "ru": "Солнечный диск инков"
+  },
+  "sample-tarih-103": {
+    "en": "Turkic Yurt on the Steppe",
+    "az": "Bozqırda türk çadırı",
+    "es": "Yurta túrquica en la estepa",
+    "ru": "Тюркская юрта в степи"
+  },
+  "sample-tarih-104": {
+    "en": "Colosseum (II)",
+    "az": "Kolizey (II)",
+    "es": "Coliseo (II)",
+    "ru": "Колизей (II)"
+  },
+  "sample-tarih-105": {
+    "en": "Papyrus Boat on the Nile",
+    "az": "Nildə papirus qayığı",
+    "es": "Barca de papiro en el Nilo",
+    "ru": "Папирусная лодка на Ниле"
+  },
+  "sample-tarih-106": {
+    "en": "Dawn at Stonehenge",
+    "az": "Stounhencdə sübh",
+    "es": "Alba en Stonehenge",
+    "ru": "Рассвет в Стоунхендже"
+  },
+  "sample-tarih-107": {
+    "en": "Chinese Porcelain with Cranes",
+    "az": "Durnalı Çin çinisi",
+    "es": "Porcelana china con grullas",
+    "ru": "Китайский фарфор с журавлями"
+  },
+  "sample-tarih-108": {
+    "en": "Lion of Hattusa",
+    "az": "Hattuşanın aslanı",
+    "es": "León de Hattusa",
+    "ru": "Лев Хаттусы"
+  },
+  "sample-tarih-109": {
+    "en": "Parthenon (II)",
+    "az": "Parfenon (II)",
+    "es": "Partenón (II)",
+    "ru": "Парфенон (II)"
+  },
+  "sample-tarih-110": {
+    "en": "Illuminated Manuscript (II)",
+    "az": "Bəzəkli əlyazma",
+    "es": "Manuscrito iluminado (II)",
+    "ru": "Иллюминированная рукопись (II)"
+  },
+  "sample-tarih-111": {
+    "en": "Pyramid of Chichén Itzá",
+    "az": "Çiçen İtsa piramidası",
+    "es": "Pirámide de Chichén Itzá",
+    "ru": "Пирамида Чичен-Ицы"
+  },
+  "sample-tarih-112": {
+    "en": "Japanese Pagoda",
+    "az": "Yapon paqodası",
+    "es": "Pagoda japonesa",
+    "ru": "Японская пагода"
+  },
+  "sample-tarih-113": {
+    "en": "Scythian Golden Stag",
+    "az": "İskitlərin qızıl maralı",
+    "es": "Ciervo de oro escita",
+    "ru": "Золотой олень скифов"
+  },
+  "sample-tarih-114": {
+    "en": "Camel on the Silk Road",
+    "az": "İpək yolunda dəvə",
+    "es": "Camello en la Ruta de la Seda",
+    "ru": "Верблюд на Шёлковом пути"
+  },
+  "sample-tarih-115": {
+    "en": "Ottoman Kaftan",
+    "az": "Osmanlı kaftanı",
+    "es": "Caftán otomano",
+    "ru": "Османский кафтан"
+  },
+  "sample-tarih-116": {
+    "en": "Great Wall of China (II)",
+    "az": "Böyük Çin səddi (II)",
+    "es": "Gran Muralla China (II)",
+    "ru": "Великая Китайская стена (II)"
+  },
+  "sample-tarih-117": {
+    "en": "Sunset in Galata",
+    "az": "Qalatada gün batımı",
+    "es": "Atardecer en Gálata",
+    "ru": "Закат в Галате"
+  },
+  "sample-tarih-118": {
+    "en": "Sphinx of Giza",
+    "az": "Giza sfinksi",
+    "es": "Esfinge de Guiza",
+    "ru": "Сфинкс Гизы"
+  },
+  "sample-tarih-119": {
+    "en": "Pottery in Anatolia",
+    "az": "Anadoluda dulusçuluq",
+    "es": "Alfarería en Anatolia",
+    "ru": "Гончарство Анатолии"
+  },
+  "sample-tarih-120": {
+    "en": "Ishtar Gate of Babylon",
+    "az": "Babilin İştar qapısı",
+    "es": "Puerta de Ishtar de Babilonia",
+    "ru": "Врата Иштар в Вавилоне"
+  },
+  "sample-tarih-121": {
+    "en": "Terracotta Warriors",
+    "az": "Terrakota döyüşçüləri",
+    "es": "Guerreros de terracota",
+    "ru": "Терракотовые воины"
+  },
+  "sample-tarih-122": {
+    "en": "Weaving in the Andes",
+    "az": "And dağlarında toxuculuq",
+    "es": "Tejido en los Andes",
+    "ru": "Ткачество в Андах"
+  },
+  "sample-tarih-123": {
+    "en": "Lighthouse of Alexandria (II)",
+    "az": "İsgəndəriyyə mayakı (II)",
+    "es": "Faro de Alejandría (II)",
+    "ru": "Александрийский маяк (II)"
+  },
+  "sample-tarih-124": {
+    "en": "Seljuk Star Tile",
+    "az": "Səlcuq ulduzlu kaşısı",
+    "es": "Azulejo estrellado selyúcida",
+    "ru": "Сельджукская плитка со звездой"
+  },
+  "sample-tarih-125": {
+    "en": "Petra Treasury (II)",
+    "az": "Petranın xəzinəsi",
+    "es": "Tesoro de Petra (II)",
+    "ru": "Сокровищница Петры (II)"
+  },
+  "sample-tarih-126": {
+    "en": "Djenné Market",
+    "az": "Cenne bazarı",
+    "es": "Mercado de Djenné",
+    "ru": "Рынок Дженне"
+  },
+  "sample-tarih-127": {
+    "en": "Gondola in Venice",
+    "az": "Venesiyada qondola",
+    "es": "Góndola en Venecia",
+    "ru": "Гондола в Венеции"
+  },
+  "sample-tarih-128": {
+    "en": "Turkish Coffee on the Bosphorus",
+    "az": "Boğazda türk qəhvəsi",
+    "es": "Café turco en el Bósforo",
+    "ru": "Турецкий кофе на Босфоре"
+  },
+  "sample-tarih-129": {
+    "en": "Machu Picchu (II)",
+    "az": "Maçu Pikçu (II)",
+    "es": "Machu Picchu (II)",
+    "ru": "Мачу-Пикчу (II)"
+  },
+  "sample-tarih-130": {
+    "en": "Twin Minaret Madrasa",
+    "az": "Qoşa minarəli mədrəsə",
+    "es": "Madrasa de los dos minaretes",
+    "ru": "Медресе с двумя минаретами"
+  },
+  "sample-tarih-131": {
+    "en": "Scribe on the Nile",
+    "az": "Nil sahilində katib",
+    "es": "Escriba junto al Nilo",
+    "ru": "Писец на берегу Нила"
+  },
+  "sample-tarih-132": {
+    "en": "Sun Disk with Stag",
+    "az": "Marallı günəş diski",
+    "es": "Disco solar con ciervo",
+    "ru": "Солнечный диск с оленем"
+  },
+  "sample-tarih-133": {
+    "en": "Library of Celsus in Ephesus",
+    "az": "Efesdə Sels kitabxanası",
+    "es": "Biblioteca de Celso en Éfeso (II)",
+    "ru": "Библиотека Цельса в Эфесе (II)"
+  },
+  "sample-tarih-134": {
+    "en": "Silk Merchant",
+    "az": "İpək taciri",
+    "es": "Mercader de seda",
+    "ru": "Торговец шёлком"
+  },
+  "sample-tarih-135": {
+    "en": "Northern Lights over the Fjord",
+    "az": "Fyordda şimal işıqları",
+    "es": "Aurora boreal en el fiordo",
+    "ru": "Северное сияние над фьордом"
+  },
+  "sample-tarih-136": {
+    "en": "Astronomer in Baghdad",
+    "az": "Bağdadda astronom",
+    "es": "Astrónomo en Bagdad",
+    "ru": "Астроном в Багдаде"
+  },
+  "sample-tarih-137": {
+    "en": "Dawn at Angkor Wat",
+    "az": "Anqkor Vatda sübh",
+    "es": "Alba en Angkor Wat",
+    "ru": "Рассвет в Ангкор-Вате"
+  },
+  "sample-tarih-138": {
+    "en": "Printing Workshop",
+    "az": "Mətbəə emalatxanası",
+    "es": "Taller de imprenta",
+    "ru": "Печатная мастерская"
+  },
+  "sample-tarih-139": {
+    "en": "Roman Dolphin Mosaic",
+    "az": "Roma delfin mozaikası",
+    "es": "Mosaico romano de delfines",
+    "ru": "Римская мозаика с дельфином"
+  },
+  "sample-tarih-140": {
+    "en": "Canals of Tenochtitlan",
+    "az": "Tenoçtitlan kanalları",
+    "es": "Canales de Tenochtitlan",
+    "ru": "Каналы Теночтитлана"
+  },
+  "sample-tarih-141": {
+    "en": "Japanese Woodblock Printing",
+    "az": "Yapon ağac çapı sənəti",
+    "es": "Xilografía japonesa",
+    "ru": "Японская ксилография"
+  },
+  "sample-tarih-142": {
+    "en": "Lights of the Grand Bazaar",
+    "az": "Qapalıçarşının işıqları",
+    "es": "Luces del Gran Bazar",
+    "ru": "Огни Гранд-базара"
+  },
+  "sample-tarih-143": {
+    "en": "Hagia Sophia at Sunset",
+    "az": "Gün batımında Ayasofya",
+    "es": "Santa Sofía al atardecer",
+    "ru": "Айя-София на закате"
+  },
+  "sample-tarih-144": {
+    "en": "Dawn at Göbeklitepe",
+    "az": "Göbəklitəpədə sübh",
+    "es": "Alba en Göbeklitepe",
+    "ru": "Рассвет в Гёбекли-Тепе"
+  },
+  "sample-tarih-145": {
+    "en": "Sumerian Scribe",
+    "az": "Şumer katibi",
+    "es": "Escriba sumerio",
+    "ru": "Шумерский писец"
+  },
+  "sample-tarih-146": {
+    "en": "Palace of Knossos (II)",
+    "az": "Knossos sarayı (II)",
+    "es": "Palacio de Cnosos (II)",
+    "ru": "Кносский дворец"
+  },
+  "sample-tarih-147": {
+    "en": "Polynesian Navigator",
+    "az": "Polineziyalı dənizçi",
+    "es": "Navegante polinesio",
+    "ru": "Полинезийский мореплаватель"
+  },
+  "sample-tarih-148": {
+    "en": "Arrival at Sultanhanı",
+    "az": "Sultanhanına gəliş",
+    "es": "Llegada a Sultanhanı",
+    "ru": "Прибытие в Султанханы"
+  },
+  "sample-tarih-149": {
+    "en": "Byzantine Mosaic Artist",
+    "az": "Bizans mozaika ustası",
+    "es": "Artista bizantino de mosaicos",
+    "ru": "Византийский мозаичист"
+  },
+  "sample-tarih-150": {
+    "en": "Court of the Lions at the Alhambra",
+    "az": "Əlhamrada Aslanlı həyət",
+    "es": "Patio de los Leones de la Alhambra",
+    "ru": "Львиный двор Альгамбры"
+  },
+  "sample-tarih-151": {
+    "en": "Kora Master",
+    "az": "Kora ustası",
+    "es": "Maestro de kora",
+    "ru": "Мастер игры на коре"
+  },
+  "sample-tarih-152": {
+    "en": "Port of Ostia",
+    "az": "Ostiya limanı",
+    "es": "Puerto de Ostia",
+    "ru": "Порт Остии"
+  },
+  "sample-tarih-153": {
+    "en": "Moonlight in Edo",
+    "az": "Edoda ay işığı",
+    "es": "Luz de luna en Edo",
+    "ru": "Лунный свет в Эдо"
+  },
+  "sample-tarih-154": {
+    "en": "Ottoman Architect’s Studio",
+    "az": "Osmanlı memarının emalatxanası",
+    "es": "Estudio de un arquitecto otomano",
+    "ru": "Мастерская османского архитектора"
+  },
+  "sample-tarih-155": {
+    "en": "Nowruz Feast",
+    "az": "Novruz süfrəsi (II)",
+    "es": "Banquete de Nowruz",
+    "ru": "Праздничный стол Навруза"
+  },
+  "sample-tarih-156": {
+    "en": "Sunrise on Mount Nemrut",
+    "az": "Nemrutda günəşin doğuşu",
+    "es": "Amanecer en el monte Nemrut",
+    "ru": "Восход на Немруте"
+  },
+  "sample-tarih-157": {
+    "en": "Trojan Horse (II)",
+    "az": "Troya atı (II)",
+    "es": "Caballo de Troya (II)",
+    "ru": "Троянский конь (II)"
+  },
+  "sample-tarih-158": {
+    "en": "Phoenician Glassmaker",
+    "az": "Finikiyalı şüşə ustası",
+    "es": "Vidriero fenicio",
+    "ru": "Финикийский стеклодув"
+  },
+  "sample-tarih-159": {
+    "en": "Music on the Nile",
+    "az": "Nil sahilində musiqi",
+    "es": "Música a orillas del Nilo",
+    "ru": "Музыка на берегу Нила"
+  },
+  "sample-tarih-160": {
+    "en": "Basilica Cistern",
+    "az": "Yerebatan sərnici",
+    "es": "Cisterna Basílica",
+    "ru": "Цистерна Базилика"
+  },
+  "sample-tarih-161": {
+    "en": "Night on the Silk Road",
+    "az": "İpək yolunda gecə",
+    "es": "Noche en la Ruta de la Seda",
+    "ru": "Ночь на Шёлковом пути"
+  },
+  "sample-tarih-162": {
+    "en": "Theatre of Epidaurus",
+    "az": "Epidavr teatrı",
+    "es": "Teatro de Epidauro",
+    "ru": "Театр Эпидавра"
+  },
+  "sample-tarih-163": {
+    "en": "Scholar in Timbuktu",
+    "az": "Timbuktuda alim",
+    "es": "Sabio en Tombuctú",
+    "ru": "Учёный в Тимбукту"
+  },
+  "sample-tarih-164": {
+    "en": "Lantern Night in China",
+    "az": "Çində fənər gecəsi",
+    "es": "Noche de faroles en China",
+    "ru": "Ночь фонарей в Китае"
+  },
+  "sample-tarih-165": {
+    "en": "Registan in Samarkand",
+    "az": "Səmərqənddə Registan",
+    "es": "Registán de Samarcanda (II)",
+    "ru": "Регистан в Самарканде (II)"
+  },
+  "sample-tarih-166": {
+    "en": "Festival at Abu Simbel",
+    "az": "Əbu Simbeldə şənlik",
+    "es": "Fiesta en Abu Simbel",
+    "ru": "Праздник в Абу-Симбеле"
+  },
+  "sample-tarih-167": {
+    "en": "Chand Baori Stepwell",
+    "az": "Çand Baori quyusu",
+    "es": "Pozo escalonado Chand Baori",
+    "ru": "Ступенчатый колодец Чанд Баори"
+  },
+  "sample-tarih-168": {
+    "en": "Night Festival on the Golden Horn",
+    "az": "Haliçdə gecə şənliyi",
+    "es": "Fiesta nocturna en el Cuerno de Oro",
+    "ru": "Ночной праздник на Золотом Роге"
+  },
+  "sample-tarih-169": {
+    "en": "Mostar Bridge",
+    "az": "Mostar körpüsü",
+    "es": "Puente de Mostar",
+    "ru": "Мост в Мостаре"
+  },
+  "sample-tarih-170": {
+    "en": "Queen of the Nile",
+    "az": "Nilin kraliçası",
+    "es": "Reina del Nilo",
+    "ru": "Царица Нила"
+  },
+  "sample-tarih-171": {
+    "en": "Venice Carnival",
+    "az": "Venesiya karnavalı",
+    "es": "Carnaval de Venecia",
+    "ru": "Венецианский карнавал"
+  },
+  "sample-tarih-172": {
+    "en": "Flight over Tikal",
+    "az": "Tikal üzərində uçuş",
+    "es": "Vuelo sobre Tikal",
+    "ru": "Полёт над Тикалем"
+  },
+  "sample-tarih-173": {
+    "en": "Race at the Hippodrome",
+    "az": "Hipodromda yarış",
+    "es": "Carrera en el hipódromo",
+    "ru": "Гонки на ипподроме"
+  },
+  "sample-tarih-174": {
+    "en": "Taj Mahal by Moonlight",
+    "az": "Ay işığında Tac Mahal",
+    "es": "Taj Mahal a la luz de la luna",
+    "ru": "Тадж-Махал в лунном свете"
+  },
+  "sample-tarih-175": {
+    "en": "Spring in Himeji",
+    "az": "Himecidə bahar",
+    "es": "Primavera en Himeji",
+    "ru": "Весна в Химэдзи"
+  },
+  "sample-tarih-176": {
+    "en": "Cave Painter",
+    "az": "Mağara rəssamı",
+    "es": "Pintor rupestre",
+    "ru": "Пещерный художник"
+  },
+  "sample-tarih-177": {
+    "en": "Hanging Gardens of Babylon",
+    "az": "Babilin asma bağları",
+    "es": "Jardines colgantes de Babilonia",
+    "ru": "Висячие сады Вавилона"
+  },
+  "sample-tarih-178": {
+    "en": "Sema at the Mevlevi Lodge",
+    "az": "Mövləvixanada səma",
+    "es": "Ceremonia sema en la casa mevleví",
+    "ru": "Сема в обители мевлеви"
+  },
+  "sample-tarih-179": {
+    "en": "Library of Alexandria",
+    "az": "İsgəndəriyyə kitabxanası",
+    "es": "Biblioteca de Alejandría",
+    "ru": "Александрийская библиотека"
+  },
+  "sample-tarih-180": {
+    "en": "Eagle Hunter of Altai",
+    "az": "Altayda qartal ovçusu",
+    "es": "Cazador con águila en Altái",
+    "ru": "Беркутчи на Алтае"
+  },
+  "sample-tarih-181": {
+    "en": "Painter in Florence",
+    "az": "Florensiyada rəssam",
+    "es": "Pintor en Florencia",
+    "ru": "Художник во Флоренции"
+  },
+  "sample-tarih-182": {
+    "en": "Ottoman Miniature Workshop",
+    "az": "Osmanlı nəqqaşxanası",
+    "es": "Taller otomano de miniaturas",
+    "ru": "Османская мастерская миниатюр"
   }
 }

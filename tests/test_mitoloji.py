@@ -1,4 +1,4 @@
-"""Mitoloji downloadable pack levels follow the remote 13×7 ladder."""
+"""Mitoloji downloadable pack levels follow the remote 26×7 ladder."""
 
 import json
 from collections import Counter
@@ -14,9 +14,9 @@ MITOLOJI = [item for item in CATALOG if item["category"] == CATEGORY]
 
 
 def test_mitoloji_count_and_tiers():
-    assert len(MITOLOJI) == 91
-    assert Counter(item["tier"] for item in MITOLOJI) == Counter({tier: 13 for tier in range(1, 8)})
-    assert {item["order"] for item in MITOLOJI} == set(range(1, 92))
+    assert len(MITOLOJI) == 182
+    assert Counter(item["tier"] for item in MITOLOJI) == Counter({tier: 26 for tier in range(1, 8)})
+    assert {item["order"] for item in MITOLOJI} == set(range(1, 183))
 
 
 def test_mitoloji_files_match_catalog():
@@ -38,5 +38,5 @@ def test_mitoloji_in_manifest():
     pack = pack_for_category(CATEGORY)
     assert pack is not None
     assert pack["id"] == "cat-mitoloji"
-    assert pack["painting_count"] == 91
+    assert pack["painting_count"] == 182
     assert set(pack["painting_ids"]) == {item["id"] for item in MITOLOJI}

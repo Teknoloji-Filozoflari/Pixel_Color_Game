@@ -1,4 +1,4 @@
-"""Uzay downloadable pack levels follow the remote 13×7 ladder."""
+"""Uzay downloadable pack levels follow the remote 26×7 ladder."""
 
 import json
 from collections import Counter
@@ -13,9 +13,9 @@ UZAY = [item for item in CATALOG if item["category"] == "Uzay"]
 
 
 def test_uzay_count_and_tiers():
-    assert len(UZAY) == 91
-    assert Counter(item["tier"] for item in UZAY) == Counter({tier: 13 for tier in range(1, 8)})
-    assert {item["order"] for item in UZAY} == set(range(1, 92))
+    assert len(UZAY) == 182
+    assert Counter(item["tier"] for item in UZAY) == Counter({tier: 26 for tier in range(1, 8)})
+    assert {item["order"] for item in UZAY} == set(range(1, 183))
 
 
 def test_uzay_files_match_catalog():
@@ -37,5 +37,5 @@ def test_uzay_in_manifest():
     pack = pack_for_category("Uzay")
     assert pack is not None
     assert pack["id"] == "cat-uzay"
-    assert pack["painting_count"] == 91
+    assert pack["painting_count"] == 182
     assert set(pack["painting_ids"]) == {item["id"] for item in UZAY}

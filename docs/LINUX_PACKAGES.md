@@ -2,7 +2,7 @@
 
 [v0.17.0 sürümünü indir](https://github.com/Teknoloji-Filozoflari/Pixel_Color_Game/releases/tag/v0.17.0).
 Çekirdek koleksiyon (5 kategori, 455 resim), fontlar, ikonlar ve lisans belgeleri paketlere dahil edilir.
-Diğer kategoriler (toplam 1446 resim) oyun içi Mağaza'dan isteğe bağlı indirilir.
+Diğer 11 kategori (1264 resim) oyun içi Mağaza'dan isteğe bağlı indirilir.
 Paketler kişisel boyama ilerlemesi içermez; kayıtlar kullanıcı veri dizinine yazılır.
 
 ## AppImage

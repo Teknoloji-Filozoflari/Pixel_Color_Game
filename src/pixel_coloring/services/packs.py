@@ -121,6 +121,9 @@ def load_manifest() -> dict:
             continue  # the offline core can never be replaced remotely
         if pack.get("bundled"):
             continue
+        # A cached index may predate the expansion shipped with the app.
+        if current and pack.get("version", 1) < current.get("version", 1):
+            continue
         merged[pack["id"]] = pack
     result = dict(manifest)
     result["packs"] = list(merged.values())

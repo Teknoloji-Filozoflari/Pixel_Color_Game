@@ -36,6 +36,14 @@ LADDER = {
     "Zor": (6, (72000, 118560), (36, 40)),
     "Uzman": (7, (200000, 2073600), (11, 60)),
 }
+# Additional native 4:3 grids in the second series of downloadable levels.
+NATIVE_GRIDS = {
+    2: {(100, 75)},
+    3: {(140, 105), (144, 108)},
+    4: {(192, 144), (196, 147)},
+    5: {(240, 180), (244, 183)},
+    6: {(300, 225), (308, 231), (400, 300)},
+}
 REQUIRED = ("id", "title", "category", "width", "height", "colors", "cells", "difficulty", "tier", "order")
 
 
@@ -74,7 +82,8 @@ def validate(category: str, levels_dir: Path | None = None, allow_missing_transl
             tier, (low, high), (cmin, cmax) = rung
             if item["tier"] != tier:
                 errors.append(f"{pid}: tier {item['tier']} does not match {item['difficulty']} ({tier})")
-            if not low <= item["cells"] <= high:
+            size = (item["width"], item["height"])
+            if not low <= item["cells"] <= high and size not in NATIVE_GRIDS.get(tier, ()):
                 errors.append(f"{pid}: {item['cells']} cells outside {item['difficulty']} range {low}–{high}")
             if not cmin <= item["colors"] <= cmax:
                 errors.append(f"{pid}: {item['colors']} colors outside {item['difficulty']} range {cmin}–{cmax}")

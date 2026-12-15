@@ -29,6 +29,8 @@ GitHub Releases üzerinden isteğe bağlı ZIP paketleri olarak indirilir.
 
 Uygulama içi **Mağaza** ekranından bir dokunuşla indirilir; tarayıcı açılmaz.
 
+Kaynak koddan çalıştırırken `python packaging/build_content_packs.py --pack cat-uzay --pack cat-mitoloji --pack cat-tarih` komutu üç genişletilmiş paketi hazırlar. Mağaza, `dist/content-packs/` içindeki ZIP dosyasının SHA-256 özeti katalogla eşleşirse paketi yerelden kurar. Diğer durumlarda indirme adresini kullanır.
+
 ## Mağazada paket yaşam döngüsü
 
 - **İndir:** önce boş disk alanı (paket boyutu × 3 + 64 MB) kontrol edilir. İndirme 30 sn okuma

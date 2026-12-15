@@ -174,5 +174,12 @@ def test_build_index_tool_produces_a_valid_signed_index(tmp_path, monkeypatch):
         pack["id"] for pack in embedded_manifest()["packs"] if not pack.get("bundled")}
     raw, sig = signed(index)
     parsed = ci.load_verified(raw, sig, [KEY])
-    assert len(parsed["catalog"]) == 1446 - 455
+    assert len(parsed["catalog"]) == 1719 - 455
     sys.modules.pop("_common", None)
+
+
+def test_older_index_cannot_hide_expanded_pack():
+    current = pack_by_id("cat-uzay")
+    set_overlay({"packs": [{**current, "version": current["version"] - 1,
+                            "painting_ids": current["painting_ids"][:91], "painting_count": 91}]})
+    assert pack_by_id("cat-uzay") == current
