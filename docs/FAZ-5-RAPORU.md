@@ -87,8 +87,8 @@
   Bu sürümden önce bitirilmiş kategoriler sessizce rozet alır, kutlama çıkmaz.
 - Güncelleme (15 Aralık, kullanıcı kararı): her kategorinin bir rozet halkası var ve kategoride bir resim
   bittikçe dolar. Rozetlerim penceresi kazanılan altın rozetleri önce, sonra bütün kategorilerin halkasını
-  "3 / 41 resim" sayısıyla gösterir. Koleksiyonda bir kategoride ilk resim bitince sekmenin yanında küçük
-  bir halka çıkar. Halka dolunca altın rozet ve kutlama eskisi gibi.
+  "3 / 41 resim" sayısıyla gösterir. Kategori sekmelerinde halka yok (kullanıcı istemedi); yalnız biten
+  kategoride altın işaret var. Halka dolunca altın rozet ve kutlama eskisi gibi.
 - Günün resmi ve sakin mod kullanıcı kararıyla yapılmadı.
 
 **B-12 (karar: olduğu gibi kalsın).** Çekirdek resimlerin kullanıcı klasörüne kopyalanması değişmedi.

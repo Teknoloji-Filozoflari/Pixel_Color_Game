@@ -62,7 +62,7 @@ def test_category_progress_counts_finished_pictures():
 def test_untouched_categories_show_an_empty_ring_only_on_the_shelf(window):
     window.show_collection()
     tabs = window.category_buttons
-    assert not any(tab.property("badge") or tab.property("ring") for tab in tabs.values())
+    assert not any(tab.property("badge") for tab in tabs.values())
     shelf = badges.BadgeShelf(window)
     assert (shelf.cards, shelf.rings) == (0, 2)
     shelf.close()
@@ -74,9 +74,8 @@ def test_ring_fills_as_pictures_are_finished(window):
     window.show_collection()
     assert window.badge_dialog is None  # half a category is not celebrated
     tab = window.category_buttons["Hayvanlar"]
-    assert tab.property("ring") == 0.5 and not tab.property("badge")
-    assert tab.accessibleName() == "Hayvanlar, 1 / 2 resim"
-    assert not window.category_buttons["Doğa"].property("ring")
+    assert not tab.property("badge") and tab.icon().isNull()  # no indicator on the tab
+    assert tab.accessibleName() == "Hayvanlar"
     shelf = badges.BadgeShelf(window)
     assert (shelf.cards, shelf.rings) == (0, 2)
     names = [card.accessibleName() for card in shelf.findChildren(QWidget, "badgeCard")]

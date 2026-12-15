@@ -1,8 +1,8 @@
 """Category completion badges: earned once every picture of a category is finished.
 
-Every category has a badge ring that fills as its pictures are finished (Rozetlerim shows
-all of them; a category tab shows its ring once one picture is done). When the ring is
-full the category earns a gold badge. An earned badge is kept in the settings table, so
+Every category has a badge ring that fills as its pictures are finished; the rings appear
+only in Rozetlerim (the user asked for no indicator on category tabs). When the ring is
+full the category earns a gold badge and its tab gets the gold check. An earned badge is kept in the settings table, so
 restarting a picture never takes it away.
 """
 
@@ -155,19 +155,6 @@ def paint_progress_medal(painter, center, radius, image, fraction):
         painter.drawPixmap(QRectF(center.x() - w / 2, center.y() - h / 2, w, h), image, QRectF(image.rect()))
     painter.restore()
     paint_ring(painter, center, radius - width / 2, fraction, width)
-
-
-def ring_icon(fraction, size=18):
-    """The small ring shown beside a category's name while it is being painted."""
-    ratio = 2
-    pixmap = QPixmap(size * ratio, size * ratio)
-    pixmap.setDevicePixelRatio(ratio)
-    pixmap.fill(Qt.GlobalColor.transparent)
-    painter = QPainter(pixmap)
-    painter.setRenderHint(QPainter.RenderHint.Antialiasing)
-    paint_ring(painter, QPointF(size / 2, size / 2), size / 2 - 2.5, fraction, 3.0)
-    painter.end()
-    return pixmap
 
 
 def count_text(done, total):
