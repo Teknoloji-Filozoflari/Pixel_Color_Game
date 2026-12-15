@@ -34,7 +34,6 @@ log = logging.getLogger(__name__)
 
 USER_AGENT = f"PikselAtolyesi/{__version__}"
 # Source checkouts can install locally built packs before a release is published.
-LOCAL_PACKS = Path(__file__).resolve().parents[3] / "dist" / "content-packs"
 STAGING_PREFIXES = ("dl-", "pack-")
 # Limits for untrusted archive contents (manifest hashes make abuse unlikely; this is defence in depth).
 MAX_LEVEL_BYTES = 600 * 1024 * 1024
@@ -303,9 +302,6 @@ class PackManager:
 
         expected_bytes = int(pack.get("bytes") or 0) or None
         self._check_disk_space(expected_bytes)
-        local = LOCAL_PACKS / Path(pack["file"]).name
-        if local.is_file() and _sha256_file(local) == pack.get("sha256"):
-            return self.install_from_zip(pack_id, local, progress=progress, cancel=cancel)
         url = pack_download_url(pack, load_manifest())  # current catalog, may be refreshed mid-session
         staging = Path(tempfile.mkdtemp(prefix=f"dl-{pack_id}-", dir=self.data_dir))
         archive_path = staging / Path(pack["file"]).name
@@ -378,16 +374,6 @@ class PackManager:
         for hidden, _path in staged:
             hidden.unlink(missing_ok=True)
         return len(staged)
-
-    def migrate_space_pack(self) -> None:
-        """Upgrade the installed dual-series pack offline when a local v4 archive exists."""
-        if self.installed_version("cat-uzay") != 3:
-            return
-        pack = pack_by_id("cat-uzay")
-        if pack and pack["version"] == 4:
-            archive = LOCAL_PACKS / Path(pack["file"]).name
-            if archive.is_file():
-                self.install_from_zip(pack["id"], archive)
 
     def remove_orphans(self) -> int:
         """Delete optional level files that no installed pack and no database row claims."""

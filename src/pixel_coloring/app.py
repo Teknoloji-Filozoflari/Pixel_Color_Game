@@ -48,7 +48,6 @@ def prepare_data(data_dir, report=None):
     try:
         manager = PackManager(data_dir, database)
         manager.remove_orphans()
-        manager.migrate_space_pack()
     except Exception:
         logging.warning("Could not complete pack maintenance", exc_info=True)
     skipped = ensure_samples(data_dir / "paintings", database, report)
