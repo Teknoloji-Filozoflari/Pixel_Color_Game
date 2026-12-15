@@ -55,8 +55,8 @@ def main():
             shutil.copy2(file, target)
         gallery = source / 'src/pixel_coloring/resources/paintings'
         catalog = json.loads((gallery / 'catalog.json').read_text(encoding='utf-8'))
-        if len(catalog) != 1719 or len({item['id'] for item in catalog}) != 1719:
-            raise RuntimeError('The source catalog must contain 1719 unique paintings')
+        if len(catalog) != 1628 or len({item['id'] for item in catalog}) != 1628:
+            raise RuntimeError('The source catalog must contain 1628 unique paintings')
         if {file.stem for file in gallery.glob('*.pcolor')} != {item['id'] for item in catalog}:
             raise RuntimeError('Source paintings do not match the catalog')
         for item in catalog:

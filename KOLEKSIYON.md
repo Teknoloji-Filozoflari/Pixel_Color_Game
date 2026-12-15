@@ -1,6 +1,6 @@
 ﻿# Koleksiyon özeti
 
-Piksel Atölyesi toplam **1719** hazır resim içerir (isteğe bağlı Uzay, Spor, Tarih, Masallar, Mitoloji ve Keşifler paketleri dahil). Uygulamanın kullandığı eksiksiz ve makine tarafından okunabilir liste `src/pixel_coloring/resources/paintings/catalog.json` dosyasındadır.
+Piksel Atölyesi toplam **1628** hazır resim içerir (isteğe bağlı Uzay, Spor, Tarih, Masallar, Mitoloji ve Keşifler paketleri dahil). Uygulamanın kullandığı eksiksiz ve makine tarafından okunabilir liste `src/pixel_coloring/resources/paintings/catalog.json` dosyasındadır.
 
 ## Kategoriler
 
@@ -16,26 +16,26 @@ Piksel Atölyesi toplam **1719** hazır resim içerir (isteğe bağlı Uzay, Spo
 | Harikalar | 91 |
 | Teknoloji | 91 |
 | Araçlar | 91 |
-| Uzay | 182 |
+| Uzay | 91 |
 | Spor | 91 |
 | Tarih ve Uygarlıklar | 182 |
 | Masallar ve Efsaneler | 91 |
 | Mitoloji | 182 |
 | Keşifler | 91 |
-| **Toplam** | **1719** |
+| **Toplam** | **1628** |
 
 ## Zorluk dağılımı
 
 | Zorluk | Resim sayısı |
 |---|---:|
-| Çok Kolay | 186 |
-| Kolay | 191 |
-| Kolay-Orta | 236 |
-| Orta | 236 |
-| Orta-Zor | 236 |
-| Zor | 236 |
-| Uzman | 398 |
-| **Toplam** | **1719** |
+| Çok Kolay | 173 |
+| Kolay | 178 |
+| Kolay-Orta | 223 |
+| Orta | 223 |
+| Orta-Zor | 223 |
+| Zor | 223 |
+| Uzman | 385 |
+| **Toplam** | **1628** |
 
 Görseller 48×48 ile 1920×1080 arasında, 2.880 ile 2.073.600 hücre ve 10–60 renk aralığındadır. Katalogdaki kimlikler kayıt ilerlemesini eşleştirdiği için mevcut bir resmin kimliği yayınlar arasında değiştirilmemelidir.
 
@@ -59,7 +59,7 @@ Teknoloji koleksiyonu envanterdeki yedi seviyede 13'er görseli korur ve Harikal
 
 Araçlar koleksiyonundaki 91 görsel de aynı oyun basamaklarına uyarlanır; yedi seviyede 13'er görsel korunur ve her seviyede görsel karmaşıklığına göre sıralanır. Otomobil, motosiklet, tren, uçak ve tekne görsellerinin kaynak PNG dosyaları değiştirilmez. Başlıklar beş dilde gösterilir.
 
-Uzay, Mitoloji ve Tarih ve Uygarlıklar paketlerinin her birinde yedi kademede 26’şar görsel bulunur. Her paketin 92–182 numaralı seviyeleri kaynak galerinin özgün paletini ve çözünürlüğünü korur. Bu seride 4∶3 ızgaralar için Kolay kademesi 7.500, Kolay-Orta 14.700, Orta 27.648, Orta-Zor 43.200 ve Zor 67.500 hücreden başlar. Zor kademesi 120.000 hücreye kadar çıkar.
+Uzay paketinde yedi kademede 13’er görsel bulunur. Mitoloji ve Tarih ve Uygarlıklar paketlerinin her birinde yedi kademede 26’şar görsel bulunur. Her paketin 092–182 kimlikli seviyeleri kaynak galerinin özgün paletini ve çözünürlüğünü korur. Bu seride 4∶3 ızgaralar için Kolay kademesi 7.500, Kolay-Orta 14.700, Orta 27.648, Orta-Zor 43.200 ve Zor 67.500 hücreden başlar. Zor kademesi 120.000 hücreye kadar çıkar.
 
 Spor koleksiyonu 91 görsel içerir; Harikalar basamaklı dağılımını kullanır. İsteğe bağlı indirme paketidir.
 

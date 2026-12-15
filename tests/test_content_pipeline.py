@@ -134,7 +134,7 @@ def test_gate_names_each_problem():
 
 
 def test_shipped_level_measures_without_error():
-    level = read_level(RES / "paintings/sample-uzay-001.pcolor")
+    level = read_level(RES / "paintings/sample-uzay-092.pcolor")
     quality = measure(level.palette, level.target_map)
     assert quality.cells == level.width * level.height and quality.colors == len(level.palette)
 

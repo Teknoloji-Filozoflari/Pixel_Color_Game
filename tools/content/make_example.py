@@ -30,8 +30,8 @@ RES = ROOT / "src/pixel_coloring/resources"
 SIZE = (1448, 1086)
 # (shipped level used as the simulated source, tier for the example)
 PICKS = [
-    ("sample-uzay-007", 1), ("sample-gallery-82-v1", 1), ("sample-spor-022", 2),
-    ("sample-harikalar-018", 2), ("sample-arabalar-032", 3), ("sample-uzay-042", 4),
+    ("sample-uzay-098", 1), ("sample-gallery-82-v1", 1), ("sample-spor-022", 2),
+    ("sample-harikalar-018", 2), ("sample-arabalar-032", 3), ("sample-uzay-133", 4),
     ("sample-gallery-49-v1", 5), ("sample-teknoloji-20260927-054", 5),
     ("sample-harikalar-078", 6), ("sample-spor-086", 7),
 ]

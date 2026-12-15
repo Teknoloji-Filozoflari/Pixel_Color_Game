@@ -224,6 +224,10 @@ class PackManager:
                 "installed_at": time.time(),
                 "painting_count": len(install_ids),
             }
+            if pack_id == "cat-uzay" and meta["version"] >= 4:
+                # v4 retires the first series. Never reuse its IDs for different artwork.
+                retired = [f"sample-uzay-{n:03}" for n in range(1, 92)]
+                self._remove_levels([pid for pid in retired if pid not in extracted], keep_progress=True)
             _write_json_atomic(pack_home / "pack.meta.json", meta)
             placed.clear()
             return meta
@@ -336,7 +340,11 @@ class PackManager:
             raise PackError(f"Bilinmeyen paket: {pack_id}")
         if pack.get("bundled"):
             raise PackError("Çekirdek koleksiyon kaldırılamaz")
-        ids = list(pack.get("painting_ids") or [])
+        removed = self._remove_levels(pack.get("painting_ids") or [], keep_progress)
+        shutil.rmtree(self.packs_dir / pack_id, ignore_errors=True)
+        return removed
+
+    def _remove_levels(self, ids: list[str], keep_progress: bool) -> int:
         staged: list[tuple[Path, Path]] = []
         try:
             for pid in ids:
@@ -369,8 +377,17 @@ class PackManager:
             raise
         for hidden, _path in staged:
             hidden.unlink(missing_ok=True)
-        shutil.rmtree(self.packs_dir / pack_id, ignore_errors=True)
         return len(staged)
+
+    def migrate_space_pack(self) -> None:
+        """Upgrade the installed dual-series pack offline when a local v4 archive exists."""
+        if self.installed_version("cat-uzay") != 3:
+            return
+        pack = pack_by_id("cat-uzay")
+        if pack and pack["version"] == 4:
+            archive = LOCAL_PACKS / Path(pack["file"]).name
+            if archive.is_file():
+                self.install_from_zip(pack["id"], archive)
 
     def remove_orphans(self) -> int:
         """Delete optional level files that no installed pack and no database row claims."""

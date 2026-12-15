@@ -67,7 +67,7 @@ def test_new_category_builds_publishes_and_installs_end_to_end(tmp_path, monkeyp
     gallery = tmp_path / "gallery"
     gallery.mkdir()
     items = []
-    for number, source_id in enumerate(("sample-uzay-001", "sample-uzay-002"), start=1):
+    for number, source_id in enumerate(("sample-uzay-092", "sample-uzay-093"), start=1):
         painting = read_level(GALLERY / f"{source_id}.pcolor")
         painting.id = f"sample-testkat-{number:03d}"
         painting.category = "Test Kategorisi"

@@ -46,9 +46,11 @@ def prepare_data(data_dir, report=None):
     sweep_staging(data_dir)
     database = Database(db_path)
     try:
-        PackManager(data_dir, database).remove_orphans()
+        manager = PackManager(data_dir, database)
+        manager.remove_orphans()
+        manager.migrate_space_pack()
     except Exception:
-        logging.warning("Could not clean up interrupted pack installs", exc_info=True)
+        logging.warning("Could not complete pack maintenance", exc_info=True)
     skipped = ensure_samples(data_dir / "paintings", database, report)
     if skipped:
         logging.warning("%d paintings could not be prepared: %s", len(skipped), ", ".join(skipped[:10]))
