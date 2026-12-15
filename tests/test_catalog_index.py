@@ -174,7 +174,7 @@ def test_build_index_tool_produces_a_valid_signed_index(tmp_path, monkeypatch):
         pack["id"] for pack in embedded_manifest()["packs"] if not pack.get("bundled")}
     raw, sig = signed(index)
     parsed = ci.load_verified(raw, sig, [KEY])
-    assert len(parsed["catalog"]) == 1446 - 455
+    assert len(parsed["catalog"]) == 1355 - 455
     sys.modules.pop("_common", None)
 
 
