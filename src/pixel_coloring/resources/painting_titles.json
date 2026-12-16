@@ -6073,10 +6073,10 @@
     "ru": "Единорог"
   },
   "sample-masallar-020": {
-    "en": "Genie",
-    "az": "Cin",
-    "es": "Genio",
-    "ru": "Джинн"
+    "en": "Golden Fish",
+    "az": "Qızıl balıq",
+    "es": "El pez dorado",
+    "ru": "Золотая рыбка"
   },
   "sample-masallar-021": {
     "en": "Forest Gnome",
@@ -6230,16 +6230,16 @@
     "ru": "Волшебник"
   },
   "sample-masallar-046": {
-    "en": "Puss in Boots",
-    "az": "Çəkməli pişik",
-    "es": "El gato con botas",
-    "ru": "Кот в сапогах"
+    "en": "The Tortoise and the Hare",
+    "az": "Tısbağa və dovşan",
+    "es": "La liebre y la tortuga",
+    "ru": "Черепаха и заяц"
   },
   "sample-masallar-047": {
-    "en": "Snow White",
-    "az": "Qar qız",
-    "es": "Blancanieves",
-    "ru": "Белоснежка"
+    "en": "Shahmaran",
+    "az": "Şahmaran",
+    "es": "Shahmaran",
+    "ru": "Шахмаран"
   },
   "sample-masallar-048": {
     "en": "Little Red Riding Hood",
@@ -6248,10 +6248,10 @@
     "ru": "Красная Шапочка"
   },
   "sample-masallar-049": {
-    "en": "Genie of the Lamp",
-    "az": "Çıraqdan çıxan cin",
-    "es": "Genio de la lámpara",
-    "ru": "Джинн из лампы"
+    "en": "The Ant and the Cicada",
+    "az": "Cırcırama və qarışqa",
+    "es": "La cigarra y la hormiga",
+    "ru": "Стрекоза и муравей"
   },
   "sample-masallar-050": {
     "en": "Phoenix",
@@ -8695,5 +8695,551 @@
     "az": "Osmanlı nəqqaşxanası",
     "es": "Taller otomano de miniaturas",
     "ru": "Османская мастерская миниатюр"
+  },
+  "sample-bilim-011": {
+    "en": "Battery",
+    "az": "Batareya",
+    "es": "Pila",
+    "ru": "Батарейка"
+  },
+  "sample-bilim-004": {
+    "en": "Prism",
+    "az": "Prizma",
+    "es": "Prisma",
+    "ru": "Призма"
+  },
+  "sample-bilim-002": {
+    "en": "Test Tube",
+    "az": "Sınaq şüşəsi",
+    "es": "Tubo de ensayo",
+    "ru": "Пробирка"
+  },
+  "sample-bilim-012": {
+    "en": "Light Bulb",
+    "az": "Lampa",
+    "es": "Bombilla",
+    "ru": "Лампочка"
+  },
+  "sample-bilim-007": {
+    "en": "Thermometer",
+    "az": "Termometr",
+    "es": "Termómetro",
+    "ru": "Термометр"
+  },
+  "sample-bilim-003": {
+    "en": "Conical Flask",
+    "az": "Konusvari kolba",
+    "es": "Matraz Erlenmeyer",
+    "ru": "Коническая колба"
+  },
+  "sample-bilim-010": {
+    "en": "Falling Drop",
+    "az": "Düşən damcı",
+    "es": "Gota que cae",
+    "ru": "Падающая капля"
+  },
+  "sample-bilim-001": {
+    "en": "Magnet",
+    "az": "Maqnit",
+    "es": "Imán",
+    "ru": "Магнит"
+  },
+  "sample-bilim-008": {
+    "en": "Quartz Crystal",
+    "az": "Kvars kristalı",
+    "es": "Cristal de cuarzo",
+    "ru": "Кристалл кварца"
+  },
+  "sample-bilim-006": {
+    "en": "DNA Helix",
+    "az": "DNT spiralı",
+    "es": "Hélice de ADN",
+    "ru": "Спираль ДНК"
+  },
+  "sample-bilim-005": {
+    "en": "Atom Model",
+    "az": "Atom modeli",
+    "es": "Modelo de átomo",
+    "ru": "Модель атома"
+  },
+  "sample-bilim-013": {
+    "en": "Snow Crystal",
+    "az": "Qar kristalı",
+    "es": "Cristal de nieve",
+    "ru": "Кристалл снега"
+  },
+  "sample-bilim-009": {
+    "en": "Ammonite Fossil",
+    "az": "Ammonit fosili",
+    "es": "Fósil de amonites",
+    "ru": "Окаменелость аммонита"
+  },
+  "sample-bilim-026": {
+    "en": "Color Wheel",
+    "az": "Rəng çarxı",
+    "es": "Rueda de colores",
+    "ru": "Цветовой круг"
+  },
+  "sample-bilim-015": {
+    "en": "Magnet and Nails",
+    "az": "Maqnit və mismarlar",
+    "es": "Imán y clavos",
+    "ru": "Магнит и гвозди"
+  },
+  "sample-bilim-016": {
+    "en": "Giant Bubble",
+    "az": "Nəhəng köpük",
+    "es": "Burbuja gigante",
+    "ru": "Гигантский пузырь"
+  },
+  "sample-bilim-024": {
+    "en": "Funnel and Filter",
+    "az": "Huni və süzgəc",
+    "es": "Embudo y filtro",
+    "ru": "Воронка с фильтром"
+  },
+  "sample-bilim-019": {
+    "en": "Simple Circuit",
+    "az": "Sadə dövrə",
+    "es": "Circuito simple",
+    "ru": "Простая цепь"
+  },
+  "sample-bilim-022": {
+    "en": "Leaf Veins",
+    "az": "Yarpaq damarları",
+    "es": "Nervaduras de la hoja",
+    "ru": "Прожилки листа"
+  },
+  "sample-bilim-014": {
+    "en": "Plant Cell",
+    "az": "Bitki hüceyrəsi",
+    "es": "Célula vegetal",
+    "ru": "Растительная клетка"
+  },
+  "sample-bilim-025": {
+    "en": "Life in a Drop",
+    "az": "Damcıdakı canlılar",
+    "es": "Vida en una gota",
+    "ru": "Жизнь в капле"
+  },
+  "sample-bilim-018": {
+    "en": "Sprouting Bean",
+    "az": "Cücərən lobya",
+    "es": "Judía germinando",
+    "ru": "Прорастающая фасоль"
+  },
+  "sample-bilim-017": {
+    "en": "Baking Soda Volcano",
+    "az": "Soda vulkanı",
+    "es": "Volcán de bicarbonato",
+    "ru": "Вулкан из соды"
+  },
+  "sample-bilim-023": {
+    "en": "Old Balance Scale",
+    "az": "Köhnə tərəzi",
+    "es": "Balanza antigua",
+    "ru": "Старинные весы"
+  },
+  "sample-bilim-021": {
+    "en": "Honeycomb",
+    "az": "Bal pətəyi",
+    "es": "Panal de miel",
+    "ru": "Медовые соты"
+  },
+  "sample-bilim-020": {
+    "en": "Butterfly Wing Close-up",
+    "az": "Kəpənək qanadı yaxından",
+    "es": "Ala de mariposa de cerca",
+    "ru": "Крыло бабочки вблизи"
+  },
+  "sample-bilim-039": {
+    "en": "Lever",
+    "az": "Ling",
+    "es": "Palanca",
+    "ru": "Рычаг"
+  },
+  "sample-bilim-031": {
+    "en": "Shadow Experiment",
+    "az": "Kölgə təcrübəsi",
+    "es": "Experimento de sombras",
+    "ru": "Опыт с тенями"
+  },
+  "sample-bilim-034": {
+    "en": "Growing Crystals",
+    "az": "Kristal yetişdirmə",
+    "es": "Cultivar cristales",
+    "ru": "Выращивание кристаллов"
+  },
+  "sample-bilim-032": {
+    "en": "Lens and Light",
+    "az": "Linza və işıq",
+    "es": "Lente y luz",
+    "ru": "Линза и свет"
+  },
+  "sample-bilim-033": {
+    "en": "Rainbow from a Glass",
+    "az": "Stəkanda göy qurşağı",
+    "es": "Arcoíris en un vaso",
+    "ru": "Радуга из стакана"
+  },
+  "sample-bilim-038": {
+    "en": "Density Tower",
+    "az": "Sıxlıq qülləsi",
+    "es": "Torre de densidad",
+    "ru": "Башня плотности"
+  },
+  "sample-bilim-030": {
+    "en": "Photosynthesis",
+    "az": "Fotosintez",
+    "es": "Fotosíntesis",
+    "ru": "Фотосинтез"
+  },
+  "sample-bilim-029": {
+    "en": "Water Cycle",
+    "az": "Suyun dövranı",
+    "es": "Ciclo del agua",
+    "ru": "Круговорот воды"
+  },
+  "sample-bilim-037": {
+    "en": "Static Electricity",
+    "az": "Statik elektrik",
+    "es": "Electricidad estática",
+    "ru": "Статическое электричество"
+  },
+  "sample-bilim-035": {
+    "en": "Rock Collection",
+    "az": "Süxur kolleksiyası",
+    "es": "Colección de rocas",
+    "ru": "Коллекция горных пород"
+  },
+  "sample-bilim-027": {
+    "en": "Butterfly Life Cycle",
+    "az": "Kəpənəyin həyat dövrü",
+    "es": "Ciclo de vida de la mariposa",
+    "ru": "Жизненный цикл бабочки"
+  },
+  "sample-bilim-028": {
+    "en": "Frog Life Cycle",
+    "az": "Qurbağanın həyat dövrü",
+    "es": "Ciclo de vida de la rana",
+    "ru": "Жизненный цикл лягушки"
+  },
+  "sample-bilim-036": {
+    "en": "Fossil Dig",
+    "az": "Fosil qazıntısı",
+    "es": "Excavación de fósiles",
+    "ru": "Раскопки окаменелостей"
+  },
+  "sample-bilim-050": {
+    "en": "Thunderbolt",
+    "az": "İldırım",
+    "es": "Rayo",
+    "ru": "Молния"
+  },
+  "sample-bilim-043": {
+    "en": "From Seed to Tree",
+    "az": "Toxumdan ağaca",
+    "es": "De semilla a árbol",
+    "ru": "От семени к дереву"
+  },
+  "sample-bilim-042": {
+    "en": "Bees and Pollination",
+    "az": "Arılar və tozlanma",
+    "es": "Abejas y polinización",
+    "ru": "Пчёлы и опыление"
+  },
+  "sample-bilim-049": {
+    "en": "Kinds of Clouds",
+    "az": "Bulud növləri",
+    "es": "Tipos de nubes",
+    "ru": "Виды облаков"
+  },
+  "sample-bilim-048": {
+    "en": "Volcano Cross-Section",
+    "az": "Vulkanın kəsiyi",
+    "es": "Corte de un volcán",
+    "ru": "Вулкан в разрезе"
+  },
+  "sample-bilim-051": {
+    "en": "Sound Waves",
+    "az": "Səs dalğaları",
+    "es": "Ondas de sonido",
+    "ru": "Звуковые волны"
+  },
+  "sample-bilim-040": {
+    "en": "Pulley System",
+    "az": "Blok sistemi",
+    "es": "Sistema de poleas",
+    "ru": "Система блоков"
+  },
+  "sample-bilim-047": {
+    "en": "Layers of the Earth",
+    "az": "Yerin qatları",
+    "es": "Capas de la Tierra",
+    "ru": "Слои Земли"
+  },
+  "sample-bilim-045": {
+    "en": "Soil Layers",
+    "az": "Torpaq qatları",
+    "es": "Capas del suelo",
+    "ru": "Слои почвы"
+  },
+  "sample-bilim-046": {
+    "en": "Stalactites and Stalagmites",
+    "az": "Stalaktitlər və stalaqmitlər",
+    "es": "Estalactitas y estalagmitas",
+    "ru": "Сталактиты и сталагмиты"
+  },
+  "sample-bilim-052": {
+    "en": "Herbarium",
+    "az": "Herbari",
+    "es": "Herbario",
+    "ru": "Гербарий"
+  },
+  "sample-bilim-041": {
+    "en": "Food Chain",
+    "az": "Qida zənciri",
+    "es": "Cadena alimenticia",
+    "ru": "Пищевая цепь"
+  },
+  "sample-bilim-044": {
+    "en": "Fungi Network",
+    "az": "Göbələk şəbəkəsi",
+    "es": "Red de hongos",
+    "ru": "Грибная сеть"
+  },
+  "sample-bilim-064": {
+    "en": "Snow Crystal Album",
+    "az": "Qar kristalları albomu",
+    "es": "Álbum de cristales de nieve",
+    "ru": "Альбом снежинок"
+  },
+  "sample-bilim-054": {
+    "en": "Chemistry Bench",
+    "az": "Kimya masası",
+    "es": "Mesa de química",
+    "ru": "Химический стол"
+  },
+  "sample-bilim-061": {
+    "en": "Geode",
+    "az": "Jeod",
+    "es": "Geoda",
+    "ru": "Жеода"
+  },
+  "sample-bilim-063": {
+    "en": "Energy at the Watermill",
+    "az": "Su dəyirmanında enerji",
+    "es": "Energía en el molino de agua",
+    "ru": "Энергия водяной мельницы"
+  },
+  "sample-bilim-053": {
+    "en": "School Science Fair",
+    "az": "Məktəb elm sərgisi",
+    "es": "Feria de ciencias escolar",
+    "ru": "Школьная научная ярмарка"
+  },
+  "sample-bilim-057": {
+    "en": "Pond Dipping",
+    "az": "Gölməçədən nümunə götürmə",
+    "es": "Muestreo en el estanque",
+    "ru": "Изучение пруда"
+  },
+  "sample-bilim-062": {
+    "en": "Fossil Rock Layers",
+    "az": "Fosilli süxur qatları",
+    "es": "Estratos con fósiles",
+    "ru": "Слои с окаменелостями"
+  },
+  "sample-bilim-059": {
+    "en": "Inside a Beehive",
+    "az": "Pətəyin içi",
+    "es": "Dentro de una colmena",
+    "ru": "Внутри улья"
+  },
+  "sample-bilim-065": {
+    "en": "A Tree in Four Seasons",
+    "az": "Dörd fəsil ağacı",
+    "es": "Un árbol en cuatro estaciones",
+    "ru": "Дерево в четыре сезона"
+  },
+  "sample-bilim-056": {
+    "en": "Natural History Gallery",
+    "az": "Təbiət tarixi qalereyası",
+    "es": "Galería de historia natural",
+    "ru": "Галерея естествознания"
+  },
+  "sample-bilim-060": {
+    "en": "Ant Nest Cross-Section",
+    "az": "Qarışqa yuvasının kəsiyi",
+    "es": "Hormiguero en corte",
+    "ru": "Муравейник в разрезе"
+  },
+  "sample-bilim-058": {
+    "en": "Butterfly House",
+    "az": "Kəpənək evi",
+    "es": "Mariposario",
+    "ru": "Дом бабочек"
+  },
+  "sample-bilim-055": {
+    "en": "Seedling Greenhouse",
+    "az": "Şitil istixanası",
+    "es": "Invernadero de plantones",
+    "ru": "Оранжерея с рассадой"
+  },
+  "sample-bilim-075": {
+    "en": "Light and Color Room",
+    "az": "İşıq və rəng otağı",
+    "es": "Sala de luz y color",
+    "ru": "Комната света и цвета"
+  },
+  "sample-bilim-074": {
+    "en": "Spark Machine",
+    "az": "Qığılcım maşını",
+    "es": "Máquina de chispas",
+    "ru": "Электрофорная машина"
+  },
+  "sample-bilim-068": {
+    "en": "Birdwatching Hide",
+    "az": "Quş müşahidə daxması",
+    "es": "Observatorio de aves",
+    "ru": "Укрытие для наблюдения за птицами"
+  },
+  "sample-bilim-069": {
+    "en": "Volcano Watch",
+    "az": "Vulkan müşahidəsi",
+    "es": "Observación de un volcán",
+    "ru": "Наблюдение за вулканом"
+  },
+  "sample-bilim-077": {
+    "en": "Tides",
+    "az": "Qabarma və çəkilmə",
+    "es": "Las mareas",
+    "ru": "Приливы и отливы"
+  },
+  "sample-bilim-066": {
+    "en": "Science Center Hall",
+    "az": "Elm mərkəzi zalı",
+    "es": "Sala del centro de ciencias",
+    "ru": "Зал научного центра"
+  },
+  "sample-bilim-071": {
+    "en": "Cave Scientists",
+    "az": "Mağara alimləri",
+    "es": "Científicos de cuevas",
+    "ru": "Учёные-спелеологи"
+  },
+  "sample-bilim-070": {
+    "en": "Glacier Research",
+    "az": "Buzlaq tədqiqatı",
+    "es": "Investigación de glaciares",
+    "ru": "Исследование ледника"
+  },
+  "sample-bilim-072": {
+    "en": "Seed Bank",
+    "az": "Toxum bankı",
+    "es": "Banco de semillas",
+    "ru": "Банк семян"
+  },
+  "sample-bilim-078": {
+    "en": "Fossil Preparation Lab",
+    "az": "Fosil hazırlama otağı",
+    "es": "Laboratorio de preparación de fósiles",
+    "ru": "Лаборатория препарирования окаменелостей"
+  },
+  "sample-bilim-076": {
+    "en": "Palm House",
+    "az": "Palma istixanası",
+    "es": "Invernadero de palmeras",
+    "ru": "Пальмовая оранжерея"
+  },
+  "sample-bilim-073": {
+    "en": "Canopy Walkway",
+    "az": "Ağac zirvəsi körpüsü",
+    "es": "Pasarela del dosel",
+    "ru": "Тропа в кронах"
+  },
+  "sample-bilim-067": {
+    "en": "Great Pendulum",
+    "az": "Böyük rəqqas",
+    "es": "Gran péndulo",
+    "ru": "Большой маятник"
+  },
+  "sample-bilim-085": {
+    "en": "Science Festival",
+    "az": "Elm festivalı",
+    "es": "Festival de ciencia",
+    "ru": "Научный фестиваль"
+  },
+  "sample-bilim-082": {
+    "en": "Lake Ecosystem",
+    "az": "Göl ekosistemi",
+    "es": "Ecosistema del lago",
+    "ru": "Экосистема озера"
+  },
+  "sample-bilim-089": {
+    "en": "Layers of the Atmosphere",
+    "az": "Atmosferin qatları",
+    "es": "Capas de la atmósfera",
+    "ru": "Слои атмосферы"
+  },
+  "sample-bilim-081": {
+    "en": "A World in a Drop",
+    "az": "Bir damcıda dünya",
+    "es": "Un mundo en una gota",
+    "ru": "Мир в капле"
+  },
+  "sample-bilim-087": {
+    "en": "Into the Deep Earth",
+    "az": "Yerin dərinliklərinə",
+    "es": "Hacia el interior de la Tierra",
+    "ru": "В глубины Земли"
+  },
+  "sample-bilim-088": {
+    "en": "Migration Routes",
+    "az": "Köç yolları",
+    "es": "Rutas migratorias",
+    "ru": "Пути миграции"
+  },
+  "sample-bilim-091": {
+    "en": "World of Science",
+    "az": "Elm dünyası",
+    "es": "Mundo de la ciencia",
+    "ru": "Мир науки"
+  },
+  "sample-bilim-084": {
+    "en": "Hall of Minerals",
+    "az": "Minerallar zalı",
+    "es": "Sala de minerales",
+    "ru": "Зал минералов"
+  },
+  "sample-bilim-083": {
+    "en": "Forest Ecosystem",
+    "az": "Meşə ekosistemi",
+    "es": "Ecosistema del bosque",
+    "ru": "Лесная экосистема"
+  },
+  "sample-bilim-090": {
+    "en": "Patterns of Nature",
+    "az": "Təbiətin naxışları",
+    "es": "Patrones de la naturaleza",
+    "ru": "Узоры природы"
+  },
+  "sample-bilim-080": {
+    "en": "Family Tree of Life",
+    "az": "Canlıların şəcərə ağacı",
+    "es": "Árbol genealógico de la vida",
+    "ru": "Родословное древо жизни"
+  },
+  "sample-bilim-086": {
+    "en": "The Old Laboratory",
+    "az": "Köhnə laboratoriya",
+    "es": "El viejo laboratorio",
+    "ru": "Старинная лаборатория"
+  },
+  "sample-bilim-079": {
+    "en": "Museum of Natural Sciences",
+    "az": "Təbiət elmləri muzeyi",
+    "es": "Museo de ciencias naturales",
+    "ru": "Музей естественных наук"
   }
 }

@@ -35,7 +35,8 @@ def test_replacements_keep_the_shipped_levels_shape():
     assert {item.id for item in package.items} == set(REPLACED)
     for item in package.items:
         old = catalog[item.id]
-        assert old["title"] == REPLACED[item.id]  # what is being replaced, until the new picture ships
+        assert old["title"] != REPLACED[item.id]
+        assert old["title"] == item.titles["tr"]
         assert (item.tier, tuple(item.grid), item.colors) == (old["tier"], (old["width"], old["height"]),
                                                                old["colors"])
     errors, _ = content_meta.check_package(package, require_files=False)
