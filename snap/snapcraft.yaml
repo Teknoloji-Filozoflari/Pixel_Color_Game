@@ -1,5 +1,5 @@
 name: piksel-atolyesi
-version: '0.17.0'
+version: '0.18.0'
 base: core24
 summary: Çevrim dışı piksel boyama oyunu
 description: |

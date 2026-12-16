@@ -144,7 +144,7 @@ python -m ruff check src tests run.py packaging/build_bundle.py packaging/build_
 python -m pytest -q
 ```
 
-[Katkı rehberi](CONTRIBUTING.md) · [Mimari](docs/ARCHITECTURE.md) · [Koleksiyon yapısı](KOLEKSIYON.md) · [Windows paketleme](docs/WINDOWS.md) · [macOS paketleme](docs/MACOS.md) · [Yayın süreci](docs/GITHUB_SETUP.md) · [0.17.0 değişiklikleri](docs/release-notes/v0.17.0.md)
+[Katkı rehberi](CONTRIBUTING.md) · [Mimari](docs/ARCHITECTURE.md) · [Koleksiyon yapısı](KOLEKSIYON.md) · [Windows paketleme](docs/WINDOWS.md) · [macOS paketleme](docs/MACOS.md) · [Yayın süreci](docs/GITHUB_SETUP.md) · [0.18.0 değişiklikleri](docs/release-notes/v0.18.0.md)
 
 Hata bildirirken işletim sistemini, oyun sürümünü ve sorunu tekrar oluşturma adımlarını [Issues](https://github.com/Teknoloji-Filozoflari/Pixel_Color_Game/issues) üzerinden paylaşabilirsin. Kişisel boyama veritabanını paylaşman gerekmez.
 

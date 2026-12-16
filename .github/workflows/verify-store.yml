@@ -7,7 +7,7 @@ on:
       - 'src/pixel_coloring/resources/packs/manifest.json'
       - '.github/workflows/verify-store.yml'
   push:
-    branches: [store/independent-catalog, main]
+    branches: [store/independent-catalog, main, release/v0.18.0]
     paths:
       - 'src/pixel_coloring/services/catalog_keys.py'
       - 'src/pixel_coloring/resources/packs/manifest.json'

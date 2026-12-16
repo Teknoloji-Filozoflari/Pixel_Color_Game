@@ -44,7 +44,7 @@ def test_smoke_closes_database_even_when_collection_check_fails(tmp_path, monkey
     else:
         monkeypatch.setattr(module, 'ROOT', tmp_path)
         (tmp_path / 'dist').mkdir()
-        (tmp_path / 'dist/Piksel-Atolyesi-0.17.0-Setup-x64.exe').touch()
+        (tmp_path / 'dist/Piksel-Atolyesi-0.18.0-Setup-x64.exe').touch()
     try:
         if painting_count == 455:
             module.main()

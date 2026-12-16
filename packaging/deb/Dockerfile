@@ -9,7 +9,7 @@ COPY . .
 RUN python3 -m venv /opt/piksel-build-venv \
     && /opt/piksel-build-venv/bin/python -m pip install --no-cache-dir -c packaging/constraints-linux.txt '.[dev]' PyInstaller \
     && /opt/piksel-build-venv/bin/python -m ruff check src tests run.py packaging/build_bundle.py packaging/build_rpm.py \
-    && /opt/piksel-build-venv/bin/python -m pytest -q \
+    && PIXEL_STORE_DOWNLOAD=1 /opt/piksel-build-venv/bin/python -m pytest -q \
     && PYTHON=/opt/piksel-build-venv/bin/python packaging/deb/build-deb.sh \
     && dpkg -i dist/piksel-atolyesi_*.deb \
     && QT_QPA_PLATFORM=offscreen piksel-atolyesi --smoke-test --data-dir /tmp/piksel-atolyesi-smoke

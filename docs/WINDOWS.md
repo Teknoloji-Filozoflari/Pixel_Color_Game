@@ -14,7 +14,7 @@ Her ikisi de çekirdek koleksiyonu (5 kategori, 455 resim) içerir; diğer kateg
 Dosya bütünlüğünü PowerShell'de kontrol etmek için:
 
 ```powershell
-Get-FileHash .\Piksel-Atolyesi-0.17.0-Setup-x64.exe -Algorithm SHA256
+Get-FileHash .\Piksel-Atolyesi-0.18.0-Setup-x64.exe -Algorithm SHA256
 ```
 
 Sonucu aynı yayının `SHA256SUMS` dosyasındaki satırla karşılaştır. Üretilen dosyalar kod imzalı değildir; imzalama sertifikası bu projeye eklenmemiştir.
