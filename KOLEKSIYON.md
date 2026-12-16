@@ -1,6 +1,6 @@
 ﻿# Koleksiyon özeti
 
-Piksel Atölyesi toplam **1537** hazır resim içerir (isteğe bağlı Uzay, Spor, Tarih, Masallar, Mitoloji, Keşifler ve Bilim Dünyası paketleri dahil). Uygulamanın kullandığı eksiksiz ve makine tarafından okunabilir liste `src/pixel_coloring/resources/paintings/catalog.json` dosyasındadır.
+Piksel Atölyesi toplam **1628** hazır resim içerir (isteğe bağlı Uzay, Spor, Tarih, Masallar, Mitoloji, Keşifler, Bilim Dünyası ve Dünya Mutfağı paketleri dahil). Uygulamanın kullandığı eksiksiz ve makine tarafından okunabilir liste `src/pixel_coloring/resources/paintings/catalog.json` dosyasındadır.
 
 ## Kategoriler
 
@@ -23,20 +23,21 @@ Piksel Atölyesi toplam **1537** hazır resim içerir (isteğe bağlı Uzay, Spo
 | Mitoloji | 91 |
 | Keşifler | 91 |
 | Bilim Dünyası | 91 |
-| **Toplam** | **1537** |
+| Dünya Mutfağı | 91 |
+| **Toplam** | **1628** |
 
 ## Zorluk dağılımı
 
 | Zorluk | Resim sayısı |
 |---|---:|
-| Çok Kolay | 160 |
-| Kolay | 165 |
-| Kolay-Orta | 210 |
-| Orta | 210 |
-| Orta-Zor | 210 |
-| Zor | 210 |
-| Uzman | 372 |
-| **Toplam** | **1537** |
+| Çok Kolay | 173 |
+| Kolay | 178 |
+| Kolay-Orta | 223 |
+| Orta | 223 |
+| Orta-Zor | 223 |
+| Zor | 223 |
+| Uzman | 385 |
+| **Toplam** | **1628** |
 
 Görseller 48×48 ile 1920×1080 arasında, 2.880 ile 2.073.600 hücre ve 10–60 renk aralığındadır. Katalogdaki kimlikler kayıt ilerlemesini eşleştirdiği için mevcut bir resmin kimliği yayınlar arasında değiştirilmemelidir.
 
