@@ -26,6 +26,7 @@ GitHub Releases üzerinden isteğe bağlı ZIP paketleri olarak indirilir.
 - Masallar ve Efsaneler
 - Mitoloji
 - Keşifler
+- Bilim Dünyası
 
 Uygulama içi **Mağaza** ekranından bir dokunuşla indirilir; tarayıcı açılmaz.
 
