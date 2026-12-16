@@ -1,5 +1,8 @@
 name: RPM package
 
+env:
+  PIXEL_STORE_DOWNLOAD: "1"
+
 on:
   workflow_dispatch:
 

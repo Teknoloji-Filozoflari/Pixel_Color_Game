@@ -1,6 +1,14 @@
-{ lib, python3, qt6, ruff, makeFontsConf, dejavu_fonts }:
+{ fetchurl, linkFarm, lib, python3, qt6, ruff, makeFontsConf, dejavu_fonts }:
 let
   project = builtins.fromTOML (builtins.readFile ../../pyproject.toml);
+  manifest = builtins.fromJSON (builtins.readFile ../../src/pixel_coloring/resources/packs/manifest.json);
+  fixtures = linkFarm "store-test-packs" (map (pack: {
+    name = pack.file;
+    path = fetchurl {
+      url = manifest.base_url + pack.file;
+      sha256 = pack.sha256;
+    };
+  }) (builtins.filter (pack: !pack.bundled) manifest.packs));
   fonts = makeFontsConf { fontDirectories = [ dejavu_fonts ]; };
 in
 python3.pkgs.buildPythonApplication {
@@ -36,6 +44,7 @@ python3.pkgs.buildPythonApplication {
   '';
   nativeCheckInputs = [ python3.pkgs.pytest ruff ];
   checkPhase = ''
+    export PIXEL_STORE_FIXTURES="${fixtures}"
     runHook preCheck
     export QT_QPA_PLATFORM=offscreen
     export FONTCONFIG_FILE="${fonts}"

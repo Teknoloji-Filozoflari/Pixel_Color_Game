@@ -40,6 +40,11 @@ def main():
     output = ROOT / 'dist'
     output.mkdir(exist_ok=True)
     # Staging is disposable and separate from any existing developer work directory.
+    resources = ROOT / 'src/pixel_coloring/resources'
+    manifest = json.loads((resources / 'packs/manifest.json').read_text(encoding='utf-8'))
+    core = {pid for pack in manifest['packs'] if pack['bundled'] for pid in pack['painting_ids']}
+    if len(core) != 455:
+        raise RuntimeError('Expected 455 offline paintings')
     with tempfile.TemporaryDirectory(prefix='piksel-source-') as temporary:
         source = Path(temporary) / f'piksel-atolyesi-{version}-source'
         source.mkdir()
@@ -48,6 +53,8 @@ def main():
             candidates.extend(file for file in (ROOT / directory).rglob('*') if file.is_file())
         for file in candidates:
             relative = file.relative_to(ROOT)
+            if file.parent == resources / 'paintings' and file.suffix == '.pcolor' and file.stem not in core:
+                continue
             if not include_source(relative):
                 continue
             target = source / relative
@@ -57,18 +64,18 @@ def main():
         catalog = json.loads((gallery / 'catalog.json').read_text(encoding='utf-8'))
         if len(catalog) != 1628 or len({item['id'] for item in catalog}) != 1628:
             raise RuntimeError('The source catalog must contain 1628 unique paintings')
-        if {file.stem for file in gallery.glob('*.pcolor')} != {item['id'] for item in catalog}:
+        if not core <= {item['id'] for item in catalog} or {f.stem for f in gallery.glob('*.pcolor')} != core:
             raise RuntimeError('Source paintings do not match the catalog')
-        for item in catalog:
-            with zipfile.ZipFile(gallery / (item['id'] + '.pcolor')) as level:
+        for pid in core:
+            with zipfile.ZipFile(gallery / (pid + '.pcolor')) as level:
                 if set(level.namelist()) != {'metadata.json', 'palette.json', 'target.npy', 'preview.webp'}:
-                    raise RuntimeError(f'Unexpected level content: {item["id"]}')
+                    raise RuntimeError(f'Unexpected level content: {pid}')
         package = output / f'{source.name}.zip'
         archive(source, package)
     with package.open('rb') as stream:
         digest = hashlib.file_digest(stream, 'sha256').hexdigest()
     (output / 'SHA256SUMS').write_text(f'{digest}  {package.name}\n', encoding='utf-8', newline='\n')
-    print(f'Validated {len(catalog)} levels without saved progress.')
+    print(f'Validated {len(core)} offline levels without saved progress.')
     print(f'{package.name}: {package.stat().st_size / 1024 ** 2:.1f} MiB')
 
 
