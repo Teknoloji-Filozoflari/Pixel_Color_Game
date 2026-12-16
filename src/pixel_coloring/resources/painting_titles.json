@@ -9241,5 +9241,551 @@
     "az": "Təbiət elmləri muzeyi",
     "es": "Museo de ciencias naturales",
     "ru": "Музей естественных наук"
+  },
+  "sample-mutfak-002": {
+    "en": "Onigiri",
+    "az": "Onigiri",
+    "es": "Onigiri",
+    "ru": "Онигири"
+  },
+  "sample-mutfak-013": {
+    "en": "Moroccan Tagine",
+    "az": "Mərakeş tacini",
+    "es": "Tajín marroquí",
+    "ru": "Марокканский тажин"
+  },
+  "sample-mutfak-011": {
+    "en": "Baozi",
+    "az": "Baozi",
+    "es": "Baozi",
+    "ru": "Баоцзы"
+  },
+  "sample-mutfak-006": {
+    "en": "Samosa",
+    "az": "Samosa",
+    "es": "Samosa",
+    "ru": "Самоса"
+  },
+  "sample-mutfak-009": {
+    "en": "Hamburger",
+    "az": "Hamburger",
+    "es": "Hamburguesa",
+    "ru": "Гамбургер"
+  },
+  "sample-mutfak-003": {
+    "en": "Taco",
+    "az": "Taco",
+    "es": "Taco",
+    "ru": "Тако"
+  },
+  "sample-mutfak-004": {
+    "en": "Croissant",
+    "az": "Kruassan",
+    "es": "Cruasán",
+    "ru": "Круассан"
+  },
+  "sample-mutfak-001": {
+    "en": "Margherita Pizza",
+    "az": "Marqarita pizzası",
+    "es": "Pizza margarita",
+    "ru": "Пицца Маргарита"
+  },
+  "sample-mutfak-010": {
+    "en": "Pistachio Baklava",
+    "az": "Püstəli paxlava",
+    "es": "Baklava de pistacho",
+    "ru": "Фисташковая пахлава"
+  },
+  "sample-mutfak-012": {
+    "en": "Belgian Waffle",
+    "az": "Belçika vaflisi",
+    "es": "Gofre belga",
+    "ru": "Бельгийская вафля"
+  },
+  "sample-mutfak-008": {
+    "en": "Pastel de Nata",
+    "az": "Pastel de Nata",
+    "es": "Pastel de Nata",
+    "ru": "Паштел-де-ната"
+  },
+  "sample-mutfak-007": {
+    "en": "Pretzel",
+    "az": "Pretzel",
+    "es": "Pretzel",
+    "ru": "Брецель"
+  },
+  "sample-mutfak-005": {
+    "en": "Simit",
+    "az": "Simit",
+    "es": "Simit",
+    "ru": "Симит"
+  },
+  "sample-mutfak-014": {
+    "en": "Nigiri",
+    "az": "Nigiri",
+    "es": "Nigiri",
+    "ru": "Нигири"
+  },
+  "sample-mutfak-026": {
+    "en": "Coxinha",
+    "az": "Coxinha",
+    "es": "Coxinha",
+    "ru": "Кошинья"
+  },
+  "sample-mutfak-018": {
+    "en": "Kimbap",
+    "az": "Kimbap",
+    "es": "Kimbap",
+    "ru": "Кимпаб"
+  },
+  "sample-mutfak-025": {
+    "en": "Dango",
+    "az": "Dango",
+    "es": "Dango",
+    "ru": "Данго"
+  },
+  "sample-mutfak-016": {
+    "en": "Gazpacho",
+    "az": "Gazpacho",
+    "es": "Gazpacho",
+    "ru": "Гаспачо"
+  },
+  "sample-mutfak-022": {
+    "en": "Brigadeiro",
+    "az": "Brigadeiro",
+    "es": "Brigadeiro",
+    "ru": "Бригадейро"
+  },
+  "sample-mutfak-017": {
+    "en": "Churros",
+    "az": "Churros",
+    "es": "Churros",
+    "ru": "Чуррос"
+  },
+  "sample-mutfak-024": {
+    "en": "Cannoli",
+    "az": "Cannoli",
+    "es": "Cannoli",
+    "ru": "Канноли"
+  },
+  "sample-mutfak-019": {
+    "en": "Arepa",
+    "az": "Arepa",
+    "es": "Arepa",
+    "ru": "Арепа"
+  },
+  "sample-mutfak-015": {
+    "en": "Menemen",
+    "az": "Menemen",
+    "es": "Menemen",
+    "ru": "Менемен"
+  },
+  "sample-mutfak-023": {
+    "en": "Bánh Mì",
+    "az": "Bánh Mì",
+    "es": "Bánh Mì",
+    "ru": "Бань ми"
+  },
+  "sample-mutfak-021": {
+    "en": "Künefe",
+    "az": "Künefə",
+    "es": "Künefe",
+    "ru": "Кюнефе"
+  },
+  "sample-mutfak-020": {
+    "en": "Falafel",
+    "az": "Falafel",
+    "es": "Falafel",
+    "ru": "Фалафель"
+  },
+  "sample-mutfak-038": {
+    "en": "Mango Sticky Rice",
+    "az": "Manqolu yapışqan düyü",
+    "es": "Arroz glutinoso con mango",
+    "ru": "Рис с манго"
+  },
+  "sample-mutfak-032": {
+    "en": "Ceviche",
+    "az": "Ceviche",
+    "es": "Ceviche",
+    "ru": "Севиче"
+  },
+  "sample-mutfak-037": {
+    "en": "Kumpir",
+    "az": "Kumpir",
+    "es": "Kumpir",
+    "ru": "Кумпир"
+  },
+  "sample-mutfak-030": {
+    "en": "Masala Dosa",
+    "az": "Masala Dosa",
+    "es": "Masala Dosa",
+    "ru": "Масала-доса"
+  },
+  "sample-mutfak-027": {
+    "en": "Bibimbap",
+    "az": "Bibimbap",
+    "es": "Bibimbap",
+    "ru": "Пибимпап"
+  },
+  "sample-mutfak-039": {
+    "en": "Pavlova",
+    "az": "Pavlova",
+    "es": "Pavlova",
+    "ru": "Павлова"
+  },
+  "sample-mutfak-031": {
+    "en": "Rolling Yufka",
+    "az": "Yuxa açmaq",
+    "es": "Estirando yufka",
+    "ru": "Раскатка юфки"
+  },
+  "sample-mutfak-033": {
+    "en": "Khachapuri",
+    "az": "Khachapuri",
+    "es": "Khachapuri",
+    "ru": "Хачапури"
+  },
+  "sample-mutfak-034": {
+    "en": "Ramen",
+    "az": "Ramen",
+    "es": "Ramen",
+    "ru": "Рамен"
+  },
+  "sample-mutfak-029": {
+    "en": "Pierogi",
+    "az": "Pierogi",
+    "es": "Pierogi",
+    "ru": "Пироги с картофелем"
+  },
+  "sample-mutfak-028": {
+    "en": "Pad Thai",
+    "az": "Pad Thai",
+    "es": "Pad Thai",
+    "ru": "Пад-тай"
+  },
+  "sample-mutfak-036": {
+    "en": "Jollof",
+    "az": "Jollof",
+    "es": "Jollof",
+    "ru": "Джоллоф"
+  },
+  "sample-mutfak-035": {
+    "en": "Shakshuka",
+    "az": "Shakshuka",
+    "es": "Shakshuka",
+    "ru": "Шакшука"
+  },
+  "sample-mutfak-047": {
+    "en": "Malva Pudding",
+    "az": "Malva pudinqi",
+    "es": "Pudín malva",
+    "ru": "Пудинг мальва"
+  },
+  "sample-mutfak-052": {
+    "en": "Halo-Halo",
+    "az": "Halo-Halo",
+    "es": "Halo-Halo",
+    "ru": "Хало-хало"
+  },
+  "sample-mutfak-041": {
+    "en": "Pão de Queijo",
+    "az": "Pão de Queijo",
+    "es": "Pão de Queijo",
+    "ru": "Сырные булочки"
+  },
+  "sample-mutfak-050": {
+    "en": "Drying Erişte",
+    "az": "Əriştə qurutma",
+    "es": "Secando erişte",
+    "ru": "Сушка эриште"
+  },
+  "sample-mutfak-049": {
+    "en": "Koshari",
+    "az": "Koshari",
+    "es": "Koshari",
+    "ru": "Кошари"
+  },
+  "sample-mutfak-042": {
+    "en": "Fondue",
+    "az": "Fondue",
+    "es": "Fondue",
+    "ru": "Фондю"
+  },
+  "sample-mutfak-044": {
+    "en": "Phở",
+    "az": "Phở",
+    "es": "Phở",
+    "ru": "Фо"
+  },
+  "sample-mutfak-040": {
+    "en": "Paella",
+    "az": "Paella",
+    "es": "Paella",
+    "ru": "Паэлья"
+  },
+  "sample-mutfak-046": {
+    "en": "Smørrebrød",
+    "az": "Smørrebrød",
+    "es": "Smørrebrød",
+    "ru": "Смёрребрёд"
+  },
+  "sample-mutfak-051": {
+    "en": "Borscht",
+    "az": "Borscht",
+    "es": "Borscht",
+    "ru": "Борщ"
+  },
+  "sample-mutfak-048": {
+    "en": "Okonomiyaki",
+    "az": "Okonomiyaki",
+    "es": "Okonomiyaki",
+    "ru": "Окономияки"
+  },
+  "sample-mutfak-043": {
+    "en": "Black Sea Table",
+    "az": "Qara dəniz süfrəsi",
+    "es": "Mesa del mar Negro",
+    "ru": "Черноморский стол"
+  },
+  "sample-mutfak-045": {
+    "en": "Injera",
+    "az": "Injera",
+    "es": "Injera",
+    "ru": "Инджера"
+  },
+  "sample-mutfak-060": {
+    "en": "Ajiaco",
+    "az": "Ajiaco",
+    "es": "Ajiaco",
+    "ru": "Ахиако"
+  },
+  "sample-mutfak-065": {
+    "en": "Alfajores",
+    "az": "Alfajores",
+    "es": "Alfajores",
+    "ru": "Альфахорес"
+  },
+  "sample-mutfak-063": {
+    "en": "Moussaka",
+    "az": "Moussaka",
+    "es": "Moussaka",
+    "ru": "Мусака"
+  },
+  "sample-mutfak-053": {
+    "en": "Dim Sum",
+    "az": "Dim Sum",
+    "es": "Dim Sum",
+    "ru": "Димсам"
+  },
+  "sample-mutfak-054": {
+    "en": "Biryani",
+    "az": "Biryani",
+    "es": "Biryani",
+    "ru": "Бирьяни"
+  },
+  "sample-mutfak-058": {
+    "en": "Feijoada",
+    "az": "Feijoada",
+    "es": "Feijoada",
+    "ru": "Фейжоада"
+  },
+  "sample-mutfak-064": {
+    "en": "Nasi Goreng",
+    "az": "Nasi Goreng",
+    "es": "Nasi Goreng",
+    "ru": "Наси-горенг"
+  },
+  "sample-mutfak-056": {
+    "en": "Ratatouille",
+    "az": "Ratatouille",
+    "es": "Ratatouille",
+    "ru": "Рататуй"
+  },
+  "sample-mutfak-057": {
+    "en": "Laksa",
+    "az": "Laksa",
+    "es": "Laksa",
+    "ru": "Лакса"
+  },
+  "sample-mutfak-059": {
+    "en": "Pelmeni",
+    "az": "Pelmeni",
+    "es": "Pelmeni",
+    "ru": "Пельмени"
+  },
+  "sample-mutfak-055": {
+    "en": "Iftar Table",
+    "az": "İftar süfrəsi",
+    "es": "Mesa de iftar",
+    "ru": "Стол ифтара"
+  },
+  "sample-mutfak-061": {
+    "en": "Khao Soi",
+    "az": "Khao Soi",
+    "es": "Khao Soi",
+    "ru": "Кхау сой"
+  },
+  "sample-mutfak-062": {
+    "en": "Dessert Shop Window",
+    "az": "Şirniyyat vitrini",
+    "es": "Escaparate de postres",
+    "ru": "Витрина кондитерской"
+  },
+  "sample-mutfak-078": {
+    "en": "Moqueca",
+    "az": "Moqueca",
+    "es": "Moqueca",
+    "ru": "Мокека"
+  },
+  "sample-mutfak-068": {
+    "en": "Gỏi Cuốn",
+    "az": "Gỏi Cuốn",
+    "es": "Gỏi Cuốn",
+    "ru": "Гой куон"
+  },
+  "sample-mutfak-070": {
+    "en": "Tteokbokki",
+    "az": "Tteokbokki",
+    "es": "Tteokbokki",
+    "ru": "Ттокпокки"
+  },
+  "sample-mutfak-074": {
+    "en": "Poke",
+    "az": "Poke",
+    "es": "Poke",
+    "ru": "Поке"
+  },
+  "sample-mutfak-076": {
+    "en": "Kottu Roti",
+    "az": "Kottu Roti",
+    "es": "Kottu Roti",
+    "ru": "Котту-роти"
+  },
+  "sample-mutfak-069": {
+    "en": "Couscous",
+    "az": "Couscous",
+    "es": "Couscous",
+    "ru": "Кускус"
+  },
+  "sample-mutfak-072": {
+    "en": "Pachamanca",
+    "az": "Pachamanca",
+    "es": "Pachamanca",
+    "ru": "Пачаманка"
+  },
+  "sample-mutfak-077": {
+    "en": "Strudel",
+    "az": "Strudel",
+    "es": "Strudel",
+    "ru": "Штрудель"
+  },
+  "sample-mutfak-067": {
+    "en": "Ramadan Pide Line",
+    "az": "Ramazan pidesi növbəsi",
+    "es": "Cola del pan de Ramadán",
+    "ru": "Очередь за рамазан-пиде"
+  },
+  "sample-mutfak-075": {
+    "en": "Gado-Gado",
+    "az": "Gado-Gado",
+    "es": "Gado-Gado",
+    "ru": "Гадо-гадо"
+  },
+  "sample-mutfak-071": {
+    "en": "Piernik",
+    "az": "Piernik",
+    "es": "Piernik",
+    "ru": "Польский пряник"
+  },
+  "sample-mutfak-066": {
+    "en": "Pastilla",
+    "az": "Pastilla",
+    "es": "Pastilla",
+    "ru": "Пастилла"
+  },
+  "sample-mutfak-073": {
+    "en": "Mansion Kitchen",
+    "az": "Malikanə mətbəxi",
+    "es": "Cocina de mansión",
+    "ru": "Кухня особняка"
+  },
+  "sample-mutfak-079": {
+    "en": "Thali",
+    "az": "Thali",
+    "es": "Thali",
+    "ru": "Тхали"
+  },
+  "sample-mutfak-080": {
+    "en": "Sushi",
+    "az": "Sushi",
+    "es": "Sushi",
+    "ru": "Суши"
+  },
+  "sample-mutfak-081": {
+    "en": "Tamales",
+    "az": "Tamales",
+    "es": "Tamales",
+    "ru": "Тамале"
+  },
+  "sample-mutfak-082": {
+    "en": "Plov",
+    "az": "Plov",
+    "es": "Plov",
+    "ru": "Плов"
+  },
+  "sample-mutfak-083": {
+    "en": "Palace Kitchen",
+    "az": "Saray mətbəxi",
+    "es": "Cocina del palacio",
+    "ru": "Дворцовая кухня"
+  },
+  "sample-mutfak-084": {
+    "en": "Hot Pot",
+    "az": "Hot pot",
+    "es": "Olla caliente",
+    "ru": "Хого"
+  },
+  "sample-mutfak-085": {
+    "en": "Gelato",
+    "az": "Gelato",
+    "es": "Gelato",
+    "ru": "Джелато"
+  },
+  "sample-mutfak-086": {
+    "en": "Mezze",
+    "az": "Mezze",
+    "es": "Mezze",
+    "ru": "Мезе"
+  },
+  "sample-mutfak-087": {
+    "en": "Asado",
+    "az": "Asado",
+    "es": "Asado",
+    "ru": "Асадо"
+  },
+  "sample-mutfak-088": {
+    "en": "Kaiseki",
+    "az": "Kaiseki",
+    "es": "Kaiseki",
+    "ru": "Кайсэки"
+  },
+  "sample-mutfak-089": {
+    "en": "Rijsttafel",
+    "az": "Rijsttafel",
+    "es": "Rijsttafel",
+    "ru": "Рейстафел"
+  },
+  "sample-mutfak-090": {
+    "en": "Lobster Roll",
+    "az": "Omarlı sendviç",
+    "es": "Bocadillo de langosta",
+    "ru": "Ролл с лобстером"
+  },
+  "sample-mutfak-091": {
+    "en": "Turkish Cuisine",
+    "az": "Türk mətbəxi",
+    "es": "Cocina turca",
+    "ru": "Турецкая кухня"
   }
 }

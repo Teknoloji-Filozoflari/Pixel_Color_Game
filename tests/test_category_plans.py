@@ -28,7 +28,7 @@ PLANS = {
     "meslek": "Meslekler",
     "antik": "Antik Dünya",
     "dinozor": "Dinozorlar ve Tarih Öncesi",
-    "mutfak": "Türk Mutfağı",
+    "mutfak": "Dünya Mutfağı",
     "mandala": "Mandala ve Desenler",
     "muzik": "Müzik ve Enstrümanlar",
     "mevsim": "Mevsimler ve Özel Günler",
@@ -41,7 +41,7 @@ PLANS = {
     "ortacag": "Orta Çağ Dünyası",
     "astronomi": "Astronomi",
 }
-SHIPPED = {"bilim"}
+SHIPPED = {"bilim", "mutfak"}
 PLANNED = (*(slug for slug in PLANS if slug not in SHIPPED), "sualti")
 
 
@@ -160,3 +160,9 @@ def test_spec_examples_are_applied():
     assert package("hava").items[71].titles["tr"] == "Sonbahar Gökyüzü"
     assert package("astronomi").items[86].titles["en"] == "Butterfly Nebula"
     assert package("antik").items[4].subject.startswith("one quipu: a thick main cord")
+
+
+def test_world_cuisine_ends_with_turkish_cuisine():
+    last = package("mutfak").items[-1]
+    assert last.id == "sample-mutfak-091"
+    assert last.titles["tr"] == "Türk Mutfağı"

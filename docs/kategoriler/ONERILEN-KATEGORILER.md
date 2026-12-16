@@ -16,7 +16,7 @@ Ortak varsayımlar:
 | # | Kategori | Alt temalar | Sınır kuralı | Telif ve doğruluk riski | Bilgi kartı | Tahmini boyut |
 |---|---|---|---|---|---|---|
 | 1 | Dinozorlar ve Tarih Öncesi | Otçul ve etçil dinozorlar, uçan ve deniz sürüngenleri, buz çağı memelileri, ilk insanların yaşamı, yanardağlı manzaralar | Fosil kazısı ve müze Bilim Dünyası'nda; burada yaşayan canlılar kendi dünyasında. Antik Dünya'nın Neolitik sahneleri burada tekrar edilmez | Düşük-orta: film dinozorlarına (ör. tanınan film tasarımları) benzememeli; bilimsel olarak güncel görünüm (tüylü türler) | Önerilir: tür adı ve dönem, kaynaklı | ~10 MB |
-| 2 | Türk Mutfağı ve Lezzetler | Kahvaltı, sokak lezzetleri, bölge yemekleri, tatlılar, çay ve kahve, pazar ve fırın | TÜRKİYE'deki şehir sahneleri orada; burada yemek ve sofra | Düşük: marka ambalajı ve tabela yok | Önerilir: yemeğin yöresi, kaynaklı | ~9 MB |
+| 2 | Dünya Mutfağı | Kahvaltı, sokak lezzetleri, bölge yemekleri, tatlılar, çay ve kahve, pazar ve fırın | TÜRKİYE'deki şehir sahneleri orada; burada yemek ve sofra | Düşük: marka ambalajı ve tabela yok | Önerilir: yemeğin yöresi, kaynaklı | ~9 MB |
 | 3 | Müzik ve Enstrümanlar | Türk çalgıları (bağlama, ney, kanun, ud, davul-zurna), dünya çalgıları, orkestra, mehter, sokak müziği | Meslekler'deki müzisyen sahneleri orada; burada çalgının kendisi ve müzik toplulukları | Düşük: marka logosu, tanınan müzisyen yok | İsteğe bağlı | ~9 MB |
 | 4 | Mevsimler ve Özel Günler | Dört mevsim, bayramlar, yılbaşı, Nevruz, Hıdırellez, doğum günü, karne günü | Doğa'nın mevsim manzaraları orada; burada kutlama ve gelenek | Orta: dinî günler saygılı ve kapsayıcı çizilmeli; ticari karakter (Noel Baba'nın marka tasarımı) yok | Önerilir: geleneğin anlamı | ~9 MB |
 | 5 | Mimari ve Köprüler | Köprü türleri, kubbe ve kemer, yel değirmenleri, geleneksel evler (Safranbolu, yalı), modern yapılar | Harikalar'daki ünlü anıtlar ve TÜRKİYE'deki şehirler tekrar edilmez; burada yapı türü ve teknik | Orta: telifli modern binalar (yaşayan mimarların özgün tasarımları) yerine genel ya da tarihî yapılar | Önerilir | ~10 MB |
@@ -28,7 +28,7 @@ Ortak varsayımlar:
 
 ## Öneri ve karar
 
-Önerim 1 (Dinozorlar), 2 (Türk Mutfağı) ve 7 (Mandala) idi: çocuklar için çekici, telif riski düşük,
+Önerim 1 (Dinozorlar), 2 (Dünya Mutfağı) ve 7 (Mandala) idi: çocuklar için çekici, telif riski düşük,
 mevcut kategorilerle az çakışıyor. Kullanıcı bunları onayladı (5 Aralık 2026); üçünün planı hazır:
 [DINOZORLAR.md](DINOZORLAR.md), [TURK-MUTFAGI.md](TURK-MUTFAGI.md), [MANDALA.md](MANDALA.md).
 

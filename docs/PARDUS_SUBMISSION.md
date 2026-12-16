@@ -9,7 +9,7 @@ Başvuru formu: https://apps.pardus.org.tr/suggestapp
 ## Gerekçe alanı için metin
 
 Piksel Atölyesi, Türkçe ve çevrim dışı çalışan, numaraya göre piksel boyama oyunudur.
-Çevrim dışı 455 hazır resim (isteğe bağlı indirilebilen kategorilerle toplam 1537), yedi zorluk seviyesi, kendi görselini içe aktarma ve otomatik ilerleme
+Çevrim dışı 455 hazır resim (isteğe bağlı indirilebilen kategorilerle toplam 1628), yedi zorluk seviyesi, kendi görselini içe aktarma ve otomatik ilerleme
 kaydı sunar. Hesap, reklam veya telemetri gerektirmez; internet yalnızca kullanıcının başlattığı içerik paketi indirmesi için kullanılır. Kaynak kodu açıktır; kod GNU GPL 3.0 veya sonraki sürümleri
 lisanslıdır. Görsellerin ve üçüncü taraf bileşenlerin lisans bilgileri kaynak depodadır.
 

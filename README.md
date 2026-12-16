@@ -40,7 +40,7 @@ Kurulum ayrıntıları: [Windows](docs/WINDOWS.md) · [macOS](docs/MACOS.md) · 
 
 | | |
 |---|---|
-| **1537 resim, 17 kategori** | 5 kategori pakette (çevrimdışı); 12 kategori mağazadan indirilebilir. |
+| **1628 resim, 18 kategori** | 5 kategori çevrimdışı kullanılabilir. 13 kategori mağaza için paketlenmiştir. |
 | **Koleksiyon keşfi** | Zorluk, durum (başlanmamış / devam / bitti) ve favori filtreleri; katalog, zorluk, ilerleme veya son oynanan sıralaması. |
 | **7 zorluk seviyesi** | Çok Kolay'dan Uzman'a; kısa molalar için küçük resimler, uzun çalışmalar için ayrıntılı sahneler. |
 | **Rahat boyama** | Sürükleyerek boya, bitişik alanı doldur, sağ tıkla renk seç, ipucuyla kalan hücreyi bul. |
