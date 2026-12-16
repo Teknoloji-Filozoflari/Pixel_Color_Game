@@ -1,0 +1,29 @@
+name: Publish Bilim Dünyası v1
+on:
+  push:
+    branches: ['publish/bilim-v1-c4e9ed7c']
+permissions:
+  contents: write
+jobs:
+  upload:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: c4e9ed7c8249844bfb05e7e72dbd7be6f694346b
+          persist-credentials: false
+      - name: Verify and publish the approved pack
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+        run: |
+          set -euo pipefail
+          python3 packaging/build_content_packs.py --pack cat-bilim --no-update-manifest
+          file=pack-bilim-v1.zip
+          hash=7297656a06d61db3cc0c24dbccb2a8ed2f02cf068ad8d6418729a2dc66e70800
+          echo "$hash  dist/content-packs/$file" | sha256sum --check
+          gh release view content-v1 --json isDraft --jq '.isDraft' | grep -qx false
+          gh release upload content-v1 "dist/content-packs/$file"
+          curl --retry 4 --retry-all-errors --fail --silent --show-error --location "https://github.com/$GH_REPO/releases/download/content-v1/$file" -o "$RUNNER_TEMP/$file"
+          echo "$hash  $RUNNER_TEMP/$file" | sha256sum --check
