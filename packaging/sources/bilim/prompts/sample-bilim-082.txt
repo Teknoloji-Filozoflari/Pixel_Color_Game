@@ -1,6 +1,6 @@
 Asset type: one full-color landscape 16:10 artwork for "Piksel Atölyesi", a numbered pixel color-by-number game. Category: Bilim Dünyası. Difficulty: Uzman (tier 7 of 7), later reduced to about 1280x800 cells and 60 colors.
 
-Subject: a calm lake shore with reeds, a heron and fish visible in the clear shallow water.
+Subject: a researcher in a yellow boat measuring lake clarity with a Secchi disk.
 
 Composition for this difficulty: a wallpaper-quality, full-frame scene built around one main subject or one single place, rich in detail across the whole frame from its own setting: sky, landscape, architecture, textures and patterns. At most two or three kinds of supporting elements, one moment and one season. No collage, panels, split views, timelines or everything-at-once scenes; still built from flat color areas.
 The scene fills the frame edge to edge like a wallpaper; the main subject stays large and clearly readable at 1280x800.
