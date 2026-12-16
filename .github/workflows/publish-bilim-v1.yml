@@ -24,6 +24,9 @@ jobs:
           hash=7297656a06d61db3cc0c24dbccb2a8ed2f02cf068ad8d6418729a2dc66e70800
           echo "$hash  dist/content-packs/$file" | sha256sum --check
           gh release view content-v1 --json isDraft --jq '.isDraft' | grep -qx false
-          gh release upload content-v1 "dist/content-packs/$file"
+          assets=$(gh release view content-v1 --json assets --jq '.assets[].name')
+          if ! grep -Fxq "$file" <<< "$assets"; then
+            gh release upload content-v1 "dist/content-packs/$file"
+          fi
           curl --retry 4 --retry-all-errors --fail --silent --show-error --location "https://github.com/$GH_REPO/releases/download/content-v1/$file" -o "$RUNNER_TEMP/$file"
           echo "$hash  $RUNNER_TEMP/$file" | sha256sum --check
