@@ -41,7 +41,7 @@ PLANS = {
     "ortacag": "Orta Çağ Dünyası",
     "astronomi": "Astronomi",
 }
-SHIPPED = {"bilim"}
+SHIPPED = {"bilim", "mutfak"}
 PLANNED = (*(slug for slug in PLANS if slug not in SHIPPED), "sualti")
 
 
