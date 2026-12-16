@@ -1,0 +1,59 @@
+name: Coordinate v0.18.0
+on:
+  push:
+    branches: [ops/dispatch-v0.18.0]
+    paths: [.github/workflows/coordinate-018.yml]
+permissions: {}
+concurrency: coordinate-v018
+env:
+  TARGET: 1abf75f1ae35959dea08906dfadabae568229c3e
+jobs:
+  wait:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 95
+    permissions:
+      actions: read
+    outputs:
+      macos: ${{ steps.check.outputs.macos }}
+    steps:
+      - id: check
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          for attempt in $(seq 1 90); do
+            active=0
+            for id in 49885105409 49887552614; do
+              info=$(gh api "repos/$GITHUB_REPOSITORY/actions/runs/$id")
+              jq -e '.head_sha == env.TARGET and .path == ".github/workflows/macos.yml"' <<< "$info" >/dev/null
+              result=$(jq -r '.conclusion // .status' <<< "$info")
+              echo "$id $result"
+              case "$result" in
+                success) echo "macos=$id" >> "$GITHUB_OUTPUT"; exit 0 ;;
+                queued|in_progress|waiting|pending|requested) active=1 ;;
+              esac
+            done
+            test "$active" = 1
+            sleep 60
+          done
+          exit 1
+  dispatch:
+    needs: wait
+    runs-on: ubuntu-24.04
+    timeout-minutes: 3
+    permissions:
+      actions: write
+      contents: read
+    steps:
+      - name: Start the existing verified publisher for the merged commit only
+        env:
+          GH_TOKEN: ${{ github.token }}
+          MACOS: ${{ needs.wait.outputs.macos }}
+        run: |
+          set -euo pipefail
+          test "$(gh api "repos/$GITHUB_REPOSITORY/commits/main" --jq .sha)" = "$TARGET"
+          test "$(gh api "repos/$GITHUB_REPOSITORY/git/matching-refs/tags/v0.18.0" --jq length)" = 0
+          gh workflow run publish-verified.yml --repo "$GITHUB_REPOSITORY" --ref main \
+            -f appimage_run=49885105555 -f deb_run=49885105629 \
+            -f rpm_run=49885105587 -f snap_run=49885105678 \
+            -f nix_run=49885105456 -f windows_run=49885105513 -f macos_run="$MACOS"
