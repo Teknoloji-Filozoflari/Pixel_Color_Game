@@ -34,7 +34,7 @@ def build_zip(path: Path, sources: dict) -> dict:
 
 
 def use_pack(base_url: str, **fields) -> dict:
-    pack = {**BASE, "painting_ids": list(IDS), "painting_count": len(IDS), "version": 1, **fields}
+    pack = {**BASE, "painting_ids": list(IDS), "painting_count": len(IDS), "version": BASE["version"], **fields}
     set_overlay({"packs": [pack], "base_url": base_url})
     return pack
 
@@ -108,7 +108,7 @@ def manager_for(tmp_path):
 
 
 def v1_zip(tmp_path):
-    return build_zip(tmp_path / "pack-teknoloji-v1.zip", {f"{i}.pcolor": GALLERY / f"{i}.pcolor" for i in IDS})
+    return build_zip(tmp_path / f"pack-teknoloji-v{BASE['version']}.zip", {f"{i}.pcolor": GALLERY / f"{i}.pcolor" for i in IDS})
 
 
 def changed_level(tmp_path, painting_id) -> Path:
@@ -143,13 +143,13 @@ def test_newer_manifest_version_offers_and_applies_update(tmp_path, store, fast_
 
     v2 = {f"{i}.pcolor": GALLERY / f"{i}.pcolor" for i in IDS}
     v2[f"{IDS[1]}.pcolor"] = changed_level(tmp_path, IDS[1])
-    info2 = build_zip(tmp_path / "pack-teknoloji-v2.zip", v2)
+    info2 = build_zip(tmp_path / f"pack-teknoloji-v{BASE['version'] + 1}.zip", v2)
     store["files"][info2["file"]] = (tmp_path / "zips" / info2["file"]).read_bytes()
-    use_pack(store["url"], version=2, **info2)
+    use_pack(store["url"], version=BASE["version"] + 1, **info2)
     assert manager.status("cat-teknoloji") == "update"
 
     meta = manager.download_and_install("cat-teknoloji")
-    assert meta["version"] == 2
+    assert meta["version"] == BASE["version"] + 1
     assert manager.status("cat-teknoloji") == "installed"
     installed = (tmp_path / "paintings" / f"{IDS[1]}.pcolor").read_bytes()
     assert installed == v2[f"{IDS[1]}.pcolor"].read_bytes()
