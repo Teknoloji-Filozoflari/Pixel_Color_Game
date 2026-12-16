@@ -1403,11 +1403,11 @@
       "file": "063-su-degirmeni.png",
       "tier": 5,
       "titles": {
-        "tr": "Su Değirmeni",
-        "en": "Watermill",
-        "az": "Su dəyirmanı",
-        "es": "Molino de agua",
-        "ru": "Водяная мельница"
+        "tr": "Su Değirmeninde Enerji",
+        "en": "Energy at the Watermill",
+        "az": "Su dəyirmanında enerji",
+        "es": "Energía en el molino de agua",
+        "ru": "Энергия водяной мельницы"
       },
       "subject": "a watermill with a large water wheel powered by flowing water",
       "tags": [

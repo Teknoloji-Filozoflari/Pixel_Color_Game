@@ -20,7 +20,7 @@ var.
 | 2 Kolay | Bitki Hücresi, Mıknatıs ve Çiviler, Dev Köpük, Soda Yanardağı, Çimlenen Fasulye, Basit Devre, Kelebek Kanadı Yakından, Bal Peteği, Yaprak Damarları, Eski Terazi, Huni ve Süzgeç, Damladaki Canlılar, Renk Çarkı |
 | 3 Kolay-Orta | Kelebeğin Yaşam Döngüsü, Kurbağanın Yaşam Döngüsü, Su Döngüsü, Fotosentez, Gölge Deneyi, Mercek ve Işık, Bardakta Gökkuşağı, Kristal Büyütme, Kayaç Koleksiyonu, Fosil Kazısı, Statik Elektrik, Yoğunluk Kulesi, Kaldıraç |
 | 4 Orta | Makara Sistemi, Besin Zinciri, Arılar ve Tozlaşma, Tohumdan Ağaca, Mantar Ağı, Toprağın Katmanları, Sarkıtlar ve Dikitler, Yerin Katmanları, Yanardağ Kesiti, Bulut Çeşitleri, Yıldırım, Ses Dalgaları, Herbaryum |
-| 5 Orta-Zor | Okul Bilim Fuarı, Kimya Tezgâhı, Fide Serası, Doğa Tarihi Galerisi, Gölette Örnek Toplama, Kelebek Evi, Kovanın İçi, Karınca Yuvası Kesiti, Jeot, Fosilli Kaya Katmanları, Su Değirmeni, Kar Kristalleri Albümü, Dört Mevsim Ağacı |
+| 5 Orta-Zor | Okul Bilim Fuarı, Kimya Tezgâhı, Fide Serası, Doğa Tarihi Galerisi, Gölette Örnek Toplama, Kelebek Evi, Kovanın İçi, Karınca Yuvası Kesiti, Jeot, Fosilli Kaya Katmanları, Su Değirmeninde Enerji, Kar Kristalleri Albümü, Dört Mevsim Ağacı |
 | 6 Zor | Bilim Merkezi Salonu, Büyük Sarkaç, Kuş Gözlem Kulübesi, Yanardağ Gözlemi, Buzul Araştırması, Mağara Bilimcileri, Tohum Bankası, Orman Tepesi Yürüyüş Yolu, Kıvılcım Makinesi, Işık ve Renk Odası, Palmiye Serası, Gelgit, Fosil Hazırlama Odası |
 | 7 Uzman | Doğa Bilimleri Müzesi, Canlıların Soy Ağacı, Bir Damlada Dünya, Göl Ekosistemi, Orman Ekosistemi, Mineraller Salonu, Bilim Şenliği, Eski Laboratuvar, Yerin Derinliklerine, Göç Yolları, Atmosferin Katmanları, Doğanın Desenleri, Bilim Dünyası |
 
