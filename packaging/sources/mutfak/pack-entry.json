@@ -1,6 +1,6 @@
 {
   "id": "cat-mutfak",
-  "category": "Türk Mutfağı",
+  "category": "Dünya Mutfağı",
   "bundled": false,
   "version": 1,
   "bytes": 0,
@@ -8,6 +8,6 @@
   "file": "pack-mutfak-v1.zip",
   "painting_count": 0,
   "painting_ids": [],
-  "description": "Türk mutfağı: kahvaltı, sokak lezzetleri, yöresel yemekler ve tatlılar.",
+  "description": "Dünya mutfağı: kahvaltı, sokak lezzetleri, yöresel yemekler ve tatlılar.",
   "preview_count": 0
 }

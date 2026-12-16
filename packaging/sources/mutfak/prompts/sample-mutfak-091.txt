@@ -1,4 +1,4 @@
-Asset type: one full-color landscape 16:9 artwork for "Piksel Atölyesi", a numbered pixel color-by-number game. Category: Türk Mutfağı. Difficulty: Uzman (tier 7 of 7), later reduced to about 1920x1080 cells and 60 colors.
+Asset type: one full-color landscape 16:9 artwork for "Piksel Atölyesi", a numbered pixel color-by-number game. Category: Dünya Mutfağı. Difficulty: Uzman (tier 7 of 7), later reduced to about 1920x1080 cells and 60 colors.
 
 Subject: a big copper pot of pilaf being served at a long village feast table, guests seen from behind.
 
@@ -7,7 +7,7 @@ The scene fills the frame edge to edge like a wallpaper; the main subject stays 
 
 Style: polished retro pixel-art storybook illustration. Broad flat color areas, crisp stepped pixel-cluster contours, connected color regions, a limited palette of about 60 clearly different colors. Simple soft daylight with at most one shadow tone per color; no strong gradients, no glow, no lens effects. The setting is detailed across the whole frame, calmer in contrast than the main subject.
 
-Turkish food, tables and kitchens drawn appetizing and true to the real dish: correct shapes, colors and serving ware. No brand names, packaging, shop signs, logos or readable text. People appear small, generic or seen from behind; hands only in close-ups. Cooking shown safely. Regional dishes respect their region; no alcohol.
+World food, tables and kitchens drawn appetizing and true to the real dish: correct shapes, colors and serving ware. No brand names, packaging, shop signs, logos or readable text. People appear small, generic or seen from behind; hands only in close-ups. Cooking shown safely. Regional dishes respect their region; no alcohol.
 
 Must not contain: any writing, letters, numerals, signatures, logos, brand names, watermarks, borders, frames, UI, collage, coloring grid, dithering, grain, noise, photographic textures, smooth gradients. No real or identifiable people, no celebrities, no sports clubs, teams or league emblems, no flags of organizations, no characters from films, cartoons, books or games, no imitation of a living artist's style, no copy of an existing artwork or photograph.
 
