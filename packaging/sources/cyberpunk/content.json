@@ -1,0 +1,2076 @@
+{
+  "schema": 1,
+  "category": "Cyberpunk",
+  "id_prefix": "sample-cyberpunk-",
+  "interpretation": "Neon kentlerde gündelik hayat.",
+  "prompt_block": "Original futuristic city designs. Strong neon color blocks on indigo. No brands or recognizable characters.",
+  "items": [
+    {
+      "id": "sample-cyberpunk-001",
+      "file": "001-cyberpunk.png",
+      "tier": 1,
+      "titles": {
+        "tr": "Neon Limanı · Simge",
+        "en": "Neon Harbor · Emblem",
+        "az": "Neon limanı · Rəmz",
+        "es": "Puerto de neón · Emblema",
+        "ru": "Неоновый порт · Эмблема"
+      },
+      "subject": "Cyberpunk, Neon Harbor, anchor ring",
+      "tags": [
+        "Neon Limanı"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-cyberpunk-002",
+      "file": "002-cyberpunk.png",
+      "tier": 1,
+      "titles": {
+        "tr": "Mor Hat · Simge",
+        "en": "Violet Line · Emblem",
+        "az": "Bənövşəyi xətt · Rəmz",
+        "es": "Línea violeta · Emblema",
+        "ru": "Фиолетовая линия · Эмблема"
+      },
+      "subject": "Cyberpunk, Violet Line, rail loop",
+      "tags": [
+        "Mor Hat"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-cyberpunk-003",
+      "file": "003-cyberpunk.png",
+      "tier": 1,
+      "titles": {
+        "tr": "Krom Çarşı · Simge",
+        "en": "Chrome Market · Emblem",
+        "az": "Xrom bazarı · Rəmz",
+        "es": "Mercado de cromo · Emblema",
+        "ru": "Хромовый рынок · Эмблема"
+      },
+      "subject": "Cyberpunk, Chrome Market, chrome basket",
+      "tags": [
+        "Krom Çarşı"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-cyberpunk-004",
+      "file": "004-cyberpunk.png",
+      "tier": 1,
+      "titles": {
+        "tr": "Bulut Katı · Simge",
+        "en": "Cloud Deck · Emblem",
+        "az": "Bulud qatı · Rəmz",
+        "es": "Terraza de nubes · Emblema",
+        "ru": "Облачная терраса · Эмблема"
+      },
+      "subject": "Cyberpunk, Cloud Deck, winged cloud",
+      "tags": [
+        "Bulut Katı"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-cyberpunk-005",
+      "file": "005-cyberpunk.png",
+      "tier": 1,
+      "titles": {
+        "tr": "Sinyal Kulesi · Simge",
+        "en": "Signal Tower · Emblem",
+        "az": "Siqnal qülləsi · Rəmz",
+        "es": "Torre de señales · Emblema",
+        "ru": "Сигнальная башня · Эмблема"
+      },
+      "subject": "Cyberpunk, Signal Tower, amber beacon",
+      "tags": [
+        "Sinyal Kulesi"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-cyberpunk-006",
+      "file": "006-cyberpunk.png",
+      "tier": 1,
+      "titles": {
+        "tr": "Sıfır Bölgesi · Simge",
+        "en": "Zone Zero · Emblem",
+        "az": "Sıfır zonası · Rəmz",
+        "es": "Zona cero · Emblema",
+        "ru": "Нулевая зона · Эмблема"
+      },
+      "subject": "Cyberpunk, Zone Zero, black sun",
+      "tags": [
+        "Sıfır Bölgesi"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-cyberpunk-007",
+      "file": "007-cyberpunk.png",
+      "tier": 1,
+      "titles": {
+        "tr": "Biyo Bahçe · Simge",
+        "en": "Bio Garden · Emblem",
+        "az": "Bio bağ · Rəmz",
+        "es": "Jardín biológico · Emblema",
+        "ru": "Биосад · Эмблема"
+      },
+      "subject": "Cyberpunk, Bio Garden, circuit leaf",
+      "tags": [
+        "Biyo Bahçe"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-cyberpunk-008",
+      "file": "008-cyberpunk.png",
+      "tier": 1,
+      "titles": {
+        "tr": "Işık Kanalı · Simge",
+        "en": "Light Canal · Emblem",
+        "az": "İşıq kanalı · Rəmz",
+        "es": "Canal de luz · Emblema",
+        "ru": "Световой канал · Эмблема"
+      },
+      "subject": "Cyberpunk, Light Canal, water spiral",
+      "tags": [
+        "Işık Kanalı"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-cyberpunk-009",
+      "file": "009-cyberpunk.png",
+      "tier": 1,
+      "titles": {
+        "tr": "Gece Pisti · Simge",
+        "en": "Night Circuit · Emblem",
+        "az": "Gecə trası · Rəmz",
+        "es": "Circuito nocturno · Emblema",
+        "ru": "Ночная трасса · Эмблема"
+      },
+      "subject": "Cyberpunk, Night Circuit, lightning bolt",
+      "tags": [
+        "Gece Pisti"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-cyberpunk-010",
+      "file": "010-cyberpunk.png",
+      "tier": 1,
+      "titles": {
+        "tr": "Bakır Sokak · Simge",
+        "en": "Copper Street · Emblem",
+        "az": "Mis küçəsi · Rəmz",
+        "es": "Calle de cobre · Emblema",
+        "ru": "Медная улица · Эмблема"
+      },
+      "subject": "Cyberpunk, Copper Street, coil flower",
+      "tags": [
+        "Bakır Sokak"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-cyberpunk-011",
+      "file": "011-cyberpunk.png",
+      "tier": 1,
+      "titles": {
+        "tr": "Plazma Meydanı · Simge",
+        "en": "Plasma Square · Emblem",
+        "az": "Plazma meydanı · Rəmz",
+        "es": "Plaza de plasma · Emblema",
+        "ru": "Плазменная площадь · Эмблема"
+      },
+      "subject": "Cyberpunk, Plasma Square, star medallion",
+      "tags": [
+        "Plazma Meydanı"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-cyberpunk-012",
+      "file": "012-cyberpunk.png",
+      "tier": 1,
+      "titles": {
+        "tr": "Kristal Kubbe · Simge",
+        "en": "Crystal Dome · Emblem",
+        "az": "Kristal günbəz · Rəmz",
+        "es": "Cúpula de cristal · Emblema",
+        "ru": "Хрустальный купол · Эмблема"
+      },
+      "subject": "Cyberpunk, Crystal Dome, ice gem",
+      "tags": [
+        "Kristal Kubbe"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-cyberpunk-013",
+      "file": "013-cyberpunk.png",
+      "tier": 1,
+      "titles": {
+        "tr": "Yörünge · Simge",
+        "en": "Orbit · Emblem",
+        "az": "Orbit · Rəmz",
+        "es": "Órbita · Emblema",
+        "ru": "Орбита · Эмблема"
+      },
+      "subject": "Cyberpunk, Orbit, ringed planet",
+      "tags": [
+        "Yörünge"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-cyberpunk-014",
+      "file": "014-cyberpunk.png",
+      "tier": 2,
+      "titles": {
+        "tr": "Sıfır Bölgesi · Cihaz",
+        "en": "Zone Zero · Device",
+        "az": "Sıfır zonası · Cihaz",
+        "es": "Zona cero · Dispositivo",
+        "ru": "Нулевая зона · Устройство"
+      },
+      "subject": "Cyberpunk, Zone Zero, power cell",
+      "tags": [
+        "Sıfır Bölgesi"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-cyberpunk-015",
+      "file": "015-cyberpunk.png",
+      "tier": 2,
+      "titles": {
+        "tr": "Biyo Bahçe · Cihaz",
+        "en": "Bio Garden · Device",
+        "az": "Bio bağ · Cihaz",
+        "es": "Jardín biológico · Dispositivo",
+        "ru": "Биосад · Устройство"
+      },
+      "subject": "Cyberpunk, Bio Garden, seed capsule",
+      "tags": [
+        "Biyo Bahçe"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-cyberpunk-016",
+      "file": "016-cyberpunk.png",
+      "tier": 2,
+      "titles": {
+        "tr": "Işık Kanalı · Cihaz",
+        "en": "Light Canal · Device",
+        "az": "İşıq kanalı · Cihaz",
+        "es": "Canal de luz · Dispositivo",
+        "ru": "Световой канал · Устройство"
+      },
+      "subject": "Cyberpunk, Light Canal, rain sensor",
+      "tags": [
+        "Işık Kanalı"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-cyberpunk-017",
+      "file": "017-cyberpunk.png",
+      "tier": 2,
+      "titles": {
+        "tr": "Gece Pisti · Cihaz",
+        "en": "Night Circuit · Device",
+        "az": "Gecə trası · Cihaz",
+        "es": "Circuito nocturno · Dispositivo",
+        "ru": "Ночная трасса · Устройство"
+      },
+      "subject": "Cyberpunk, Night Circuit, visor",
+      "tags": [
+        "Gece Pisti"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-cyberpunk-018",
+      "file": "018-cyberpunk.png",
+      "tier": 2,
+      "titles": {
+        "tr": "Bakır Sokak · Cihaz",
+        "en": "Copper Street · Device",
+        "az": "Mis küçəsi · Cihaz",
+        "es": "Calle de cobre · Dispositivo",
+        "ru": "Медная улица · Устройство"
+      },
+      "subject": "Cyberpunk, Copper Street, cassette player",
+      "tags": [
+        "Bakır Sokak"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-cyberpunk-019",
+      "file": "019-cyberpunk.png",
+      "tier": 2,
+      "titles": {
+        "tr": "Plazma Meydanı · Cihaz",
+        "en": "Plasma Square · Device",
+        "az": "Plazma meydanı · Cihaz",
+        "es": "Plaza de plasma · Dispositivo",
+        "ru": "Плазменная площадь · Устройство"
+      },
+      "subject": "Cyberpunk, Plasma Square, projection cube",
+      "tags": [
+        "Plazma Meydanı"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-cyberpunk-020",
+      "file": "020-cyberpunk.png",
+      "tier": 2,
+      "titles": {
+        "tr": "Kristal Kubbe · Cihaz",
+        "en": "Crystal Dome · Device",
+        "az": "Kristal günbəz · Cihaz",
+        "es": "Cúpula de cristal · Dispositivo",
+        "ru": "Хрустальный купол · Устройство"
+      },
+      "subject": "Cyberpunk, Crystal Dome, prism camera",
+      "tags": [
+        "Kristal Kubbe"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-cyberpunk-021",
+      "file": "021-cyberpunk.png",
+      "tier": 2,
+      "titles": {
+        "tr": "Yörünge · Cihaz",
+        "en": "Orbit · Device",
+        "az": "Orbit · Cihaz",
+        "es": "Órbita · Dispositivo",
+        "ru": "Орбита · Устройство"
+      },
+      "subject": "Cyberpunk, Orbit, gravity boots",
+      "tags": [
+        "Yörünge"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-cyberpunk-022",
+      "file": "022-cyberpunk.png",
+      "tier": 2,
+      "titles": {
+        "tr": "Neon Limanı · Cihaz",
+        "en": "Neon Harbor · Device",
+        "az": "Neon limanı · Cihaz",
+        "es": "Puerto de neón · Dispositivo",
+        "ru": "Неоновый порт · Устройство"
+      },
+      "subject": "Cyberpunk, Neon Harbor, depth gauge",
+      "tags": [
+        "Neon Limanı"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-cyberpunk-023",
+      "file": "023-cyberpunk.png",
+      "tier": 2,
+      "titles": {
+        "tr": "Mor Hat · Cihaz",
+        "en": "Violet Line · Device",
+        "az": "Bənövşəyi xətt · Cihaz",
+        "es": "Línea violeta · Dispositivo",
+        "ru": "Фиолетовая линия · Устройство"
+      },
+      "subject": "Cyberpunk, Violet Line, pass bracelet",
+      "tags": [
+        "Mor Hat"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-cyberpunk-024",
+      "file": "024-cyberpunk.png",
+      "tier": 2,
+      "titles": {
+        "tr": "Krom Çarşı · Cihaz",
+        "en": "Chrome Market · Device",
+        "az": "Xrom bazarı · Cihaz",
+        "es": "Mercado de cromo · Dispositivo",
+        "ru": "Хромовый рынок · Устройство"
+      },
+      "subject": "Cyberpunk, Chrome Market, scanner",
+      "tags": [
+        "Krom Çarşı"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-cyberpunk-025",
+      "file": "025-cyberpunk.png",
+      "tier": 2,
+      "titles": {
+        "tr": "Bulut Katı · Cihaz",
+        "en": "Cloud Deck · Device",
+        "az": "Bulud qatı · Cihaz",
+        "es": "Terraza de nubes · Dispositivo",
+        "ru": "Облачная терраса · Устройство"
+      },
+      "subject": "Cyberpunk, Cloud Deck, wind compass",
+      "tags": [
+        "Bulut Katı"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-cyberpunk-026",
+      "file": "026-cyberpunk.png",
+      "tier": 2,
+      "titles": {
+        "tr": "Sinyal Kulesi · Cihaz",
+        "en": "Signal Tower · Device",
+        "az": "Siqnal qülləsi · Cihaz",
+        "es": "Torre de señales · Dispositivo",
+        "ru": "Сигнальная башня · Устройство"
+      },
+      "subject": "Cyberpunk, Signal Tower, portable antenna",
+      "tags": [
+        "Sinyal Kulesi"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-cyberpunk-027",
+      "file": "027-cyberpunk.png",
+      "tier": 3,
+      "titles": {
+        "tr": "Plazma Meydanı · Robot",
+        "en": "Plasma Square · Robot",
+        "az": "Plazma meydanı · Robot",
+        "es": "Plaza de plasma · Robot",
+        "ru": "Плазменная площадь · Робот"
+      },
+      "subject": "Cyberpunk, Plasma Square, music android",
+      "tags": [
+        "Plazma Meydanı"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-cyberpunk-028",
+      "file": "028-cyberpunk.png",
+      "tier": 3,
+      "titles": {
+        "tr": "Kristal Kubbe · Robot",
+        "en": "Crystal Dome · Robot",
+        "az": "Kristal günbəz · Robot",
+        "es": "Cúpula de cristal · Robot",
+        "ru": "Хрустальный купол · Робот"
+      },
+      "subject": "Cyberpunk, Crystal Dome, polishing machine",
+      "tags": [
+        "Kristal Kubbe"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-cyberpunk-029",
+      "file": "029-cyberpunk.png",
+      "tier": 3,
+      "titles": {
+        "tr": "Yörünge · Robot",
+        "en": "Orbit · Robot",
+        "az": "Orbit · Robot",
+        "es": "Órbita · Robot",
+        "ru": "Орбита · Робот"
+      },
+      "subject": "Cyberpunk, Orbit, lunar scout",
+      "tags": [
+        "Yörünge"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-cyberpunk-030",
+      "file": "030-cyberpunk.png",
+      "tier": 3,
+      "titles": {
+        "tr": "Neon Limanı · Robot",
+        "en": "Neon Harbor · Robot",
+        "az": "Neon limanı · Robot",
+        "es": "Puerto de neón · Robot",
+        "ru": "Неоновый порт · Робот"
+      },
+      "subject": "Cyberpunk, Neon Harbor, cargo crab",
+      "tags": [
+        "Neon Limanı"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-cyberpunk-031",
+      "file": "031-cyberpunk.png",
+      "tier": 3,
+      "titles": {
+        "tr": "Mor Hat · Robot",
+        "en": "Violet Line · Robot",
+        "az": "Bənövşəyi xətt · Robot",
+        "es": "Línea violeta · Robot",
+        "ru": "Фиолетовая линия · Робот"
+      },
+      "subject": "Cyberpunk, Violet Line, ticket bot",
+      "tags": [
+        "Mor Hat"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-cyberpunk-032",
+      "file": "032-cyberpunk.png",
+      "tier": 3,
+      "titles": {
+        "tr": "Krom Çarşı · Robot",
+        "en": "Chrome Market · Robot",
+        "az": "Xrom bazarı · Robot",
+        "es": "Mercado de cromo · Robot",
+        "ru": "Хромовый рынок · Робот"
+      },
+      "subject": "Cyberpunk, Chrome Market, spice vendor",
+      "tags": [
+        "Krom Çarşı"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-cyberpunk-033",
+      "file": "033-cyberpunk.png",
+      "tier": 3,
+      "titles": {
+        "tr": "Bulut Katı · Robot",
+        "en": "Cloud Deck · Robot",
+        "az": "Bulud qatı · Robot",
+        "es": "Terraza de nubes · Robot",
+        "ru": "Облачная терраса · Робот"
+      },
+      "subject": "Cyberpunk, Cloud Deck, weather drone",
+      "tags": [
+        "Bulut Katı"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-cyberpunk-034",
+      "file": "034-cyberpunk.png",
+      "tier": 3,
+      "titles": {
+        "tr": "Sinyal Kulesi · Robot",
+        "en": "Signal Tower · Robot",
+        "az": "Siqnal qülləsi · Robot",
+        "es": "Torre de señales · Robot",
+        "ru": "Сигнальная башня · Робот"
+      },
+      "subject": "Cyberpunk, Signal Tower, maintenance spider",
+      "tags": [
+        "Sinyal Kulesi"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-cyberpunk-035",
+      "file": "035-cyberpunk.png",
+      "tier": 3,
+      "titles": {
+        "tr": "Sıfır Bölgesi · Robot",
+        "en": "Zone Zero · Robot",
+        "az": "Sıfır zonası · Robot",
+        "es": "Zona cero · Robot",
+        "ru": "Нулевая зона · Робот"
+      },
+      "subject": "Cyberpunk, Zone Zero, cleaning rover",
+      "tags": [
+        "Sıfır Bölgesi"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-cyberpunk-036",
+      "file": "036-cyberpunk.png",
+      "tier": 3,
+      "titles": {
+        "tr": "Biyo Bahçe · Robot",
+        "en": "Bio Garden · Robot",
+        "az": "Bio bağ · Robot",
+        "es": "Jardín biológico · Robot",
+        "ru": "Биосад · Робот"
+      },
+      "subject": "Cyberpunk, Bio Garden, robot bee",
+      "tags": [
+        "Biyo Bahçe"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-cyberpunk-037",
+      "file": "037-cyberpunk.png",
+      "tier": 3,
+      "titles": {
+        "tr": "Işık Kanalı · Robot",
+        "en": "Light Canal · Robot",
+        "az": "İşıq kanalı · Robot",
+        "es": "Canal de luz · Robot",
+        "ru": "Световой канал · Робот"
+      },
+      "subject": "Cyberpunk, Light Canal, mechanical koi",
+      "tags": [
+        "Işık Kanalı"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-cyberpunk-038",
+      "file": "038-cyberpunk.png",
+      "tier": 3,
+      "titles": {
+        "tr": "Gece Pisti · Robot",
+        "en": "Night Circuit · Robot",
+        "az": "Gecə trası · Robot",
+        "es": "Circuito nocturno · Robot",
+        "ru": "Ночная трасса · Робот"
+      },
+      "subject": "Cyberpunk, Night Circuit, pit bot",
+      "tags": [
+        "Gece Pisti"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-cyberpunk-039",
+      "file": "039-cyberpunk.png",
+      "tier": 3,
+      "titles": {
+        "tr": "Bakır Sokak · Robot",
+        "en": "Copper Street · Robot",
+        "az": "Mis küçəsi · Robot",
+        "es": "Calle de cobre · Robot",
+        "ru": "Медная улица · Робот"
+      },
+      "subject": "Cyberpunk, Copper Street, metal cat",
+      "tags": [
+        "Bakır Sokak"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-cyberpunk-040",
+      "file": "040-cyberpunk.png",
+      "tier": 4,
+      "titles": {
+        "tr": "Krom Çarşı · Ulaşım",
+        "en": "Chrome Market · Transit",
+        "az": "Xrom bazarı · Nəqliyyat",
+        "es": "Mercado de cromo · Transporte",
+        "ru": "Хромовый рынок · Транспорт"
+      },
+      "subject": "Cyberpunk, Chrome Market, delivery van",
+      "tags": [
+        "Krom Çarşı"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-cyberpunk-041",
+      "file": "041-cyberpunk.png",
+      "tier": 4,
+      "titles": {
+        "tr": "Bulut Katı · Ulaşım",
+        "en": "Cloud Deck · Transit",
+        "az": "Bulud qatı · Nəqliyyat",
+        "es": "Terraza de nubes · Transporte",
+        "ru": "Облачная терраса · Транспорт"
+      },
+      "subject": "Cyberpunk, Cloud Deck, glider",
+      "tags": [
+        "Bulut Katı"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-cyberpunk-042",
+      "file": "042-cyberpunk.png",
+      "tier": 4,
+      "titles": {
+        "tr": "Sinyal Kulesi · Ulaşım",
+        "en": "Signal Tower · Transit",
+        "az": "Siqnal qülləsi · Nəqliyyat",
+        "es": "Torre de señales · Transporte",
+        "ru": "Сигнальная башня · Транспорт"
+      },
+      "subject": "Cyberpunk, Signal Tower, spiral lift",
+      "tags": [
+        "Sinyal Kulesi"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-cyberpunk-043",
+      "file": "043-cyberpunk.png",
+      "tier": 4,
+      "titles": {
+        "tr": "Sıfır Bölgesi · Ulaşım",
+        "en": "Zone Zero · Transit",
+        "az": "Sıfır zonası · Nəqliyyat",
+        "es": "Zona cero · Transporte",
+        "ru": "Нулевая зона · Транспорт"
+      },
+      "subject": "Cyberpunk, Zone Zero, shuttle",
+      "tags": [
+        "Sıfır Bölgesi"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-cyberpunk-044",
+      "file": "044-cyberpunk.png",
+      "tier": 4,
+      "titles": {
+        "tr": "Biyo Bahçe · Ulaşım",
+        "en": "Bio Garden · Transit",
+        "az": "Bio bağ · Nəqliyyat",
+        "es": "Jardín biológico · Transporte",
+        "ru": "Биосад · Транспорт"
+      },
+      "subject": "Cyberpunk, Bio Garden, solar tram",
+      "tags": [
+        "Biyo Bahçe"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-cyberpunk-045",
+      "file": "045-cyberpunk.png",
+      "tier": 4,
+      "titles": {
+        "tr": "Işık Kanalı · Ulaşım",
+        "en": "Light Canal · Transit",
+        "az": "İşıq kanalı · Nəqliyyat",
+        "es": "Canal de luz · Transporte",
+        "ru": "Световой канал · Транспорт"
+      },
+      "subject": "Cyberpunk, Light Canal, water taxi",
+      "tags": [
+        "Işık Kanalı"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-cyberpunk-046",
+      "file": "046-cyberpunk.png",
+      "tier": 4,
+      "titles": {
+        "tr": "Gece Pisti · Ulaşım",
+        "en": "Night Circuit · Transit",
+        "az": "Gecə trası · Nəqliyyat",
+        "es": "Circuito nocturno · Transporte",
+        "ru": "Ночная трасса · Транспорт"
+      },
+      "subject": "Cyberpunk, Night Circuit, electric racer",
+      "tags": [
+        "Gece Pisti"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-cyberpunk-047",
+      "file": "047-cyberpunk.png",
+      "tier": 4,
+      "titles": {
+        "tr": "Bakır Sokak · Ulaşım",
+        "en": "Copper Street · Transit",
+        "az": "Mis küçəsi · Nəqliyyat",
+        "es": "Calle de cobre · Transporte",
+        "ru": "Медная улица · Транспорт"
+      },
+      "subject": "Cyberpunk, Copper Street, hover scooter",
+      "tags": [
+        "Bakır Sokak"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-cyberpunk-048",
+      "file": "048-cyberpunk.png",
+      "tier": 4,
+      "titles": {
+        "tr": "Plazma Meydanı · Ulaşım",
+        "en": "Plasma Square · Transit",
+        "az": "Plazma meydanı · Nəqliyyat",
+        "es": "Plaza de plasma · Transporte",
+        "ru": "Плазменная площадь · Транспорт"
+      },
+      "subject": "Cyberpunk, Plasma Square, commuter pod",
+      "tags": [
+        "Plazma Meydanı"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-cyberpunk-049",
+      "file": "049-cyberpunk.png",
+      "tier": 4,
+      "titles": {
+        "tr": "Kristal Kubbe · Ulaşım",
+        "en": "Crystal Dome · Transit",
+        "az": "Kristal günbəz · Nəqliyyat",
+        "es": "Cúpula de cristal · Transporte",
+        "ru": "Хрустальный купол · Транспорт"
+      },
+      "subject": "Cyberpunk, Crystal Dome, glass gondola",
+      "tags": [
+        "Kristal Kubbe"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-cyberpunk-050",
+      "file": "050-cyberpunk.png",
+      "tier": 4,
+      "titles": {
+        "tr": "Yörünge · Ulaşım",
+        "en": "Orbit · Transit",
+        "az": "Orbit · Nəqliyyat",
+        "es": "Órbita · Transporte",
+        "ru": "Орбита · Транспорт"
+      },
+      "subject": "Cyberpunk, Orbit, docking tug",
+      "tags": [
+        "Yörünge"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-cyberpunk-051",
+      "file": "051-cyberpunk.png",
+      "tier": 4,
+      "titles": {
+        "tr": "Neon Limanı · Ulaşım",
+        "en": "Neon Harbor · Transit",
+        "az": "Neon limanı · Nəqliyyat",
+        "es": "Puerto de neón · Transporte",
+        "ru": "Неоновый порт · Транспорт"
+      },
+      "subject": "Cyberpunk, Neon Harbor, cargo ferry",
+      "tags": [
+        "Neon Limanı"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-cyberpunk-052",
+      "file": "052-cyberpunk.png",
+      "tier": 4,
+      "titles": {
+        "tr": "Mor Hat · Ulaşım",
+        "en": "Violet Line · Transit",
+        "az": "Bənövşəyi xətt · Nəqliyyat",
+        "es": "Línea violeta · Transporte",
+        "ru": "Фиолетовая линия · Транспорт"
+      },
+      "subject": "Cyberpunk, Violet Line, maglev train",
+      "tags": [
+        "Mor Hat"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-cyberpunk-053",
+      "file": "053-cyberpunk.png",
+      "tier": 5,
+      "titles": {
+        "tr": "Işık Kanalı · İş Başında",
+        "en": "Light Canal · At Work",
+        "az": "İşıq kanalı · İş başında",
+        "es": "Canal de luz · En el trabajo",
+        "ru": "Световой канал · За работой"
+      },
+      "subject": "Cyberpunk, Light Canal, canal keeper",
+      "tags": [
+        "Işık Kanalı"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-cyberpunk-054",
+      "file": "054-cyberpunk.png",
+      "tier": 5,
+      "titles": {
+        "tr": "Gece Pisti · İş Başında",
+        "en": "Night Circuit · At Work",
+        "az": "Gecə trası · İş başında",
+        "es": "Circuito nocturno · En el trabajo",
+        "ru": "Ночная трасса · За работой"
+      },
+      "subject": "Cyberpunk, Night Circuit, race crew",
+      "tags": [
+        "Gece Pisti"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-cyberpunk-055",
+      "file": "055-cyberpunk.png",
+      "tier": 5,
+      "titles": {
+        "tr": "Bakır Sokak · İş Başında",
+        "en": "Copper Street · At Work",
+        "az": "Mis küçəsi · İş başında",
+        "es": "Calle de cobre · En el trabajo",
+        "ru": "Медная улица · За работой"
+      },
+      "subject": "Cyberpunk, Copper Street, lamp artisan",
+      "tags": [
+        "Bakır Sokak"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-cyberpunk-056",
+      "file": "056-cyberpunk.png",
+      "tier": 5,
+      "titles": {
+        "tr": "Plazma Meydanı · İş Başında",
+        "en": "Plasma Square · At Work",
+        "az": "Plazma meydanı · İş başında",
+        "es": "Plaza de plasma · En el trabajo",
+        "ru": "Плазменная площадь · За работой"
+      },
+      "subject": "Cyberpunk, Plasma Square, laser harpist",
+      "tags": [
+        "Plazma Meydanı"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-cyberpunk-057",
+      "file": "057-cyberpunk.png",
+      "tier": 5,
+      "titles": {
+        "tr": "Kristal Kubbe · İş Başında",
+        "en": "Crystal Dome · At Work",
+        "az": "Kristal günbəz · İş başında",
+        "es": "Cúpula de cristal · En el trabajo",
+        "ru": "Хрустальный купол · За работой"
+      },
+      "subject": "Cyberpunk, Crystal Dome, optician",
+      "tags": [
+        "Kristal Kubbe"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-cyberpunk-058",
+      "file": "058-cyberpunk.png",
+      "tier": 5,
+      "titles": {
+        "tr": "Yörünge · İş Başında",
+        "en": "Orbit · At Work",
+        "az": "Orbit · İş başında",
+        "es": "Órbita · En el trabajo",
+        "ru": "Орбита · За работой"
+      },
+      "subject": "Cyberpunk, Orbit, space gardener",
+      "tags": [
+        "Yörünge"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-cyberpunk-059",
+      "file": "059-cyberpunk.png",
+      "tier": 5,
+      "titles": {
+        "tr": "Neon Limanı · İş Başında",
+        "en": "Neon Harbor · At Work",
+        "az": "Neon limanı · İş başında",
+        "es": "Puerto de neón · En el trabajo",
+        "ru": "Неоновый порт · За работой"
+      },
+      "subject": "Cyberpunk, Neon Harbor, crane operator",
+      "tags": [
+        "Neon Limanı"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-cyberpunk-060",
+      "file": "060-cyberpunk.png",
+      "tier": 5,
+      "titles": {
+        "tr": "Mor Hat · İş Başında",
+        "en": "Violet Line · At Work",
+        "az": "Bənövşəyi xətt · İş başında",
+        "es": "Línea violeta · En el trabajo",
+        "ru": "Фиолетовая линия · За работой"
+      },
+      "subject": "Cyberpunk, Violet Line, rail engineer",
+      "tags": [
+        "Mor Hat"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-cyberpunk-061",
+      "file": "061-cyberpunk.png",
+      "tier": 5,
+      "titles": {
+        "tr": "Krom Çarşı · İş Başında",
+        "en": "Chrome Market · At Work",
+        "az": "Xrom bazarı · İş başında",
+        "es": "Mercado de cromo · En el trabajo",
+        "ru": "Хромовый рынок · За работой"
+      },
+      "subject": "Cyberpunk, Chrome Market, noodle cook",
+      "tags": [
+        "Krom Çarşı"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-cyberpunk-062",
+      "file": "062-cyberpunk.png",
+      "tier": 5,
+      "titles": {
+        "tr": "Bulut Katı · İş Başında",
+        "en": "Cloud Deck · At Work",
+        "az": "Bulud qatı · İş başında",
+        "es": "Terraza de nubes · En el trabajo",
+        "ru": "Облачная терраса · За работой"
+      },
+      "subject": "Cyberpunk, Cloud Deck, sky pilot",
+      "tags": [
+        "Bulut Katı"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-cyberpunk-063",
+      "file": "063-cyberpunk.png",
+      "tier": 5,
+      "titles": {
+        "tr": "Sinyal Kulesi · İş Başında",
+        "en": "Signal Tower · At Work",
+        "az": "Siqnal qülləsi · İş başında",
+        "es": "Torre de señales · En el trabajo",
+        "ru": "Сигнальная башня · За работой"
+      },
+      "subject": "Cyberpunk, Signal Tower, antenna technician",
+      "tags": [
+        "Sinyal Kulesi"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-cyberpunk-064",
+      "file": "064-cyberpunk.png",
+      "tier": 5,
+      "titles": {
+        "tr": "Sıfır Bölgesi · İş Başında",
+        "en": "Zone Zero · At Work",
+        "az": "Sıfır zonası · İş başında",
+        "es": "Zona cero · En el trabajo",
+        "ru": "Нулевая зона · За работой"
+      },
+      "subject": "Cyberpunk, Zone Zero, circuit recycler",
+      "tags": [
+        "Sıfır Bölgesi"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-cyberpunk-065",
+      "file": "065-cyberpunk.png",
+      "tier": 5,
+      "titles": {
+        "tr": "Biyo Bahçe · İş Başında",
+        "en": "Bio Garden · At Work",
+        "az": "Bio bağ · İş başında",
+        "es": "Jardín biológico · En el trabajo",
+        "ru": "Биосад · За работой"
+      },
+      "subject": "Cyberpunk, Bio Garden, vertical gardener",
+      "tags": [
+        "Biyo Bahçe"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-cyberpunk-066",
+      "file": "066-cyberpunk.png",
+      "tier": 6,
+      "titles": {
+        "tr": "Yörünge · Gece Vardiyası",
+        "en": "Orbit · Night Shift",
+        "az": "Orbit · Gecə növbəsi",
+        "es": "Órbita · Turno nocturno",
+        "ru": "Орбита · Ночная смена"
+      },
+      "subject": "Cyberpunk, Orbit, moon hangar",
+      "tags": [
+        "Yörünge"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-cyberpunk-067",
+      "file": "067-cyberpunk.png",
+      "tier": 6,
+      "titles": {
+        "tr": "Neon Limanı · Gece Vardiyası",
+        "en": "Neon Harbor · Night Shift",
+        "az": "Neon limanı · Gecə növbəsi",
+        "es": "Puerto de neón · Turno nocturno",
+        "ru": "Неоновый порт · Ночная смена"
+      },
+      "subject": "Cyberpunk, Neon Harbor, foggy depot",
+      "tags": [
+        "Neon Limanı"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-cyberpunk-068",
+      "file": "068-cyberpunk.png",
+      "tier": 6,
+      "titles": {
+        "tr": "Mor Hat · Gece Vardiyası",
+        "en": "Violet Line · Night Shift",
+        "az": "Bənövşəyi xətt · Gecə növbəsi",
+        "es": "Línea violeta · Turno nocturno",
+        "ru": "Фиолетовая линия · Ночная смена"
+      },
+      "subject": "Cyberpunk, Violet Line, last train",
+      "tags": [
+        "Mor Hat"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-cyberpunk-069",
+      "file": "069-cyberpunk.png",
+      "tier": 6,
+      "titles": {
+        "tr": "Krom Çarşı · Gece Vardiyası",
+        "en": "Chrome Market · Night Shift",
+        "az": "Xrom bazarı · Gecə növbəsi",
+        "es": "Mercado de cromo · Turno nocturno",
+        "ru": "Хромовый рынок · Ночная смена"
+      },
+      "subject": "Cyberpunk, Chrome Market, tea stall in rain",
+      "tags": [
+        "Krom Çarşı"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-cyberpunk-070",
+      "file": "070-cyberpunk.png",
+      "tier": 6,
+      "titles": {
+        "tr": "Bulut Katı · Gece Vardiyası",
+        "en": "Cloud Deck · Night Shift",
+        "az": "Bulud qatı · Gecə növbəsi",
+        "es": "Terraza de nubes · Turno nocturno",
+        "ru": "Облачная терраса · Ночная смена"
+      },
+      "subject": "Cyberpunk, Cloud Deck, sky courier",
+      "tags": [
+        "Bulut Katı"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-cyberpunk-071",
+      "file": "071-cyberpunk.png",
+      "tier": 6,
+      "titles": {
+        "tr": "Sinyal Kulesi · Gece Vardiyası",
+        "en": "Signal Tower · Night Shift",
+        "az": "Siqnal qülləsi · Gecə növbəsi",
+        "es": "Torre de señales · Turno nocturno",
+        "ru": "Сигнальная башня · Ночная смена"
+      },
+      "subject": "Cyberpunk, Signal Tower, broadcast mast",
+      "tags": [
+        "Sinyal Kulesi"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-cyberpunk-072",
+      "file": "072-cyberpunk.png",
+      "tier": 6,
+      "titles": {
+        "tr": "Sıfır Bölgesi · Gece Vardiyası",
+        "en": "Zone Zero · Night Shift",
+        "az": "Sıfır zonası · Gecə növbəsi",
+        "es": "Zona cero · Turno nocturno",
+        "ru": "Нулевая зона · Ночная смена"
+      },
+      "subject": "Cyberpunk, Zone Zero, repair cafe",
+      "tags": [
+        "Sıfır Bölgesi"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-cyberpunk-073",
+      "file": "073-cyberpunk.png",
+      "tier": 6,
+      "titles": {
+        "tr": "Biyo Bahçe · Gece Vardiyası",
+        "en": "Bio Garden · Night Shift",
+        "az": "Bio bağ · Gecə növbəsi",
+        "es": "Jardín biológico · Turno nocturno",
+        "ru": "Биосад · Ночная смена"
+      },
+      "subject": "Cyberpunk, Bio Garden, night greenhouse",
+      "tags": [
+        "Biyo Bahçe"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-cyberpunk-074",
+      "file": "074-cyberpunk.png",
+      "tier": 6,
+      "titles": {
+        "tr": "Işık Kanalı · Gece Vardiyası",
+        "en": "Light Canal · Night Shift",
+        "az": "İşıq kanalı · Gecə növbəsi",
+        "es": "Canal de luz · Turno nocturno",
+        "ru": "Световой канал · Ночная смена"
+      },
+      "subject": "Cyberpunk, Light Canal, floating market",
+      "tags": [
+        "Işık Kanalı"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-cyberpunk-075",
+      "file": "075-cyberpunk.png",
+      "tier": 6,
+      "titles": {
+        "tr": "Gece Pisti · Gece Vardiyası",
+        "en": "Night Circuit · Night Shift",
+        "az": "Gecə trası · Gecə növbəsi",
+        "es": "Circuito nocturno · Turno nocturno",
+        "ru": "Ночная трасса · Ночная смена"
+      },
+      "subject": "Cyberpunk, Night Circuit, pit garage",
+      "tags": [
+        "Gece Pisti"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-cyberpunk-076",
+      "file": "076-cyberpunk.png",
+      "tier": 6,
+      "titles": {
+        "tr": "Bakır Sokak · Gece Vardiyası",
+        "en": "Copper Street · Night Shift",
+        "az": "Mis küçəsi · Gecə növbəsi",
+        "es": "Calle de cobre · Turno nocturno",
+        "ru": "Медная улица · Ночная смена"
+      },
+      "subject": "Cyberpunk, Copper Street, record shop",
+      "tags": [
+        "Bakır Sokak"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-cyberpunk-077",
+      "file": "077-cyberpunk.png",
+      "tier": 6,
+      "titles": {
+        "tr": "Plazma Meydanı · Gece Vardiyası",
+        "en": "Plasma Square · Night Shift",
+        "az": "Plazma meydanı · Gecə növbəsi",
+        "es": "Plaza de plasma · Turno nocturno",
+        "ru": "Плазменная площадь · Ночная смена"
+      },
+      "subject": "Cyberpunk, Plasma Square, robot dance stage",
+      "tags": [
+        "Plazma Meydanı"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-cyberpunk-078",
+      "file": "078-cyberpunk.png",
+      "tier": 6,
+      "titles": {
+        "tr": "Kristal Kubbe · Gece Vardiyası",
+        "en": "Crystal Dome · Night Shift",
+        "az": "Kristal günbəz · Gecə növbəsi",
+        "es": "Cúpula de cristal · Turno nocturno",
+        "ru": "Хрустальный купол · Ночная смена"
+      },
+      "subject": "Cyberpunk, Crystal Dome, observatory",
+      "tags": [
+        "Kristal Kubbe"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-cyberpunk-079",
+      "file": "079-cyberpunk.png",
+      "tier": 7,
+      "titles": {
+        "tr": "Sinyal Kulesi · Kent Manzarası",
+        "en": "Signal Tower · Cityscape",
+        "az": "Siqnal qülləsi · Şəhər mənzərəsi",
+        "es": "Torre de señales · Paisaje urbano",
+        "ru": "Сигнальная башня · Городской пейзаж"
+      },
+      "subject": "Cyberpunk, Signal Tower, storm spire",
+      "tags": [
+        "Sinyal Kulesi"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      },
+      "grid": [
+        500,
+        400
+      ],
+      "colors": 44
+    },
+    {
+      "id": "sample-cyberpunk-080",
+      "file": "080-cyberpunk.png",
+      "tier": 7,
+      "titles": {
+        "tr": "Sıfır Bölgesi · Kent Manzarası",
+        "en": "Zone Zero · Cityscape",
+        "az": "Sıfır zonası · Şəhər mənzərəsi",
+        "es": "Zona cero · Paisaje urbano",
+        "ru": "Нулевая зона · Городской пейзаж"
+      },
+      "subject": "Cyberpunk, Zone Zero, underground city",
+      "tags": [
+        "Sıfır Bölgesi"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      },
+      "grid": [
+        800,
+        640
+      ],
+      "colors": 52
+    },
+    {
+      "id": "sample-cyberpunk-081",
+      "file": "081-cyberpunk.png",
+      "tier": 7,
+      "titles": {
+        "tr": "Biyo Bahçe · Kent Manzarası",
+        "en": "Bio Garden · Cityscape",
+        "az": "Bio bağ · Şəhər mənzərəsi",
+        "es": "Jardín biológico · Paisaje urbano",
+        "ru": "Биосад · Городской пейзаж"
+      },
+      "subject": "Cyberpunk, Bio Garden, vertical forest towers",
+      "tags": [
+        "Biyo Bahçe"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      },
+      "grid": [
+        1080,
+        864
+      ],
+      "colors": 60
+    },
+    {
+      "id": "sample-cyberpunk-082",
+      "file": "082-cyberpunk.png",
+      "tier": 7,
+      "titles": {
+        "tr": "Işık Kanalı · Kent Manzarası",
+        "en": "Light Canal · Cityscape",
+        "az": "İşıq kanalı · Şəhər mənzərəsi",
+        "es": "Canal de luz · Paisaje urbano",
+        "ru": "Световой канал · Городской пейзаж"
+      },
+      "subject": "Cyberpunk, Light Canal, stacked aqueducts",
+      "tags": [
+        "Işık Kanalı"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      },
+      "grid": [
+        1280,
+        800
+      ],
+      "colors": 60
+    },
+    {
+      "id": "sample-cyberpunk-083",
+      "file": "083-cyberpunk.png",
+      "tier": 7,
+      "titles": {
+        "tr": "Gece Pisti · Kent Manzarası",
+        "en": "Night Circuit · Cityscape",
+        "az": "Gecə trası · Şəhər mənzərəsi",
+        "es": "Circuito nocturno · Paisaje urbano",
+        "ru": "Ночная трасса · Городской пейзаж"
+      },
+      "subject": "Cyberpunk, Night Circuit, elevated stadium",
+      "tags": [
+        "Gece Pisti"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      },
+      "grid": [
+        1280,
+        800
+      ],
+      "colors": 60
+    },
+    {
+      "id": "sample-cyberpunk-084",
+      "file": "084-cyberpunk.png",
+      "tier": 7,
+      "titles": {
+        "tr": "Bakır Sokak · Kent Manzarası",
+        "en": "Copper Street · Cityscape",
+        "az": "Mis küçəsi · Şəhər mənzərəsi",
+        "es": "Calle de cobre · Paisaje urbano",
+        "ru": "Медная улица · Городской пейзаж"
+      },
+      "subject": "Cyberpunk, Copper Street, hillside copper roofs",
+      "tags": [
+        "Bakır Sokak"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      },
+      "grid": [
+        1440,
+        960
+      ],
+      "colors": 60
+    },
+    {
+      "id": "sample-cyberpunk-085",
+      "file": "085-cyberpunk.png",
+      "tier": 7,
+      "titles": {
+        "tr": "Plazma Meydanı · Kent Manzarası",
+        "en": "Plasma Square · Cityscape",
+        "az": "Plazma meydanı · Şəhər mənzərəsi",
+        "es": "Plaza de plasma · Paisaje urbano",
+        "ru": "Плазменная площадь · Городской пейзаж"
+      },
+      "subject": "Cyberpunk, Plasma Square, festival plaza",
+      "tags": [
+        "Plazma Meydanı"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      },
+      "grid": [
+        1600,
+        1000
+      ],
+      "colors": 60
+    },
+    {
+      "id": "sample-cyberpunk-086",
+      "file": "086-cyberpunk.png",
+      "tier": 7,
+      "titles": {
+        "tr": "Kristal Kubbe · Kent Manzarası",
+        "en": "Crystal Dome · Cityscape",
+        "az": "Kristal günbəz · Şəhər mənzərəsi",
+        "es": "Cúpula de cristal · Paisaje urbano",
+        "ru": "Хрустальный купол · Городской пейзаж"
+      },
+      "subject": "Cyberpunk, Crystal Dome, winter biosphere",
+      "tags": [
+        "Kristal Kubbe"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      },
+      "grid": [
+        1600,
+        1000
+      ],
+      "colors": 60
+    },
+    {
+      "id": "sample-cyberpunk-087",
+      "file": "087-cyberpunk.png",
+      "tier": 7,
+      "titles": {
+        "tr": "Yörünge · Kent Manzarası",
+        "en": "Orbit · Cityscape",
+        "az": "Orbit · Şəhər mənzərəsi",
+        "es": "Órbita · Paisaje urbano",
+        "ru": "Орбита · Городской пейзаж"
+      },
+      "subject": "Cyberpunk, Orbit, curved orbital city",
+      "tags": [
+        "Yörünge"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      },
+      "grid": [
+        1600,
+        1000
+      ],
+      "colors": 60
+    },
+    {
+      "id": "sample-cyberpunk-088",
+      "file": "088-cyberpunk.png",
+      "tier": 7,
+      "titles": {
+        "tr": "Neon Limanı · Kent Manzarası",
+        "en": "Neon Harbor · Cityscape",
+        "az": "Neon limanı · Şəhər mənzərəsi",
+        "es": "Puerto de neón · Paisaje urbano",
+        "ru": "Неоновый порт · Городской пейзаж"
+      },
+      "subject": "Cyberpunk, Neon Harbor, shipyard bay",
+      "tags": [
+        "Neon Limanı"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      },
+      "grid": [
+        1600,
+        1000
+      ],
+      "colors": 60
+    },
+    {
+      "id": "sample-cyberpunk-089",
+      "file": "089-cyberpunk.png",
+      "tier": 7,
+      "titles": {
+        "tr": "Mor Hat · Kent Manzarası",
+        "en": "Violet Line · Cityscape",
+        "az": "Bənövşəyi xətt · Şəhər mənzərəsi",
+        "es": "Línea violeta · Paisaje urbano",
+        "ru": "Фиолетовая линия · Городской пейзаж"
+      },
+      "subject": "Cyberpunk, Violet Line, monorail junction",
+      "tags": [
+        "Mor Hat"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      },
+      "grid": [
+        1920,
+        1080
+      ],
+      "colors": 60
+    },
+    {
+      "id": "sample-cyberpunk-090",
+      "file": "090-cyberpunk.png",
+      "tier": 7,
+      "titles": {
+        "tr": "Krom Çarşı · Kent Manzarası",
+        "en": "Chrome Market · Cityscape",
+        "az": "Xrom bazarı · Şəhər mənzərəsi",
+        "es": "Mercado de cromo · Paisaje urbano",
+        "ru": "Хромовый рынок · Городской пейзаж"
+      },
+      "subject": "Cyberpunk, Chrome Market, layered shopping arcades",
+      "tags": [
+        "Krom Çarşı"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      },
+      "grid": [
+        1920,
+        1080
+      ],
+      "colors": 60
+    },
+    {
+      "id": "sample-cyberpunk-091",
+      "file": "091-cyberpunk.png",
+      "tier": 7,
+      "titles": {
+        "tr": "Bulut Katı · Kent Manzarası",
+        "en": "Cloud Deck · Cityscape",
+        "az": "Bulud qatı · Şəhər mənzərəsi",
+        "es": "Terraza de nubes · Paisaje urbano",
+        "ru": "Облачная терраса · Городской пейзаж"
+      },
+      "subject": "Cyberpunk, Cloud Deck, cloud district",
+      "tags": [
+        "Bulut Katı"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      },
+      "grid": [
+        1920,
+        1080
+      ],
+      "colors": 60
+    }
+  ]
+}

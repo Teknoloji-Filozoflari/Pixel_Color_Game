@@ -1,0 +1,2076 @@
+{
+  "schema": 1,
+  "category": "Minyatür Dünyalar",
+  "id_prefix": "sample-minyatur-",
+  "interpretation": "Gündelik nesnelerde küçük dünyalar.",
+  "prompt_block": "Miniature diorama inside the named object. Show its outer silhouette for scale.",
+  "items": [
+    {
+      "id": "sample-minyatur-001",
+      "file": "001-minyatur.png",
+      "tier": 1,
+      "titles": {
+        "tr": "Fincan · İlk Filiz",
+        "en": "Teacup · First Sprout",
+        "az": "Fincan · İlk cücərti",
+        "es": "Taza · Primer brote",
+        "ru": "Чашка · Первый росток"
+      },
+      "subject": "Miniature Worlds, Teacup, mint leaves",
+      "tags": [
+        "Fincan"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-minyatur-002",
+      "file": "002-minyatur.png",
+      "tier": 1,
+      "titles": {
+        "tr": "Ceviz Kabuğu · İlk Filiz",
+        "en": "Walnut Shell · First Sprout",
+        "az": "Qoz qabığı · İlk cücərti",
+        "es": "Cáscara de nuez · Primer brote",
+        "ru": "Скорлупа ореха · Первый росток"
+      },
+      "subject": "Miniature Worlds, Walnut Shell, oak seedling",
+      "tags": [
+        "Ceviz Kabuğu"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-minyatur-003",
+      "file": "003-minyatur.png",
+      "tier": 1,
+      "titles": {
+        "tr": "Kibrit Kutusu · İlk Filiz",
+        "en": "Matchbox · First Sprout",
+        "az": "Kibrit qutusu · İlk cücərti",
+        "es": "Caja de cerillas · Primer brote",
+        "ru": "Коробок · Первый росток"
+      },
+      "subject": "Miniature Worlds, Matchbox, red tulip",
+      "tags": [
+        "Kibrit Kutusu"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-minyatur-004",
+      "file": "004-minyatur.png",
+      "tier": 1,
+      "titles": {
+        "tr": "Şişe · İlk Filiz",
+        "en": "Bottle · First Sprout",
+        "az": "Şüşə · İlk cücərti",
+        "es": "Botella · Primer brote",
+        "ru": "Бутылка · Первый росток"
+      },
+      "subject": "Miniature Worlds, Bottle, moss and fern",
+      "tags": [
+        "Şişe"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-minyatur-005",
+      "file": "005-minyatur.png",
+      "tier": 1,
+      "titles": {
+        "tr": "Kitap · İlk Filiz",
+        "en": "Book · First Sprout",
+        "az": "Kitab · İlk cücərti",
+        "es": "Libro · Primer brote",
+        "ru": "Книга · Первый росток"
+      },
+      "subject": "Miniature Worlds, Book, paper daisy",
+      "tags": [
+        "Kitap"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-minyatur-006",
+      "file": "006-minyatur.png",
+      "tier": 1,
+      "titles": {
+        "tr": "Çizme · İlk Filiz",
+        "en": "Boot · First Sprout",
+        "az": "Çəkmə · İlk cücərti",
+        "es": "Bota · Primer brote",
+        "ru": "Сапог · Первый росток"
+      },
+      "subject": "Miniature Worlds, Boot, sunflower",
+      "tags": [
+        "Çizme"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-minyatur-007",
+      "file": "007-minyatur.png",
+      "tier": 1,
+      "titles": {
+        "tr": "Cep Saati · İlk Filiz",
+        "en": "Pocket Watch · First Sprout",
+        "az": "Cib saatı · İlk cücərti",
+        "es": "Reloj de bolsillo · Primer brote",
+        "ru": "Карманные часы · Первый росток"
+      },
+      "subject": "Miniature Worlds, Pocket Watch, clover",
+      "tags": [
+        "Cep Saati"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-minyatur-008",
+      "file": "008-minyatur.png",
+      "tier": 1,
+      "titles": {
+        "tr": "Deniz Kabuğu · İlk Filiz",
+        "en": "Seashell · First Sprout",
+        "az": "Dəniz qabığı · İlk cücərti",
+        "es": "Concha · Primer brote",
+        "ru": "Ракушка · Первый росток"
+      },
+      "subject": "Miniature Worlds, Seashell, sea grass",
+      "tags": [
+        "Deniz Kabuğu"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-minyatur-009",
+      "file": "009-minyatur.png",
+      "tier": 1,
+      "titles": {
+        "tr": "Çaydanlık · İlk Filiz",
+        "en": "Teapot · First Sprout",
+        "az": "Çaydan · İlk cücərti",
+        "es": "Tetera · Primer brote",
+        "ru": "Чайник · Первый росток"
+      },
+      "subject": "Miniature Worlds, Teapot, cactus",
+      "tags": [
+        "Çaydanlık"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-minyatur-010",
+      "file": "010-minyatur.png",
+      "tier": 1,
+      "titles": {
+        "tr": "Fener · İlk Filiz",
+        "en": "Lantern · First Sprout",
+        "az": "Fənər · İlk cücərti",
+        "es": "Farol · Primer brote",
+        "ru": "Фонарь · Первый росток"
+      },
+      "subject": "Miniature Worlds, Lantern, ivy",
+      "tags": [
+        "Fener"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-minyatur-011",
+      "file": "011-minyatur.png",
+      "tier": 1,
+      "titles": {
+        "tr": "Bavul · İlk Filiz",
+        "en": "Suitcase · First Sprout",
+        "az": "Çamadan · İlk cücərti",
+        "es": "Maleta · Primer brote",
+        "ru": "Чемодан · Первый росток"
+      },
+      "subject": "Miniature Worlds, Suitcase, bean sprout",
+      "tags": [
+        "Bavul"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-minyatur-012",
+      "file": "012-minyatur.png",
+      "tier": 1,
+      "titles": {
+        "tr": "Kavanoz · İlk Filiz",
+        "en": "Jar · First Sprout",
+        "az": "Banka · İlk cücərti",
+        "es": "Tarro · Primer brote",
+        "ru": "Банка · Первый росток"
+      },
+      "subject": "Miniature Worlds, Jar, mushroom",
+      "tags": [
+        "Kavanoz"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-minyatur-013",
+      "file": "013-minyatur.png",
+      "tier": 1,
+      "titles": {
+        "tr": "Küre · İlk Filiz",
+        "en": "Globe · First Sprout",
+        "az": "Kürə · İlk cücərti",
+        "es": "Esfera · Primer brote",
+        "ru": "Сфера · Первый росток"
+      },
+      "subject": "Miniature Worlds, Globe, sapling",
+      "tags": [
+        "Küre"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-minyatur-014",
+      "file": "014-minyatur.png",
+      "tier": 2,
+      "titles": {
+        "tr": "Çizme · Küçük Yuva",
+        "en": "Boot · Little Home",
+        "az": "Çəkmə · Balaca ev",
+        "es": "Bota · Casita",
+        "ru": "Сапог · Домик"
+      },
+      "subject": "Miniature Worlds, Boot, laced doorway",
+      "tags": [
+        "Çizme"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-minyatur-015",
+      "file": "015-minyatur.png",
+      "tier": 2,
+      "titles": {
+        "tr": "Cep Saati · Küçük Yuva",
+        "en": "Pocket Watch · Little Home",
+        "az": "Cib saatı · Balaca ev",
+        "es": "Reloj de bolsillo · Casita",
+        "ru": "Карманные часы · Домик"
+      },
+      "subject": "Miniature Worlds, Pocket Watch, brass loft",
+      "tags": [
+        "Cep Saati"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-minyatur-016",
+      "file": "016-minyatur.png",
+      "tier": 2,
+      "titles": {
+        "tr": "Deniz Kabuğu · Küçük Yuva",
+        "en": "Seashell · Little Home",
+        "az": "Dəniz qabığı · Balaca ev",
+        "es": "Concha · Casita",
+        "ru": "Ракушка · Домик"
+      },
+      "subject": "Miniature Worlds, Seashell, spiral cave",
+      "tags": [
+        "Deniz Kabuğu"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-minyatur-017",
+      "file": "017-minyatur.png",
+      "tier": 2,
+      "titles": {
+        "tr": "Çaydanlık · Küçük Yuva",
+        "en": "Teapot · Little Home",
+        "az": "Çaydan · Balaca ev",
+        "es": "Tetera · Casita",
+        "ru": "Чайник · Домик"
+      },
+      "subject": "Miniature Worlds, Teapot, brick hut",
+      "tags": [
+        "Çaydanlık"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-minyatur-018",
+      "file": "018-minyatur.png",
+      "tier": 2,
+      "titles": {
+        "tr": "Fener · Küçük Yuva",
+        "en": "Lantern · Little Home",
+        "az": "Fənər · Balaca ev",
+        "es": "Farol · Casita",
+        "ru": "Фонарь · Домик"
+      },
+      "subject": "Miniature Worlds, Lantern, amber chalet",
+      "tags": [
+        "Fener"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-minyatur-019",
+      "file": "019-minyatur.png",
+      "tier": 2,
+      "titles": {
+        "tr": "Bavul · Küçük Yuva",
+        "en": "Suitcase · Little Home",
+        "az": "Çamadan · Balaca ev",
+        "es": "Maleta · Casita",
+        "ru": "Чемодан · Домик"
+      },
+      "subject": "Miniature Worlds, Suitcase, canvas tent",
+      "tags": [
+        "Bavul"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-minyatur-020",
+      "file": "020-minyatur.png",
+      "tier": 2,
+      "titles": {
+        "tr": "Kavanoz · Küçük Yuva",
+        "en": "Jar · Little Home",
+        "az": "Banka · Balaca ev",
+        "es": "Tarro · Casita",
+        "ru": "Банка · Домик"
+      },
+      "subject": "Miniature Worlds, Jar, wood cabin",
+      "tags": [
+        "Kavanoz"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-minyatur-021",
+      "file": "021-minyatur.png",
+      "tier": 2,
+      "titles": {
+        "tr": "Küre · Küçük Yuva",
+        "en": "Globe · Little Home",
+        "az": "Kürə · Balaca ev",
+        "es": "Esfera · Casita",
+        "ru": "Сфера · Домик"
+      },
+      "subject": "Miniature Worlds, Globe, igloo",
+      "tags": [
+        "Küre"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-minyatur-022",
+      "file": "022-minyatur.png",
+      "tier": 2,
+      "titles": {
+        "tr": "Fincan · Küçük Yuva",
+        "en": "Teacup · Little Home",
+        "az": "Fincan · Balaca ev",
+        "es": "Taza · Casita",
+        "ru": "Чашка · Домик"
+      },
+      "subject": "Miniature Worlds, Teacup, sugar cottage",
+      "tags": [
+        "Fincan"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-minyatur-023",
+      "file": "023-minyatur.png",
+      "tier": 2,
+      "titles": {
+        "tr": "Ceviz Kabuğu · Küçük Yuva",
+        "en": "Walnut Shell · Little Home",
+        "az": "Qoz qabığı · Balaca ev",
+        "es": "Cáscara de nuez · Casita",
+        "ru": "Скорлупа ореха · Домик"
+      },
+      "subject": "Miniature Worlds, Walnut Shell, acorn lodge",
+      "tags": [
+        "Ceviz Kabuğu"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-minyatur-024",
+      "file": "024-minyatur.png",
+      "tier": 2,
+      "titles": {
+        "tr": "Kibrit Kutusu · Küçük Yuva",
+        "en": "Matchbox · Little Home",
+        "az": "Kibrit qutusu · Balaca ev",
+        "es": "Caja de cerillas · Casita",
+        "ru": "Коробок · Домик"
+      },
+      "subject": "Miniature Worlds, Matchbox, attic bed",
+      "tags": [
+        "Kibrit Kutusu"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-minyatur-025",
+      "file": "025-minyatur.png",
+      "tier": 2,
+      "titles": {
+        "tr": "Şişe · Küçük Yuva",
+        "en": "Bottle · Little Home",
+        "az": "Şüşə · Balaca ev",
+        "es": "Botella · Casita",
+        "ru": "Бутылка · Домик"
+      },
+      "subject": "Miniature Worlds, Bottle, cork cabin",
+      "tags": [
+        "Şişe"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-minyatur-026",
+      "file": "026-minyatur.png",
+      "tier": 2,
+      "titles": {
+        "tr": "Kitap · Küçük Yuva",
+        "en": "Book · Little Home",
+        "az": "Kitab · Balaca ev",
+        "es": "Libro · Casita",
+        "ru": "Книга · Домик"
+      },
+      "subject": "Miniature Worlds, Book, paper house",
+      "tags": [
+        "Kitap"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-minyatur-027",
+      "file": "027-minyatur.png",
+      "tier": 3,
+      "titles": {
+        "tr": "Bavul · Su Kenarı",
+        "en": "Suitcase · Water’s Edge",
+        "az": "Çamadan · Su kənarı",
+        "es": "Maleta · Orilla",
+        "ru": "Чемодан · У воды"
+      },
+      "subject": "Miniature Worlds, Suitcase, canal",
+      "tags": [
+        "Bavul"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-minyatur-028",
+      "file": "028-minyatur.png",
+      "tier": 3,
+      "titles": {
+        "tr": "Kavanoz · Su Kenarı",
+        "en": "Jar · Water’s Edge",
+        "az": "Banka · Su kənarı",
+        "es": "Tarro · Orilla",
+        "ru": "Банка · У воды"
+      },
+      "subject": "Miniature Worlds, Jar, stepping stones",
+      "tags": [
+        "Kavanoz"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-minyatur-029",
+      "file": "029-minyatur.png",
+      "tier": 3,
+      "titles": {
+        "tr": "Küre · Su Kenarı",
+        "en": "Globe · Water’s Edge",
+        "az": "Kürə · Su kənarı",
+        "es": "Esfera · Orilla",
+        "ru": "Сфера · У воды"
+      },
+      "subject": "Miniature Worlds, Globe, ice rink",
+      "tags": [
+        "Küre"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-minyatur-030",
+      "file": "030-minyatur.png",
+      "tier": 3,
+      "titles": {
+        "tr": "Fincan · Su Kenarı",
+        "en": "Teacup · Water’s Edge",
+        "az": "Fincan · Su kənarı",
+        "es": "Taza · Orilla",
+        "ru": "Чашка · У воды"
+      },
+      "subject": "Miniature Worlds, Teacup, tea lake raft",
+      "tags": [
+        "Fincan"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-minyatur-031",
+      "file": "031-minyatur.png",
+      "tier": 3,
+      "titles": {
+        "tr": "Ceviz Kabuğu · Su Kenarı",
+        "en": "Walnut Shell · Water’s Edge",
+        "az": "Qoz qabığı · Su kənarı",
+        "es": "Cáscara de nuez · Orilla",
+        "ru": "Скорлупа ореха · У воды"
+      },
+      "subject": "Miniature Worlds, Walnut Shell, reed hut",
+      "tags": [
+        "Ceviz Kabuğu"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-minyatur-032",
+      "file": "032-minyatur.png",
+      "tier": 3,
+      "titles": {
+        "tr": "Kibrit Kutusu · Su Kenarı",
+        "en": "Matchbox · Water’s Edge",
+        "az": "Kibrit qutusu · Su kənarı",
+        "es": "Caja de cerillas · Orilla",
+        "ru": "Коробок · У воды"
+      },
+      "subject": "Miniature Worlds, Matchbox, folding pier",
+      "tags": [
+        "Kibrit Kutusu"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-minyatur-033",
+      "file": "033-minyatur.png",
+      "tier": 3,
+      "titles": {
+        "tr": "Şişe · Su Kenarı",
+        "en": "Bottle · Water’s Edge",
+        "az": "Şüşə · Su kənarı",
+        "es": "Botella · Orilla",
+        "ru": "Бутылка · У воды"
+      },
+      "subject": "Miniature Worlds, Bottle, shipwreck beach",
+      "tags": [
+        "Şişe"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-minyatur-034",
+      "file": "034-minyatur.png",
+      "tier": 3,
+      "titles": {
+        "tr": "Kitap · Su Kenarı",
+        "en": "Book · Water’s Edge",
+        "az": "Kitab · Su kənarı",
+        "es": "Libro · Orilla",
+        "ru": "Книга · У воды"
+      },
+      "subject": "Miniature Worlds, Book, page waterfall",
+      "tags": [
+        "Kitap"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-minyatur-035",
+      "file": "035-minyatur.png",
+      "tier": 3,
+      "titles": {
+        "tr": "Çizme · Su Kenarı",
+        "en": "Boot · Water’s Edge",
+        "az": "Çəkmə · Su kənarı",
+        "es": "Bota · Orilla",
+        "ru": "Сапог · У воды"
+      },
+      "subject": "Miniature Worlds, Boot, pond by heel",
+      "tags": [
+        "Çizme"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-minyatur-036",
+      "file": "036-minyatur.png",
+      "tier": 3,
+      "titles": {
+        "tr": "Cep Saati · Su Kenarı",
+        "en": "Pocket Watch · Water’s Edge",
+        "az": "Cib saatı · Su kənarı",
+        "es": "Reloj de bolsillo · Orilla",
+        "ru": "Карманные часы · У воды"
+      },
+      "subject": "Miniature Worlds, Pocket Watch, gear mill",
+      "tags": [
+        "Cep Saati"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-minyatur-037",
+      "file": "037-minyatur.png",
+      "tier": 3,
+      "titles": {
+        "tr": "Deniz Kabuğu · Su Kenarı",
+        "en": "Seashell · Water’s Edge",
+        "az": "Dəniz qabığı · Su kənarı",
+        "es": "Concha · Orilla",
+        "ru": "Ракушка · У воды"
+      },
+      "subject": "Miniature Worlds, Seashell, tidal pool",
+      "tags": [
+        "Deniz Kabuğu"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-minyatur-038",
+      "file": "038-minyatur.png",
+      "tier": 3,
+      "titles": {
+        "tr": "Çaydanlık · Su Kenarı",
+        "en": "Teapot · Water’s Edge",
+        "az": "Çaydan · Su kənarı",
+        "es": "Tetera · Orilla",
+        "ru": "Чайник · У воды"
+      },
+      "subject": "Miniature Worlds, Teapot, spout cascade",
+      "tags": [
+        "Çaydanlık"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-minyatur-039",
+      "file": "039-minyatur.png",
+      "tier": 3,
+      "titles": {
+        "tr": "Fener · Su Kenarı",
+        "en": "Lantern · Water’s Edge",
+        "az": "Fənər · Su kənarı",
+        "es": "Farol · Orilla",
+        "ru": "Фонарь · У воды"
+      },
+      "subject": "Miniature Worlds, Lantern, reed pond",
+      "tags": [
+        "Fener"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-minyatur-040",
+      "file": "040-minyatur.png",
+      "tier": 4,
+      "titles": {
+        "tr": "Kibrit Kutusu · Atölye",
+        "en": "Matchbox · Workshop",
+        "az": "Kibrit qutusu · Emalatxana",
+        "es": "Caja de cerillas · Taller",
+        "ru": "Коробок · Мастерская"
+      },
+      "subject": "Miniature Worlds, Matchbox, sewing bench",
+      "tags": [
+        "Kibrit Kutusu"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-minyatur-041",
+      "file": "041-minyatur.png",
+      "tier": 4,
+      "titles": {
+        "tr": "Şişe · Atölye",
+        "en": "Bottle · Workshop",
+        "az": "Şüşə · Emalatxana",
+        "es": "Botella · Taller",
+        "ru": "Бутылка · Мастерская"
+      },
+      "subject": "Miniature Worlds, Bottle, glass studio",
+      "tags": [
+        "Şişe"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-minyatur-042",
+      "file": "042-minyatur.png",
+      "tier": 4,
+      "titles": {
+        "tr": "Kitap · Atölye",
+        "en": "Book · Workshop",
+        "az": "Kitab · Emalatxana",
+        "es": "Libro · Taller",
+        "ru": "Книга · Мастерская"
+      },
+      "subject": "Miniature Worlds, Book, bookbinder",
+      "tags": [
+        "Kitap"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-minyatur-043",
+      "file": "043-minyatur.png",
+      "tier": 4,
+      "titles": {
+        "tr": "Çizme · Atölye",
+        "en": "Boot · Workshop",
+        "az": "Çəkmə · Emalatxana",
+        "es": "Bota · Taller",
+        "ru": "Сапог · Мастерская"
+      },
+      "subject": "Miniature Worlds, Boot, cobbler",
+      "tags": [
+        "Çizme"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-minyatur-044",
+      "file": "044-minyatur.png",
+      "tier": 4,
+      "titles": {
+        "tr": "Cep Saati · Atölye",
+        "en": "Pocket Watch · Workshop",
+        "az": "Cib saatı · Emalatxana",
+        "es": "Reloj de bolsillo · Taller",
+        "ru": "Карманные часы · Мастерская"
+      },
+      "subject": "Miniature Worlds, Pocket Watch, gear maker",
+      "tags": [
+        "Cep Saati"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-minyatur-045",
+      "file": "045-minyatur.png",
+      "tier": 4,
+      "titles": {
+        "tr": "Deniz Kabuğu · Atölye",
+        "en": "Seashell · Workshop",
+        "az": "Dəniz qabığı · Emalatxana",
+        "es": "Concha · Taller",
+        "ru": "Ракушка · Мастерская"
+      },
+      "subject": "Miniature Worlds, Seashell, pearl polishing",
+      "tags": [
+        "Deniz Kabuğu"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-minyatur-046",
+      "file": "046-minyatur.png",
+      "tier": 4,
+      "titles": {
+        "tr": "Çaydanlık · Atölye",
+        "en": "Teapot · Workshop",
+        "az": "Çaydan · Emalatxana",
+        "es": "Tetera · Taller",
+        "ru": "Чайник · Мастерская"
+      },
+      "subject": "Miniature Worlds, Teapot, tea blending",
+      "tags": [
+        "Çaydanlık"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-minyatur-047",
+      "file": "047-minyatur.png",
+      "tier": 4,
+      "titles": {
+        "tr": "Fener · Atölye",
+        "en": "Lantern · Workshop",
+        "az": "Fənər · Emalatxana",
+        "es": "Farol · Taller",
+        "ru": "Фонарь · Мастерская"
+      },
+      "subject": "Miniature Worlds, Lantern, candle maker",
+      "tags": [
+        "Fener"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-minyatur-048",
+      "file": "048-minyatur.png",
+      "tier": 4,
+      "titles": {
+        "tr": "Bavul · Atölye",
+        "en": "Suitcase · Workshop",
+        "az": "Çamadan · Emalatxana",
+        "es": "Maleta · Taller",
+        "ru": "Чемодан · Мастерская"
+      },
+      "subject": "Miniature Worlds, Suitcase, violin maker",
+      "tags": [
+        "Bavul"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-minyatur-049",
+      "file": "049-minyatur.png",
+      "tier": 4,
+      "titles": {
+        "tr": "Kavanoz · Atölye",
+        "en": "Jar · Workshop",
+        "az": "Banka · Emalatxana",
+        "es": "Tarro · Taller",
+        "ru": "Банка · Мастерская"
+      },
+      "subject": "Miniature Worlds, Jar, orchid nursery",
+      "tags": [
+        "Kavanoz"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-minyatur-050",
+      "file": "050-minyatur.png",
+      "tier": 4,
+      "titles": {
+        "tr": "Küre · Atölye",
+        "en": "Globe · Workshop",
+        "az": "Kürə · Emalatxana",
+        "es": "Esfera · Taller",
+        "ru": "Сфера · Мастерская"
+      },
+      "subject": "Miniature Worlds, Globe, kite maker",
+      "tags": [
+        "Küre"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-minyatur-051",
+      "file": "051-minyatur.png",
+      "tier": 4,
+      "titles": {
+        "tr": "Fincan · Atölye",
+        "en": "Teacup · Workshop",
+        "az": "Fincan · Emalatxana",
+        "es": "Taza · Taller",
+        "ru": "Чашка · Мастерская"
+      },
+      "subject": "Miniature Worlds, Teacup, pottery wheel",
+      "tags": [
+        "Fincan"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-minyatur-052",
+      "file": "052-minyatur.png",
+      "tier": 4,
+      "titles": {
+        "tr": "Ceviz Kabuğu · Atölye",
+        "en": "Walnut Shell · Workshop",
+        "az": "Qoz qabığı · Emalatxana",
+        "es": "Cáscara de nuez · Taller",
+        "ru": "Скорлупа ореха · Мастерская"
+      },
+      "subject": "Miniature Worlds, Walnut Shell, basket weaving",
+      "tags": [
+        "Ceviz Kabuğu"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-minyatur-053",
+      "file": "053-minyatur.png",
+      "tier": 5,
+      "titles": {
+        "tr": "Deniz Kabuğu · Yolculuk",
+        "en": "Seashell · Journey",
+        "az": "Dəniz qabığı · Səyahət",
+        "es": "Concha · Viaje",
+        "ru": "Ракушка · Путешествие"
+      },
+      "subject": "Miniature Worlds, Seashell, coral submarine",
+      "tags": [
+        "Deniz Kabuğu"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-minyatur-054",
+      "file": "054-minyatur.png",
+      "tier": 5,
+      "titles": {
+        "tr": "Çaydanlık · Yolculuk",
+        "en": "Teapot · Journey",
+        "az": "Çaydan · Səyahət",
+        "es": "Tetera · Viaje",
+        "ru": "Чайник · Путешествие"
+      },
+      "subject": "Miniature Worlds, Teapot, steam train",
+      "tags": [
+        "Çaydanlık"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-minyatur-055",
+      "file": "055-minyatur.png",
+      "tier": 5,
+      "titles": {
+        "tr": "Fener · Yolculuk",
+        "en": "Lantern · Journey",
+        "az": "Fənər · Səyahət",
+        "es": "Farol · Viaje",
+        "ru": "Фонарь · Путешествие"
+      },
+      "subject": "Miniature Worlds, Lantern, balloon flight",
+      "tags": [
+        "Fener"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-minyatur-056",
+      "file": "056-minyatur.png",
+      "tier": 5,
+      "titles": {
+        "tr": "Bavul · Yolculuk",
+        "en": "Suitcase · Journey",
+        "az": "Çamadan · Səyahət",
+        "es": "Maleta · Viaje",
+        "ru": "Чемодан · Путешествие"
+      },
+      "subject": "Miniature Worlds, Suitcase, cloth mountain pass",
+      "tags": [
+        "Bavul"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-minyatur-057",
+      "file": "057-minyatur.png",
+      "tier": 5,
+      "titles": {
+        "tr": "Kavanoz · Yolculuk",
+        "en": "Jar · Journey",
+        "az": "Banka · Səyahət",
+        "es": "Tarro · Viaje",
+        "ru": "Банка · Путешествие"
+      },
+      "subject": "Miniature Worlds, Jar, canoe",
+      "tags": [
+        "Kavanoz"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-minyatur-058",
+      "file": "058-minyatur.png",
+      "tier": 5,
+      "titles": {
+        "tr": "Küre · Yolculuk",
+        "en": "Globe · Journey",
+        "az": "Kürə · Səyahət",
+        "es": "Esfera · Viaje",
+        "ru": "Сфера · Путешествие"
+      },
+      "subject": "Miniature Worlds, Globe, airship",
+      "tags": [
+        "Küre"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-minyatur-059",
+      "file": "059-minyatur.png",
+      "tier": 5,
+      "titles": {
+        "tr": "Fincan · Yolculuk",
+        "en": "Teacup · Journey",
+        "az": "Fincan · Səyahət",
+        "es": "Taza · Viaje",
+        "ru": "Чашка · Путешествие"
+      },
+      "subject": "Miniature Worlds, Teacup, sugar island sailboat",
+      "tags": [
+        "Fincan"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-minyatur-060",
+      "file": "060-minyatur.png",
+      "tier": 5,
+      "titles": {
+        "tr": "Ceviz Kabuğu · Yolculuk",
+        "en": "Walnut Shell · Journey",
+        "az": "Qoz qabığı · Səyahət",
+        "es": "Cáscara de nuez · Viaje",
+        "ru": "Скорлупа ореха · Путешествие"
+      },
+      "subject": "Miniature Worlds, Walnut Shell, leaf glider",
+      "tags": [
+        "Ceviz Kabuğu"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-minyatur-061",
+      "file": "061-minyatur.png",
+      "tier": 5,
+      "titles": {
+        "tr": "Kibrit Kutusu · Yolculuk",
+        "en": "Matchbox · Journey",
+        "az": "Kibrit qutusu · Səyahət",
+        "es": "Caja de cerillas · Viaje",
+        "ru": "Коробок · Путешествие"
+      },
+      "subject": "Miniature Worlds, Matchbox, drawer railway",
+      "tags": [
+        "Kibrit Kutusu"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-minyatur-062",
+      "file": "062-minyatur.png",
+      "tier": 5,
+      "titles": {
+        "tr": "Şişe · Yolculuk",
+        "en": "Bottle · Journey",
+        "az": "Şüşə · Səyahət",
+        "es": "Botella · Viaje",
+        "ru": "Бутылка · Путешествие"
+      },
+      "subject": "Miniature Worlds, Bottle, lighthouse cruise",
+      "tags": [
+        "Şişe"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-minyatur-063",
+      "file": "063-minyatur.png",
+      "tier": 5,
+      "titles": {
+        "tr": "Kitap · Yolculuk",
+        "en": "Book · Journey",
+        "az": "Kitab · Səyahət",
+        "es": "Libro · Viaje",
+        "ru": "Книга · Путешествие"
+      },
+      "subject": "Miniature Worlds, Book, desert caravan",
+      "tags": [
+        "Kitap"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-minyatur-064",
+      "file": "064-minyatur.png",
+      "tier": 5,
+      "titles": {
+        "tr": "Çizme · Yolculuk",
+        "en": "Boot · Journey",
+        "az": "Çəkmə · Səyahət",
+        "es": "Bota · Viaje",
+        "ru": "Сапог · Путешествие"
+      },
+      "subject": "Miniature Worlds, Boot, peak above laces",
+      "tags": [
+        "Çizme"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-minyatur-065",
+      "file": "065-minyatur.png",
+      "tier": 5,
+      "titles": {
+        "tr": "Cep Saati · Yolculuk",
+        "en": "Pocket Watch · Journey",
+        "az": "Cib saatı · Səyahət",
+        "es": "Reloj de bolsillo · Viaje",
+        "ru": "Карманные часы · Путешествие"
+      },
+      "subject": "Miniature Worlds, Pocket Watch, cable car",
+      "tags": [
+        "Cep Saati"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-minyatur-066",
+      "file": "066-minyatur.png",
+      "tier": 6,
+      "titles": {
+        "tr": "Küre · Akşam Işıkları",
+        "en": "Globe · Evening Lights",
+        "az": "Kürə · Axşam işıqları",
+        "es": "Esfera · Luces nocturnas",
+        "ru": "Сфера · Вечерние огни"
+      },
+      "subject": "Miniature Worlds, Globe, polar station",
+      "tags": [
+        "Küre"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-minyatur-067",
+      "file": "067-minyatur.png",
+      "tier": 6,
+      "titles": {
+        "tr": "Fincan · Akşam Işıkları",
+        "en": "Teacup · Evening Lights",
+        "az": "Fincan · Axşam işıqları",
+        "es": "Taza · Luces nocturnas",
+        "ru": "Чашка · Вечерние огни"
+      },
+      "subject": "Miniature Worlds, Teacup, hillside cafe",
+      "tags": [
+        "Fincan"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-minyatur-068",
+      "file": "068-minyatur.png",
+      "tier": 6,
+      "titles": {
+        "tr": "Ceviz Kabuğu · Akşam Işıkları",
+        "en": "Walnut Shell · Evening Lights",
+        "az": "Qoz qabığı · Axşam işıqları",
+        "es": "Cáscara de nuez · Luces nocturnas",
+        "ru": "Скорлупа ореха · Вечерние огни"
+      },
+      "subject": "Miniature Worlds, Walnut Shell, firefly orchard",
+      "tags": [
+        "Ceviz Kabuğu"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-minyatur-069",
+      "file": "069-minyatur.png",
+      "tier": 6,
+      "titles": {
+        "tr": "Kibrit Kutusu · Akşam Işıkları",
+        "en": "Matchbox · Evening Lights",
+        "az": "Kibrit qutusu · Axşam işıqları",
+        "es": "Caja de cerillas · Luces nocturnas",
+        "ru": "Коробок · Вечерние огни"
+      },
+      "subject": "Miniature Worlds, Matchbox, paper theatre",
+      "tags": [
+        "Kibrit Kutusu"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-minyatur-070",
+      "file": "070-minyatur.png",
+      "tier": 6,
+      "titles": {
+        "tr": "Şişe · Akşam Işıkları",
+        "en": "Bottle · Evening Lights",
+        "az": "Şüşə · Axşam işıqları",
+        "es": "Botella · Luces nocturnas",
+        "ru": "Бутылка · Вечерние огни"
+      },
+      "subject": "Miniature Worlds, Bottle, harbor lights",
+      "tags": [
+        "Şişe"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-minyatur-071",
+      "file": "071-minyatur.png",
+      "tier": 6,
+      "titles": {
+        "tr": "Kitap · Akşam Işıkları",
+        "en": "Book · Evening Lights",
+        "az": "Kitab · Axşam işıqları",
+        "es": "Libro · Luces nocturnas",
+        "ru": "Книга · Вечерние огни"
+      },
+      "subject": "Miniature Worlds, Book, lit library",
+      "tags": [
+        "Kitap"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-minyatur-072",
+      "file": "072-minyatur.png",
+      "tier": 6,
+      "titles": {
+        "tr": "Çizme · Akşam Işıkları",
+        "en": "Boot · Evening Lights",
+        "az": "Çəkmə · Axşam işıqları",
+        "es": "Bota · Luces nocturnas",
+        "ru": "Сапог · Вечерние огни"
+      },
+      "subject": "Miniature Worlds, Boot, rainy inn",
+      "tags": [
+        "Çizme"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-minyatur-073",
+      "file": "073-minyatur.png",
+      "tier": 6,
+      "titles": {
+        "tr": "Cep Saati · Akşam Işıkları",
+        "en": "Pocket Watch · Evening Lights",
+        "az": "Cib saatı · Axşam işıqları",
+        "es": "Reloj de bolsillo · Luces nocturnas",
+        "ru": "Карманные часы · Вечерние огни"
+      },
+      "subject": "Miniature Worlds, Pocket Watch, midnight tower",
+      "tags": [
+        "Cep Saati"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-minyatur-074",
+      "file": "074-minyatur.png",
+      "tier": 6,
+      "titles": {
+        "tr": "Deniz Kabuğu · Akşam Işıkları",
+        "en": "Seashell · Evening Lights",
+        "az": "Dəniz qabığı · Axşam işıqları",
+        "es": "Concha · Luces nocturnas",
+        "ru": "Ракушка · Вечерние огни"
+      },
+      "subject": "Miniature Worlds, Seashell, pearl theater",
+      "tags": [
+        "Deniz Kabuğu"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-minyatur-075",
+      "file": "075-minyatur.png",
+      "tier": 6,
+      "titles": {
+        "tr": "Çaydanlık · Akşam Işıkları",
+        "en": "Teapot · Evening Lights",
+        "az": "Çaydan · Axşam işıqları",
+        "es": "Tetera · Luces nocturnas",
+        "ru": "Чайник · Вечерние огни"
+      },
+      "subject": "Miniature Worlds, Teapot, lantern bazaar",
+      "tags": [
+        "Çaydanlık"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-minyatur-076",
+      "file": "076-minyatur.png",
+      "tier": 6,
+      "titles": {
+        "tr": "Fener · Akşam Işıkları",
+        "en": "Lantern · Evening Lights",
+        "az": "Fənər · Axşam işıqları",
+        "es": "Farol · Luces nocturnas",
+        "ru": "Фонарь · Вечерние огни"
+      },
+      "subject": "Miniature Worlds, Lantern, candle balconies",
+      "tags": [
+        "Fener"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-minyatur-077",
+      "file": "077-minyatur.png",
+      "tier": 6,
+      "titles": {
+        "tr": "Bavul · Akşam Işıkları",
+        "en": "Suitcase · Evening Lights",
+        "az": "Çamadan · Axşam işıqları",
+        "es": "Maleta · Luces nocturnas",
+        "ru": "Чемодан · Вечерние огни"
+      },
+      "subject": "Miniature Worlds, Suitcase, night cinema",
+      "tags": [
+        "Bavul"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-minyatur-078",
+      "file": "078-minyatur.png",
+      "tier": 6,
+      "titles": {
+        "tr": "Kavanoz · Akşam Işıkları",
+        "en": "Jar · Evening Lights",
+        "az": "Banka · Axşam işıqları",
+        "es": "Tarro · Luces nocturnas",
+        "ru": "Банка · Вечерние огни"
+      },
+      "subject": "Miniature Worlds, Jar, greenhouse",
+      "tags": [
+        "Kavanoz"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-minyatur-079",
+      "file": "079-minyatur.png",
+      "tier": 7,
+      "titles": {
+        "tr": "Kitap · Saklı Diyar",
+        "en": "Book · Hidden Realm",
+        "az": "Kitab · Gizli diyar",
+        "es": "Libro · Reino escondido",
+        "ru": "Книга · Тайный край"
+      },
+      "subject": "Miniature Worlds, Book, canyon monastery",
+      "tags": [
+        "Kitap"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      },
+      "grid": [
+        500,
+        400
+      ],
+      "colors": 44
+    },
+    {
+      "id": "sample-minyatur-080",
+      "file": "080-minyatur.png",
+      "tier": 7,
+      "titles": {
+        "tr": "Çizme · Saklı Diyar",
+        "en": "Boot · Hidden Realm",
+        "az": "Çəkmə · Gizli diyar",
+        "es": "Bota · Reino escondido",
+        "ru": "Сапог · Тайный край"
+      },
+      "subject": "Miniature Worlds, Boot, alpine waterfall town",
+      "tags": [
+        "Çizme"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      },
+      "grid": [
+        800,
+        640
+      ],
+      "colors": 52
+    },
+    {
+      "id": "sample-minyatur-081",
+      "file": "081-minyatur.png",
+      "tier": 7,
+      "titles": {
+        "tr": "Cep Saati · Saklı Diyar",
+        "en": "Pocket Watch · Hidden Realm",
+        "az": "Cib saatı · Gizli diyar",
+        "es": "Reloj de bolsillo · Reino escondido",
+        "ru": "Карманные часы · Тайный край"
+      },
+      "subject": "Miniature Worlds, Pocket Watch, mechanical garden",
+      "tags": [
+        "Cep Saati"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      },
+      "grid": [
+        1080,
+        864
+      ],
+      "colors": 60
+    },
+    {
+      "id": "sample-minyatur-082",
+      "file": "082-minyatur.png",
+      "tier": 7,
+      "titles": {
+        "tr": "Deniz Kabuğu · Saklı Diyar",
+        "en": "Seashell · Hidden Realm",
+        "az": "Dəniz qabığı · Gizli diyar",
+        "es": "Concha · Reino escondido",
+        "ru": "Ракушка · Тайный край"
+      },
+      "subject": "Miniature Worlds, Seashell, spiral palace",
+      "tags": [
+        "Deniz Kabuğu"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      },
+      "grid": [
+        1280,
+        800
+      ],
+      "colors": 60
+    },
+    {
+      "id": "sample-minyatur-083",
+      "file": "083-minyatur.png",
+      "tier": 7,
+      "titles": {
+        "tr": "Çaydanlık · Saklı Diyar",
+        "en": "Teapot · Hidden Realm",
+        "az": "Çaydan · Gizli diyar",
+        "es": "Tetera · Reino escondido",
+        "ru": "Чайник · Тайный край"
+      },
+      "subject": "Miniature Worlds, Teapot, cloud village",
+      "tags": [
+        "Çaydanlık"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      },
+      "grid": [
+        1280,
+        800
+      ],
+      "colors": 60
+    },
+    {
+      "id": "sample-minyatur-084",
+      "file": "084-minyatur.png",
+      "tier": 7,
+      "titles": {
+        "tr": "Fener · Saklı Diyar",
+        "en": "Lantern · Hidden Realm",
+        "az": "Fənər · Gizli diyar",
+        "es": "Farol · Reino escondido",
+        "ru": "Фонарь · Тайный край"
+      },
+      "subject": "Miniature Worlds, Lantern, crystal city",
+      "tags": [
+        "Fener"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      },
+      "grid": [
+        1440,
+        960
+      ],
+      "colors": 60
+    },
+    {
+      "id": "sample-minyatur-085",
+      "file": "085-minyatur.png",
+      "tier": 7,
+      "titles": {
+        "tr": "Bavul · Saklı Diyar",
+        "en": "Suitcase · Hidden Realm",
+        "az": "Çamadan · Gizli diyar",
+        "es": "Maleta · Reino escondido",
+        "ru": "Чемодан · Тайный край"
+      },
+      "subject": "Miniature Worlds, Suitcase, velvet circus",
+      "tags": [
+        "Bavul"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      },
+      "grid": [
+        1600,
+        1000
+      ],
+      "colors": 60
+    },
+    {
+      "id": "sample-minyatur-086",
+      "file": "086-minyatur.png",
+      "tier": 7,
+      "titles": {
+        "tr": "Kavanoz · Saklı Diyar",
+        "en": "Jar · Hidden Realm",
+        "az": "Banka · Gizli diyar",
+        "es": "Tarro · Reino escondido",
+        "ru": "Банка · Тайный край"
+      },
+      "subject": "Miniature Worlds, Jar, moss canopy village",
+      "tags": [
+        "Kavanoz"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      },
+      "grid": [
+        1600,
+        1000
+      ],
+      "colors": 60
+    },
+    {
+      "id": "sample-minyatur-087",
+      "file": "087-minyatur.png",
+      "tier": 7,
+      "titles": {
+        "tr": "Küre · Saklı Diyar",
+        "en": "Globe · Hidden Realm",
+        "az": "Kürə · Gizli diyar",
+        "es": "Esfera · Reino escondido",
+        "ru": "Сфера · Тайный край"
+      },
+      "subject": "Miniature Worlds, Globe, floating archipelago",
+      "tags": [
+        "Küre"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      },
+      "grid": [
+        1600,
+        1000
+      ],
+      "colors": 60
+    },
+    {
+      "id": "sample-minyatur-088",
+      "file": "088-minyatur.png",
+      "tier": 7,
+      "titles": {
+        "tr": "Fincan · Saklı Diyar",
+        "en": "Teacup · Hidden Realm",
+        "az": "Fincan · Gizli diyar",
+        "es": "Taza · Reino escondido",
+        "ru": "Чашка · Тайный край"
+      },
+      "subject": "Miniature Worlds, Teacup, tea terrace village",
+      "tags": [
+        "Fincan"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      },
+      "grid": [
+        1600,
+        1000
+      ],
+      "colors": 60
+    },
+    {
+      "id": "sample-minyatur-089",
+      "file": "089-minyatur.png",
+      "tier": 7,
+      "titles": {
+        "tr": "Ceviz Kabuğu · Saklı Diyar",
+        "en": "Walnut Shell · Hidden Realm",
+        "az": "Qoz qabığı · Gizli diyar",
+        "es": "Cáscara de nuez · Reino escondido",
+        "ru": "Скорлупа ореха · Тайный край"
+      },
+      "subject": "Miniature Worlds, Walnut Shell, forest capital",
+      "tags": [
+        "Ceviz Kabuğu"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      },
+      "grid": [
+        1920,
+        1080
+      ],
+      "colors": 60
+    },
+    {
+      "id": "sample-minyatur-090",
+      "file": "090-minyatur.png",
+      "tier": 7,
+      "titles": {
+        "tr": "Kibrit Kutusu · Saklı Diyar",
+        "en": "Matchbox · Hidden Realm",
+        "az": "Kibrit qutusu · Gizli diyar",
+        "es": "Caja de cerillas · Reino escondido",
+        "ru": "Коробок · Тайный край"
+      },
+      "subject": "Miniature Worlds, Matchbox, folding railway town",
+      "tags": [
+        "Kibrit Kutusu"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      },
+      "grid": [
+        1920,
+        1080
+      ],
+      "colors": 60
+    },
+    {
+      "id": "sample-minyatur-091",
+      "file": "091-minyatur.png",
+      "tier": 7,
+      "titles": {
+        "tr": "Şişe · Saklı Diyar",
+        "en": "Bottle · Hidden Realm",
+        "az": "Şüşə · Gizli diyar",
+        "es": "Botella · Reino escondido",
+        "ru": "Бутылка · Тайный край"
+      },
+      "subject": "Miniature Worlds, Bottle, storm island castle",
+      "tags": [
+        "Şişe"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      },
+      "grid": [
+        1920,
+        1080
+      ],
+      "colors": 60
+    }
+  ]
+}
