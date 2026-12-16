@@ -49,6 +49,8 @@ pixel_coloring = [
   "resources/paintings/sample-masallar-*.pcolor",
   "resources/paintings/sample-mitoloji-*.pcolor",
   "resources/paintings/sample-kasifler-*.pcolor",
+  "resources/paintings/sample-bilim-*.pcolor",
+  "resources/paintings/sample-mutfak-*.pcolor",
 ]
 
 [tool.pytest.ini_options]

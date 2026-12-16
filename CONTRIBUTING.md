@@ -13,10 +13,12 @@ python -m pip install -e '.[dev]'
 Linux'ta Qt'nin offscreen testleri için `libegl1` sistem paketi gerekir
 (`sudo apt install libegl1`). Test edilen sürümler `requirements-tested.txt` içindedir.
 
+Tam test paketi, mağazanın 13 ZIP dosyasını geçici olarak indirir ve SHA-256 ile doğrular. Test sonunda yalnızca testin eklediği dosyalar kaldırılır. Çevrimdışı çalıştırmak için ZIP arşivlerinin bulunduğu klasörü `PIXEL_STORE_FIXTURES` ile belirtin. Normal oyunda bu adıma gerek yoktur.
+
 Değişiklik göndermeden önce:
 
 ```bash
-python -m pytest -q
+PIXEL_STORE_DOWNLOAD=1 python -m pytest -q
 python -m ruff check
 QT_QPA_PLATFORM=offscreen python run.py --smoke-test --data-dir /tmp/piksel-atolyesi-smoke
 ```

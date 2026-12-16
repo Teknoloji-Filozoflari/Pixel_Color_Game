@@ -31,7 +31,7 @@ GitHub Releases üzerinden isteğe bağlı ZIP paketleri olarak indirilir.
 
 Uygulama içi **Mağaza** ekranından bir dokunuşla indirilir; tarayıcı açılmaz.
 
-Kaynak koddan çalıştırırken `python packaging/build_content_packs.py --pack cat-uzay --pack cat-mitoloji --pack cat-tarih` komutu üç genişletilmiş paketi hazırlar. Mağaza, `dist/content-packs/` içindeki ZIP dosyasının SHA-256 özeti katalogla eşleşirse paketi yerelden kurar. Diğer durumlarda indirme adresini kullanır.
+Kaynak koddan çalıştırırken mağaza aynı sürümlü ZIP dosyalarını kullanır.
 
 ## Mağazada paket yaşam döngüsü
 
@@ -85,19 +85,9 @@ Yeni kategoriler mağazanın `store/` klasörüne eklenir. Yeni bir şema veya i
 - `index_url` — imzalı katalog adresi; `serial` — gömülü manifestin seri numarası
 - Her pack: `id`, `category`, `bundled`, `version`, `bytes`, `sha256`, `file`, `painting_ids`
 
-## Pack ZIP üretimi
+## Mağaza paketleri ve testler
 
-Kaynak ağaçta tüm `.pcolor` dosyaları durur (içerik testleri ve pack üretimi için).
-Dağıtım paketlerinden (AppImage/Snap/Windows/macOS) yalnızca çekirdek kategorilerin
-`.pcolor` dosyaları bırakılır.
-
-```bash
-python3 packaging/build_content_packs.py --out-dir dist/content-packs
-python3 packaging/build_content_packs.py --pack cat-uzay   # yalnız bir paket
-```
-
-ZIP'ler deterministiktir (sabit zaman damgası, sıralı üyeler): içeriği değişmeyen paketin
-SHA-256'sı değişmez. Komut manifestteki `bytes` / `sha256` alanlarını günceller.
+Oyun deposunda beş çevrimdışı kategorinin 455 boyaması bulunur. İndirilebilir 13 paketin asıl dosyaları mağaza deposundadır. Test için `PIXEL_STORE_DOWNLOAD=1 python -m pytest -q` komutu manifestteki sürümleri indirir, özetlerini doğrular ve işi bitince geçici dosyaları temizler. İnternetsiz test için ZIP klasörünü `PIXEL_STORE_FIXTURES` ile belirtin.
 
 ## Yayınlama
 
