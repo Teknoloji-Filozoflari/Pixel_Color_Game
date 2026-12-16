@@ -27,6 +27,7 @@ GitHub Releases üzerinden isteğe bağlı ZIP paketleri olarak indirilir.
 - Mitoloji
 - Keşifler
 - Bilim Dünyası
+- Dünya Mutfağı
 
 Uygulama içi **Mağaza** ekranından bir dokunuşla indirilir; tarayıcı açılmaz.
 
@@ -68,52 +69,18 @@ Yeni kategori veya paket güncellemesi için uygulama sürümü gerekmez. Mağaz
 - Katalog; paketleri, uzak resimlerin katalog girdilerini, başlık çevirilerini, kategori
   sırasını ve kategori adı / mağaza açıklaması çevirilerini taşır.
 
-### Anahtar kurulumu (bir kez)
+### Yayımlama ve güven
 
-```bash
-python tools/catalog/keygen.py --out ~/guvenli-yer/catalog-signing.key
-```
+[Mağaza deposu](https://github.com/Teknoloji-Filozoflari/Pixel_Color_Game_Store) paketleri üretir ve oyun istemcisiyle indirip doğrular. Anahtar yalnızca mağaza deposunun Actions Secrets bölümünde tutulur. İmzalama etkinleşince uygulamanın güveneceği açık anahtarı bağımsız olarak doğrulayıp `catalog_keys.py` dosyasına sabitleyin. Uygulama indirilen bir anahtara otomatik olarak güvenmez.
 
-1. Çıkan **public key** değerini `catalog_keys.py` içindeki `PUBLIC_KEYS` listesine ekle ve bir
-   uygulama sürümü yayımla (eski sürümler uzak katalogu kullanmaz, gömülü manifestle çalışır).
-2. Anahtar dosyasındaki hex satırını GitHub'da **Settings → Secrets → Actions** altında
-   `CATALOG_SIGNING_KEY` olarak kaydet. Dosyayı depoya koyma; çevrim dışı yedekle.
-3. Anahtar değiştirirken önce yeni anahtarı listeye ekleyip yayımla, sonra yeni anahtarla imzala.
-
-### Katalog yayımlama
-
-Actions → **Publish signed catalog** → `serial` (her seferinde büyüyen sayı, örn. `2026120501`).
-İş akışı `tools/catalog/build_index.py --sign` ile katalogu üretir ve `content-index`
-sürümüne yükler. Yerelde denemek için:
-
-```bash
-python tools/catalog/build_index.py --serial 2026120501 --out dist/catalog
-```
-
-## Yeni kategori ekleme
-
-```bash
-python tools/new_category.py "Su Altı" sualti --description "Su altı dünyası sahneleri." \
-  --name-en Underwater --name-az Sualtı --name-es "Bajo el agua" --name-ru "Под водой"
-# packaging/sources/sualti/content.json + ham PNG'ler (docs/STIL-REHBERI.md)
-python tools/content/pipeline.py build packaging/sources/sualti --install   # seviyeler + kalite raporu
-# … pack-entry.json girdisini manifest.json'a ekle …
-python tools/validate_category.py "Su Altı"
-python packaging/build_content_packs.py --pack cat-sualti
-```
-
-`validate_category.py`: `.pcolor` okunabilirliği ve kimliği, katalog/manifest tutarlılığı,
-zorluk merdiveni (hücre ve renk aralıkları), yinelenen kimlik, kullanılmayan palet rengi,
-**beş dilde başlık**, kategori adı ve mağaza açıklaması çevirileri. Hata varsa çıkış kodu 1.
-`painting_titles.json` girdileri her zaman `{"en": …, "az": …, "es": …, "ru": …}` sözlüğüdür;
-düz metin girdi Türkçe dışındaki dillerde oyunun açılmasını engelliyordu (B-17).
+Yeni kategoriler mağazanın `store/` klasörüne eklenir. Yeni bir şema veya imzalama anahtarı gerektiğinde oyun sürümü de güncellenir. Gömülü liste, çevrimdışı kullanım ve geri dönüş için son doğrulanmış paketleri içerir.
 
 ## Manifest
 
 `src/pixel_coloring/resources/packs/manifest.json`
 
 - `base_url` — GitHub Release asset kökü
-  örn. `https://github.com/Teknoloji-Filozoflari/Pixel_Color_Game/releases/download/content-v1/`
+  örn. `https://github.com/Teknoloji-Filozoflari/Pixel_Color_Game_Store/releases/download/content-v1/`
 - `release_tag` — asset’lerin yayınlandığı tag (`content-v1`)
 - `index_url` — imzalı katalog adresi; `serial` — gömülü manifestin seri numarası
 - Her pack: `id`, `category`, `bundled`, `version`, `bytes`, `sha256`, `file`, `painting_ids`
@@ -134,12 +101,7 @@ SHA-256'sı değişmez. Komut manifestteki `bytes` / `sha256` alanlarını günc
 
 ## Yayınlama
 
-1. `python3 packaging/build_content_packs.py --pack <id>`
-2. ZIP'i `content-v1` (manifestteki `release_tag`) sürümüne asset olarak yükle; ad, `file` alanıyla
-   birebir aynı olmalı. Dosya adları sürümlüdür (`pack-uzay-v2.zip`), eski sürüm silinmez.
-3. Katalogu yeni `serial` ile yayımla (yukarıda). Uygulama sürümü gerekmez.
-
-İçerik değişince pack `version` değerini ve dosya adındaki `-vN` ekini artır.
+İndirilebilir içerik için mağaza deposundaki **Publish store** iş akışını kullanın. Eski ZIP dosyalarını değiştirmeyin. Paket değişince sürüm numarasını ve dosya adını birlikte güncelleyin.
 
 ## Snap
 

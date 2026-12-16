@@ -1,0 +1,51 @@
+name: Verify live store
+on:
+  workflow_dispatch:
+  pull_request:
+    paths:
+      - 'src/pixel_coloring/services/catalog_keys.py'
+      - 'src/pixel_coloring/resources/packs/manifest.json'
+      - '.github/workflows/verify-store.yml'
+  push:
+    branches: [store/independent-catalog, main]
+    paths:
+      - 'src/pixel_coloring/services/catalog_keys.py'
+      - 'src/pixel_coloring/resources/packs/manifest.json'
+      - '.github/workflows/verify-store.yml'
+permissions:
+  contents: read
+jobs:
+  signed-index:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Check the embedded key and the public release
+        env:
+          PYTHONPATH: src
+        run: |
+          python3 - <<'PY'
+          from pathlib import Path
+          from tempfile import TemporaryDirectory
+          from pixel_coloring.services import catalog_index as ci, packs
+          with TemporaryDirectory() as folder:
+              root = Path(folder)
+              assert ci.refresh(root) == "updated"
+              index = ci.load_cached(root)
+              assert index and index["serial"] >= ci.embedded_serial()
+              assert ci.refresh(root) == "current"
+              assert len(packs.bundled_painting_ids()) == 455
+              assert index["base_url"] == packs.embedded_manifest()["base_url"]
+              live = {p["id"]: p for p in index["packs"]}
+              for p in packs.embedded_manifest()["packs"]:
+                  if p["bundled"]:
+                      assert p["id"] not in live
+                      continue
+                  published = live[p["id"]]
+                  assert published["version"] >= p["version"]
+                  if published["version"] == p["version"]:
+                      assert published["sha256"] == p["sha256"]
+              print("Verified", len(live), "packs and", len(index["catalog"]), "paintings")
+          PY

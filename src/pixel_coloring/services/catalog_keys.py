@@ -1,9 +1,10 @@
-"""Ed25519 public keys (hex) trusted for the signed remote catalog index.
+"""Pinned Ed25519 verification keys for Pixel_Color_Game_Store.
 
-Empty means the remote catalog is switched off and the shipped manifest is used.
-Generate a key pair with ``python tools/catalog/keygen.py``; put the public key here and the
-private key only in the ``CATALOG_SIGNING_KEY`` repository secret. To rotate, add the new key,
-release, then sign with it and later drop the old one.
+Keep the signing seed only in the store's CATALOG_SIGNING_KEY secret.
+Ship the next public key before rotating the signer. Never trust a key
+provided by an unverified catalog.
 """
 
-PUBLIC_KEYS: list[str] = []
+PUBLIC_KEYS: list[str] = [
+    "48d0a303434888cbbef3fc2b88f3cba4dcb9884d8b90192f23f3c315d13450a9",
+]
