@@ -1,7 +1,7 @@
-"""Faz 4: the plans of the new downloadable categories (images come later).
+"""Faz 4: source plans of downloadable categories.
 
 Each plan is a complete content.json: 91 items on the 7-tier ladder, titles in five
-languages, committed prompts, the category wired into the store but not shipped yet.
+languages, committed prompts, and a store registration.
 """
 
 import json
@@ -41,7 +41,8 @@ PLANS = {
     "ortacag": "Orta Çağ Dünyası",
     "astronomi": "Astronomi",
 }
-PLANNED = (*PLANS, "sualti")
+SHIPPED = {"bilim"}
+PLANNED = (*(slug for slug in PLANS if slug not in SHIPPED), "sualti")
 
 
 def package(slug):
@@ -97,7 +98,7 @@ def test_prompts_are_committed_and_safe(slug):
 
 
 @pytest.mark.parametrize("slug", PLANS)
-def test_category_is_registered_and_translated_but_not_shipped(slug):
+def test_category_registration_translation_and_release_status(slug):
     name = PLANS[slug]
     assert name in REMOTE_CATEGORIES and name in CATEGORY_ORDER
     translations = json.loads((RES / "translations.json").read_text("utf-8"))
@@ -106,7 +107,14 @@ def test_category_is_registered_and_translated_but_not_shipped(slug):
     for key in (name, entry["description"]):
         assert all(translations[key][lang] for lang in ("en", "az", "es", "ru")), key
     shipped = json.loads((RES / "packs/manifest.json").read_text("utf-8"))
-    assert entry["id"] not in {pack["id"] for pack in shipped["packs"]}
+    packs = {pack["id"]: pack for pack in shipped["packs"]}
+    if slug in SHIPPED:
+        pack = packs[entry["id"]]
+        assert not pack["bundled"] and pack["category"] == name
+        assert pack["painting_count"] == 91
+        assert set(pack["painting_ids"]) == {item.id for item in package(slug).items}
+    else:
+        assert entry["id"] not in packs
 
 
 def test_ancient_world_does_not_repeat_tarih_monuments():
