@@ -3,7 +3,7 @@
   "release_tag": "content-v1",
   "base_url": "https://github.com/Teknoloji-Filozoflari/Pixel_Color_Game_Store/releases/download/content-v1/",
   "index_url": "https://github.com/Teknoloji-Filozoflari/Pixel_Color_Game_Store/releases/download/content-index/catalog-index.json",
-  "serial": 0,
+  "serial": 3,
   "packs": [
     {
       "id": "cat-doga",

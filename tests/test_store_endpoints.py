@@ -11,3 +11,11 @@ def test_store_endpoints_and_offline_core():
     for pack in manifest["packs"]:
         if not pack["bundled"]:
             assert pack_download_url(pack, manifest) == base + "content-v1/" + pack["file"]
+
+
+def test_production_catalog_has_a_trust_anchor():
+    from pixel_coloring.services import catalog_index
+
+    assert catalog_index.PUBLIC_KEYS
+    assert all(len(bytes.fromhex(key)) == 32 for key in catalog_index.PUBLIC_KEYS)
+    assert catalog_index.embedded_serial() >= 3
