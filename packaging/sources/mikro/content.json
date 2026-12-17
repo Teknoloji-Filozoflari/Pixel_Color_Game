@@ -1,0 +1,2076 @@
+{
+  "schema": 1,
+  "category": "Mikro Dünya",
+  "id_prefix": "sample-mikro-",
+  "interpretation": "Büyütülmüş doğal ayrıntılar.",
+  "prompt_block": "Extreme macro view of natural structures. Enlarge the focal detail. No labels, diagrams or miniature buildings.",
+  "items": [
+    {
+      "id": "sample-mikro-001",
+      "file": "001-mikro.png",
+      "tier": 1,
+      "titles": {
+        "tr": "Yaprak · Ana Biçim",
+        "en": "Leaf · Basic Form",
+        "az": "Yarpaq · Əsas forma",
+        "es": "Hoja · Forma básica",
+        "ru": "Лист · Основная форма"
+      },
+      "subject": "Micro World, Leaf, clover leaflet",
+      "tags": [
+        "Yaprak"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-mikro-002",
+      "file": "002-mikro.png",
+      "tier": 1,
+      "titles": {
+        "tr": "Polen · Ana Biçim",
+        "en": "Pollen · Basic Form",
+        "az": "Tozcuq · Əsas forma",
+        "es": "Polen · Forma básica",
+        "ru": "Пыльца · Основная форма"
+      },
+      "subject": "Micro World, Pollen, gold sphere",
+      "tags": [
+        "Polen"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-mikro-003",
+      "file": "003-mikro.png",
+      "tier": 1,
+      "titles": {
+        "tr": "Kristal · Ana Biçim",
+        "en": "Crystal · Basic Form",
+        "az": "Kristal · Əsas forma",
+        "es": "Cristal · Forma básica",
+        "ru": "Кристалл · Основная форма"
+      },
+      "subject": "Micro World, Crystal, quartz point",
+      "tags": [
+        "Kristal"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-mikro-004",
+      "file": "004-mikro.png",
+      "tier": 1,
+      "titles": {
+        "tr": "Kanat · Ana Biçim",
+        "en": "Wing · Basic Form",
+        "az": "Qanad · Əsas forma",
+        "es": "Ala · Forma básica",
+        "ru": "Крыло · Основная форма"
+      },
+      "subject": "Micro World, Wing, orange spot",
+      "tags": [
+        "Kanat"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-mikro-005",
+      "file": "005-mikro.png",
+      "tier": 1,
+      "titles": {
+        "tr": "Yosun · Ana Biçim",
+        "en": "Moss · Basic Form",
+        "az": "Mamır · Əsas forma",
+        "es": "Musgo · Forma básica",
+        "ru": "Мох · Основная форма"
+      },
+      "subject": "Micro World, Moss, green shoot",
+      "tags": [
+        "Yosun"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-mikro-006",
+      "file": "006-mikro.png",
+      "tier": 1,
+      "titles": {
+        "tr": "Kum · Ana Biçim",
+        "en": "Sand · Basic Form",
+        "az": "Qum · Əsas forma",
+        "es": "Arena · Forma básica",
+        "ru": "Песок · Основная форма"
+      },
+      "subject": "Micro World, Sand, amber grain",
+      "tags": [
+        "Kum"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-mikro-007",
+      "file": "007-mikro.png",
+      "tier": 1,
+      "titles": {
+        "tr": "Petek · Ana Biçim",
+        "en": "Honeycomb · Basic Form",
+        "az": "Şan · Əsas forma",
+        "es": "Panal · Forma básica",
+        "ru": "Соты · Основная форма"
+      },
+      "subject": "Micro World, Honeycomb, wax cell",
+      "tags": [
+        "Petek"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-mikro-008",
+      "file": "008-mikro.png",
+      "tier": 1,
+      "titles": {
+        "tr": "Tüy · Ana Biçim",
+        "en": "Feather · Basic Form",
+        "az": "Lələk · Əsas forma",
+        "es": "Pluma · Forma básica",
+        "ru": "Перо · Основная форма"
+      },
+      "subject": "Micro World, Feather, blue tip",
+      "tags": [
+        "Tüy"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-mikro-009",
+      "file": "009-mikro.png",
+      "tier": 1,
+      "titles": {
+        "tr": "Damla · Ana Biçim",
+        "en": "Droplet · Basic Form",
+        "az": "Damcı · Əsas forma",
+        "es": "Gota · Forma básica",
+        "ru": "Капля · Основная форма"
+      },
+      "subject": "Micro World, Droplet, dew bead",
+      "tags": [
+        "Damla"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-mikro-010",
+      "file": "010-mikro.png",
+      "tier": 1,
+      "titles": {
+        "tr": "Tohum · Ana Biçim",
+        "en": "Seed · Basic Form",
+        "az": "Toxum · Əsas forma",
+        "es": "Semilla · Forma básica",
+        "ru": "Семя · Основная форма"
+      },
+      "subject": "Micro World, Seed, sunflower seed",
+      "tags": [
+        "Tohum"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-mikro-011",
+      "file": "011-mikro.png",
+      "tier": 1,
+      "titles": {
+        "tr": "Sedef · Ana Biçim",
+        "en": "Nacre · Basic Form",
+        "az": "Sədəf · Əsas forma",
+        "es": "Nácar · Forma básica",
+        "ru": "Перламутр · Основная форма"
+      },
+      "subject": "Micro World, Nacre, pearl disk",
+      "tags": [
+        "Sedef"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-mikro-012",
+      "file": "012-mikro.png",
+      "tier": 1,
+      "titles": {
+        "tr": "Lif · Ana Biçim",
+        "en": "Fiber · Basic Form",
+        "az": "Lif · Əsas forma",
+        "es": "Fibra · Forma básica",
+        "ru": "Волокно · Основная форма"
+      },
+      "subject": "Micro World, Fiber, wool loop",
+      "tags": [
+        "Lif"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-mikro-013",
+      "file": "013-mikro.png",
+      "tier": 1,
+      "titles": {
+        "tr": "Buz · Ana Biçim",
+        "en": "Ice · Basic Form",
+        "az": "Buz · Əsas forma",
+        "es": "Hielo · Forma básica",
+        "ru": "Лёд · Основная форма"
+      },
+      "subject": "Micro World, Ice, snow plate",
+      "tags": [
+        "Buz"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-mikro-014",
+      "file": "014-mikro.png",
+      "tier": 2,
+      "titles": {
+        "tr": "Kum · Kenar",
+        "en": "Sand · Edge",
+        "az": "Qum · Kənar",
+        "es": "Arena · Borde",
+        "ru": "Песок · Край"
+      },
+      "subject": "Micro World, Sand, chipped garnet",
+      "tags": [
+        "Kum"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-mikro-015",
+      "file": "015-mikro.png",
+      "tier": 2,
+      "titles": {
+        "tr": "Petek · Kenar",
+        "en": "Honeycomb · Edge",
+        "az": "Şan · Kənar",
+        "es": "Panal · Borde",
+        "ru": "Соты · Край"
+      },
+      "subject": "Micro World, Honeycomb, wax lip",
+      "tags": [
+        "Petek"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-mikro-016",
+      "file": "016-mikro.png",
+      "tier": 2,
+      "titles": {
+        "tr": "Tüy · Kenar",
+        "en": "Feather · Edge",
+        "az": "Lələk · Kənar",
+        "es": "Pluma · Borde",
+        "ru": "Перо · Край"
+      },
+      "subject": "Micro World, Feather, notched vane",
+      "tags": [
+        "Tüy"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-mikro-017",
+      "file": "017-mikro.png",
+      "tier": 2,
+      "titles": {
+        "tr": "Damla · Kenar",
+        "en": "Droplet · Edge",
+        "az": "Damcı · Kənar",
+        "es": "Gota · Borde",
+        "ru": "Капля · Край"
+      },
+      "subject": "Micro World, Droplet, bright bead rim",
+      "tags": [
+        "Damla"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-mikro-018",
+      "file": "018-mikro.png",
+      "tier": 2,
+      "titles": {
+        "tr": "Tohum · Kenar",
+        "en": "Seed · Edge",
+        "az": "Toxum · Kənar",
+        "es": "Semilla · Borde",
+        "ru": "Семя · Край"
+      },
+      "subject": "Micro World, Seed, maple seed tip",
+      "tags": [
+        "Tohum"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-mikro-019",
+      "file": "019-mikro.png",
+      "tier": 2,
+      "titles": {
+        "tr": "Sedef · Kenar",
+        "en": "Nacre · Edge",
+        "az": "Sədəf · Kənar",
+        "es": "Nácar · Borde",
+        "ru": "Перламутр · Край"
+      },
+      "subject": "Micro World, Nacre, shell lip",
+      "tags": [
+        "Sedef"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-mikro-020",
+      "file": "020-mikro.png",
+      "tier": 2,
+      "titles": {
+        "tr": "Lif · Kenar",
+        "en": "Fiber · Edge",
+        "az": "Lif · Kənar",
+        "es": "Fibra · Borde",
+        "ru": "Волокно · Край"
+      },
+      "subject": "Micro World, Fiber, cotton end",
+      "tags": [
+        "Lif"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-mikro-021",
+      "file": "021-mikro.png",
+      "tier": 2,
+      "titles": {
+        "tr": "Buz · Kenar",
+        "en": "Ice · Edge",
+        "az": "Buz · Kənar",
+        "es": "Hielo · Borde",
+        "ru": "Лёд · Край"
+      },
+      "subject": "Micro World, Ice, frost tooth",
+      "tags": [
+        "Buz"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-mikro-022",
+      "file": "022-mikro.png",
+      "tier": 2,
+      "titles": {
+        "tr": "Yaprak · Kenar",
+        "en": "Leaf · Edge",
+        "az": "Yarpaq · Kənar",
+        "es": "Hoja · Borde",
+        "ru": "Лист · Край"
+      },
+      "subject": "Micro World, Leaf, holly serrations",
+      "tags": [
+        "Yaprak"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-mikro-023",
+      "file": "023-mikro.png",
+      "tier": 2,
+      "titles": {
+        "tr": "Polen · Kenar",
+        "en": "Pollen · Edge",
+        "az": "Tozcuq · Kənar",
+        "es": "Polen · Borde",
+        "ru": "Пыльца · Край"
+      },
+      "subject": "Micro World, Pollen, scalloped rim",
+      "tags": [
+        "Polen"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-mikro-024",
+      "file": "024-mikro.png",
+      "tier": 2,
+      "titles": {
+        "tr": "Kristal · Kenar",
+        "en": "Crystal · Edge",
+        "az": "Kristal · Kənar",
+        "es": "Cristal · Borde",
+        "ru": "Кристалл · Край"
+      },
+      "subject": "Micro World, Crystal, salt corner",
+      "tags": [
+        "Kristal"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-mikro-025",
+      "file": "025-mikro.png",
+      "tier": 2,
+      "titles": {
+        "tr": "Kanat · Kenar",
+        "en": "Wing · Edge",
+        "az": "Qanad · Kənar",
+        "es": "Ala · Borde",
+        "ru": "Крыло · Край"
+      },
+      "subject": "Micro World, Wing, swallowtail scallop",
+      "tags": [
+        "Kanat"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-mikro-026",
+      "file": "026-mikro.png",
+      "tier": 2,
+      "titles": {
+        "tr": "Yosun · Kenar",
+        "en": "Moss · Edge",
+        "az": "Mamır · Kənar",
+        "es": "Musgo · Borde",
+        "ru": "Мох · Край"
+      },
+      "subject": "Micro World, Moss, curled leaf",
+      "tags": [
+        "Yosun"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-mikro-027",
+      "file": "027-mikro.png",
+      "tier": 3,
+      "titles": {
+        "tr": "Sedef · Doku",
+        "en": "Nacre · Texture",
+        "az": "Sədəf · Faktura",
+        "es": "Nácar · Textura",
+        "ru": "Перламутр · Фактура"
+      },
+      "subject": "Micro World, Nacre, shell ridges",
+      "tags": [
+        "Sedef"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-mikro-028",
+      "file": "028-mikro.png",
+      "tier": 3,
+      "titles": {
+        "tr": "Lif · Doku",
+        "en": "Fiber · Texture",
+        "az": "Lif · Faktura",
+        "es": "Fibra · Textura",
+        "ru": "Волокно · Фактура"
+      },
+      "subject": "Micro World, Fiber, flax strands",
+      "tags": [
+        "Lif"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-mikro-029",
+      "file": "029-mikro.png",
+      "tier": 3,
+      "titles": {
+        "tr": "Buz · Doku",
+        "en": "Ice · Texture",
+        "az": "Buz · Faktura",
+        "es": "Hielo · Textura",
+        "ru": "Лёд · Фактура"
+      },
+      "subject": "Micro World, Ice, frozen bubbles",
+      "tags": [
+        "Buz"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-mikro-030",
+      "file": "030-mikro.png",
+      "tier": 3,
+      "titles": {
+        "tr": "Yaprak · Doku",
+        "en": "Leaf · Texture",
+        "az": "Yarpaq · Faktura",
+        "es": "Hoja · Textura",
+        "ru": "Лист · Фактура"
+      },
+      "subject": "Micro World, Leaf, sage hairs",
+      "tags": [
+        "Yaprak"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-mikro-031",
+      "file": "031-mikro.png",
+      "tier": 3,
+      "titles": {
+        "tr": "Polen · Doku",
+        "en": "Pollen · Texture",
+        "az": "Tozcuq · Faktura",
+        "es": "Polen · Textura",
+        "ru": "Пыльца · Фактура"
+      },
+      "subject": "Micro World, Pollen, sunflower spines",
+      "tags": [
+        "Polen"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-mikro-032",
+      "file": "032-mikro.png",
+      "tier": 3,
+      "titles": {
+        "tr": "Kristal · Doku",
+        "en": "Crystal · Texture",
+        "az": "Kristal · Faktura",
+        "es": "Cristal · Textura",
+        "ru": "Кристалл · Фактура"
+      },
+      "subject": "Micro World, Crystal, tourmaline grooves",
+      "tags": [
+        "Kristal"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-mikro-033",
+      "file": "033-mikro.png",
+      "tier": 3,
+      "titles": {
+        "tr": "Kanat · Doku",
+        "en": "Wing · Texture",
+        "az": "Qanad · Faktura",
+        "es": "Ala · Textura",
+        "ru": "Крыло · Фактура"
+      },
+      "subject": "Micro World, Wing, overlapping scales",
+      "tags": [
+        "Kanat"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-mikro-034",
+      "file": "034-mikro.png",
+      "tier": 3,
+      "titles": {
+        "tr": "Yosun · Doku",
+        "en": "Moss · Texture",
+        "az": "Mamır · Faktura",
+        "es": "Musgo · Textura",
+        "ru": "Мох · Фактура"
+      },
+      "subject": "Micro World, Moss, star rosette",
+      "tags": [
+        "Yosun"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-mikro-035",
+      "file": "035-mikro.png",
+      "tier": 3,
+      "titles": {
+        "tr": "Kum · Doku",
+        "en": "Sand · Texture",
+        "az": "Qum · Faktura",
+        "es": "Arena · Textura",
+        "ru": "Песок · Фактура"
+      },
+      "subject": "Micro World, Sand, coral fragment",
+      "tags": [
+        "Kum"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-mikro-036",
+      "file": "036-mikro.png",
+      "tier": 3,
+      "titles": {
+        "tr": "Petek · Doku",
+        "en": "Honeycomb · Texture",
+        "az": "Şan · Faktura",
+        "es": "Panal · Textura",
+        "ru": "Соты · Фактура"
+      },
+      "subject": "Micro World, Honeycomb, wax pores",
+      "tags": [
+        "Petek"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-mikro-037",
+      "file": "037-mikro.png",
+      "tier": 3,
+      "titles": {
+        "tr": "Tüy · Doku",
+        "en": "Feather · Texture",
+        "az": "Lələk · Faktura",
+        "es": "Pluma · Textura",
+        "ru": "Перо · Фактура"
+      },
+      "subject": "Micro World, Feather, down branches",
+      "tags": [
+        "Tüy"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-mikro-038",
+      "file": "038-mikro.png",
+      "tier": 3,
+      "titles": {
+        "tr": "Damla · Doku",
+        "en": "Droplet · Texture",
+        "az": "Damcı · Faktura",
+        "es": "Gota · Textura",
+        "ru": "Капля · Фактура"
+      },
+      "subject": "Micro World, Droplet, condensation",
+      "tags": [
+        "Damla"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-mikro-039",
+      "file": "039-mikro.png",
+      "tier": 3,
+      "titles": {
+        "tr": "Tohum · Doku",
+        "en": "Seed · Texture",
+        "az": "Toxum · Faktura",
+        "es": "Semilla · Textura",
+        "ru": "Семя · Фактура"
+      },
+      "subject": "Micro World, Seed, poppy dimples",
+      "tags": [
+        "Tohum"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-mikro-040",
+      "file": "040-mikro.png",
+      "tier": 4,
+      "titles": {
+        "tr": "Kristal · Kesit",
+        "en": "Crystal · Cross Section",
+        "az": "Kristal · Kəsik",
+        "es": "Cristal · Sección",
+        "ru": "Кристалл · Разрез"
+      },
+      "subject": "Micro World, Crystal, agate bands",
+      "tags": [
+        "Kristal"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-mikro-041",
+      "file": "041-mikro.png",
+      "tier": 4,
+      "titles": {
+        "tr": "Kanat · Kesit",
+        "en": "Wing · Cross Section",
+        "az": "Qanad · Kəsik",
+        "es": "Ala · Sección",
+        "ru": "Крыло · Разрез"
+      },
+      "subject": "Micro World, Wing, hollow vein",
+      "tags": [
+        "Kanat"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-mikro-042",
+      "file": "042-mikro.png",
+      "tier": 4,
+      "titles": {
+        "tr": "Yosun · Kesit",
+        "en": "Moss · Cross Section",
+        "az": "Mamır · Kəsik",
+        "es": "Musgo · Sección",
+        "ru": "Мох · Разрез"
+      },
+      "subject": "Micro World, Moss, capsule interior",
+      "tags": [
+        "Yosun"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-mikro-043",
+      "file": "043-mikro.png",
+      "tier": 4,
+      "titles": {
+        "tr": "Kum · Kesit",
+        "en": "Sand · Cross Section",
+        "az": "Qum · Kəsik",
+        "es": "Arena · Sección",
+        "ru": "Песок · Разрез"
+      },
+      "subject": "Micro World, Sand, banded grain",
+      "tags": [
+        "Kum"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-mikro-044",
+      "file": "044-mikro.png",
+      "tier": 4,
+      "titles": {
+        "tr": "Petek · Kesit",
+        "en": "Honeycomb · Cross Section",
+        "az": "Şan · Kəsik",
+        "es": "Panal · Sección",
+        "ru": "Соты · Разрез"
+      },
+      "subject": "Micro World, Honeycomb, angled cell floor",
+      "tags": [
+        "Petek"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-mikro-045",
+      "file": "045-mikro.png",
+      "tier": 4,
+      "titles": {
+        "tr": "Tüy · Kesit",
+        "en": "Feather · Cross Section",
+        "az": "Lələk · Kəsik",
+        "es": "Pluma · Sección",
+        "ru": "Перо · Разрез"
+      },
+      "subject": "Micro World, Feather, central shaft",
+      "tags": [
+        "Tüy"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-mikro-046",
+      "file": "046-mikro.png",
+      "tier": 4,
+      "titles": {
+        "tr": "Damla · Kesit",
+        "en": "Droplet · Cross Section",
+        "az": "Damcı · Kəsik",
+        "es": "Gota · Sección",
+        "ru": "Капля · Разрез"
+      },
+      "subject": "Micro World, Droplet, bead profile",
+      "tags": [
+        "Damla"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-mikro-047",
+      "file": "047-mikro.png",
+      "tier": 4,
+      "titles": {
+        "tr": "Tohum · Kesit",
+        "en": "Seed · Cross Section",
+        "az": "Toxum · Kəsik",
+        "es": "Semilla · Sección",
+        "ru": "Семя · Разрез"
+      },
+      "subject": "Micro World, Seed, bean halves",
+      "tags": [
+        "Tohum"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-mikro-048",
+      "file": "048-mikro.png",
+      "tier": 4,
+      "titles": {
+        "tr": "Sedef · Kesit",
+        "en": "Nacre · Cross Section",
+        "az": "Sədəf · Kəsik",
+        "es": "Nácar · Sección",
+        "ru": "Перламутр · Разрез"
+      },
+      "subject": "Micro World, Nacre, aragonite layers",
+      "tags": [
+        "Sedef"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-mikro-049",
+      "file": "049-mikro.png",
+      "tier": 4,
+      "titles": {
+        "tr": "Lif · Kesit",
+        "en": "Fiber · Cross Section",
+        "az": "Lif · Kəsik",
+        "es": "Fibra · Sección",
+        "ru": "Волокно · Разрез"
+      },
+      "subject": "Micro World, Fiber, wood bundle",
+      "tags": [
+        "Lif"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-mikro-050",
+      "file": "050-mikro.png",
+      "tier": 4,
+      "titles": {
+        "tr": "Buz · Kesit",
+        "en": "Ice · Cross Section",
+        "az": "Buz · Kəsik",
+        "es": "Hielo · Sección",
+        "ru": "Лёд · Разрез"
+      },
+      "subject": "Micro World, Ice, lake ice",
+      "tags": [
+        "Buz"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-mikro-051",
+      "file": "051-mikro.png",
+      "tier": 4,
+      "titles": {
+        "tr": "Yaprak · Kesit",
+        "en": "Leaf · Cross Section",
+        "az": "Yarpaq · Kəsik",
+        "es": "Hoja · Sección",
+        "ru": "Лист · Разрез"
+      },
+      "subject": "Micro World, Leaf, midrib arcs",
+      "tags": [
+        "Yaprak"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-mikro-052",
+      "file": "052-mikro.png",
+      "tier": 4,
+      "titles": {
+        "tr": "Polen · Kesit",
+        "en": "Pollen · Cross Section",
+        "az": "Tozcuq · Kəsik",
+        "es": "Polen · Sección",
+        "ru": "Пыльца · Разрез"
+      },
+      "subject": "Micro World, Pollen, wall layers",
+      "tags": [
+        "Polen"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-mikro-053",
+      "file": "053-mikro.png",
+      "tier": 5,
+      "titles": {
+        "tr": "Tüy · Işık Oyunu",
+        "en": "Feather · Play of Light",
+        "az": "Lələk · İşıq oyunu",
+        "es": "Pluma · Juego de luz",
+        "ru": "Перо · Игра света"
+      },
+      "subject": "Micro World, Feather, peacock barbs",
+      "tags": [
+        "Tüy"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-mikro-054",
+      "file": "054-mikro.png",
+      "tier": 5,
+      "titles": {
+        "tr": "Damla · Işık Oyunu",
+        "en": "Droplet · Play of Light",
+        "az": "Damcı · İşıq oyunu",
+        "es": "Gota · Juego de luz",
+        "ru": "Капля · Игра света"
+      },
+      "subject": "Micro World, Droplet, reflected flower",
+      "tags": [
+        "Damla"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-mikro-055",
+      "file": "055-mikro.png",
+      "tier": 5,
+      "titles": {
+        "tr": "Tohum · Işık Oyunu",
+        "en": "Seed · Play of Light",
+        "az": "Toxum · İşıq oyunu",
+        "es": "Semilla · Juego de luz",
+        "ru": "Семя · Игра света"
+      },
+      "subject": "Micro World, Seed, dandelion parachute",
+      "tags": [
+        "Tohum"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-mikro-056",
+      "file": "056-mikro.png",
+      "tier": 5,
+      "titles": {
+        "tr": "Sedef · Işık Oyunu",
+        "en": "Nacre · Play of Light",
+        "az": "Sədəf · İşıq oyunu",
+        "es": "Nácar · Juego de luz",
+        "ru": "Перламутр · Игра света"
+      },
+      "subject": "Micro World, Nacre, purple abalone",
+      "tags": [
+        "Sedef"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-mikro-057",
+      "file": "057-mikro.png",
+      "tier": 5,
+      "titles": {
+        "tr": "Lif · Işık Oyunu",
+        "en": "Fiber · Play of Light",
+        "az": "Lif · İşıq oyunu",
+        "es": "Fibra · Juego de luz",
+        "ru": "Волокно · Игра света"
+      },
+      "subject": "Micro World, Fiber, golden silk",
+      "tags": [
+        "Lif"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-mikro-058",
+      "file": "058-mikro.png",
+      "tier": 5,
+      "titles": {
+        "tr": "Buz · Işık Oyunu",
+        "en": "Ice · Play of Light",
+        "az": "Buz · İşıq oyunu",
+        "es": "Hielo · Juego de luz",
+        "ru": "Лёд · Игра света"
+      },
+      "subject": "Micro World, Ice, blue frost",
+      "tags": [
+        "Buz"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-mikro-059",
+      "file": "059-mikro.png",
+      "tier": 5,
+      "titles": {
+        "tr": "Yaprak · Işık Oyunu",
+        "en": "Leaf · Play of Light",
+        "az": "Yarpaq · İşıq oyunu",
+        "es": "Hoja · Juego de luz",
+        "ru": "Лист · Игра света"
+      },
+      "subject": "Micro World, Leaf, sunlit maple",
+      "tags": [
+        "Yaprak"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-mikro-060",
+      "file": "060-mikro.png",
+      "tier": 5,
+      "titles": {
+        "tr": "Polen · Işık Oyunu",
+        "en": "Pollen · Play of Light",
+        "az": "Tozcuq · İşıq oyunu",
+        "es": "Polen · Juego de luz",
+        "ru": "Пыльца · Игра света"
+      },
+      "subject": "Micro World, Pollen, golden dust",
+      "tags": [
+        "Polen"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-mikro-061",
+      "file": "061-mikro.png",
+      "tier": 5,
+      "titles": {
+        "tr": "Kristal · Işık Oyunu",
+        "en": "Crystal · Play of Light",
+        "az": "Kristal · İşıq oyunu",
+        "es": "Cristal · Juego de luz",
+        "ru": "Кристалл · Игра света"
+      },
+      "subject": "Micro World, Crystal, quartz rainbow",
+      "tags": [
+        "Kristal"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-mikro-062",
+      "file": "062-mikro.png",
+      "tier": 5,
+      "titles": {
+        "tr": "Kanat · Işık Oyunu",
+        "en": "Wing · Play of Light",
+        "az": "Qanad · İşıq oyunu",
+        "es": "Ala · Juego de luz",
+        "ru": "Крыло · Игра света"
+      },
+      "subject": "Micro World, Wing, blue iridescence",
+      "tags": [
+        "Kanat"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-mikro-063",
+      "file": "063-mikro.png",
+      "tier": 5,
+      "titles": {
+        "tr": "Yosun · Işık Oyunu",
+        "en": "Moss · Play of Light",
+        "az": "Mamır · İşıq oyunu",
+        "es": "Musgo · Juego de luz",
+        "ru": "Мох · Игра света"
+      },
+      "subject": "Micro World, Moss, backlit stems",
+      "tags": [
+        "Yosun"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-mikro-064",
+      "file": "064-mikro.png",
+      "tier": 5,
+      "titles": {
+        "tr": "Kum · Işık Oyunu",
+        "en": "Sand · Play of Light",
+        "az": "Qum · İşıq oyunu",
+        "es": "Arena · Juego de luz",
+        "ru": "Песок · Игра света"
+      },
+      "subject": "Micro World, Sand, sparkling mica",
+      "tags": [
+        "Kum"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-mikro-065",
+      "file": "065-mikro.png",
+      "tier": 5,
+      "titles": {
+        "tr": "Petek · Işık Oyunu",
+        "en": "Honeycomb · Play of Light",
+        "az": "Şan · İşıq oyunu",
+        "es": "Panal · Juego de luz",
+        "ru": "Соты · Игра света"
+      },
+      "subject": "Micro World, Honeycomb, sun through honey",
+      "tags": [
+        "Petek"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-mikro-066",
+      "file": "066-mikro.png",
+      "tier": 6,
+      "titles": {
+        "tr": "Buz · Doğal Desen",
+        "en": "Ice · Natural Pattern",
+        "az": "Buz · Təbii naxış",
+        "es": "Hielo · Patrón natural",
+        "ru": "Лёд · Природный узор"
+      },
+      "subject": "Micro World, Ice, frost ferns",
+      "tags": [
+        "Buz"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-mikro-067",
+      "file": "067-mikro.png",
+      "tier": 6,
+      "titles": {
+        "tr": "Yaprak · Doğal Desen",
+        "en": "Leaf · Natural Pattern",
+        "az": "Yarpaq · Təbii naxış",
+        "es": "Hoja · Patrón natural",
+        "ru": "Лист · Природный узор"
+      },
+      "subject": "Micro World, Leaf, leaf skeleton",
+      "tags": [
+        "Yaprak"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-mikro-068",
+      "file": "068-mikro.png",
+      "tier": 6,
+      "titles": {
+        "tr": "Polen · Doğal Desen",
+        "en": "Pollen · Natural Pattern",
+        "az": "Tozcuq · Təbii naxış",
+        "es": "Polen · Patrón natural",
+        "ru": "Пыльца · Природный узор"
+      },
+      "subject": "Micro World, Pollen, ridged sphere",
+      "tags": [
+        "Polen"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-mikro-069",
+      "file": "069-mikro.png",
+      "tier": 6,
+      "titles": {
+        "tr": "Kristal · Doğal Desen",
+        "en": "Crystal · Natural Pattern",
+        "az": "Kristal · Təbii naxış",
+        "es": "Cristal · Patrón natural",
+        "ru": "Кристалл · Природный узор"
+      },
+      "subject": "Micro World, Crystal, pyrite cubes",
+      "tags": [
+        "Kristal"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-mikro-070",
+      "file": "070-mikro.png",
+      "tier": 6,
+      "titles": {
+        "tr": "Kanat · Doğal Desen",
+        "en": "Wing · Natural Pattern",
+        "az": "Qanad · Təbii naxış",
+        "es": "Ala · Patrón natural",
+        "ru": "Крыло · Природный узор"
+      },
+      "subject": "Micro World, Wing, dragonfly lattice",
+      "tags": [
+        "Kanat"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-mikro-071",
+      "file": "071-mikro.png",
+      "tier": 6,
+      "titles": {
+        "tr": "Yosun · Doğal Desen",
+        "en": "Moss · Natural Pattern",
+        "az": "Mamır · Təbii naxış",
+        "es": "Musgo · Patrón natural",
+        "ru": "Мох · Природный узор"
+      },
+      "subject": "Micro World, Moss, spiral shoots",
+      "tags": [
+        "Yosun"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-mikro-072",
+      "file": "072-mikro.png",
+      "tier": 6,
+      "titles": {
+        "tr": "Kum · Doğal Desen",
+        "en": "Sand · Natural Pattern",
+        "az": "Qum · Təbii naxış",
+        "es": "Arena · Patrón natural",
+        "ru": "Песок · Природный узор"
+      },
+      "subject": "Micro World, Sand, mineral streaks",
+      "tags": [
+        "Kum"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-mikro-073",
+      "file": "073-mikro.png",
+      "tier": 6,
+      "titles": {
+        "tr": "Petek · Doğal Desen",
+        "en": "Honeycomb · Natural Pattern",
+        "az": "Şan · Təbii naxış",
+        "es": "Panal · Patrón natural",
+        "ru": "Соты · Природный узор"
+      },
+      "subject": "Micro World, Honeycomb, wax chambers",
+      "tags": [
+        "Petek"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-mikro-074",
+      "file": "074-mikro.png",
+      "tier": 6,
+      "titles": {
+        "tr": "Tüy · Doğal Desen",
+        "en": "Feather · Natural Pattern",
+        "az": "Lələk · Təbii naxış",
+        "es": "Pluma · Patrón natural",
+        "ru": "Перо · Природный узор"
+      },
+      "subject": "Micro World, Feather, owl bands",
+      "tags": [
+        "Tüy"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-mikro-075",
+      "file": "075-mikro.png",
+      "tier": 6,
+      "titles": {
+        "tr": "Damla · Doğal Desen",
+        "en": "Droplet · Natural Pattern",
+        "az": "Damcı · Təbii naxış",
+        "es": "Gota · Patrón natural",
+        "ru": "Капля · Природный узор"
+      },
+      "subject": "Micro World, Droplet, web beads",
+      "tags": [
+        "Damla"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-mikro-076",
+      "file": "076-mikro.png",
+      "tier": 6,
+      "titles": {
+        "tr": "Tohum · Doğal Desen",
+        "en": "Seed · Natural Pattern",
+        "az": "Toxum · Təbii naxış",
+        "es": "Semilla · Patrón natural",
+        "ru": "Семя · Природный узор"
+      },
+      "subject": "Micro World, Seed, sunflower spiral",
+      "tags": [
+        "Tohum"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-mikro-077",
+      "file": "077-mikro.png",
+      "tier": 6,
+      "titles": {
+        "tr": "Sedef · Doğal Desen",
+        "en": "Nacre · Natural Pattern",
+        "az": "Sədəf · Təbii naxış",
+        "es": "Nácar · Patrón natural",
+        "ru": "Перламутр · Природный узор"
+      },
+      "subject": "Micro World, Nacre, shell terraces",
+      "tags": [
+        "Sedef"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-mikro-078",
+      "file": "078-mikro.png",
+      "tier": 6,
+      "titles": {
+        "tr": "Lif · Doğal Desen",
+        "en": "Fiber · Natural Pattern",
+        "az": "Lif · Təbii naxış",
+        "es": "Fibra · Patrón natural",
+        "ru": "Волокно · Природный узор"
+      },
+      "subject": "Micro World, Fiber, nettle weave",
+      "tags": [
+        "Lif"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-mikro-079",
+      "file": "079-mikro.png",
+      "tier": 7,
+      "titles": {
+        "tr": "Yosun · Yakın Bakış",
+        "en": "Moss · Up Close",
+        "az": "Mamır · Yaxından",
+        "es": "Musgo · De cerca",
+        "ru": "Мох · Крупный план"
+      },
+      "subject": "Micro World, Moss, moss forest after rain",
+      "tags": [
+        "Yosun"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      },
+      "grid": [
+        500,
+        400
+      ],
+      "colors": 44
+    },
+    {
+      "id": "sample-mikro-080",
+      "file": "080-mikro.png",
+      "tier": 7,
+      "titles": {
+        "tr": "Kum · Yakın Bakış",
+        "en": "Sand · Up Close",
+        "az": "Qum · Yaxından",
+        "es": "Arena · De cerca",
+        "ru": "Песок · Крупный план"
+      },
+      "subject": "Micro World, Sand, star grains on volcanic sand",
+      "tags": [
+        "Kum"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      },
+      "grid": [
+        800,
+        640
+      ],
+      "colors": 52
+    },
+    {
+      "id": "sample-mikro-081",
+      "file": "081-mikro.png",
+      "tier": 7,
+      "titles": {
+        "tr": "Petek · Yakın Bakış",
+        "en": "Honeycomb · Up Close",
+        "az": "Şan · Yaxından",
+        "es": "Panal · De cerca",
+        "ru": "Соты · Крупный план"
+      },
+      "subject": "Micro World, Honeycomb, honey across broken comb",
+      "tags": [
+        "Petek"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      },
+      "grid": [
+        1080,
+        864
+      ],
+      "colors": 60
+    },
+    {
+      "id": "sample-mikro-082",
+      "file": "082-mikro.png",
+      "tier": 7,
+      "titles": {
+        "tr": "Tüy · Yakın Bakış",
+        "en": "Feather · Up Close",
+        "az": "Lələk · Yaxından",
+        "es": "Pluma · De cerca",
+        "ru": "Перо · Крупный план"
+      },
+      "subject": "Micro World, Feather, peacock eye filaments",
+      "tags": [
+        "Tüy"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      },
+      "grid": [
+        1280,
+        800
+      ],
+      "colors": 60
+    },
+    {
+      "id": "sample-mikro-083",
+      "file": "083-mikro.png",
+      "tier": 7,
+      "titles": {
+        "tr": "Damla · Yakın Bakış",
+        "en": "Droplet · Up Close",
+        "az": "Damcı · Yaxından",
+        "es": "Gota · De cerca",
+        "ru": "Капля · Крупный план"
+      },
+      "subject": "Micro World, Droplet, meadow refracted at dawn",
+      "tags": [
+        "Damla"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      },
+      "grid": [
+        1280,
+        800
+      ],
+      "colors": 60
+    },
+    {
+      "id": "sample-mikro-084",
+      "file": "084-mikro.png",
+      "tier": 7,
+      "titles": {
+        "tr": "Tohum · Yakın Bakış",
+        "en": "Seed · Up Close",
+        "az": "Toxum · Yaxından",
+        "es": "Semilla · De cerca",
+        "ru": "Семя · Крупный план"
+      },
+      "subject": "Micro World, Seed, milkweed silk canopy",
+      "tags": [
+        "Tohum"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      },
+      "grid": [
+        1440,
+        960
+      ],
+      "colors": 60
+    },
+    {
+      "id": "sample-mikro-085",
+      "file": "085-mikro.png",
+      "tier": 7,
+      "titles": {
+        "tr": "Sedef · Yakın Bakış",
+        "en": "Nacre · Up Close",
+        "az": "Sədəf · Yaxından",
+        "es": "Nácar · De cerca",
+        "ru": "Перламутр · Крупный план"
+      },
+      "subject": "Micro World, Nacre, pearl inside oyster",
+      "tags": [
+        "Sedef"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      },
+      "grid": [
+        1600,
+        1000
+      ],
+      "colors": 60
+    },
+    {
+      "id": "sample-mikro-086",
+      "file": "086-mikro.png",
+      "tier": 7,
+      "titles": {
+        "tr": "Lif · Yakın Bakış",
+        "en": "Fiber · Up Close",
+        "az": "Lif · Yaxından",
+        "es": "Fibra · De cerca",
+        "ru": "Волокно · Крупный план"
+      },
+      "subject": "Micro World, Fiber, dew on woven silk",
+      "tags": [
+        "Lif"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      },
+      "grid": [
+        1600,
+        1000
+      ],
+      "colors": 60
+    },
+    {
+      "id": "sample-mikro-087",
+      "file": "087-mikro.png",
+      "tier": 7,
+      "titles": {
+        "tr": "Buz · Yakın Bakış",
+        "en": "Ice · Up Close",
+        "az": "Buz · Yaxından",
+        "es": "Hielo · De cerca",
+        "ru": "Лёд · Крупный план"
+      },
+      "subject": "Micro World, Ice, snowflake on deep blue ice",
+      "tags": [
+        "Buz"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      },
+      "grid": [
+        1600,
+        1000
+      ],
+      "colors": 60
+    },
+    {
+      "id": "sample-mikro-088",
+      "file": "088-mikro.png",
+      "tier": 7,
+      "titles": {
+        "tr": "Yaprak · Yakın Bakış",
+        "en": "Leaf · Up Close",
+        "az": "Yarpaq · Yaxından",
+        "es": "Hoja · De cerca",
+        "ru": "Лист · Крупный план"
+      },
+      "subject": "Micro World, Leaf, leaf vein valleys",
+      "tags": [
+        "Yaprak"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      },
+      "grid": [
+        1600,
+        1000
+      ],
+      "colors": 60
+    },
+    {
+      "id": "sample-mikro-089",
+      "file": "089-mikro.png",
+      "tier": 7,
+      "titles": {
+        "tr": "Polen · Yakın Bakış",
+        "en": "Pollen · Up Close",
+        "az": "Tozcuq · Yaxından",
+        "es": "Polen · De cerca",
+        "ru": "Пыльца · Крупный план"
+      },
+      "subject": "Micro World, Pollen, lily anthers",
+      "tags": [
+        "Polen"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      },
+      "grid": [
+        1920,
+        1080
+      ],
+      "colors": 60
+    },
+    {
+      "id": "sample-mikro-090",
+      "file": "090-mikro.png",
+      "tier": 7,
+      "titles": {
+        "tr": "Kristal · Yakın Bakış",
+        "en": "Crystal · Up Close",
+        "az": "Kristal · Yaxından",
+        "es": "Cristal · De cerca",
+        "ru": "Кристалл · Крупный план"
+      },
+      "subject": "Micro World, Crystal, amethyst geode",
+      "tags": [
+        "Kristal"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      },
+      "grid": [
+        1920,
+        1080
+      ],
+      "colors": 60
+    },
+    {
+      "id": "sample-mikro-091",
+      "file": "091-mikro.png",
+      "tier": 7,
+      "titles": {
+        "tr": "Kanat · Yakın Bakış",
+        "en": "Wing · Up Close",
+        "az": "Qanad · Yaxından",
+        "es": "Ala · De cerca",
+        "ru": "Крыло · Крупный план"
+      },
+      "subject": "Micro World, Wing, butterfly eyespot scales",
+      "tags": [
+        "Kanat"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      },
+      "grid": [
+        1920,
+        1080
+      ],
+      "colors": 60
+    }
+  ]
+}

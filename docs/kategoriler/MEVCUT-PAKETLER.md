@@ -32,7 +32,7 @@ sporları, satranç ve akıl oyunları, mahalle sporları.
 
 **Tarih ve Uygarlıklar.** Mısır, Mezopotamya, Yunan, Roma, Pers, Hitit ve Anadolu antik kentleri; neredeyse
 tamamı MS 500 öncesi. Boşluk: Orta Çağ (Selçuklu, İslam bilim çağı, Orta Çağ Avrupası, Mali, Japonya) ve
-günlük yaşam. Günlük yaşam ve az bilinen antik uygarlıklar artık Antik Dünya planında.
+günlük yaşam.
 
 **Masallar ve Efsaneler.** Avrupa masalları, Binbir Gece ve Türk masalları (Keloğlan, Nasreddin Hoca, Dede
 Korkut, Karagöz, Âşık Garip). Boşluk: uygulamanın dillerine ait masallar: Azerbaycan (Məlikməmməd,
@@ -45,23 +45,7 @@ kutsal figürleri bilinçli olarak dışarıda bırakılmalı.
 
 **Keşifler.** Keşif çağı, haritacılık, kutup, çöl ve İpek Yolu. Bakış ağırlıkla Avrupa merkezli. Boşluk:
 Piri Reis haritası, Evliya Çelebi'nin ve İbn Battuta'nın yolları (portresiz, harita ve yol sahnesi
-olarak), Çin hazine filosu, derin deniz keşfi. Pasifik'te yıldızlarla yön bulma artık Antik Dünya'da.
-
-## Genişletme paketi önerileri (karar senin)
-
-Kullanıcı kararıyla (5 Aralık 2026, "tüm kategoriler için yap") üçü de planlandı. Mağaza bir kategoriye
-bir paket varsaydığı için her biri ayrı kategori oldu: **Dünya Masalları** (`cat-dunyamasal`,
-[DUNYA-MASALLARI.md](DUNYA-MASALLARI.md)), **Orta Çağ Dünyası** (`cat-ortacag`, [ORTA-CAG.md](ORTA-CAG.md)) ve
-**Astronomi** (`cat-astronomi`, [ASTRONOMI.md](ASTRONOMI.md)). İlk öneri tablosu:
-
-| Öneri | Paket | Neden | Hedef |
-|---|---|---|---|
-| 1 | `cat-masallar-2` Dünya Masalları | Azerbaycanca, Rusça ve İspanyolca konuşan oyuncular kendi masallarını bulur | 91 |
-| 2 | `cat-tarih-2` Orta Çağ Dünyası | Tarih MS 500'de bitiyor; Selçuklu ve İslam bilim çağı eksik | 91 |
-| 3 | `cat-uzay-2` Gerçek Gökyüzü | Uzay'ın üçte biri hayal ürünü; gerçek astronomi az | 91 |
-
-Spor, Mitoloji ve Keşifler'deki boşluklar tek paket doldurmaya yetmiyor; bunlar ileride 4C
-kategorilerine (Mimari, Bayraklar ve Haritalar) dağıtılabilir.
+olarak), Çin hazine filosu, derin deniz keşfi.
 
 ## Telif bulguları (mevcut görseller)
 

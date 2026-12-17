@@ -1,0 +1,2076 @@
+{
+  "schema": 1,
+  "category": "Dünya Mimarisi",
+  "id_prefix": "sample-dunyamimari-",
+  "interpretation": "Farklı coğrafyalardan yapılar ve mimari ayrıntılar.",
+  "prompt_block": "Use local materials and regional building traditions. One coherent structure or place without signage.",
+  "items": [
+    {
+      "id": "sample-dunyamimari-001",
+      "file": "001-dunyamimari.png",
+      "tier": 1,
+      "titles": {
+        "tr": "Anadolu · Pencere",
+        "en": "Anatolia · Window",
+        "az": "Anadolu · Pəncərə",
+        "es": "Anatolia · Ventana",
+        "ru": "Анатолия · Окно"
+      },
+      "subject": "World Architecture, Anatolia, timber bay window",
+      "tags": [
+        "Anadolu"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-dunyamimari-002",
+      "file": "002-dunyamimari.png",
+      "tier": 1,
+      "titles": {
+        "tr": "Japonya · Pencere",
+        "en": "Japan · Window",
+        "az": "Yaponiya · Pəncərə",
+        "es": "Japón · Ventana",
+        "ru": "Япония · Окно"
+      },
+      "subject": "World Architecture, Japan, round paper window",
+      "tags": [
+        "Japonya"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-dunyamimari-003",
+      "file": "003-dunyamimari.png",
+      "tier": 1,
+      "titles": {
+        "tr": "Fas · Pencere",
+        "en": "Morocco · Window",
+        "az": "Mərakeş · Pəncərə",
+        "es": "Marruecos · Ventana",
+        "ru": "Марокко · Окно"
+      },
+      "subject": "World Architecture, Morocco, blue horseshoe window",
+      "tags": [
+        "Fas"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-dunyamimari-004",
+      "file": "004-dunyamimari.png",
+      "tier": 1,
+      "titles": {
+        "tr": "İskandinavya · Pencere",
+        "en": "Scandinavia · Window",
+        "az": "Skandinaviya · Pəncərə",
+        "es": "Escandinavia · Ventana",
+        "ru": "Скандинавия · Окно"
+      },
+      "subject": "World Architecture, Scandinavia, white crossbar window",
+      "tags": [
+        "İskandinavya"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-dunyamimari-005",
+      "file": "005-dunyamimari.png",
+      "tier": 1,
+      "titles": {
+        "tr": "And Dağları · Pencere",
+        "en": "Andes · Window",
+        "az": "And dağları · Pəncərə",
+        "es": "Andes · Ventana",
+        "ru": "Анды · Окно"
+      },
+      "subject": "World Architecture, Andes, trapezoid window",
+      "tags": [
+        "And Dağları"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-dunyamimari-006",
+      "file": "006-dunyamimari.png",
+      "tier": 1,
+      "titles": {
+        "tr": "Hindistan · Pencere",
+        "en": "India · Window",
+        "az": "Hindistan · Pəncərə",
+        "es": "India · Ventana",
+        "ru": "Индия · Окно"
+      },
+      "subject": "World Architecture, India, sandstone screen",
+      "tags": [
+        "Hindistan"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-dunyamimari-007",
+      "file": "007-dunyamimari.png",
+      "tier": 1,
+      "titles": {
+        "tr": "İtalya · Pencere",
+        "en": "Italy · Window",
+        "az": "İtaliya · Pəncərə",
+        "es": "Italia · Ventana",
+        "ru": "Италия · Окно"
+      },
+      "subject": "World Architecture, Italy, green shutter",
+      "tags": [
+        "İtalya"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-dunyamimari-008",
+      "file": "008-dunyamimari.png",
+      "tier": 1,
+      "titles": {
+        "tr": "Sahel · Pencere",
+        "en": "Sahel · Window",
+        "az": "Sahel · Pəncərə",
+        "es": "Sahel · Ventana",
+        "ru": "Сахель · Окно"
+      },
+      "subject": "World Architecture, Sahel, square clay opening",
+      "tags": [
+        "Sahel"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-dunyamimari-009",
+      "file": "009-dunyamimari.png",
+      "tier": 1,
+      "titles": {
+        "tr": "Çin · Pencere",
+        "en": "China · Window",
+        "az": "Çin · Pəncərə",
+        "es": "China · Ventana",
+        "ru": "Китай · Окно"
+      },
+      "subject": "World Architecture, China, lattice window",
+      "tags": [
+        "Çin"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-dunyamimari-010",
+      "file": "010-dunyamimari.png",
+      "tier": 1,
+      "titles": {
+        "tr": "Meksika · Pencere",
+        "en": "Mexico · Window",
+        "az": "Meksika · Pəncərə",
+        "es": "México · Ventana",
+        "ru": "Мексика · Окно"
+      },
+      "subject": "World Architecture, Mexico, yellow window",
+      "tags": [
+        "Meksika"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-dunyamimari-011",
+      "file": "011-dunyamimari.png",
+      "tier": 1,
+      "titles": {
+        "tr": "İran · Pencere",
+        "en": "Iran · Window",
+        "az": "İran · Pəncərə",
+        "es": "Irán · Ventana",
+        "ru": "Иран · Окно"
+      },
+      "subject": "World Architecture, Iran, stained glass window",
+      "tags": [
+        "İran"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-dunyamimari-012",
+      "file": "012-dunyamimari.png",
+      "tier": 1,
+      "titles": {
+        "tr": "Endonezya · Pencere",
+        "en": "Indonesia · Window",
+        "az": "İndoneziya · Pəncərə",
+        "es": "Indonesia · Ventana",
+        "ru": "Индонезия · Окно"
+      },
+      "subject": "World Architecture, Indonesia, carved shutters",
+      "tags": [
+        "Endonezya"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-dunyamimari-013",
+      "file": "013-dunyamimari.png",
+      "tier": 1,
+      "titles": {
+        "tr": "Alpler · Pencere",
+        "en": "Alps · Window",
+        "az": "Alp dağları · Pəncərə",
+        "es": "Alpes · Ventana",
+        "ru": "Альпы · Окно"
+      },
+      "subject": "World Architecture, Alps, heart shutters",
+      "tags": [
+        "Alpler"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-dunyamimari-014",
+      "file": "014-dunyamimari.png",
+      "tier": 2,
+      "titles": {
+        "tr": "Hindistan · Kapı",
+        "en": "India · Door",
+        "az": "Hindistan · Qapı",
+        "es": "India · Puerta",
+        "ru": "Индия · Дверь"
+      },
+      "subject": "World Architecture, India, lotus arch",
+      "tags": [
+        "Hindistan"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-dunyamimari-015",
+      "file": "015-dunyamimari.png",
+      "tier": 2,
+      "titles": {
+        "tr": "İtalya · Kapı",
+        "en": "Italy · Door",
+        "az": "İtaliya · Qapı",
+        "es": "Italia · Puerta",
+        "ru": "Италия · Дверь"
+      },
+      "subject": "World Architecture, Italy, olive door",
+      "tags": [
+        "İtalya"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-dunyamimari-016",
+      "file": "016-dunyamimari.png",
+      "tier": 2,
+      "titles": {
+        "tr": "Sahel · Kapı",
+        "en": "Sahel · Door",
+        "az": "Sahel · Qapı",
+        "es": "Sahel · Puerta",
+        "ru": "Сахель · Дверь"
+      },
+      "subject": "World Architecture, Sahel, wood gate",
+      "tags": [
+        "Sahel"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-dunyamimari-017",
+      "file": "017-dunyamimari.png",
+      "tier": 2,
+      "titles": {
+        "tr": "Çin · Kapı",
+        "en": "China · Door",
+        "az": "Çin · Qapı",
+        "es": "China · Puerta",
+        "ru": "Китай · Дверь"
+      },
+      "subject": "World Architecture, China, red door",
+      "tags": [
+        "Çin"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-dunyamimari-018",
+      "file": "018-dunyamimari.png",
+      "tier": 2,
+      "titles": {
+        "tr": "Meksika · Kapı",
+        "en": "Mexico · Door",
+        "az": "Meksika · Qapı",
+        "es": "México · Puerta",
+        "ru": "Мексика · Дверь"
+      },
+      "subject": "World Architecture, Mexico, blue doorway",
+      "tags": [
+        "Meksika"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-dunyamimari-019",
+      "file": "019-dunyamimari.png",
+      "tier": 2,
+      "titles": {
+        "tr": "İran · Kapı",
+        "en": "Iran · Door",
+        "az": "İran · Qapı",
+        "es": "Irán · Puerta",
+        "ru": "Иран · Дверь"
+      },
+      "subject": "World Architecture, Iran, carved door",
+      "tags": [
+        "İran"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-dunyamimari-020",
+      "file": "020-dunyamimari.png",
+      "tier": 2,
+      "titles": {
+        "tr": "Endonezya · Kapı",
+        "en": "Indonesia · Door",
+        "az": "İndoneziya · Qapı",
+        "es": "Indonesia · Puerta",
+        "ru": "Индонезия · Дверь"
+      },
+      "subject": "World Architecture, Indonesia, split stone gate",
+      "tags": [
+        "Endonezya"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-dunyamimari-021",
+      "file": "021-dunyamimari.png",
+      "tier": 2,
+      "titles": {
+        "tr": "Alpler · Kapı",
+        "en": "Alps · Door",
+        "az": "Alp dağları · Qapı",
+        "es": "Alpes · Puerta",
+        "ru": "Альпы · Дверь"
+      },
+      "subject": "World Architecture, Alps, barn door",
+      "tags": [
+        "Alpler"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-dunyamimari-022",
+      "file": "022-dunyamimari.png",
+      "tier": 2,
+      "titles": {
+        "tr": "Anadolu · Kapı",
+        "en": "Anatolia · Door",
+        "az": "Anadolu · Qapı",
+        "es": "Anatolia · Puerta",
+        "ru": "Анатолия · Дверь"
+      },
+      "subject": "World Architecture, Anatolia, walnut door",
+      "tags": [
+        "Anadolu"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-dunyamimari-023",
+      "file": "023-dunyamimari.png",
+      "tier": 2,
+      "titles": {
+        "tr": "Japonya · Kapı",
+        "en": "Japan · Door",
+        "az": "Yaponiya · Qapı",
+        "es": "Japón · Puerta",
+        "ru": "Япония · Дверь"
+      },
+      "subject": "World Architecture, Japan, sliding cedar door",
+      "tags": [
+        "Japonya"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-dunyamimari-024",
+      "file": "024-dunyamimari.png",
+      "tier": 2,
+      "titles": {
+        "tr": "Fas · Kapı",
+        "en": "Morocco · Door",
+        "az": "Mərakeş · Qapı",
+        "es": "Marruecos · Puerta",
+        "ru": "Марокко · Дверь"
+      },
+      "subject": "World Architecture, Morocco, turquoise gate",
+      "tags": [
+        "Fas"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-dunyamimari-025",
+      "file": "025-dunyamimari.png",
+      "tier": 2,
+      "titles": {
+        "tr": "İskandinavya · Kapı",
+        "en": "Scandinavia · Door",
+        "az": "Skandinaviya · Qapı",
+        "es": "Escandinavia · Puerta",
+        "ru": "Скандинавия · Дверь"
+      },
+      "subject": "World Architecture, Scandinavia, plank door",
+      "tags": [
+        "İskandinavya"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-dunyamimari-026",
+      "file": "026-dunyamimari.png",
+      "tier": 2,
+      "titles": {
+        "tr": "And Dağları · Kapı",
+        "en": "Andes · Door",
+        "az": "And dağları · Qapı",
+        "es": "Andes · Puerta",
+        "ru": "Анды · Дверь"
+      },
+      "subject": "World Architecture, Andes, adobe doorway",
+      "tags": [
+        "And Dağları"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-dunyamimari-027",
+      "file": "027-dunyamimari.png",
+      "tier": 3,
+      "titles": {
+        "tr": "İran · Çatı",
+        "en": "Iran · Roof",
+        "az": "İran · Dam",
+        "es": "Irán · Tejado",
+        "ru": "Иран · Крыша"
+      },
+      "subject": "World Architecture, Iran, turquoise dome",
+      "tags": [
+        "İran"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-dunyamimari-028",
+      "file": "028-dunyamimari.png",
+      "tier": 3,
+      "titles": {
+        "tr": "Endonezya · Çatı",
+        "en": "Indonesia · Roof",
+        "az": "İndoneziya · Dam",
+        "es": "Indonesia · Tejado",
+        "ru": "Индонезия · Крыша"
+      },
+      "subject": "World Architecture, Indonesia, horn roof",
+      "tags": [
+        "Endonezya"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-dunyamimari-029",
+      "file": "029-dunyamimari.png",
+      "tier": 3,
+      "titles": {
+        "tr": "Alpler · Çatı",
+        "en": "Alps · Roof",
+        "az": "Alp dağları · Dam",
+        "es": "Alpes · Tejado",
+        "ru": "Альпы · Крыша"
+      },
+      "subject": "World Architecture, Alps, snow gable",
+      "tags": [
+        "Alpler"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-dunyamimari-030",
+      "file": "030-dunyamimari.png",
+      "tier": 3,
+      "titles": {
+        "tr": "Anadolu · Çatı",
+        "en": "Anatolia · Roof",
+        "az": "Anadolu · Dam",
+        "es": "Anatolia · Tejado",
+        "ru": "Анатолия · Крыша"
+      },
+      "subject": "World Architecture, Anatolia, red tiles",
+      "tags": [
+        "Anadolu"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-dunyamimari-031",
+      "file": "031-dunyamimari.png",
+      "tier": 3,
+      "titles": {
+        "tr": "Japonya · Çatı",
+        "en": "Japan · Roof",
+        "az": "Yaponiya · Dam",
+        "es": "Japón · Tejado",
+        "ru": "Япония · Крыша"
+      },
+      "subject": "World Architecture, Japan, curved eaves",
+      "tags": [
+        "Japonya"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-dunyamimari-032",
+      "file": "032-dunyamimari.png",
+      "tier": 3,
+      "titles": {
+        "tr": "Fas · Çatı",
+        "en": "Morocco · Roof",
+        "az": "Mərakeş · Dam",
+        "es": "Marruecos · Tejado",
+        "ru": "Марокко · Крыша"
+      },
+      "subject": "World Architecture, Morocco, glazed roof",
+      "tags": [
+        "Fas"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-dunyamimari-033",
+      "file": "033-dunyamimari.png",
+      "tier": 3,
+      "titles": {
+        "tr": "İskandinavya · Çatı",
+        "en": "Scandinavia · Roof",
+        "az": "Skandinaviya · Dam",
+        "es": "Escandinavia · Tejado",
+        "ru": "Скандинавия · Крыша"
+      },
+      "subject": "World Architecture, Scandinavia, turf roof",
+      "tags": [
+        "İskandinavya"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-dunyamimari-034",
+      "file": "034-dunyamimari.png",
+      "tier": 3,
+      "titles": {
+        "tr": "And Dağları · Çatı",
+        "en": "Andes · Roof",
+        "az": "And dağları · Dam",
+        "es": "Andes · Tejado",
+        "ru": "Анды · Крыша"
+      },
+      "subject": "World Architecture, Andes, steep thatch",
+      "tags": [
+        "And Dağları"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-dunyamimari-035",
+      "file": "035-dunyamimari.png",
+      "tier": 3,
+      "titles": {
+        "tr": "Hindistan · Çatı",
+        "en": "India · Roof",
+        "az": "Hindistan · Dam",
+        "es": "India · Tejado",
+        "ru": "Индия · Крыша"
+      },
+      "subject": "World Architecture, India, chhatri",
+      "tags": [
+        "Hindistan"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-dunyamimari-036",
+      "file": "036-dunyamimari.png",
+      "tier": 3,
+      "titles": {
+        "tr": "İtalya · Çatı",
+        "en": "Italy · Roof",
+        "az": "İtaliya · Dam",
+        "es": "Italia · Tejado",
+        "ru": "Италия · Крыша"
+      },
+      "subject": "World Architecture, Italy, barrel tiles",
+      "tags": [
+        "İtalya"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-dunyamimari-037",
+      "file": "037-dunyamimari.png",
+      "tier": 3,
+      "titles": {
+        "tr": "Sahel · Çatı",
+        "en": "Sahel · Roof",
+        "az": "Sahel · Dam",
+        "es": "Sahel · Tejado",
+        "ru": "Сахель · Крыша"
+      },
+      "subject": "World Architecture, Sahel, straw cone",
+      "tags": [
+        "Sahel"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-dunyamimari-038",
+      "file": "038-dunyamimari.png",
+      "tier": 3,
+      "titles": {
+        "tr": "Çin · Çatı",
+        "en": "China · Roof",
+        "az": "Çin · Dam",
+        "es": "China · Tejado",
+        "ru": "Китай · Крыша"
+      },
+      "subject": "World Architecture, China, upturned eaves",
+      "tags": [
+        "Çin"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-dunyamimari-039",
+      "file": "039-dunyamimari.png",
+      "tier": 3,
+      "titles": {
+        "tr": "Meksika · Çatı",
+        "en": "Mexico · Roof",
+        "az": "Meksika · Dam",
+        "es": "México · Tejado",
+        "ru": "Мексика · Крыша"
+      },
+      "subject": "World Architecture, Mexico, flat parapet",
+      "tags": [
+        "Meksika"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-dunyamimari-040",
+      "file": "040-dunyamimari.png",
+      "tier": 4,
+      "titles": {
+        "tr": "Fas · Geleneksel Ev",
+        "en": "Morocco · Traditional Home",
+        "az": "Mərakeş · Ənənəvi ev",
+        "es": "Marruecos · Casa tradicional",
+        "ru": "Марокко · Традиционный дом"
+      },
+      "subject": "World Architecture, Morocco, riad courtyard",
+      "tags": [
+        "Fas"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-dunyamimari-041",
+      "file": "041-dunyamimari.png",
+      "tier": 4,
+      "titles": {
+        "tr": "İskandinavya · Geleneksel Ev",
+        "en": "Scandinavia · Traditional Home",
+        "az": "Skandinaviya · Ənənəvi ev",
+        "es": "Escandinavia · Casa tradicional",
+        "ru": "Скандинавия · Традиционный дом"
+      },
+      "subject": "World Architecture, Scandinavia, red stuga",
+      "tags": [
+        "İskandinavya"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-dunyamimari-042",
+      "file": "042-dunyamimari.png",
+      "tier": 4,
+      "titles": {
+        "tr": "And Dağları · Geleneksel Ev",
+        "en": "Andes · Traditional Home",
+        "az": "And dağları · Ənənəvi ev",
+        "es": "Andes · Casa tradicional",
+        "ru": "Анды · Традиционный дом"
+      },
+      "subject": "World Architecture, Andes, adobe house",
+      "tags": [
+        "And Dağları"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-dunyamimari-043",
+      "file": "043-dunyamimari.png",
+      "tier": 4,
+      "titles": {
+        "tr": "Hindistan · Geleneksel Ev",
+        "en": "India · Traditional Home",
+        "az": "Hindistan · Ənənəvi ev",
+        "es": "India · Casa tradicional",
+        "ru": "Индия · Традиционный дом"
+      },
+      "subject": "World Architecture, India, Kerala veranda",
+      "tags": [
+        "Hindistan"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-dunyamimari-044",
+      "file": "044-dunyamimari.png",
+      "tier": 4,
+      "titles": {
+        "tr": "İtalya · Geleneksel Ev",
+        "en": "Italy · Traditional Home",
+        "az": "İtaliya · Ənənəvi ev",
+        "es": "Italia · Casa tradicional",
+        "ru": "Италия · Традиционный дом"
+      },
+      "subject": "World Architecture, Italy, trullo",
+      "tags": [
+        "İtalya"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-dunyamimari-045",
+      "file": "045-dunyamimari.png",
+      "tier": 4,
+      "titles": {
+        "tr": "Sahel · Geleneksel Ev",
+        "en": "Sahel · Traditional Home",
+        "az": "Sahel · Ənənəvi ev",
+        "es": "Sahel · Casa tradicional",
+        "ru": "Сахель · Традиционный дом"
+      },
+      "subject": "World Architecture, Sahel, earthen compound",
+      "tags": [
+        "Sahel"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-dunyamimari-046",
+      "file": "046-dunyamimari.png",
+      "tier": 4,
+      "titles": {
+        "tr": "Çin · Geleneksel Ev",
+        "en": "China · Traditional Home",
+        "az": "Çin · Ənənəvi ev",
+        "es": "China · Casa tradicional",
+        "ru": "Китай · Традиционный дом"
+      },
+      "subject": "World Architecture, China, Fujian tulou",
+      "tags": [
+        "Çin"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-dunyamimari-047",
+      "file": "047-dunyamimari.png",
+      "tier": 4,
+      "titles": {
+        "tr": "Meksika · Geleneksel Ev",
+        "en": "Mexico · Traditional Home",
+        "az": "Meksika · Ənənəvi ev",
+        "es": "México · Casa tradicional",
+        "ru": "Мексика · Традиционный дом"
+      },
+      "subject": "World Architecture, Mexico, patio house",
+      "tags": [
+        "Meksika"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-dunyamimari-048",
+      "file": "048-dunyamimari.png",
+      "tier": 4,
+      "titles": {
+        "tr": "İran · Geleneksel Ev",
+        "en": "Iran · Traditional Home",
+        "az": "İran · Ənənəvi ev",
+        "es": "Irán · Casa tradicional",
+        "ru": "Иран · Традиционный дом"
+      },
+      "subject": "World Architecture, Iran, windcatcher",
+      "tags": [
+        "İran"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-dunyamimari-049",
+      "file": "049-dunyamimari.png",
+      "tier": 4,
+      "titles": {
+        "tr": "Endonezya · Geleneksel Ev",
+        "en": "Indonesia · Traditional Home",
+        "az": "İndoneziya · Ənənəvi ev",
+        "es": "Indonesia · Casa tradicional",
+        "ru": "Индонезия · Традиционный дом"
+      },
+      "subject": "World Architecture, Indonesia, Toraja home",
+      "tags": [
+        "Endonezya"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-dunyamimari-050",
+      "file": "050-dunyamimari.png",
+      "tier": 4,
+      "titles": {
+        "tr": "Alpler · Geleneksel Ev",
+        "en": "Alps · Traditional Home",
+        "az": "Alp dağları · Ənənəvi ev",
+        "es": "Alpes · Casa tradicional",
+        "ru": "Альпы · Традиционный дом"
+      },
+      "subject": "World Architecture, Alps, flower chalet",
+      "tags": [
+        "Alpler"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-dunyamimari-051",
+      "file": "051-dunyamimari.png",
+      "tier": 4,
+      "titles": {
+        "tr": "Anadolu · Geleneksel Ev",
+        "en": "Anatolia · Traditional Home",
+        "az": "Anadolu · Ənənəvi ev",
+        "es": "Anatolia · Casa tradicional",
+        "ru": "Анатолия · Традиционный дом"
+      },
+      "subject": "World Architecture, Anatolia, timber mansion",
+      "tags": [
+        "Anadolu"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-dunyamimari-052",
+      "file": "052-dunyamimari.png",
+      "tier": 4,
+      "titles": {
+        "tr": "Japonya · Geleneksel Ev",
+        "en": "Japan · Traditional Home",
+        "az": "Yaponiya · Ənənəvi ev",
+        "es": "Japón · Casa tradicional",
+        "ru": "Япония · Традиционный дом"
+      },
+      "subject": "World Architecture, Japan, Kyoto machiya",
+      "tags": [
+        "Japonya"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-dunyamimari-053",
+      "file": "053-dunyamimari.png",
+      "tier": 5,
+      "titles": {
+        "tr": "Sahel · Geçit",
+        "en": "Sahel · Passage",
+        "az": "Sahel · Keçid",
+        "es": "Sahel · Pasaje",
+        "ru": "Сахель · Проход"
+      },
+      "subject": "World Architecture, Sahel, clay gateway",
+      "tags": [
+        "Sahel"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-dunyamimari-054",
+      "file": "054-dunyamimari.png",
+      "tier": 5,
+      "titles": {
+        "tr": "Çin · Geçit",
+        "en": "China · Passage",
+        "az": "Çin · Keçid",
+        "es": "China · Pasaje",
+        "ru": "Китай · Проход"
+      },
+      "subject": "World Architecture, China, moon gate",
+      "tags": [
+        "Çin"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-dunyamimari-055",
+      "file": "055-dunyamimari.png",
+      "tier": 5,
+      "titles": {
+        "tr": "Meksika · Geçit",
+        "en": "Mexico · Passage",
+        "az": "Meksika · Keçid",
+        "es": "México · Pasaje",
+        "ru": "Мексика · Проход"
+      },
+      "subject": "World Architecture, Mexico, plaza arcade",
+      "tags": [
+        "Meksika"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-dunyamimari-056",
+      "file": "056-dunyamimari.png",
+      "tier": 5,
+      "titles": {
+        "tr": "İran · Geçit",
+        "en": "Iran · Passage",
+        "az": "İran · Keçid",
+        "es": "Irán · Pasaje",
+        "ru": "Иран · Проход"
+      },
+      "subject": "World Architecture, Iran, covered passage",
+      "tags": [
+        "İran"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-dunyamimari-057",
+      "file": "057-dunyamimari.png",
+      "tier": 5,
+      "titles": {
+        "tr": "Endonezya · Geçit",
+        "en": "Indonesia · Passage",
+        "az": "İndoneziya · Keçid",
+        "es": "Indonesia · Pasaje",
+        "ru": "Индонезия · Проход"
+      },
+      "subject": "World Architecture, Indonesia, stilt walkway",
+      "tags": [
+        "Endonezya"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-dunyamimari-058",
+      "file": "058-dunyamimari.png",
+      "tier": 5,
+      "titles": {
+        "tr": "Alpler · Geçit",
+        "en": "Alps · Passage",
+        "az": "Alp dağları · Keçid",
+        "es": "Alpes · Pasaje",
+        "ru": "Альпы · Проход"
+      },
+      "subject": "World Architecture, Alps, covered bridge",
+      "tags": [
+        "Alpler"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-dunyamimari-059",
+      "file": "059-dunyamimari.png",
+      "tier": 5,
+      "titles": {
+        "tr": "Anadolu · Geçit",
+        "en": "Anatolia · Passage",
+        "az": "Anadolu · Keçid",
+        "es": "Anatolia · Pasaje",
+        "ru": "Анатолия · Проход"
+      },
+      "subject": "World Architecture, Anatolia, bazaar arch",
+      "tags": [
+        "Anadolu"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-dunyamimari-060",
+      "file": "060-dunyamimari.png",
+      "tier": 5,
+      "titles": {
+        "tr": "Japonya · Geçit",
+        "en": "Japan · Passage",
+        "az": "Yaponiya · Keçid",
+        "es": "Japón · Pasaje",
+        "ru": "Япония · Проход"
+      },
+      "subject": "World Architecture, Japan, wooden walkway",
+      "tags": [
+        "Japonya"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-dunyamimari-061",
+      "file": "061-dunyamimari.png",
+      "tier": 5,
+      "titles": {
+        "tr": "Fas · Geçit",
+        "en": "Morocco · Passage",
+        "az": "Mərakeş · Keçid",
+        "es": "Marruecos · Pasaje",
+        "ru": "Марокко · Проход"
+      },
+      "subject": "World Architecture, Morocco, medina alley",
+      "tags": [
+        "Fas"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-dunyamimari-062",
+      "file": "062-dunyamimari.png",
+      "tier": 5,
+      "titles": {
+        "tr": "İskandinavya · Geçit",
+        "en": "Scandinavia · Passage",
+        "az": "Skandinaviya · Keçid",
+        "es": "Escandinavia · Pasaje",
+        "ru": "Скандинавия · Проход"
+      },
+      "subject": "World Architecture, Scandinavia, boardwalk",
+      "tags": [
+        "İskandinavya"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-dunyamimari-063",
+      "file": "063-dunyamimari.png",
+      "tier": 5,
+      "titles": {
+        "tr": "And Dağları · Geçit",
+        "en": "Andes · Passage",
+        "az": "And dağları · Keçid",
+        "es": "Andes · Pasaje",
+        "ru": "Анды · Проход"
+      },
+      "subject": "World Architecture, Andes, terrace steps",
+      "tags": [
+        "And Dağları"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-dunyamimari-064",
+      "file": "064-dunyamimari.png",
+      "tier": 5,
+      "titles": {
+        "tr": "Hindistan · Geçit",
+        "en": "India · Passage",
+        "az": "Hindistan · Keçid",
+        "es": "India · Pasaje",
+        "ru": "Индия · Проход"
+      },
+      "subject": "World Architecture, India, colonnade",
+      "tags": [
+        "Hindistan"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-dunyamimari-065",
+      "file": "065-dunyamimari.png",
+      "tier": 5,
+      "titles": {
+        "tr": "İtalya · Geçit",
+        "en": "Italy · Passage",
+        "az": "İtaliya · Keçid",
+        "es": "Italia · Pasaje",
+        "ru": "Италия · Проход"
+      },
+      "subject": "World Architecture, Italy, Bologna portico",
+      "tags": [
+        "İtalya"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-dunyamimari-066",
+      "file": "066-dunyamimari.png",
+      "tier": 6,
+      "titles": {
+        "tr": "Alpler · Buluşma Yeri",
+        "en": "Alps · Gathering Place",
+        "az": "Alp dağları · Görüş yeri",
+        "es": "Alpes · Espacio de encuentro",
+        "ru": "Альпы · Место встречи"
+      },
+      "subject": "World Architecture, Alps, mountain station",
+      "tags": [
+        "Alpler"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-dunyamimari-067",
+      "file": "067-dunyamimari.png",
+      "tier": 6,
+      "titles": {
+        "tr": "Anadolu · Buluşma Yeri",
+        "en": "Anatolia · Gathering Place",
+        "az": "Anadolu · Görüş yeri",
+        "es": "Anatolia · Espacio de encuentro",
+        "ru": "Анатолия · Место встречи"
+      },
+      "subject": "World Architecture, Anatolia, caravanserai courtyard",
+      "tags": [
+        "Anadolu"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-dunyamimari-068",
+      "file": "068-dunyamimari.png",
+      "tier": 6,
+      "titles": {
+        "tr": "Japonya · Buluşma Yeri",
+        "en": "Japan · Gathering Place",
+        "az": "Yaponiya · Görüş yeri",
+        "es": "Japón · Espacio de encuentro",
+        "ru": "Япония · Место встречи"
+      },
+      "subject": "World Architecture, Japan, bathhouse",
+      "tags": [
+        "Japonya"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-dunyamimari-069",
+      "file": "069-dunyamimari.png",
+      "tier": 6,
+      "titles": {
+        "tr": "Fas · Buluşma Yeri",
+        "en": "Morocco · Gathering Place",
+        "az": "Mərakeş · Görüş yeri",
+        "es": "Marruecos · Espacio de encuentro",
+        "ru": "Марокко · Место встречи"
+      },
+      "subject": "World Architecture, Morocco, fountain square",
+      "tags": [
+        "Fas"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-dunyamimari-070",
+      "file": "070-dunyamimari.png",
+      "tier": 6,
+      "titles": {
+        "tr": "İskandinavya · Buluşma Yeri",
+        "en": "Scandinavia · Gathering Place",
+        "az": "Skandinaviya · Görüş yeri",
+        "es": "Escandinavia · Espacio de encuentro",
+        "ru": "Скандинавия · Место встречи"
+      },
+      "subject": "World Architecture, Scandinavia, harbor hall",
+      "tags": [
+        "İskandinavya"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-dunyamimari-071",
+      "file": "071-dunyamimari.png",
+      "tier": 6,
+      "titles": {
+        "tr": "And Dağları · Buluşma Yeri",
+        "en": "Andes · Gathering Place",
+        "az": "And dağları · Görüş yeri",
+        "es": "Andes · Espacio de encuentro",
+        "ru": "Анды · Место встречи"
+      },
+      "subject": "World Architecture, Andes, market plaza",
+      "tags": [
+        "And Dağları"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-dunyamimari-072",
+      "file": "072-dunyamimari.png",
+      "tier": 6,
+      "titles": {
+        "tr": "Hindistan · Buluşma Yeri",
+        "en": "India · Gathering Place",
+        "az": "Hindistan · Görüş yeri",
+        "es": "India · Espacio de encuentro",
+        "ru": "Индия · Место встречи"
+      },
+      "subject": "World Architecture, India, stepwell",
+      "tags": [
+        "Hindistan"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-dunyamimari-073",
+      "file": "073-dunyamimari.png",
+      "tier": 6,
+      "titles": {
+        "tr": "İtalya · Buluşma Yeri",
+        "en": "Italy · Gathering Place",
+        "az": "İtaliya · Görüş yeri",
+        "es": "Italia · Espacio de encuentro",
+        "ru": "Италия · Место встречи"
+      },
+      "subject": "World Architecture, Italy, clock tower square",
+      "tags": [
+        "İtalya"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-dunyamimari-074",
+      "file": "074-dunyamimari.png",
+      "tier": 6,
+      "titles": {
+        "tr": "Sahel · Buluşma Yeri",
+        "en": "Sahel · Gathering Place",
+        "az": "Sahel · Görüş yeri",
+        "es": "Sahel · Espacio de encuentro",
+        "ru": "Сахель · Место встречи"
+      },
+      "subject": "World Architecture, Sahel, shaded pavilion",
+      "tags": [
+        "Sahel"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-dunyamimari-075",
+      "file": "075-dunyamimari.png",
+      "tier": 6,
+      "titles": {
+        "tr": "Çin · Buluşma Yeri",
+        "en": "China · Gathering Place",
+        "az": "Çin · Görüş yeri",
+        "es": "China · Espacio de encuentro",
+        "ru": "Китай · Место встречи"
+      },
+      "subject": "World Architecture, China, opera pavilion",
+      "tags": [
+        "Çin"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-dunyamimari-076",
+      "file": "076-dunyamimari.png",
+      "tier": 6,
+      "titles": {
+        "tr": "Meksika · Buluşma Yeri",
+        "en": "Mexico · Gathering Place",
+        "az": "Meksika · Görüş yeri",
+        "es": "México · Espacio de encuentro",
+        "ru": "Мексика · Место встречи"
+      },
+      "subject": "World Architecture, Mexico, bandstand",
+      "tags": [
+        "Meksika"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-dunyamimari-077",
+      "file": "077-dunyamimari.png",
+      "tier": 6,
+      "titles": {
+        "tr": "İran · Buluşma Yeri",
+        "en": "Iran · Gathering Place",
+        "az": "İran · Görüş yeri",
+        "es": "Irán · Espacio de encuentro",
+        "ru": "Иран · Место встречи"
+      },
+      "subject": "World Architecture, Iran, reflecting pool",
+      "tags": [
+        "İran"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-dunyamimari-078",
+      "file": "078-dunyamimari.png",
+      "tier": 6,
+      "titles": {
+        "tr": "Endonezya · Buluşma Yeri",
+        "en": "Indonesia · Gathering Place",
+        "az": "İndoneziya · Görüş yeri",
+        "es": "Indonesia · Espacio de encuentro",
+        "ru": "Индонезия · Место встречи"
+      },
+      "subject": "World Architecture, Indonesia, community hall",
+      "tags": [
+        "Endonezya"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      }
+    },
+    {
+      "id": "sample-dunyamimari-079",
+      "file": "079-dunyamimari.png",
+      "tier": 7,
+      "titles": {
+        "tr": "And Dağları · Yerleşim",
+        "en": "Andes · Settlement",
+        "az": "And dağları · Yaşayış məntəqəsi",
+        "es": "Andes · Asentamiento",
+        "ru": "Анды · Поселение"
+      },
+      "subject": "World Architecture, Andes, terrace settlement",
+      "tags": [
+        "And Dağları"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      },
+      "grid": [
+        500,
+        400
+      ],
+      "colors": 44
+    },
+    {
+      "id": "sample-dunyamimari-080",
+      "file": "080-dunyamimari.png",
+      "tier": 7,
+      "titles": {
+        "tr": "Hindistan · Yerleşim",
+        "en": "India · Settlement",
+        "az": "Hindistan · Yaşayış məntəqəsi",
+        "es": "India · Asentamiento",
+        "ru": "Индия · Поселение"
+      },
+      "subject": "World Architecture, India, blue hillside",
+      "tags": [
+        "Hindistan"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      },
+      "grid": [
+        800,
+        640
+      ],
+      "colors": 52
+    },
+    {
+      "id": "sample-dunyamimari-081",
+      "file": "081-dunyamimari.png",
+      "tier": 7,
+      "titles": {
+        "tr": "İtalya · Yerleşim",
+        "en": "Italy · Settlement",
+        "az": "İtaliya · Yaşayış məntəqəsi",
+        "es": "Italia · Asentamiento",
+        "ru": "Италия · Поселение"
+      },
+      "subject": "World Architecture, Italy, clifftop coast",
+      "tags": [
+        "İtalya"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      },
+      "grid": [
+        1080,
+        864
+      ],
+      "colors": 60
+    },
+    {
+      "id": "sample-dunyamimari-082",
+      "file": "082-dunyamimari.png",
+      "tier": 7,
+      "titles": {
+        "tr": "Sahel · Yerleşim",
+        "en": "Sahel · Settlement",
+        "az": "Sahel · Yaşayış məntəqəsi",
+        "es": "Sahel · Asentamiento",
+        "ru": "Сахель · Поселение"
+      },
+      "subject": "World Architecture, Sahel, mud brick town",
+      "tags": [
+        "Sahel"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      },
+      "grid": [
+        1280,
+        800
+      ],
+      "colors": 60
+    },
+    {
+      "id": "sample-dunyamimari-083",
+      "file": "083-dunyamimari.png",
+      "tier": 7,
+      "titles": {
+        "tr": "Çin · Yerleşim",
+        "en": "China · Settlement",
+        "az": "Çin · Yaşayış məntəqəsi",
+        "es": "China · Asentamiento",
+        "ru": "Китай · Поселение"
+      },
+      "subject": "World Architecture, China, canal town",
+      "tags": [
+        "Çin"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      },
+      "grid": [
+        1280,
+        800
+      ],
+      "colors": 60
+    },
+    {
+      "id": "sample-dunyamimari-084",
+      "file": "084-dunyamimari.png",
+      "tier": 7,
+      "titles": {
+        "tr": "Meksika · Yerleşim",
+        "en": "Mexico · Settlement",
+        "az": "Meksika · Yaşayış məntəqəsi",
+        "es": "México · Asentamiento",
+        "ru": "Мексика · Поселение"
+      },
+      "subject": "World Architecture, Mexico, church plaza",
+      "tags": [
+        "Meksika"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      },
+      "grid": [
+        1440,
+        960
+      ],
+      "colors": 60
+    },
+    {
+      "id": "sample-dunyamimari-085",
+      "file": "085-dunyamimari.png",
+      "tier": 7,
+      "titles": {
+        "tr": "İran · Yerleşim",
+        "en": "Iran · Settlement",
+        "az": "İran · Yaşayış məntəqəsi",
+        "es": "Irán · Asentamiento",
+        "ru": "Иран · Поселение"
+      },
+      "subject": "World Architecture, Iran, desert skyline",
+      "tags": [
+        "İran"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      },
+      "grid": [
+        1600,
+        1000
+      ],
+      "colors": 60
+    },
+    {
+      "id": "sample-dunyamimari-086",
+      "file": "086-dunyamimari.png",
+      "tier": 7,
+      "titles": {
+        "tr": "Endonezya · Yerleşim",
+        "en": "Indonesia · Settlement",
+        "az": "İndoneziya · Yaşayış məntəqəsi",
+        "es": "Indonesia · Asentamiento",
+        "ru": "Индонезия · Поселение"
+      },
+      "subject": "World Architecture, Indonesia, saddle roof village",
+      "tags": [
+        "Endonezya"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      },
+      "grid": [
+        1600,
+        1000
+      ],
+      "colors": 60
+    },
+    {
+      "id": "sample-dunyamimari-087",
+      "file": "087-dunyamimari.png",
+      "tier": 7,
+      "titles": {
+        "tr": "Alpler · Yerleşim",
+        "en": "Alps · Settlement",
+        "az": "Alp dağları · Yaşayış məntəqəsi",
+        "es": "Alpes · Asentamiento",
+        "ru": "Альпы · Поселение"
+      },
+      "subject": "World Architecture, Alps, lake hamlet",
+      "tags": [
+        "Alpler"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      },
+      "grid": [
+        1600,
+        1000
+      ],
+      "colors": 60
+    },
+    {
+      "id": "sample-dunyamimari-088",
+      "file": "088-dunyamimari.png",
+      "tier": 7,
+      "titles": {
+        "tr": "Anadolu · Yerleşim",
+        "en": "Anatolia · Settlement",
+        "az": "Anadolu · Yaşayış məntəqəsi",
+        "es": "Anatolia · Asentamiento",
+        "ru": "Анатолия · Поселение"
+      },
+      "subject": "World Architecture, Anatolia, river town",
+      "tags": [
+        "Anadolu"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      },
+      "grid": [
+        1600,
+        1000
+      ],
+      "colors": 60
+    },
+    {
+      "id": "sample-dunyamimari-089",
+      "file": "089-dunyamimari.png",
+      "tier": 7,
+      "titles": {
+        "tr": "Japonya · Yerleşim",
+        "en": "Japan · Settlement",
+        "az": "Yaponiya · Yaşayış məntəqəsi",
+        "es": "Japón · Asentamiento",
+        "ru": "Япония · Поселение"
+      },
+      "subject": "World Architecture, Japan, thatched valley",
+      "tags": [
+        "Japonya"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      },
+      "grid": [
+        1920,
+        1080
+      ],
+      "colors": 60
+    },
+    {
+      "id": "sample-dunyamimari-090",
+      "file": "090-dunyamimari.png",
+      "tier": 7,
+      "titles": {
+        "tr": "Fas · Yerleşim",
+        "en": "Morocco · Settlement",
+        "az": "Mərakeş · Yaşayış məntəqəsi",
+        "es": "Marruecos · Asentamiento",
+        "ru": "Марокко · Поселение"
+      },
+      "subject": "World Architecture, Morocco, desert kasbah",
+      "tags": [
+        "Fas"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      },
+      "grid": [
+        1920,
+        1080
+      ],
+      "colors": 60
+    },
+    {
+      "id": "sample-dunyamimari-091",
+      "file": "091-dunyamimari.png",
+      "tier": 7,
+      "titles": {
+        "tr": "İskandinavya · Yerleşim",
+        "en": "Scandinavia · Settlement",
+        "az": "Skandinaviya · Yaşayış məntəqəsi",
+        "es": "Escandinavia · Asentamiento",
+        "ru": "Скандинавия · Поселение"
+      },
+      "subject": "World Architecture, Scandinavia, fjord village",
+      "tags": [
+        "İskandinavya"
+      ],
+      "note": {
+        "tool": "",
+        "date": "",
+        "prompt_sha256": "",
+        "edited": false
+      },
+      "grid": [
+        1920,
+        1080
+      ],
+      "colors": 60
+    }
+  ]
+}

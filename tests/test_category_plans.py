@@ -23,23 +23,18 @@ import content_meta  # noqa: E402
 import content_prompts  # noqa: E402
 
 PLANS = {
-    "oyuncak": "Oyuncaklar ve Oyunlar",
     "bilim": "Bilim Dünyası",
     "meslek": "Meslekler",
-    "antik": "Antik Dünya",
     "dinozor": "Dinozorlar ve Tarih Öncesi",
     "mutfak": "Dünya Mutfağı",
     "mandala": "Mandala ve Desenler",
     "muzik": "Müzik ve Enstrümanlar",
     "mevsim": "Mevsimler ve Özel Günler",
-    "mimari": "Mimari ve Köprüler",
-    "dostlar": "Sevimli Dostlar",
+    "minyatur": "Minyatür Dünyalar",
+    "cyberpunk": "Cyberpunk",
+    "mikro": "Mikro Dünya",
+    "dunyamimari": "Dünya Mimarisi",
     "harita": "Bayraklar ve Haritalar",
-    "kus": "Kuşlar ve Böcekler",
-    "hava": "Gökyüzü ve Hava Olayları",
-    "dunyamasal": "Dünya Masalları",
-    "ortacag": "Orta Çağ Dünyası",
-    "astronomi": "Astronomi",
 }
 SHIPPED = {"bilim", "mutfak"}
 PLANNED = (*(slug for slug in PLANS if slug not in SHIPPED), "sualti")
@@ -117,19 +112,15 @@ def test_category_registration_translation_and_release_status(slug):
         assert entry["id"] not in packs
 
 
-def test_ancient_world_does_not_repeat_tarih_monuments():
-    """Antik Dünya fills gaps; Egyptian, Greek and Roman monuments stay in Tarih ve Uygarlıklar."""
-    words = ("egypt", "pharaoh", "pyramid of giza", "roman", "greek", "parthenon", "colosseum", "acropolis")
-    for item in package("antik").items:
-        assert not any(word in item.subject.lower() for word in words), item.id
+def test_category_order_is_unique_and_covers_all_packs():
+    from pixel_coloring.services.packs import BUNDLED_CATEGORIES
+
+    assert len(CATEGORY_ORDER) == len(set(CATEGORY_ORDER))
+    assert set(CATEGORY_ORDER) == BUNDLED_CATEGORIES | REMOTE_CATEGORIES
 
 
-def test_risky_plans_carry_their_safety_rules():
-    """Sevimli Dostlar and Bayraklar ve Haritalar need extra checks before any picture is made."""
-    assert "must not resemble any existing mascot" in package("dostlar").prompt_block
+def test_map_plan_avoids_political_borders():
     assert "no political borders" in package("harita").prompt_block
-    assert "Not based on any film" in package("dunyamasal").prompt_block
-    assert "No portraits or recognizable historical people" in package("ortacag").prompt_block
 
 
 LADDER = [(500, 400, 44), (800, 640, 52), (1080, 864, 60), (1280, 800, 60), (1280, 800, 60),
@@ -157,9 +148,6 @@ def test_rich_tier_follows_the_shipped_ladder(slug):
 
 def test_spec_examples_are_applied():
     assert package("sualti").items[90].subject.startswith("a manta ray gliding along a coral reef wall")
-    assert package("hava").items[71].titles["tr"] == "Sonbahar Gökyüzü"
-    assert package("astronomi").items[86].titles["en"] == "Butterfly Nebula"
-    assert package("antik").items[4].subject.startswith("one quipu: a thick main cord")
 
 
 def test_world_cuisine_ends_with_turkish_cuisine():

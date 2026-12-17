@@ -2081,18 +2081,6 @@
     "es": "El mundo submarino: arrecifes, vida marina y naufragios.",
     "ru": "Подводный мир: рифы, морские обитатели и затонувшие корабли."
   },
-  "Oyuncaklar ve Oyunlar": {
-    "en": "Toys and Games",
-    "az": "Oyuncaqlar və oyunlar",
-    "es": "Juguetes y juegos",
-    "ru": "Игрушки и игры"
-  },
-  "Oyuncaklar ve oyunlar: geleneksel oyunlar, oyuncaklar ve masa oyunları.": {
-    "en": "Toys and games: traditional games, toys and board games.",
-    "az": "Oyuncaqlar və oyunlar: ənənəvi oyunlar, oyuncaqlar və stolüstü oyunlar.",
-    "es": "Juguetes y juegos: juegos tradicionales, juguetes y juegos de mesa.",
-    "ru": "Игрушки и игры: народные игры, игрушки и настольные игры."
-  },
   "Bilim Dünyası": {
     "en": "World of Science",
     "az": "Elm dünyası",
@@ -2116,18 +2104,6 @@
     "az": "Peşələr: işləyən insanlar, onların alətləri və iş yerləri.",
     "es": "Oficios: personas trabajando, sus herramientas y lugares de trabajo.",
     "ru": "Профессии: люди за работой, их инструменты и рабочие места."
-  },
-  "Antik Dünya": {
-    "en": "Ancient World",
-    "az": "Qədim dünya",
-    "es": "Mundo antiguo",
-    "ru": "Древний мир"
-  },
-  "Antik Dünya: eski çağlarda günlük yaşam, zanaatlar ve az bilinen uygarlıklar.": {
-    "en": "Ancient World: everyday life, crafts and lesser-known civilizations of the past.",
-    "az": "Qədim dünya: keçmişin gündəlik həyatı, sənətləri və az tanınan sivilizasiyaları.",
-    "es": "Mundo antiguo: vida cotidiana, oficios y civilizaciones menos conocidas del pasado.",
-    "ru": "Древний мир: повседневная жизнь, ремёсла и малоизвестные цивилизации прошлого."
   },
   "Dinozorlar ve Tarih Öncesi": {
     "en": "Dinosaurs and Prehistory",
@@ -2189,30 +2165,6 @@
     "es": "Estaciones y días especiales: las cuatro estaciones, fiestas, tradiciones y celebraciones.",
     "ru": "Времена года и праздники: четыре сезона, праздники, традиции и торжества."
   },
-  "Mimari ve Köprüler": {
-    "en": "Architecture and Bridges",
-    "az": "Memarlıq və körpülər",
-    "es": "Arquitectura y puentes",
-    "ru": "Архитектура и мосты"
-  },
-  "Mimari ve köprüler: kemerler, kubbeler, köprü türleri ve geleneksel evler.": {
-    "en": "Architecture and bridges: arches, domes, bridge types and traditional houses.",
-    "az": "Memarlıq və körpülər: tağlar, günbəzlər, körpü növləri və ənənəvi evlər.",
-    "es": "Arquitectura y puentes: arcos, cúpulas, tipos de puentes y casas tradicionales.",
-    "ru": "Архитектура и мосты: арки, купола, виды мостов и традиционные дома."
-  },
-  "Sevimli Dostlar": {
-    "en": "Cute Friends",
-    "az": "Şirin dostlar",
-    "es": "Amigos adorables",
-    "ru": "Милые друзья"
-  },
-  "Sevimli dostlar: bu oyun için çizilmiş özgün, sevimli karakterler.": {
-    "en": "Cute friends: original, lovable characters made for this game.",
-    "az": "Şirin dostlar: bu oyun üçün çəkilmiş orijinal, sevimli personajlar.",
-    "es": "Amigos adorables: personajes originales y tiernos creados para este juego.",
-    "ru": "Милые друзья: оригинальные милые персонажи, созданные для этой игры."
-  },
   "Bayraklar ve Haritalar": {
     "en": "Flags and Maps",
     "az": "Bayraqlar və xəritələr",
@@ -2224,66 +2176,6 @@
     "az": "Bayraqlar və xəritələr: ölkə bayraqları, köhnə xəritələr, qlobus və kompas.",
     "es": "Banderas y mapas: banderas nacionales, mapas antiguos, globos terráqueos y brújulas.",
     "ru": "Флаги и карты: государственные флаги, старинные карты, глобусы и компасы."
-  },
-  "Kuşlar ve Böcekler": {
-    "en": "Birds and Insects",
-    "az": "Quşlar və həşəratlar",
-    "es": "Aves e insectos",
-    "ru": "Птицы и насекомые"
-  },
-  "Kuşlar ve böcekler: Türkiye kuşları, göçmen kuşlar, kelebekler ve böcek dünyası.": {
-    "en": "Birds and insects: birds of Türkiye, migrating birds, butterflies and the insect world.",
-    "az": "Quşlar və həşəratlar: Türkiyə quşları, köçəri quşlar, kəpənəklər və həşərat aləmi.",
-    "es": "Aves e insectos: aves de Turquía, aves migratorias, mariposas y el mundo de los insectos.",
-    "ru": "Птицы и насекомые: птицы Турции, перелётные птицы, бабочки и мир насекомых."
-  },
-  "Gökyüzü ve Hava Olayları": {
-    "en": "Sky and Weather",
-    "az": "Səma və hava hadisələri",
-    "es": "Cielo y fenómenos meteorológicos",
-    "ru": "Небо и погода"
-  },
-  "Gökyüzü ve hava olayları: bulutlar, gökkuşağı, kar, sis, fırtına ve gün batımları.": {
-    "en": "Sky and weather: clouds, rainbows, snow, fog, storms and sunsets.",
-    "az": "Səma və hava hadisələri: buludlar, göy qurşağı, qar, duman, fırtına və gün batımları.",
-    "es": "Cielo y fenómenos meteorológicos: nubes, arcoíris, nieve, niebla, tormentas y atardeceres.",
-    "ru": "Небо и погода: облака, радуги, снег, туман, грозы и закаты."
-  },
-  "Dünya Masalları": {
-    "en": "World Tales",
-    "az": "Dünya nağılları",
-    "es": "Cuentos del mundo",
-    "ru": "Сказки мира"
-  },
-  "Dünya masalları: Azerbaycan, Rus, İspanyol, Latin Amerika, Afrika ve Asya halk masalları.": {
-    "en": "World tales: folk tales from Azerbaijan, Russia, Spain, Latin America, Africa and Asia.",
-    "az": "Dünya nağılları: Azərbaycan, rus, ispan, Latın Amerikası, Afrika və Asiya xalq nağılları.",
-    "es": "Cuentos del mundo: cuentos populares de Azerbaiyán, Rusia, España, América Latina, África y Asia.",
-    "ru": "Сказки мира: народные сказки Азербайджана, России, Испании, Латинской Америки, Африки и Азии."
-  },
-  "Orta Çağ Dünyası": {
-    "en": "Medieval World",
-    "az": "Orta əsrlər dünyası",
-    "es": "Mundo medieval",
-    "ru": "Средневековый мир"
-  },
-  "Orta Çağ dünyası: Selçuklular, İslam bilim çağı, Orta Çağ Avrupası, Mali, Çin ve Japonya.": {
-    "en": "Medieval world: the Seljuks, the Islamic golden age of science, medieval Europe, Mali, China and Japan.",
-    "az": "Orta əsrlər dünyası: Səlcuqlar, İslam elminin qızıl dövrü, orta əsrlər Avropası, Mali, Çin və Yaponiya.",
-    "es": "Mundo medieval: los selyúcidas, la edad de oro de la ciencia islámica, la Europa medieval, Malí, China y Japón.",
-    "ru": "Средневековый мир: сельджуки, золотой век исламской науки, средневековая Европа, Мали, Китай и Япония."
-  },
-  "Astronomi": {
-    "en": "Astronomy",
-    "az": "Astronomiya",
-    "es": "Astronomía",
-    "ru": "Астрономия"
-  },
-  "Astronomi: gezegenler, tutulmalar, takımyıldızları, bulutsular ve gözlemevleri.": {
-    "en": "Astronomy: planets, eclipses, constellations, nebulae and observatories.",
-    "az": "Astronomiya: planetlər, tutulmalar, bürclər, dumanlıqlar və rəsədxanalar.",
-    "es": "Astronomía: planetas, eclipses, constelaciones, nebulosas y observatorios.",
-    "ru": "Астрономия: планеты, затмения, созвездия, туманности и обсерватории."
   },
   "Resim ara": {
     "en": "Search pictures",
@@ -2500,5 +2392,53 @@
     "az": "Kateqoriyada şəkil bitirdikcə onun halqası dolur. Halqa dolanda qızıl nişan qazanırsan.",
     "es": "El anillo de una categoría se llena a medida que terminas sus imágenes. Cuando se completa, ganas una insignia de oro.",
     "ru": "Кольцо категории заполняется по мере того, как вы заканчиваете её картинки. Когда оно заполнится, вы получите золотой значок."
+  },
+  "Minyatür Dünyalar": {
+    "en": "Miniature Worlds",
+    "az": "Miniatür dünyalar",
+    "es": "Mundos en miniatura",
+    "ru": "Миниатюрные миры"
+  },
+  "Gündelik nesnelerde küçük dünyalar.": {
+    "en": "Little worlds in everyday objects.",
+    "az": "Gündəlik əşyalarda kiçik dünyalar.",
+    "es": "Mundos diminutos en objetos cotidianos.",
+    "ru": "Маленькие миры внутри обычных вещей."
+  },
+  "Cyberpunk": {
+    "en": "Cyberpunk",
+    "az": "Kiberpank",
+    "es": "Ciberpunk",
+    "ru": "Киберпанк"
+  },
+  "Neon kentlerde gündelik hayat.": {
+    "en": "Life in neon cities.",
+    "az": "Neon şəhərlərdə həyat.",
+    "es": "Vida en ciudades de neón.",
+    "ru": "Жизнь неоновых городов."
+  },
+  "Mikro Dünya": {
+    "en": "Micro World",
+    "az": "Mikro dünya",
+    "es": "Micromundo",
+    "ru": "Микромир"
+  },
+  "Büyütülmüş doğal ayrıntılar.": {
+    "en": "Magnified natural details.",
+    "az": "Böyüdülmüş təbiət detalları.",
+    "es": "Detalles naturales ampliados.",
+    "ru": "Природа под увеличением."
+  },
+  "Dünya Mimarisi": {
+    "en": "World Architecture",
+    "az": "Dünya memarlığı",
+    "es": "Arquitectura del mundo",
+    "ru": "Архитектура мира"
+  },
+  "Farklı coğrafyalardan yapılar ve mimari ayrıntılar.": {
+    "en": "Buildings and architectural details around the world.",
+    "az": "Müxtəlif bölgələrin binaları və memarlıq detalları.",
+    "es": "Edificios y detalles arquitectónicos del mundo.",
+    "ru": "Здания и архитектурные детали разных регионов мира."
   }
 }
