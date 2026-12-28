@@ -234,3 +234,30 @@ def test_scaled_thumbnails_are_cached(app, window):
     assert window.thumbnail("sample-gallery-86-v1", 78, 72).cacheKey() == first.cacheKey()
     window.forget_thumbnail("sample-gallery-86-v1")
     assert not window.thumbnail_cache
+
+
+def test_store_fetches_new_previews_once_and_reuses_offline(app, window, monkeypatch):
+    from io import BytesIO
+    from unittest.mock import Mock
+
+    from pixel_coloring.services.pack_manager import PackManager
+    from pixel_coloring.ui import pack_store
+
+    pack = dict(many_packs(1)[0], preview_count=4, status="available")
+    data = packs.preview_paths(next(p["id"] for p in packs.embedded_manifest()["packs"]
+                                    if not p.get("bundled")))[0].read_bytes()
+    get = Mock(side_effect=lambda *args, **kwargs: BytesIO(data))
+    monkeypatch.setattr("urllib.request.urlopen", get)
+    monkeypatch.setattr(pack_store, "pack_by_id", lambda key: pack)
+    monkeypatch.setattr(pack_store, "refresh_catalog", lambda *args: None)
+    monkeypatch.setattr(PackManager, "list_downloadable", lambda self: [pack.copy()])
+    for _ in range(2):
+        window.show_pack_store()
+        window.show()
+        app.processEvents()
+        card = window.pack_cards[pack["id"]]
+        wait_until(app, lambda: len(card._ready_previews) == 4)
+        assert len(card._ready_previews) == 4
+        assert all(not thumb.pixmap().isNull() for thumb, _ in card.preview_slots)
+        assert get.call_count == 4
+        get.side_effect = OSError("offline")

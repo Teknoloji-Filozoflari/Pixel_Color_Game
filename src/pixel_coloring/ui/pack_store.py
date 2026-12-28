@@ -25,7 +25,8 @@ from PySide6.QtWidgets import (
 )
 
 from ..services.pack_manager import PackCancelled, PackError, PackManager
-from ..services.packs import format_bytes, load_catalog, preview_paths
+from ..services.packs import format_bytes, load_catalog, pack_by_id, preview_paths
+from ..services.store_previews import fetch_preview, preview_count
 from .i18n import number, search_key, tr, translate_error
 from .widgets import button, label
 
@@ -156,7 +157,11 @@ class PackCard(QFrame):
         # Frames are laid out now; images load later (load_previews) so a store with dozens of
         # packs opens at once and only decodes what scrolls into view.
         self.preview_slots = []
-        for path in preview_paths(pack["id"])[:4]:
+        self._preview_limit = 4
+        self._ready_previews = set()
+        local = {path.name: path for path in preview_paths(pack["id"])}
+        for slot in range(1, max(min(4, len(local)), preview_count(pack)) + 1):
+            path = local.get(f"{slot:02}.webp")
             thumb = QLabel()
             thumb.setFixedSize(118, 92)
             thumb.setAlignment(Qt.AlignmentFlag.AlignCenter)
@@ -201,18 +206,33 @@ class PackCard(QFrame):
     def fit_previews(self, width: int):
         """Show only the previews that fit a card this wide, so cards never push the grid past the window."""
         fits = max(1, (width - 32 + 8) // (118 + 8))
+        self._preview_limit = fits
         for index, (thumb, _) in enumerate(self.preview_slots):
-            thumb.setVisible(index < fits)
+            thumb.setVisible(index < fits and (not self.previews_loaded or index in self._ready_previews))
 
-    def load_previews(self):
+    def show_preview(self, index, path):
+        if not path:
+            return False
+        pixmap = QPixmap(str(path))
+        if pixmap.isNull():
+            return False
+        thumb, _ = self.preview_slots[index]
+        self.preview_slots[index] = (thumb, path)
+        thumb.setPixmap(pixmap.scaled(118, 92, Qt.AspectRatioMode.KeepAspectRatio,
+                                      Qt.TransformationMode.SmoothTransformation))
+        self._ready_previews.add(index)
+        thumb.setVisible(index < self._preview_limit)
+        return True
+
+    def load_previews(self, request=None):
         if self.previews_loaded:
             return
         self.previews_loaded = True
-        for thumb, path in self.preview_slots:
-            pixmap = QPixmap(str(path))
-            if not pixmap.isNull():
-                thumb.setPixmap(pixmap.scaled(118, 92, Qt.AspectRatioMode.KeepAspectRatioByExpanding,
-                                              Qt.TransformationMode.SmoothTransformation))
+        for index, (thumb, path) in enumerate(self.preview_slots):
+            if not self.show_preview(index, path):
+                thumb.hide()
+                if request and index < preview_count(self.pack):
+                    request(self, index)
 
     def set_new(self, new: bool):
         self.is_new = new
@@ -574,6 +594,33 @@ def build_pack_store(window, root):
     preview_timer.setSingleShot(True)
     last = {"layout": None}
 
+    # Keep thumbnail I/O separate from the serial pack installation queue.
+    preview_pool = ThreadPoolExecutor(max_workers=3, thread_name_prefix="store-preview")
+    container.destroyed.connect(lambda *_: preview_pool.shutdown(wait=False, cancel_futures=True))
+    pending = {}
+    preview_poll = QTimer(container)
+
+    def request_preview(card, index):
+        if pack_by_id(card.pack["id"]) is None:
+            return
+        job = preview_pool.submit(fetch_preview, manager.data_dir, card.pack, index + 1)
+        pending[job] = (card, index)
+        preview_poll.start(80)
+
+    def apply_previews():
+        for job in list(pending):
+            if not job.done():
+                continue
+            card, index = pending.pop(job)
+            try:
+                card.show_preview(index, job.result())
+            except Exception:
+                logging.debug("Store preview unavailable", exc_info=True)
+        if not pending:
+            preview_poll.stop()
+
+    preview_poll.timeout.connect(apply_previews)
+
     def load_visible_previews():
         try:
             scroll.viewport()
@@ -585,7 +632,7 @@ def build_pack_store(window, root):
                 continue
             top_left = card.mapTo(scroll.viewport(), card.rect().topLeft())
             if viewport.intersects(card.rect().translated(top_left)):
-                card.load_previews()
+                card.load_previews(request_preview)
 
     preview_timer.timeout.connect(load_visible_previews)
     scroll.verticalScrollBar().valueChanged.connect(lambda _: preview_timer.start(30))
