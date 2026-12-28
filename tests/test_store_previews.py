@@ -64,3 +64,22 @@ def test_card_requests_only_missing_slots(app, monkeypatch, tmp_path):
     assert not card.preview_slots[3][0].isHidden()
     assert card.preview_slots[1][0].isHidden()
     card.deleteLater()
+
+
+def test_card_can_render_without_qt_webp_plugin(app, monkeypatch, tmp_path):
+    from PySide6.QtGui import QPixmap
+
+    from pixel_coloring.ui import pack_store
+
+    class NoWebP(QPixmap):
+        def __init__(self, path):
+            super().__init__()
+
+    path = tmp_path / "01.webp"
+    path.write_bytes(sample())
+    monkeypatch.setattr(pack_store, "QPixmap", NoWebP)
+    monkeypatch.setattr(pack_store, "preview_paths", lambda _: [path])
+    card = pack_store.PackCard(dict(PACK, category="Test", painting_ids=[]))
+    card.load_previews()
+    assert not card.preview_slots[0][0].pixmap().isNull()
+    card.deleteLater()

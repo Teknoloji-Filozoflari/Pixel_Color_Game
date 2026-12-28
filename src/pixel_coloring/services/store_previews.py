@@ -30,6 +30,11 @@ def _decode(raw: bytes) -> Image.Image:
         return image.convert("RGB")
 
 
+def read_preview(path: Path) -> Image.Image:
+    with path.open("rb") as stream:
+        return _decode(stream.read(MAX_BYTES + 1))
+
+
 def fetch_preview(data_dir: Path, pack: dict, number: int) -> Path | None:
     """Called off the UI thread. Replace cache entries only after a complete decode."""
     key, version = pack["id"], pack.get("version", 1)
@@ -40,8 +45,7 @@ def fetch_preview(data_dir: Path, pack: dict, number: int) -> Path | None:
     folder = Path(data_dir) / "catalog" / "previews" / key
     target = folder / f"v{version}-{number:02}.webp"
     try:
-        with target.open("rb") as stream:
-            _decode(stream.read(MAX_BYTES + 1))
+        read_preview(target)
         return target
     except (OSError, ValueError, SyntaxError, Image.DecompressionBombError):
         pass

@@ -7,8 +7,9 @@ import threading
 from collections import Counter
 from concurrent.futures import ThreadPoolExecutor
 
+from PIL import Image
 from PySide6.QtCore import QEvent, QObject, Qt, QTimer, Signal
-from PySide6.QtGui import QKeySequence, QPixmap, QShortcut
+from PySide6.QtGui import QImage, QKeySequence, QPixmap, QShortcut
 from PySide6.QtWidgets import (
     QComboBox,
     QFrame,
@@ -26,7 +27,7 @@ from PySide6.QtWidgets import (
 
 from ..services.pack_manager import PackCancelled, PackError, PackManager
 from ..services.packs import format_bytes, load_catalog, pack_by_id, preview_paths
-from ..services.store_previews import fetch_preview, preview_count
+from ..services.store_previews import fetch_preview, preview_count, read_preview
 from .i18n import number, search_key, tr, translate_error
 from .widgets import button, label
 
@@ -215,7 +216,16 @@ class PackCard(QFrame):
             return False
         pixmap = QPixmap(str(path))
         if pixmap.isNull():
-            return False
+            # Some Qt distributions omit the WebP plugin. Pillow ships with the game.
+            try:
+                image = read_preview(path)
+            except (OSError, ValueError, SyntaxError, Image.DecompressionBombError):
+                return False
+            pixels = image.tobytes()
+            decoded = QImage(pixels, image.width, image.height, image.width * 3, QImage.Format.Format_RGB888)
+            pixmap = QPixmap.fromImage(decoded.copy())
+            if pixmap.isNull():
+                return False
         thumb, _ = self.preview_slots[index]
         self.preview_slots[index] = (thumb, path)
         thumb.setPixmap(pixmap.scaled(118, 92, Qt.AspectRatioMode.KeepAspectRatio,
