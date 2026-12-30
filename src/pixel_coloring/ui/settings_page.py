@@ -29,7 +29,8 @@ GUIDE = (
     'Önizlemede piksel boyutunu ve renk sayısını ayarlayabilirsin. Her piksel bir boyama hücresi olur; '
     'küçük resimler daha kolay tamamlanır.',
     'Renk sayısını otomatik seçebilir veya 2–256 arasında ayarlayabilirsin. Özgün resim ve boyama önizlemesi '
-    'yan yana gösterilir. Şeffaf alanlar beyaz olur. .pcolor dosyalarının hazır paleti korunur.',
+    'yan yana gösterilir. Şeffaf alanlar beyaz, beyaz çizimlerde koyu olur. Kırıntıları temizle, tek tük '
+    'kalan hücreleri çevresine katar. .pcolor dosyalarının hazır paleti korunur.',
     'Resmin Yüklenenler sekmesine eklenir. Buradan resmi ve boyama kaydını silebilirsin; bilgisayarındaki '
     'özgün dosya silinmez.',
     'Kendi kategorilerini açmak için resim ekle simgesinden Yeni kategori seç. Resim eklerken kategoriyi '

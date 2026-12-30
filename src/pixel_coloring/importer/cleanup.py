@@ -28,43 +28,36 @@ def simplify_isolated_pixels(raw, passes):
     return result
 
 
-def _shifted(array, dy, dx, fill):
-    """``array`` moved by (dy, dx); cells that fall outside are ``fill``."""
-    out = np.full_like(array, fill)
-    h, w = array.shape
-    ys, yd = (slice(0, h - dy), slice(dy, h)) if dy >= 0 else (slice(-dy, h), slice(0, h + dy))
-    xs, xd = (slice(0, w - dx), slice(dx, w)) if dx >= 0 else (slice(-dx, w), slice(0, w + dx))
-    out[yd, xd] = array[ys, xs]
-    return out
-
-
 def label_regions(target):
     """4-connected same-color regions: returns ``(labels, sizes)`` with labels 0..n-1.
 
-    Min-label propagation with pointer jumping, so it stays fast in NumPy even for
-    a 1920×1080 level with one huge sky region.
+    Works on horizontal runs instead of cells: vertically touching runs of one color
+    are joined with pointer jumping, which keeps noisy 1920×1080 photos fast in NumPy.
+    Labels follow the reading order of each region's first cell.
     """
     target = np.asarray(target)
     h, w = target.shape
-    flat = np.arange(h * w, dtype=np.int64)
-    labels = flat.reshape(h, w).copy()
-    big = np.int64(h * w)
-    signed = target.astype(np.int32)  # fill value -1 must not wrap around in a uint8 map
-    same = [(dy, dx, _shifted(signed, dy, dx, -1) == signed) for dy, dx in _NEIGHBORS_4]
-    while True:
-        previous = labels
-        for dy, dx, mask in same:
-            moved = _shifted(labels, dy, dx, big)
-            labels = np.where(mask, np.minimum(labels, moved), labels)
-        flat_labels = labels.ravel()
-        for _ in range(4):
-            flat_labels = flat_labels[flat_labels]
-        labels = flat_labels.reshape(h, w)
-        if np.array_equal(labels, previous):
-            break
-    roots, dense = np.unique(labels, return_inverse=True)
-    dense = dense.reshape(h, w)
-    return dense, np.bincount(dense.ravel(), minlength=len(roots))
+    starts = np.ones((h, w), dtype=bool)
+    starts[:, 1:] = target[:, 1:] != target[:, :-1]
+    runs = np.cumsum(starts.ravel()).reshape(h, w) - 1
+    touching = target[1:] == target[:-1]
+    # One link per pair of runs is enough: keep it where either run begins.
+    touching &= starts[1:] | starts[:-1]
+    upper, lower = runs[:-1][touching], runs[1:][touching]
+    parent = np.arange(runs[-1, -1] + 1)
+    while len(upper):
+        upper, lower = parent[upper], parent[lower]
+        apart = upper != lower
+        upper, lower = upper[apart], lower[apart]
+        np.minimum.at(parent, np.maximum(upper, lower), np.minimum(upper, lower))
+        while True:
+            jumped = parent[parent]
+            if np.array_equal(jumped, parent):
+                break
+            parent = jumped
+    _, dense = np.unique(parent, return_inverse=True)
+    labels = dense.reshape(-1)[runs]
+    return labels, np.bincount(labels.ravel())
 
 
 def merge_small_regions(target, min_cells, rounds=4):

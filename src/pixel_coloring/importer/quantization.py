@@ -80,10 +80,10 @@ def _nearest(points, centers):
     return labels, errors
 
 
-def _fit_palette(points, counts, colors):
+def _fit_palette(points, counts, colors, tempering):
     # Unlike population-only splits, distant accent colors get their own seeds.
     # Counts still matter; tempering only reduces dominance by large flat areas.
-    weights = counts.astype(np.float64) ** .85
+    weights = counts.astype(np.float64) ** tempering
     centers = [points[counts.argmax()]]
     distances = np.full(len(points), np.inf, dtype=np.float32)
     for _ in range(1, min(colors, len(points))):
@@ -106,11 +106,16 @@ def _fit_palette(points, counts, colors):
             centers = updated
             break
         centers = updated
-    return np.unique(oklab_to_rgb(centers), axis=0)
+    return centers
 
 
-def quantize_image(image, colors):
-    """Return a compact RGB palette and an exact-size, dither-free index map."""
+def quantize_image(image, colors, chroma=1., tempering=.85):
+    """Return a compact RGB palette and an exact-size, dither-free index map.
+
+    ``chroma`` above 1 makes hue differences count more than lightness steps, and a
+    lower ``tempering`` gives small areas a larger say. Player imports raise both
+    effects (see image_importer); the defaults keep shipped content reproducible.
+    """
     if not 2 <= colors <= 256:
         raise ValueError('Renk sayısı geçersiz')
     image = image.convert('RGB')
@@ -120,12 +125,14 @@ def quantize_image(image, colors):
         palette = np.array(sorted(color for count, color in existing), dtype=np.uint8)
         target = np.searchsorted(_codes(palette), _codes(pixels)).astype(np.uint8)
     else:
+        scale = np.array([1, chroma, chroma], dtype=np.float32)
         representatives, counts = _histogram(pixels, colors)
-        palette = _fit_palette(rgb_to_oklab(representatives), counts, colors)
-        centers = rgb_to_oklab(palette)
+        fitted = _fit_palette(rgb_to_oklab(representatives) * scale, counts, colors, tempering)
+        palette = np.unique(oklab_to_rgb(fitted / scale), axis=0)
+        centers = rgb_to_oklab(palette) * scale
         target = np.empty(len(pixels), dtype=np.uint8)
         for start in range(0, len(pixels), 65536):
-            block = rgb_to_oklab(pixels[start:start + 65536])
+            block = rgb_to_oklab(pixels[start:start + 65536]) * scale
             target[start:start + len(block)] = _nearest(block, centers)[0]
         used, target = np.unique(target, return_inverse=True)
         palette = palette[used]

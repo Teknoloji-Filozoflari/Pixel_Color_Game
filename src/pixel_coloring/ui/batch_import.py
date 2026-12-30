@@ -8,6 +8,7 @@ from PySide6.QtWidgets import (
     QVBoxLayout,
 )
 
+from ..importer.image_importer import DEFAULT_SIDE
 from .category_picker import CategoryCombo
 from .i18n import tr
 from .widgets import label
@@ -29,8 +30,8 @@ class BatchImportDialog(QDialog):
         form = QFormLayout()
         self.width_spin, self.height_spin, self.colors_spin = QSpinBox(), QSpinBox(), QSpinBox()
         for control, caption, maximum, value in [
-            (self.width_spin, 'En fazla genişlik', 1920, 640),
-            (self.height_spin, 'En fazla yükseklik', 1080, 480),
+            (self.width_spin, 'En fazla genişlik', 1920, DEFAULT_SIDE),
+            (self.height_spin, 'En fazla yükseklik', 1080, DEFAULT_SIDE),
             (self.colors_spin, 'Renk sayısı', 256, 32),
         ]:
             control.setRange(2 if control is self.colors_spin else 1, maximum)
@@ -42,6 +43,10 @@ class BatchImportDialog(QDialog):
         self.colors_spin.setEnabled(False)
         self.automatic.toggled.connect(lambda value: self.colors_spin.setEnabled(not value))
         form.addRow(self.automatic)
+        self.tidy_box = QCheckBox(tr('Kırıntıları temizle'))
+        self.tidy_box.setToolTip(tr('Tek tük kalan hücreleri çevresine katar. İnce ayrıntıları korumak için kapat.'))
+        self.tidy_box.setChecked(True)
+        form.addRow(self.tidy_box)
         self.category = None
         if parent is not None:
             self.category = CategoryCombo(parent)
@@ -54,6 +59,9 @@ class BatchImportDialog(QDialog):
 
     def category_id(self):
         return self.category.category_id() if self.category is not None else None
+
+    def tidy(self):
+        return self.tidy_box.isChecked()
 
     def options(self):
         return ((self.width_spin.value(), self.height_spin.value()),

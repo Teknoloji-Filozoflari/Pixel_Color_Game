@@ -923,6 +923,18 @@
     "es": "Elegir colores automáticamente",
     "ru": "Автоматическое число цветов"
   },
+  "Kırıntıları temizle": {
+    "en": "Clean up specks",
+    "az": "Qırıntıları təmizlə",
+    "es": "Limpiar motas",
+    "ru": "Убрать крапинки"
+  },
+  "Tek tük kalan hücreleri çevresine katar. İnce ayrıntıları korumak için kapat.": {
+    "en": "Blends stray cells into their surroundings. Turn off to keep fine details.",
+    "az": "Tək-tük xanaları ətrafına qatır. İncə detalları saxlamaq üçün söndür.",
+    "es": "Integra las celdas sueltas en su entorno. Desactívalo para conservar los detalles finos.",
+    "ru": "Сливает одиночные клетки с окружением. Отключите, чтобы сохранить мелкие детали."
+  },
   "Özgün resim": {
     "en": "Original picture",
     "az": "İlkin şəkil",
@@ -971,11 +983,11 @@
     "es": "Ajusta el tamaño y los colores en la vista previa. Cada píxel será una celda; las imágenes pequeñas son más fáciles de terminar.",
     "ru": "Настройте размер и число цветов в предпросмотре. Каждый пиксель станет клеткой; маленькие картинки проще завершить."
   },
-  "Renk sayısını otomatik seçebilir veya 2–256 arasında ayarlayabilirsin. Özgün resim ve boyama önizlemesi yan yana gösterilir. Şeffaf alanlar beyaz olur. .pcolor dosyalarının hazır paleti korunur.": {
-    "en": "Choose colors automatically or set 2–256 colors. Original and converted previews appear side by side. Transparency becomes white. Existing .pcolor palettes are preserved.",
-    "az": "Rəng sayını avtomatik və ya 2–256 aralığında seç. İlkin şəkil və boyama önbaxışı yan-yana göstərilir. Şəffaf sahələr ağ olur. .pcolor palitraları saxlanılır.",
-    "es": "Elige los colores automáticamente o entre 2 y 256. Las vistas original y convertida aparecen juntas. La transparencia se vuelve blanca. Se conserva la paleta de archivos .pcolor.",
-    "ru": "Выберите число цветов автоматически или от 2 до 256. Исходник и результат показаны рядом. Прозрачность заменяется белым. Палитра файлов .pcolor сохраняется."
+  "Renk sayısını otomatik seçebilir veya 2–256 arasında ayarlayabilirsin. Özgün resim ve boyama önizlemesi yan yana gösterilir. Şeffaf alanlar beyaz, beyaz çizimlerde koyu olur. Kırıntıları temizle, tek tük kalan hücreleri çevresine katar. .pcolor dosyalarının hazır paleti korunur.": {
+    "en": "Choose colors automatically or set 2–256 colors. Original and converted previews appear side by side. Transparency becomes white, or dark behind white drawings. Clean up specks blends stray cells into their surroundings. Existing .pcolor palettes are preserved.",
+    "az": "Rəng sayını avtomatik və ya 2–256 aralığında seç. İlkin şəkil və boyama önbaxışı yan-yana göstərilir. Şəffaf sahələr ağ, ağ rəsmlərdə isə tünd olur. Qırıntıları təmizlə tək-tük xanaları ətrafına qatır. .pcolor palitraları saxlanılır.",
+    "es": "Elige los colores automáticamente o entre 2 y 256. Las vistas original y convertida aparecen juntas. La transparencia se vuelve blanca, u oscura tras dibujos blancos. Limpiar motas integra las celdas sueltas en su entorno. Se conserva la paleta de archivos .pcolor.",
+    "ru": "Выберите число цветов автоматически или от 2 до 256. Исходник и результат показаны рядом. Прозрачность заменяется белым, а за белыми рисунками — тёмным. «Убрать крапинки» сливает одиночные клетки с окружением. Палитра файлов .pcolor сохраняется."
   },
   "Boyama boyutu en fazla 1920 × 1080 piksel olabilir. Daha büyük resimleri önizlemede küçültebilirsin.": {
     "en": "The painting can be up to 1920 × 1080 pixels. Resize larger pictures in the preview.",
