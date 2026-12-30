@@ -29,6 +29,7 @@ Hesap açmadan, reklam veya telemetri olmadan oyna. Küçük bir sahneyi tek otu
 | **Linux · AppImage** | `Piksel-Atolyesi-<sürüm>-x86_64.AppImage` | Dosyaya çalıştırma izni verip aç. Ubuntu 22.04+ tabanı, glibc 2.35+. |
 | **Debian 12 / 13 · amd64** | `piksel-atolyesi_<sürüm>-1_amd64.deb` | `sudo apt install ./indirdiğin-dosya.deb` |
 | **Fedora 43 · x86_64** | `piksel-atolyesi-<sürüm>-1.fc43.x86_64.rpm` | `sudo dnf install ./indirdiğin-dosya.rpm` |
+| **Arch Linux · x86_64** | [PKGBUILD](packaging/arch/PKGBUILD) | [`makepkg -si` ile kurulum](docs/LINUX_PACKAGES.md#arch-linux) |
 | **Linux · Snap** | `piksel-atolyesi_<sürüm>_amd64.snap` | `sudo snap install --dangerous ./indirdiğin-dosya.snap` |
 | **Nix / NixOS** | [Flake ile kurulum](docs/LINUX_PACKAGES.md#nix--nixos) | `nix run github:Teknoloji-Filozoflari/Pixel_Color_Game` |
 

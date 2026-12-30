@@ -1,0 +1,25 @@
+pkgbase = piksel-atolyesi-bin
+	pkgdesc = Offline color-by-number pixel painting game
+	pkgver = 0.18.0
+	pkgrel = 1
+	url = https://github.com/Teknoloji-Filozoflari/Pixel_Color_Game
+	arch = x86_64
+	license = GPL-3.0-or-later
+	depends = dbus
+	depends = fontconfig
+	depends = glibc
+	depends = hicolor-icon-theme
+	depends = libdrm
+	depends = libglvnd
+	depends = libx11
+	depends = libxcb
+	depends = libxkbcommon
+	depends = wayland
+	provides = piksel-atolyesi=0.18.0
+	conflicts = piksel-atolyesi
+	options = !strip
+	options = !debug
+	source = https://github.com/Teknoloji-Filozoflari/Pixel_Color_Game/releases/download/v0.18.0/Piksel-Atolyesi-0.18.0-x86_64.AppImage
+	sha256sums = 9a495a3da8b45476cbaee36d042d0d234023431cf5dddaf2061548cae8d54dfd
+
+pkgname = piksel-atolyesi-bin

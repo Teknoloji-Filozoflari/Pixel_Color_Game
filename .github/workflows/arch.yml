@@ -1,0 +1,77 @@
+name: Arch package
+
+# The package wraps the AppImage of an already published release, so this check
+# runs when the recipe changes instead of being part of the release build.
+on:
+  pull_request:
+    paths: [packaging/arch/**, .github/workflows/arch.yml]
+  push:
+    branches: [main]
+    paths: [packaging/arch/**, .github/workflows/arch.yml]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: ubuntu-24.04
+    container: archlinux:base-devel
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install packaging tools
+        run: pacman -Syu --noconfirm --needed git namcap
+      - name: Build as an unprivileged user
+        shell: bash
+        run: |
+          set -euo pipefail
+          useradd -m builder
+          echo 'builder ALL=(ALL) NOPASSWD: /usr/bin/pacman' > /etc/sudoers.d/builder
+          cp -r packaging/arch /home/builder/arch
+          chown -R builder: /home/builder/arch
+          runuser -u builder -- bash -ec '
+            cd ~/arch
+            makepkg --printsrcinfo | diff -u .SRCINFO -
+            makepkg --syncdeps --noconfirm
+            namcap PKGBUILD
+          '
+          mkdir packages
+          cp /home/builder/arch/*.pkg.tar.zst packages/
+      - uses: actions/upload-artifact@v4
+        with:
+          name: piksel-atolyesi-arch-x86_64
+          path: packages/*.pkg.tar.zst
+          if-no-files-found: error
+  install:
+    needs: build
+    runs-on: ubuntu-24.04
+    container: archlinux:base
+    timeout-minutes: 15
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          name: piksel-atolyesi-arch-x86_64
+          path: packages
+      - name: Clean install, offscreen and X11 window checks
+        shell: bash
+        run: |
+          set -euo pipefail
+          pacman -Syu --noconfirm
+          # Installed alone first: a missing dependency must not be hidden by
+          # the packages that the X11 check pulls in.
+          pacman -U --noconfirm packages/*.pkg.tar.zst
+          QT_QPA_PLATFORM=offscreen timeout 120s piksel-atolyesi --smoke-test --data-dir /tmp/piksel-offscreen
+          missing=$(find /usr/lib/piksel-atolyesi -name 'libqxcb.so' -o -name 'libqwayland-*.so' \
+            | LD_LIBRARY_PATH=/usr/lib/piksel-atolyesi/_internal xargs ldd | grep 'not found' || true)
+          test -z "$missing" || { echo "$missing"; exit 1; }
+          pacman -S --noconfirm --needed xorg-server-xvfb python
+          Xvfb :99 -screen 0 1440x1000x24 -ac -nolisten tcp &
+          display_pid=$!
+          trap 'kill "$display_pid"' EXIT
+          sleep 2
+          DISPLAY=:99 QT_QPA_PLATFORM=xcb QT_DEBUG_PLUGINS=1 timeout 120s piksel-atolyesi --smoke-test --data-dir /tmp/piksel-x11
+          python -c 'import sqlite3; c=sqlite3.connect("/tmp/piksel-x11/progress.sqlite3"); assert c.execute("SELECT COUNT(*) FROM paintings").fetchone()[0] == 455'
+          pacman -R --noconfirm piksel-atolyesi-bin
+          test ! -e /usr/lib/piksel-atolyesi
+          test -f /tmp/piksel-x11/progress.sqlite3

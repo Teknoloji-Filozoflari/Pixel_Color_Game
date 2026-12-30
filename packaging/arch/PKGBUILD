@@ -1,0 +1,47 @@
+# Maintainer: Teknoloji-Filozoflari <https://github.com/Teknoloji-Filozoflari>
+# Repackages the published AppImage, so a new pkgver needs its GitHub release first.
+
+pkgname=piksel-atolyesi-bin
+pkgver=0.18.0
+pkgrel=1
+pkgdesc='Offline color-by-number pixel painting game'
+arch=('x86_64')
+url='https://github.com/Teknoloji-Filozoflari/Pixel_Color_Game'
+license=('GPL-3.0-or-later')
+# Python, Qt, NumPy and Pillow are inside the application bundle. These are the
+# libraries and data files that the bundle takes from the system.
+depends=(
+  'dbus'
+  'fontconfig'
+  'glibc'
+  'hicolor-icon-theme'
+  'libdrm'
+  'libglvnd'
+  'libx11'
+  'libxcb'
+  'libxkbcommon'
+  'wayland'
+)
+provides=("piksel-atolyesi=$pkgver")
+conflicts=('piksel-atolyesi')
+# Stripping would damage the PyInstaller executable, which carries appended data.
+options=('!strip' '!debug')
+_appimage="Piksel-Atolyesi-$pkgver-x86_64.AppImage"
+source=("$url/releases/download/v$pkgver/$_appimage")
+sha256sums=('9a495a3da8b45476cbaee36d042d0d234023431cf5dddaf2061548cae8d54dfd')
+
+prepare() {
+  rm -rf squashfs-root
+  chmod +x "$_appimage"
+  # Extraction does not need FUSE.
+  "./$_appimage" --appimage-extract >/dev/null
+}
+
+package() {
+  install -d "$pkgdir/usr/bin" "$pkgdir/usr/lib" "$pkgdir/usr/share/licenses/$pkgname"
+  cp -a --no-preserve=ownership squashfs-root/usr/lib/piksel-atolyesi "$pkgdir/usr/lib/"
+  cp -a --no-preserve=ownership squashfs-root/usr/share/{applications,icons,metainfo} "$pkgdir/usr/share/"
+  cp -a --no-preserve=ownership squashfs-root/usr/share/doc/piksel-atolyesi/. \
+    "$pkgdir/usr/share/licenses/$pkgname/"
+  ln -s ../lib/piksel-atolyesi/piksel-atolyesi "$pkgdir/usr/bin/piksel-atolyesi"
+}
