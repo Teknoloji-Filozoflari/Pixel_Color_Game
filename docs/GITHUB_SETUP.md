@@ -57,6 +57,8 @@ Son adım Windows EXE/ZIP, macOS arm64 ZIP, Linux paketleri, kaynak ZIP, Python 
 
 Nix flake üzerinden sunulur; ayrı Nix kurulum dosyası yüklenmez. AppImage, DEB, RPM, Snap, Windows ve macOS arm64 dosyalarının beklenen sürümlü adları zorunlu tutulur. Wheel içinde 455 çekirdek `.pcolor` bulunduğu da kontrol edilir.
 
+Arch tarifi yayımlanmış AppImage'ı indirdiği için yayından sonra güncellenir: [Arch Linux](LINUX_PACKAGES.md#arch-linux).
+
 ## Yerel kaynak arşivi
 
 ```bash

@@ -65,6 +65,33 @@ python3 -m venv .venv
 
 Tam bağımlılık listesi `.github/workflows/rpm.yml` içindedir.
 
+## Arch Linux
+
+`packaging/arch/PKGBUILD`, yayımlanmış AppImage'ı indirir, SHA256 özetini doğrular
+ve içeriğini normal bir pacman paketine (`piksel-atolyesi-bin`) dönüştürür.
+Yalnız x86_64 içindir; çalışırken FUSE gerekmez.
+
+```bash
+sudo pacman -S --needed base-devel git
+git clone --depth 1 https://github.com/Teknoloji-Filozoflari/Pixel_Color_Game.git
+cd Pixel_Color_Game/packaging/arch
+makepkg -si
+```
+
+Kaldırmak için `sudo pacman -R piksel-atolyesi-bin` kullanılır; oyun kayıtları korunur.
+`Arch package` iş akışı temiz bir Arch container'ında üretimi, kurulumu, offscreen ve
+X11 açılışını kontrol eder. Gerçek Arch masaüstü ve Wayland oturumu ayrıca
+doğrulanmalıdır. AUR yayını yapılmadı.
+
+Yeni sürüm GitHub'da yayımlandıktan sonra `pkgver` değiştirilir, ardından:
+
+```bash
+updpkgsums
+makepkg --printsrcinfo > .SRCINFO
+```
+
+`updpkgsums`, `pacman-contrib` paketindedir.
+
 ## Snap
 
 core24 tabanlı amd64 paket strict confinement kullanır. GitHub dosyası
