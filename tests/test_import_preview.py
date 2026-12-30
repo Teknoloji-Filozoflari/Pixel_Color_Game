@@ -160,6 +160,9 @@ def test_main_window_imports_only_accepted_preview_result(app, source, tmp_path,
         def deleteLater(self):
             pass
 
+        def category_id(self):
+            return None
+
     monkeypatch.setattr(import_preview, 'ImportPreviewDialog', Preview)
     monkeypatch.setattr(QFileDialog, 'getOpenFileName', lambda *args: (str(source), ''))
     (tmp_path / 'paintings').mkdir()

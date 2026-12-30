@@ -89,6 +89,7 @@ Ana ekrandaki **resim ekle** simgesinden bir dosya, birden çok dosya veya bir k
 ![Özgün görsel ve 60 renkli boyama sonucunun yan yana önizlemesi](docs/images/import-preview.png)
 
 - Genişliği, yüksekliği ve renk sayısını önizleyerek ayarla. En boy oranını koruyabilir, renk sayısını otomatik seçebilir veya **2–256** arasında belirleyebilirsin.
+- **Yeni kategori** ile kendi kategorilerini aç (örneğin "Ailem"). Kategoriyi resim eklerken seç veya resmi sonradan **Kategoriye taşı** ile taşı. Kategori silinince resimler ve boyama ilerlemesi korunur, resimler Yüklenenler sekmesine döner.
 - Algısal dönüşüm, sınırlı palette küçük ama belirgin renkleri de korumayı hedefler.
 - Boyama boyutu en fazla **1920 × 1080** olabilir. Daha küçük boyutlar, tamamlaması daha kolay resimler oluşturur.
 - Toplu eklemede ortak boyut ve renk ayarları uygulanır. `.pcolor` dosyalarının hazır paleti korunur.

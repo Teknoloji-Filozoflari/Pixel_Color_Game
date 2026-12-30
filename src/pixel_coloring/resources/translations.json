@@ -2500,5 +2500,107 @@
     "az": "Kateqoriyada şəkil bitirdikcə onun halqası dolur. Halqa dolanda qızıl nişan qazanırsan.",
     "es": "El anillo de una categoría se llena a medida que terminas sus imágenes. Cuando se completa, ganas una insignia de oro.",
     "ru": "Кольцо категории заполняется по мере того, как вы заканчиваете её картинки. Когда оно заполнится, вы получите золотой значок."
+  },
+  "Kategori": {
+    "en": "Category",
+    "az": "Kateqoriya",
+    "es": "Categoría",
+    "ru": "Категория"
+  },
+  "Kategori adı": {
+    "en": "Category name",
+    "az": "Kateqoriya adı",
+    "es": "Nombre de la categoría",
+    "ru": "Название категории"
+  },
+  "Yeni kategori": {
+    "en": "New category",
+    "az": "Yeni kateqoriya",
+    "es": "Nueva categoría",
+    "ru": "Новая категория"
+  },
+  "Yeni kategori…": {
+    "en": "New category…",
+    "az": "Yeni kateqoriya…",
+    "es": "Nueva categoría…",
+    "ru": "Новая категория…"
+  },
+  "Yeniden adlandır": {
+    "en": "Rename",
+    "az": "Adını dəyiş",
+    "es": "Cambiar nombre",
+    "ru": "Переименовать"
+  },
+  "Kategoriyi yeniden adlandır": {
+    "en": "Rename category",
+    "az": "Kateqoriyanın adını dəyiş",
+    "es": "Cambiar nombre de la categoría",
+    "ru": "Переименовать категорию"
+  },
+  "Kategoriyi sil": {
+    "en": "Delete category",
+    "az": "Kateqoriyanı sil",
+    "es": "Eliminar categoría",
+    "ru": "Удалить категорию"
+  },
+  "Kategoriye taşı": {
+    "en": "Move to category",
+    "az": "Kateqoriyaya köçür",
+    "es": "Mover a una categoría",
+    "ru": "Переместить в категорию"
+  },
+  "Kategori adı boş olamaz.": {
+    "en": "The category name cannot be empty.",
+    "az": "Kateqoriya adı boş ola bilməz.",
+    "es": "El nombre de la categoría no puede estar vacío.",
+    "ru": "Название категории не может быть пустым."
+  },
+  "Kategori adı çok uzun.": {
+    "en": "The category name is too long.",
+    "az": "Kateqoriya adı çox uzundur.",
+    "es": "El nombre de la categoría es demasiado largo.",
+    "ru": "Название категории слишком длинное."
+  },
+  "Bu isimde bir kategori zaten var.": {
+    "en": "A category with this name already exists.",
+    "az": "Bu adda kateqoriya artıq var.",
+    "es": "Ya existe una categoría con ese nombre.",
+    "ru": "Категория с таким названием уже есть."
+  },
+  "Kategori kaydedilemedi": {
+    "en": "The category could not be saved",
+    "az": "Kateqoriya yadda saxlanmadı",
+    "es": "No se pudo guardar la categoría",
+    "ru": "Не удалось сохранить категорию"
+  },
+  "Kategori silinemedi": {
+    "en": "The category could not be deleted",
+    "az": "Kateqoriya silinmədi",
+    "es": "No se pudo eliminar la categoría",
+    "ru": "Не удалось удалить категорию"
+  },
+  "Resim taşınamadı": {
+    "en": "The picture could not be moved",
+    "az": "Şəkil köçürülmədi",
+    "es": "No se pudo mover la imagen",
+    "ru": "Не удалось переместить картинку"
+  },
+  "Resim taşındı: {category}": {
+    "en": "Picture moved: {category}",
+    "az": "Şəkil köçürüldü: {category}",
+    "es": "Imagen movida: {category}",
+    "ru": "Картинка перемещена: {category}"
+  },
+  "“{name}” kategorisi silinsin mi?\nİçindeki resimler ve boyama ilerlemen silinmez; resimler Yüklenenler sekmesine döner.": {
+    "en": "Delete the category “{name}”?\nIts pictures and your painting progress are kept; the pictures go back to the Uploads tab.",
+    "az": "“{name}” kateqoriyası silinsin?\nİçindəki şəkillər və rəngləmə irəliləyişin silinmir; şəkillər Yüklənənlər bölməsinə qayıdır.",
+    "es": "¿Eliminar la categoría “{name}”?\nSus imágenes y tu progreso se conservan; las imágenes vuelven a la pestaña Subidas.",
+    "ru": "Удалить категорию «{name}»?\nКартинки и прогресс раскрашивания сохранятся; картинки вернутся на вкладку «Загруженные»."
+  },
+  "Kendi kategorilerini açmak için resim ekle simgesinden Yeni kategori seç. Resim eklerken kategoriyi belirleyebilir, eklediğin resmi sonradan Kategoriye taşı düğmesiyle taşıyabilirsin.": {
+    "en": "To make your own categories, choose New category from the add picture icon. You can pick a category while adding a picture, or move it later with the Move to category button.",
+    "az": "Öz kateqoriyalarını yaratmaq üçün şəkil əlavə et işarəsindən Yeni kateqoriya seç. Şəkil əlavə edərkən kateqoriyanı seçə, sonradan isə Kateqoriyaya köçür düyməsi ilə köçürə bilərsən.",
+    "es": "Para crear tus propias categorías, elige Nueva categoría en el icono de añadir imagen. Puedes elegir la categoría al añadir una imagen o moverla después con el botón Mover a una categoría.",
+    "ru": "Чтобы создать свои категории, выберите «Новая категория» в меню значка добавления картинки. Категорию можно указать при добавлении или сменить позже кнопкой «Переместить в категорию»."
   }
 }

@@ -24,7 +24,9 @@ from ..core.game_session import GameSession
 from ..importer.image_importer import validate_dimensions
 from ..importer.level_writer import read_level, read_thumbnail, write_level
 from ..persistence.save_manager import SaveManager
+from ..services import user_categories
 from ..services.library import delete_imported
+from . import category_picker
 from .game import GameScreen
 from .home_actions import HomeAction
 from .i18n import LANGUAGES, painting_title, set_language, tr, translate_error
@@ -68,6 +70,7 @@ class MainWindow(QMainWindow):
         self.game = None
         self.paths = {}
         self.metadata = {}
+        self.user_categories = {}
         self.thumbnail_cache = {}
         self.collection_category = "Tüm kategoriler"
         self.collection_selected = None
@@ -128,9 +131,13 @@ class MainWindow(QMainWindow):
         self.metadata = {r[0]: r[1:6] for r in rows}
 
         self.paths = {r[0]: Path(r[6]) for r in rows}
+        self.user_categories = dict(user_categories.list_categories(self.database))
+        placed = user_categories.memberships(self.database)
         for key, meta in list(self.metadata.items()):
             if not key.startswith('sample-'):
-                self.metadata[key] = (meta[0], 'İçe aktarılan', *meta[2:])
+                category = (user_categories.category_key(placed[key]) if key in placed
+                            else category_picker.IMPORTED)
+                self.metadata[key] = (meta[0], category, *meta[2:])
 
     def leave_game(self):
         if self.game:
@@ -354,6 +361,9 @@ class MainWindow(QMainWindow):
 
     def show_game(self, loaded):
         painting, selected, *view = loaded
+        category = self.metadata.get(painting.id, (None, None))[1]
+        if user_categories.is_user_category(category):
+            painting.category = category_picker.caption(self, category)  # shown in the picture's info
         session = GameSession(painting, selected=selected, view_state=view[0] if view else None)
         self.game = GameScreen(session, self.settings, self.debug)
         self.game.back_requested.connect(self.show_collection)
@@ -422,7 +432,7 @@ class MainWindow(QMainWindow):
                 else:
                     self.refresh_library()
                     self.collection_selected = result
-                    self.collection_category = 'İçe aktarılan'
+                    self.collection_category = self.metadata[result][1]
                     self.show_collection()
                     self.statusBar().showMessage(tr("✓ Resim koleksiyonuna eklendi"), 8000)
             except Exception as exc:
@@ -454,6 +464,8 @@ class MainWindow(QMainWindow):
         menu.addAction(tr('Resim seç'), self.import_dialog)
         menu.addAction(tr('Toplu resim ekle'), self.import_multiple)
         menu.addAction(tr('Klasörden ekle'), self.import_folder)
+        menu.addSeparator()
+        menu.addAction(tr('Yeni kategori'), lambda: category_picker.open_new_category(self))
         return menu
 
     def import_multiple(self):
@@ -491,6 +503,7 @@ class MainWindow(QMainWindow):
         dialog = BatchImportDialog(paths, self)
         accepted = dialog.exec() == QDialog.DialogCode.Accepted
         bounds, colors = dialog.options()
+        category_id = dialog.category_id()
         dialog.deleteLater()
         if not accepted:
             return
@@ -503,7 +516,7 @@ class MainWindow(QMainWindow):
         self.batch_dialog.canceled.connect(self.batch_cancel.set)
         self.batch_dialog.show()
         self.job = self.worker.submit(import_batch, paths, bounds, colors, self.data_dir / 'paintings',
-                                      self.database, self.batch_cancel, self.batch_progress)
+                                      self.database, self.batch_cancel, self.batch_progress, category_id)
         self.job_kind = 'batch'
 
     def close_batch_dialog(self):
@@ -517,7 +530,7 @@ class MainWindow(QMainWindow):
         if result.imported:
             self.refresh_library()
             self.collection_selected = result.imported[-1]
-            self.collection_category = 'İçe aktarılan'
+            self.collection_category = self.metadata[result.imported[-1]][1]
             self.show_collection()
         summary = tr('{count} resim eklendi.', count=len(result.imported))
         if result.cancelled:
@@ -544,6 +557,7 @@ class MainWindow(QMainWindow):
 
         path = Path(path)
         prepared = None
+        category_id = user_categories.category_id(self.collection_category)
         if path.suffix.lower() != '.pcolor':
             from .import_preview import ImportPreviewDialog
 
@@ -553,6 +567,7 @@ class MainWindow(QMainWindow):
                     dialog.deleteLater()
                     return
                 prepared = dialog.painting
+                category_id = dialog.category_id()
                 dialog.deleteLater()
             except Exception as exc:
                 self.error(tr('Resim içe aktarılamadı'), exc)
@@ -575,6 +590,11 @@ class MainWindow(QMainWindow):
             except Exception:
                 dest.unlink(missing_ok=True)
                 raise
+            if category_id is not None:
+                try:
+                    user_categories.assign(self.database, painting.id, category_id)
+                except Exception:  # the picture itself is safe; it stays under Yüklenenler
+                    log.warning("Resim kategorisine eklenemedi", exc_info=True)
             return painting.id
 
         self.job = self.worker.submit(convert)

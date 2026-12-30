@@ -8,6 +8,7 @@ from PySide6.QtWidgets import (
     QVBoxLayout,
 )
 
+from .category_picker import CategoryCombo
 from .i18n import tr
 from .widgets import label
 
@@ -41,11 +42,18 @@ class BatchImportDialog(QDialog):
         self.colors_spin.setEnabled(False)
         self.automatic.toggled.connect(lambda value: self.colors_spin.setEnabled(not value))
         form.addRow(self.automatic)
+        self.category = None
+        if parent is not None:
+            self.category = CategoryCombo(parent)
+            form.addRow(tr('Kategori'), self.category)
         layout.addLayout(form)
         buttons = QDialogButtonBox(QDialogButtonBox.StandardButton.Ok | QDialogButtonBox.StandardButton.Cancel)
         buttons.accepted.connect(self.accept)
         buttons.rejected.connect(self.reject)
         layout.addWidget(buttons)
+
+    def category_id(self):
+        return self.category.category_id() if self.category is not None else None
 
     def options(self):
         return ((self.width_spin.value(), self.height_spin.value()),

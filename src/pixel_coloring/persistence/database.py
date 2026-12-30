@@ -32,6 +32,14 @@ CREATE TABLE IF NOT EXISTS archived_progress (
  painted_count INTEGER, elapsed_seconds REAL, last_played REAL,
  save_version INTEGER, progress_blob BLOB, selected_color INTEGER, archived_at REAL
 );
+-- The player's own categories. Additive too: older game versions show these pictures under Yüklenenler.
+CREATE TABLE IF NOT EXISTS user_categories (
+ id INTEGER PRIMARY KEY AUTOINCREMENT, name TEXT NOT NULL, created_at REAL
+);
+CREATE TABLE IF NOT EXISTS user_category_paintings (
+ painting_id TEXT PRIMARY KEY REFERENCES paintings(id) ON DELETE CASCADE,
+ category_id INTEGER NOT NULL REFERENCES user_categories(id) ON DELETE CASCADE
+);
 CREATE TABLE IF NOT EXISTS bundle_cache (id TEXT PRIMARY KEY, signature TEXT);
 """
 
