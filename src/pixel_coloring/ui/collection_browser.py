@@ -21,7 +21,8 @@ from ..importer.level_writer import read_level
 from ..rendering.tile_cache import rgb_image
 from ..services.pack_manager import PackManager
 from ..services.packs import category_order, is_bundled_category
-from . import badges
+from ..services.user_categories import category_id, category_key, is_user_category
+from . import badges, category_picker
 from .home_actions import HomeAction
 from .i18n import LANGUAGES, number, painting_meaning, painting_title, search_key, tr
 from .progress_tile import ProgressTile
@@ -240,7 +241,8 @@ def build_collection(window, root):
         name for name in category_order()
         if is_bundled_category(name) or name in installed_remote
     ]
-    categories = ['Tüm kategoriler', *visible_categories, 'İçe aktarılan']
+    categories = ['Tüm kategoriler', *visible_categories, 'İçe aktarılan',
+                  *(category_key(id) for id in window.user_categories)]
     if window.collection_category not in categories:
         window.collection_category = categories[0]
     category_bar = CategoryBar()
@@ -263,11 +265,9 @@ def build_collection(window, root):
     for name in categories:
         if name == 'Tüm kategoriler':
             caption = tr('Tümü')
-        elif name == 'İçe aktarılan':
-            caption = tr('Yüklenenler')
         else:
-            caption = tr(name)
-        tab = QPushButton(caption)
+            caption = category_picker.caption(window, name)
+        tab = QPushButton(category_picker.plain(caption))
         tab.setObjectName('categoryTab')
         tab.setAccessibleName(caption)
         if name in earned_badges:  # only finished categories are marked; rings stay in Rozetlerim
@@ -341,7 +341,19 @@ def build_collection(window, root):
     search.setAccessibleName(tr('Resim ara'))
     search.setClearButtonEnabled(True)
     search.setText(window.collection_query if isinstance(getattr(window, 'collection_query', ''), str) else '')
-    gallery.addWidget(search)
+    search_row = QHBoxLayout()
+    search_row.addWidget(search, 1)
+    own_category_buttons = [
+        button(tr('Yeniden adlandır'),
+               lambda: category_picker.rename_category(window, category_id(window.collection_category))),
+        button(tr('Kategoriyi sil'),
+               lambda: category_picker.delete_category(window, category_id(window.collection_category))),
+    ]
+    for widget in own_category_buttons:
+        search_row.addWidget(widget)
+        if not is_user_category(window.collection_category):
+            widget.hide()
+    gallery.addLayout(search_row)
     gallery.addWidget(scroll, 1)
     content.addLayout(gallery, 1)
     window.collection_search = search
@@ -450,7 +462,16 @@ def build_collection(window, root):
         if p.progress == 1:
             detail_box.addWidget(button(tr('Resmi indir'), lambda: window.export_completed(chosen)))
         if not chosen.startswith('sample-'):
-            detail_box.addWidget(button(tr('Resmi sil'), lambda: window.delete_painting(chosen)))
+            move = QPushButton(tr('Kategoriye taşı'))
+            move.setObjectName('moveToCategory')
+            move.setMenu(category_picker.move_menu(window, chosen, move))
+            # One row, so the preview keeps its height in the smallest window.
+            own_actions = QWidget()
+            own_row = QHBoxLayout(own_actions)
+            own_row.setContentsMargins(0, 0, 0, 0)
+            own_row.addWidget(move, 1)
+            own_row.addWidget(button(tr('Resmi sil'), lambda: window.delete_painting(chosen)))
+            detail_box.addWidget(own_actions)
 
     for key, (title, cat, *_rest) in window.metadata.items():
         display_title = painting_title(key, title)
@@ -542,8 +563,11 @@ def build_collection(window, root):
                     widget.hide()
                     widget.setParent(None)
                     widget.deleteLater()
-            detail_box.addWidget(label(tr('Bu filtreyle eşleşen resim yok.'), 'subheading'))
-            if window.collection_category == 'İçe aktarılan':
+            own = is_user_category(window.collection_category)
+            empty = own and not any(cat == window.collection_category for _, _, cat in tiles)
+            detail_box.addWidget(label(tr('Bu kategoride henüz resim yok.') if empty
+                                       else tr('Bu filtreyle eşleşen resim yok.'), 'subheading'))
+            if own or window.collection_category == 'İçe aktarılan':
                 detail_box.addWidget(button(tr('Resim ekle'), window.import_dialog, True))
         if visible and window.collection_selected not in [key for _, key in visible]:
             select(visible[0][1])
@@ -570,6 +594,8 @@ def build_collection(window, root):
 
     def category_changed(name):
         window.collection_category = name
+        for widget in own_category_buttons:
+            widget.setVisible(is_user_category(name))
         arrange(force=True)
     for name, tab in window.category_buttons.items():
         tab.clicked.connect(lambda checked=False, selected=name: category_changed(selected))

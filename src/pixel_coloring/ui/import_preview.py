@@ -21,6 +21,7 @@ from PySide6.QtWidgets import (
 
 from ..importer.image_importer import automatic_color_count, convert_image, load_image
 from ..rendering.tile_cache import rgb_image
+from .category_picker import CategoryCombo
 from .i18n import number, tr, translate_error
 
 
@@ -105,6 +106,11 @@ class ImportPreviewDialog(QDialog):
             controls.addWidget(widget, 1, col)
         controls.addWidget(self.aspect_box, 2, 0, 1, 2)
         controls.addWidget(self.auto_colors_box, 2, 2)
+        self.category = None
+        if parent is not None:
+            self.category = CategoryCombo(parent)
+            controls.addWidget(QLabel(tr('Kategori')), 0, 3)
+            controls.addWidget(self.category, 1, 3)
         root.addLayout(controls)
         previews = QHBoxLayout()
         self.original_preview, self.converted_preview = ImagePreview(True), ImagePreview()
@@ -137,6 +143,9 @@ class ImportPreviewDialog(QDialog):
         self.auto_colors_box.toggled.connect(self.schedule_preview)
         self.colors_box.valueChanged.connect(self.schedule_preview)
         self.schedule_preview()
+
+    def category_id(self):
+        return self.category.category_id() if self.category is not None else None
 
     def dimensions_changed(self, axis):
         if self.aspect_box.isChecked():

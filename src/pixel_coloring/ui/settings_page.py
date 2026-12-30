@@ -32,6 +32,8 @@ GUIDE = (
     'yan yana gösterilir. Şeffaf alanlar beyaz olur. .pcolor dosyalarının hazır paleti korunur.',
     'Resmin Yüklenenler sekmesine eklenir. Buradan resmi ve boyama kaydını silebilirsin; bilgisayarındaki '
     'özgün dosya silinmez.',
+    'Kendi kategorilerini açmak için resim ekle simgesinden Yeni kategori seç. Resim eklerken kategoriyi '
+    'belirleyebilir, eklediğin resmi sonradan Kategoriye taşı düğmesiyle taşıyabilirsin.',
 )
 SHORTCUTS = (
     "Kısayollar: Ctrl+S kaydet\n"

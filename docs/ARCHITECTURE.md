@@ -87,6 +87,8 @@ Raster görsel seçildiğinde `ImportPreviewDialog` özgün ve dönüştürülm�
 
 Son boyama boyutu en fazla 1920 × 1080'dir. Büyük raster kaynaklar önizlemede küçültülebilir. `.pcolor` dosyaları mevcut paletleriyle doğrudan eklenir; bunlara arayüz boyut sınırı uygulanır. Düşük seviyeli `read_level()` kendi dosya doğrulamalarını uygular.
 
+Oyuncunun kendi kategorileri `user_categories`, resimlerin yeri `user_category_paintings` tablosunda tutulur (`services/user_categories.py`); `.pcolor` dosyası değişmez. Tablolar ek niteliktedir, `user_version` artmaz ve eski sürümler bu resimleri Yüklenenler altında gösterir. Koleksiyonda anahtar `user:<id>` biçimindedir; bu yüzden hazır kategori adlarıyla çakışmaz ve rozetlere dahil edilmez.
+
 Tamamlanan resim dışa aktarılırken kayıtlar tamamlanır, ilerleme kontrol edilir ve `palette[target_map]` RGB görüntüsü `QSaveFile` üzerinden PNG olarak yazılır. Çıktıda numara, ızgara ve araç çubuğu yoktur.
 
 ## Yeni oyun araçları

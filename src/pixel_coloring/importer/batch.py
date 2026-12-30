@@ -4,6 +4,7 @@ import uuid
 from dataclasses import dataclass, field
 from pathlib import Path
 
+from ..services import user_categories
 from .image_importer import convert_image, load_image, validate_dimensions
 from .level_writer import read_level, write_level
 
@@ -22,7 +23,7 @@ def folder_images(directory):
                   key=lambda p: p.name.casefold())
 
 
-def import_batch(paths, bounds, colors, destination, database, cancelled, progress):
+def import_batch(paths, bounds, colors, destination, database, cancelled, progress, category_id=None):
     validate_dimensions(*bounds)
     result = BatchResult()
     for index, source in enumerate(paths):
@@ -44,7 +45,10 @@ def import_batch(paths, bounds, colors, destination, database, cancelled, progre
             dest = Path(destination) / (painting.id + '.pcolor')
             write_level(painting, dest)
             database.register(painting, dest)
+            dest = None  # registered: a later error must not remove the picture's file
             result.imported.append(painting.id)
+            if category_id is not None:
+                user_categories.assign(database, painting.id, category_id)
         except Exception as exc:
             if dest is not None:
                 dest.unlink(missing_ok=True)

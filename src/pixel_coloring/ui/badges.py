@@ -22,6 +22,7 @@ from PySide6.QtWidgets import (
     QWidget,
 )
 
+from ..services.user_categories import is_user_category
 from .i18n import tr
 
 IMPORTED = 'İçe aktarılan'
@@ -33,7 +34,7 @@ def category_progress(metadata, progress):
     counts = {}
     for painting_id, meta in metadata.items():
         category = meta[1]
-        if not category or category == IMPORTED:
+        if not category or category == IMPORTED or is_user_category(category):
             continue
         done, total = counts.get(category, (0, 0))
         row = progress.get(painting_id)
