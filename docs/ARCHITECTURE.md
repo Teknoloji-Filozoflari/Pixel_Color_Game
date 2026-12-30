@@ -85,7 +85,9 @@ Sabit renk sayısında kalite karşılaştırması ve sınırlar:
 
 Raster görsel seçildiğinde `ImportPreviewDialog` özgün ve dönüştürülmüş resmi yan yana gösterir. Kullanıcı genişliği, yüksekliği ve renk sayısını ayarlayabilir; en boy oranı kilidi ve otomatik renk sayısı seçenekleri vardır. Renk sayısı elle 2–256 arasında seçilebilir. Tek işçili arka plan dönüştürücü ve istek revizyonu denetimi, güncel olmayan önizlemenin onaylanmasını engeller. Onaylanan `Painting` tekrar dönüştürülmeden kaydedilir; iptal diske seviye yazmaz.
 
-Son boyama boyutu en fazla 1920 × 1080'dir. Büyük raster kaynaklar önizlemede küçültülebilir. `.pcolor` dosyaları mevcut paletleriyle doğrudan eklenir; bunlara arayüz boyut sınırı uygulanır. Düşük seviyeli `read_level()` kendi dosya doğrulamalarını uygular.
+Oyuncu resimleri `quantize_image` işlevini renk tonuna ağırlık vererek çağırır (`CHROMA_WEIGHT`, `COUNT_TEMPERING`); içerik hattı varsayılan değerleri kullanır, bu yüzden hazır resimler aynı kalır. **Kırıntıları temizle** açıksa zayıf farklar medyanla yumuşatılır ve üç hücreden küçük parçalar komşusuna katılır; belirgin ve devam eden çizgiler (`_keep_drawing`) korunur. Renk bütçesine zaten sığan resimlere dokunulmaz, 128 hücreye kadar olan resimlerde seçenek kapalı başlar. Derin gri resimler 8 bite ölçeklenir; dış çizgisi beyaz olan saydam çizimler koyu zemine yerleştirilir.
+
+İlk önerilen boyutun uzun kenarı en çok 480 hücredir. Son boyama boyutu en fazla 1920 × 1080'dir. Büyük raster kaynaklar önizlemede küçültülebilir. `.pcolor` dosyaları mevcut paletleriyle doğrudan eklenir; bunlara arayüz boyut sınırı uygulanır. Düşük seviyeli `read_level()` kendi dosya doğrulamalarını uygular.
 
 Oyuncunun kendi kategorileri `user_categories`, resimlerin yeri `user_category_paintings` tablosunda tutulur (`services/user_categories.py`); `.pcolor` dosyası değişmez. Tablolar ek niteliktedir, `user_version` artmaz ve eski sürümler bu resimleri Yüklenenler altında gösterir. Koleksiyonda anahtar `user:<id>` biçimindedir; bu yüzden hazır kategori adlarıyla çakışmaz ve rozetlere dahil edilmez.
 

@@ -19,7 +19,13 @@ from PySide6.QtWidgets import (
     QWidget,
 )
 
-from ..importer.image_importer import automatic_color_count, convert_image, load_image
+from ..importer.image_importer import (
+    automatic_color_count,
+    convert_image,
+    default_size,
+    is_pixel_art_size,
+    load_image,
+)
 from ..rendering.tile_cache import rgb_image
 from .category_picker import CategoryCombo
 from .i18n import number, tr, translate_error
@@ -49,13 +55,14 @@ class ImagePreview(QWidget):
         painter.end()
 
 
-def build_preview(path, size, colors):
+def build_preview(path, size, colors, tidy=False):
     source = load_image(path)
-    painting = convert_image(source, path.stem, colors, size)
+    painting = convert_image(source, path.stem, colors, size, tidy)
     source.thumbnail((480, 360), Image.Resampling.LANCZOS)
     # Bound the display raster too; the full target map remains in painting.
     converted = Image.fromarray(painting.palette[painting.target_map])
-    converted.thumbnail((480, 360), Image.Resampling.NEAREST)
+    # Averaging, not skipping cells: skipping showed noise the level does not have.
+    converted.thumbnail((480, 360), Image.Resampling.BOX)
     return painting, np.asarray(source).copy(), np.asarray(converted).copy()
 
 
@@ -91,13 +98,16 @@ class ImportPreviewDialog(QDialog):
         self.width_box.setAccessibleName(tr('Genişlik'))
         self.height_box.setAccessibleName(tr('Yükseklik'))
         self.colors_box.setAccessibleName(tr('Renk sayısı'))
-        factor = min(1, 1920 / width, 1080 / height)
-        self.width_box.setValue(max(1, round(width * factor)))
-        self.height_box.setValue(max(1, round(height * factor)))
+        first_width, first_height = default_size(width, height)
+        self.width_box.setValue(first_width)
+        self.height_box.setValue(first_height)
         self.aspect_box = QCheckBox(tr('En boy oranını koru'))
         self.aspect_box.setChecked(True)
         self.auto_colors_box = QCheckBox(tr('Renk sayısını otomatik seç'))
         self.auto_colors_box.setChecked(True)
+        self.tidy_box = QCheckBox(tr('Kırıntıları temizle'))
+        self.tidy_box.setToolTip(tr('Tek tük kalan hücreleri çevresine katar. İnce ayrıntıları korumak için kapat.'))
+        self.tidy_box.setChecked(not is_pixel_art_size(width, height))
         for col, (caption, widget) in enumerate([
             (tr('Genişlik'), self.width_box), (tr('Yükseklik'), self.height_box),
             (tr('Renk sayısı'), self.colors_box),
@@ -106,6 +116,7 @@ class ImportPreviewDialog(QDialog):
             controls.addWidget(widget, 1, col)
         controls.addWidget(self.aspect_box, 2, 0, 1, 2)
         controls.addWidget(self.auto_colors_box, 2, 2)
+        controls.addWidget(self.tidy_box, 3, 0, 1, 3)
         self.category = None
         if parent is not None:
             self.category = CategoryCombo(parent)
@@ -141,6 +152,7 @@ class ImportPreviewDialog(QDialog):
         self.height_box.valueChanged.connect(lambda: self.dimensions_changed('height'))
         self.aspect_box.toggled.connect(lambda: self.dimensions_changed('width'))
         self.auto_colors_box.toggled.connect(self.schedule_preview)
+        self.tidy_box.toggled.connect(self.schedule_preview)
         self.colors_box.valueChanged.connect(self.schedule_preview)
         self.schedule_preview()
 
@@ -175,7 +187,8 @@ class ImportPreviewDialog(QDialog):
             return
         self.job_revision = self.revision
         self.job = self.executor.submit(build_preview, self.path,
-                                        (self.width_box.value(), self.height_box.value()), self.colors_box.value())
+                                        (self.width_box.value(), self.height_box.value()), self.colors_box.value(),
+                                        self.tidy_box.isChecked())
         self.poll_timer.start()
 
     def poll_preview(self):

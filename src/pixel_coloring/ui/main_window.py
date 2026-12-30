@@ -504,6 +504,7 @@ class MainWindow(QMainWindow):
         accepted = dialog.exec() == QDialog.DialogCode.Accepted
         bounds, colors = dialog.options()
         category_id = dialog.category_id()
+        tidy = dialog.tidy()
         dialog.deleteLater()
         if not accepted:
             return
@@ -516,7 +517,7 @@ class MainWindow(QMainWindow):
         self.batch_dialog.canceled.connect(self.batch_cancel.set)
         self.batch_dialog.show()
         self.job = self.worker.submit(import_batch, paths, bounds, colors, self.data_dir / 'paintings',
-                                      self.database, self.batch_cancel, self.batch_progress, category_id)
+                                      self.database, self.batch_cancel, self.batch_progress, category_id, tidy)
         self.job_kind = 'batch'
 
     def close_batch_dialog(self):

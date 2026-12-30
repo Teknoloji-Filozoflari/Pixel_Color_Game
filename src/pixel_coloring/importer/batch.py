@@ -5,7 +5,7 @@ from dataclasses import dataclass, field
 from pathlib import Path
 
 from ..services import user_categories
-from .image_importer import convert_image, load_image, validate_dimensions
+from .image_importer import convert_image, is_pixel_art_size, load_image, validate_dimensions
 from .level_writer import read_level, write_level
 
 EXTENSIONS = {'.png', '.jpg', '.jpeg', '.webp', '.pcolor'}
@@ -23,7 +23,8 @@ def folder_images(directory):
                   key=lambda p: p.name.casefold())
 
 
-def import_batch(paths, bounds, colors, destination, database, cancelled, progress, category_id=None):
+def import_batch(paths, bounds, colors, destination, database, cancelled, progress, category_id=None,
+                 tidy=False):
     validate_dimensions(*bounds)
     result = BatchResult()
     for index, source in enumerate(paths):
@@ -41,7 +42,8 @@ def import_batch(paths, bounds, colors, destination, database, cancelled, progre
                 image = load_image(path)
                 scale = min(1, bounds[0] / image.width, bounds[1] / image.height)
                 size = max(1, int(image.width * scale)), max(1, int(image.height * scale))
-                painting = convert_image(image, path.stem, colors, size)
+                painting = convert_image(image, path.stem, colors, size,
+                                         tidy and not is_pixel_art_size(*image.size))
             dest = Path(destination) / (painting.id + '.pcolor')
             write_level(painting, dest)
             database.register(painting, dest)
